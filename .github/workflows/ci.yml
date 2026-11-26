@@ -1,0 +1,114 @@
+name: CI
+
+# The frontend auto-deploys on push to main, so a broken build reaches real
+# students within minutes. This is the gate that should catch it first.
+#
+# Kept cheap, because Actions minutes ran out in early November and took the
+# gate down with them for a fortnight:
+#
+#  * `paths-ignore` skips the whole workflow for commits that are only prose —
+#    audit reports and the plan doc. Those are a large share of what lands
+#    here and each one was paying for npm ci, lint, the full test suite and a
+#    production build. A deck commit is NOT skipped: those carry
+#    flashcard_decks.json and curriculum.json alongside the report, and
+#    paths-ignore only skips when every changed file matches, so the
+#    deck-loss check still runs on exactly the commits that need it.
+#  * `concurrency` cancels a run that a newer push to the same ref has already
+#    superseded, instead of paying for both.
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+  pull_request:
+    paths-ignore:
+      - 'docs/**'
+      - '**/*.md'
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - run: npm ci
+
+      # An identifier used without being defined or imported builds fine and
+      # crashes the page in the browser (Trello #214). Lint catches it here.
+      - name: Undefined identifiers
+        run: npm run lint
+
+      - name: Unit tests
+        run: npm test
+
+      - name: Production build
+        run: npm run build
+
+      # firestore.rules deploys by hand on the Pi, separately from this build,
+      # so a change here can merge and go completely unnoticed as still not
+      # live — which is exactly what happened to a safeguarding fix (Trello
+      # "Track pending Firestore rules deploys so a safeguarding fix doesn't
+      # silently stay unprotected"). Informational only: deploying it is a
+      # manual step nobody in CI can do, so this must never fail the build
+      # that gates main — it just makes the gap visible on every PR instead
+      # of only in a card comment that disappears once the card is done.
+      - name: Firestore rules deploy status
+        run: node scripts/check_firestore_deploy.mjs --ci
+
+      # A build can succeed while shipping a key — this is the check that the
+      # examiner key never comes back into the bundle (Trello #127).
+      - name: No provider API key in the built bundle
+        run: |
+          if grep -rEq 'sk-or-v1-[A-Za-z0-9_-]{8,}|gsk_[A-Za-z0-9]{20,}' dist/assets/*.js; then
+            echo "::error::An AI provider key is present in the built bundle."
+            exit 1
+          fi
+          echo "No provider key found in dist/."
+
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history, not just enough for one comparison: on a
+          # pull_request event this checks out a merge commit whose second
+          # parent is the PR's actual branch tip, and depth 2 only reaches
+          # one generation past that — enough for check_deck_loss.py's file
+          # diff, but too shallow for its commit-message scan (git log
+          # base..HEAD) to see a "[deck-loss ok]" override written more than
+          # one commit before the PR's tip (PR #15 hit exactly this: CI
+          # stayed red on a deliberate, overridden removal because the
+          # override commit wasn't fetched at all).
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Byte-compile the Pi daemon
+        # The Pi is deployed by hand, so a syntax error there is only found when
+        # someone restarts the service. Catch it on push instead. Every module in
+        # the daemon, not just server.py/db.py — server.py imports push_reminders
+        # and free_models at module level too, and a syntax error in either would
+        # otherwise pass this check clean and then crash the Pi on its next restart.
+        run: python -m compileall -q pi-daemon/*.py
+      - name: Scraper unit tests
+        # The NotebookLM mapping decides which generated cards reach students
+        # and which are dropped, so it's tested like any other logic. No
+        # network: generation itself goes through the notebooklm CLI.
+        run: cd scraper && python -m unittest test_notebooklm_decks -v
+      - name: No decks lost
+        # A deck-writing run once wrote flashcard_decks.json whole instead of
+        # merging through deck_queue.py add, and one commit took the library
+        # from 122 decks to 51 — four subjects gone, nothing noticed for four
+        # days. A shrinking deck file looks like any other change in a diff,
+        # so compare the counts per subject instead.
+        run: python scraper/check_deck_loss.py
