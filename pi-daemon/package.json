@@ -1,0 +1,16 @@
+{
+  "name": "revizenai-pi-daemon",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Background daemon that scrapes CCEA past papers and publishes questions to Firestore",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.3.0",
+    "playwright": "^1.44.0",
+    "pdfjs-dist": "^4.10.38"
+  }
+}

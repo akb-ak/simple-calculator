@@ -1,0 +1,13 @@
+name = "revizenai-image-upload"
+main = "workers/upload-image.js"
+compatibility_date = "2024-09-23"
+
+# R2 bucket — create in Cloudflare dashboard then enable public access.
+# The public base URL goes in the UPLOAD_SECRET and R2_PUBLIC_BASE secrets.
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "revizenai-images"
+
+# Secrets are set via the CLI — never commit them here:
+#   wrangler secret put UPLOAD_SECRET
+#   wrangler secret put R2_PUBLIC_BASE

@@ -1,0 +1,5 @@
+{
+  "publicKey": "generate with: python3 generate_vapid_keys.py",
+  "privateKey": "generate with: python3 generate_vapid_keys.py",
+  "subject": "mailto:you@revizenai.co.uk"
+}

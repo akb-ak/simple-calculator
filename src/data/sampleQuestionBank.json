@@ -1,0 +1,1427 @@
+{
+  "meta": {
+    "subject": "Spanish",
+    "level": "GCSE",
+    "tier": "Higher",
+    "unit": "Unit 3: Reading",
+    "paperCode": "GSH32",
+    "year": "2025",
+    "subjectMode": "fuzzy",
+    "totalMarks": 60
+  },
+  "questions": [
+    {
+      "n": 1,
+      "title": "El trabajo",
+      "type": "matching",
+      "instruction": "Lee las opiniones sobre el trabajo. Empareja cada párrafo con el trabajo apropiado. Escribe la letra correcta en la casilla.",
+      "context": "trabajo duro y tengo que levantarme a las cinco de la mañana.\ntiendas pequeñas.\nclientes en diciembre que compran pavo y beicon.\nlos días.\nun avión.",
+      "options": [
+        {
+          "label": "A",
+          "text": "Prefiero trabajar al aire libre y me encantan las ovejas y las vacas. Es un"
+        },
+        {
+          "label": "B",
+          "text": "Prefiero trabajar en los grandes almacenes. No me gusta trabajar en las"
+        },
+        {
+          "label": "C",
+          "text": "Me encanta vender el bistec y el pollo. Lo bueno es que hay muchísimos"
+        },
+        {
+          "label": "D",
+          "text": "Me encanta trabajar con los niños porque me hacen sonreír todos"
+        },
+        {
+          "label": "E",
+          "text": "No tengo ningún trabajo en este momento, pero quiero viajar y trabajar en"
+        }
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "un carnicero",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "una azafata",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "E",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "E"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "un dependiente",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "una granjera",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "A",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 4
+    },
+    {
+      "n": 2,
+      "title": "El tiempo libre",
+      "type": "matching",
+      "instruction": "Mira las imágenes. Empareja las descripciones con la imagen apropiada. Escribe la letra correcta en la casilla.",
+      "context": "",
+      "options": [
+        {
+          "label": "A",
+          "text": "B C D"
+        },
+        {
+          "label": "E",
+          "text": "F G"
+        }
+      ],
+      "optionLabels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "Mi pasatiempo favorito es la natación.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "D",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "D"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "Ayer vi una película muy divertida.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "E",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "E"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "La lectura me interesa mucho.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "F",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "F"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "Mi grupo favorito va a venir a mi pueblo el año próximo.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "e",
+          "stem": "Navego por internet tres veces a la semana.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "A",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "f",
+          "stem": "Me encanta comprar zapatos nuevos.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 6
+    },
+    {
+      "n": 3,
+      "title": "Mi dormitorio",
+      "type": "mcq",
+      "instruction": "Lee las opiniones siguientes. Pon una marca [3] en la casilla apropiada.",
+      "context": "Gabi\nMi dormitorio está en la planta baja, al lado del cuarto de baño. Creo que es un\ndormitorio muy agradable. Es muy grande y me encanta porque hay unas\nluces magníficas.\nSusana\nTengo muchos pósters de mis cantantes favoritos en las paredes de mi\ndormitorio porque me gustan sus canciones. No hay alfombra, pero no me\nimporta nada.\nEugenio\nMi dormitorio está en el desván al lado del despacho. Lo malo es que tengo que\nsubir muchas escaleras cada día. Me gusta ver el mar desde mi ventana.\nMaría\nEn mi dormitorio lo que más me gusta es mi sofá. Es de color verde, que me\nencanta. No tengo butaca en mi habitación, pero me gustaría recibir una butaca\nnegra para mi cumpleaños.",
+      "options": [],
+      "optionLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "El dormitorio de Gabi está",
+          "options": [
+            {
+              "label": "A",
+              "text": "arriba"
+            },
+            {
+              "label": "B",
+              "text": "en el sótano"
+            },
+            {
+              "label": "C",
+              "text": "abajo."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "El dormitorio de Gabi no está",
+          "options": [
+            {
+              "label": "A",
+              "text": "de moda"
+            },
+            {
+              "label": "B",
+              "text": "oscuro"
+            },
+            {
+              "label": "C",
+              "text": "sucio."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "A Susana le gusta",
+          "options": [
+            {
+              "label": "A",
+              "text": "estar al aire libre"
+            },
+            {
+              "label": "B",
+              "text": "escuchar música"
+            },
+            {
+              "label": "C",
+              "text": "pintar."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "El dormitorio de Susana no tiene",
+          "options": [
+            {
+              "label": "A",
+              "text": "moqueta"
+            },
+            {
+              "label": "B",
+              "text": "ventana"
+            },
+            {
+              "label": "C",
+              "text": "cortinas."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "A",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "e",
+          "stem": "El dormitorio de Eugenio está",
+          "options": [
+            {
+              "label": "A",
+              "text": "enfrente del cuarto de baño"
+            },
+            {
+              "label": "B",
+              "text": "en el ático"
+            },
+            {
+              "label": "C",
+              "text": "delante de la terraza."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "f",
+          "stem": "A Eugenio le gusta ver",
+          "options": [
+            {
+              "label": "A",
+              "text": "el castillo"
+            },
+            {
+              "label": "B",
+              "text": "el jardín"
+            },
+            {
+              "label": "C",
+              "text": "la costa."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "g",
+          "stem": "A María le gustan",
+          "options": [
+            {
+              "label": "A",
+              "text": "las paredes"
+            },
+            {
+              "label": "B",
+              "text": "las ventanas"
+            },
+            {
+              "label": "C",
+              "text": "los muebles."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "h",
+          "stem": "A María le gustaría tener",
+          "options": [
+            {
+              "label": "A",
+              "text": "un sillón"
+            },
+            {
+              "label": "B",
+              "text": "una radio"
+            },
+            {
+              "label": "C",
+              "text": "un lavabo."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "A",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 8
+    },
+    {
+      "n": 4,
+      "title": "El medio ambiente",
+      "type": "wordbank",
+      "instruction": "Lee el blog de Juan sobre el medio ambiente. Rellena los espacios con la letra adecuada.",
+      "context": "Todos tenemos la responsabilidad de proteger el medio ambiente. La verdad\nes que estoy preocupado por la polución de los ríos. Creo que las empresas\ncontaminan el agua.\nEn casa siempre reciclo periódicos y latas, pero mi hermana no recicla nada.\nEn la cocina, mi padre usa el lavaplatos dos veces al día y nunca lava los\nplatos a mano. Mi madre apaga la televisión antes de acostarse y mi hermano\nnunca se baña porque prefiere ducharse cada noche para ahorrar agua.\nJuan",
+      "options": [],
+      "optionLabels": [],
+      "wordbank": [
+        {
+          "label": "A",
+          "word": "lavavajillas"
+        },
+        {
+          "label": "B",
+          "word": "recicla"
+        },
+        {
+          "label": "C",
+          "word": "contaminar"
+        },
+        {
+          "label": "D",
+          "word": "preservar"
+        },
+        {
+          "label": "E",
+          "word": "cama"
+        },
+        {
+          "label": "F",
+          "word": "contaminación"
+        },
+        {
+          "label": "G",
+          "word": "ducha"
+        }
+      ],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "Todo el mundo tiene que  ____  el medio ambiente.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "D (preservar)",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "D",
+                  "D (preservar)",
+                  "D preservar"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "Juan no está contento con la  ____  de los ríos.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "F (contaminación)",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "F",
+                  "F (contaminación)",
+                  "F contaminación"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "La hermana de Juan no  ____  periódicos.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "B (recicla)",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B",
+                  "B (recicla)",
+                  "B recicla"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "El padre de Juan usa mucho el  ____  en la cocina.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "A (lavavajillas)",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A",
+                  "A (lavavajillas)",
+                  "A lavavajillas"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "e",
+          "stem": "La madre de Juan apaga la televisión antes de ir a la  ____  .",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "E (cama)",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "E",
+                  "E (cama)",
+                  "E cama"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "f",
+          "stem": "El hermano de Juan toma una  ____  todas las noches. Section B Questions and answers in English.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "G (ducha)",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "G",
+                  "G (ducha)",
+                  "G ducha"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 6
+    },
+    {
+      "n": 5,
+      "title": "New technology",
+      "type": "translation",
+      "instruction": "Translate the following sentences into English.",
+      "context": "Sara and her exchange partner are discussing new technology.\nWrite your answers in the spaces below.",
+      "options": [],
+      "optionLabels": [],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "Utilizo las redes sociales para ver fotos. ____",
+          "options": [],
+          "marks": 2,
+          "answer": {
+            "raw": "I use social media/to look at photos.",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "I use social media"
+                ]
+              },
+              {
+                "marks": 1,
+                "accept": [
+                  "to look at photos"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "Descargo películas en mi tableta. ____",
+          "options": [],
+          "marks": 2,
+          "answer": {
+            "raw": "I download films/on my tablet.",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "I download films"
+                ]
+              },
+              {
+                "marks": 1,
+                "accept": [
+                  "on my tablet"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "Mandé un mensaje a mi novio ayer. ____",
+          "options": [],
+          "marks": 2,
+          "answer": {
+            "raw": "I sent a (text) message/to my boyfriend yesterday.",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "I sent a (text) message",
+                  "I sent a message",
+                  "I sent a text message"
+                ]
+              },
+              {
+                "marks": 1,
+                "accept": [
+                  "to my boyfriend yesterday"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "Me gusta vender zapatos en línea. ____",
+          "options": [],
+          "marks": 2,
+          "answer": {
+            "raw": "I like to sell/shoes online.",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "I like to sell"
+                ]
+              },
+              {
+                "marks": 1,
+                "accept": [
+                  "shoes online"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 8
+    },
+    {
+      "n": 6,
+      "title": "Voluntary work",
+      "type": "gapfill",
+      "instruction": "Complete the following sentences in English.",
+      "context": "You read the following blog about Pedro’s voluntary work.\nEl trabajo voluntario mejora tus habilidades de comunicación. El año\npasado trabajé en un orfanato en Colombia para cambiar la vida de los\nhuérfanos y para ayudarles. La pobreza extrema era evidente así que voy\na volver a Colombia el año próximo para hacer un año sabático allí para\nayudar a los desempleados.",
+      "options": [],
+      "optionLabels": [],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "According to Pedro, voluntary work  ____  your communication skills.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "improves",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "improves"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "In Colombia, Pedro helped to change the lives of ____  .",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "orphans",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "orphans"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "In his gap year, Pedro will help the  ____  .",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "unemployed",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "unemployed"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 3
+    },
+    {
+      "n": 7,
+      "title": "A charity event at school",
+      "type": "short_answer",
+      "instruction": "Answer the following questions in English.",
+      "context": "You read this article about Carmen’s school charity event.\nUna venta de pasteles\nLas ventas de pasteles son muy populares en mi colegio para recaudar\nfondos. Hice muchos pasteles de zanahoria y de cereza en mi casa\ny los vendí en la entrada de mi instituto. Di el dinero a una de mis\norganizaciones caritativas favoritas que ayuda a las personas sin techo.",
+      "options": [],
+      "optionLabels": [],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "What type of sale is popular at Carmen’s school? ____",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "cake/s/bun",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "bun",
+                  "cake",
+                  "cakes"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "Name one flavour of the items which she sold. ____",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "carrot/cherry",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "carrot",
+                  "cherry"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "Which of her favourite charities did she donate to? ____",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "(the) homeless",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "(the) homeless",
+                  "homeless",
+                  "the homeless"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 3
+    },
+    {
+      "n": 8,
+      "title": "The festival of El Correfoc",
+      "type": "mcq",
+      "instruction": "Tick [3] the correct box.",
+      "context": "You are reading an article about the festival of El Correfoc in Spain.\nLa fiesta de El Correfoc en Barcelona es una de las manifestaciones más\nespectaculares de la cultura catalana. Consiste en unos desfiles en las calles y\nmuchas personas se visten de lobos. El desfile representa la lucha entre el bien\ny el mal. Los espectadores llevan velas para simbolizar las fuerzas del bien.\nLos dueños de las tiendas ponen unas banderas de la región en las ventanas.\nLa música es un elemento esencial en El Correfoc para crear un ambiente\nemocionante en esta fiesta. Los instrumentos más comunes son la batería y las\nguitarras para tocar melodías tradicionales.",
+      "options": [],
+      "optionLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "During the festival of El Correfoc, in the streets there are fireworks. parades. markets.",
+          "options": [
+            {
+              "label": "A",
+              "text": "B C"
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "Many people dress up as sheep. goats. wolves.",
+          "options": [
+            {
+              "label": "A",
+              "text": "B C"
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "Whilst watching the event, the spectators carry candles. capes. scarves.",
+          "options": [
+            {
+              "label": "A",
+              "text": "B C"
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "A",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "In shop windows you can see fancy dress regional flags. outfits. produce.",
+          "options": [
+            {
+              "label": "A",
+              "text": "B C"
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "e",
+          "stem": "The musical instruments commonly heard at the festival are harps and keyboards drums and guitars. and guitars. guitars.",
+          "options": [
+            {
+              "label": "A",
+              "text": "B C"
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 5
+    },
+    {
+      "n": 9,
+      "title": "Football",
+      "type": "gapfill",
+      "instruction": "Complete the following sentences in English.",
+      "context": "You read this article online about football in Panama.\nEl fútbol en Panamá\nAna Gabriela Ferrara Chanis tiene pasión por el fútbol desde hace trece\naños. Es de Panamá y es futbolista profesional, pero en el pasado no\ntenía la oportunidad de jugar al fútbol de manera organizada puesto que\nno existían equipos para las niñas.\nEn 2015 ganó un premio por la promoción del fútbol femenino. Según\nAna, los valores más importantes para tener éxito en el mundo del fútbol\nson el trabajo duro y el entusiasmo.",
+      "options": [],
+      "optionLabels": [],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "Ana Gabriela Ferrara Chanis has been passionate about football for ____  years.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "13",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "13"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "In the past she didn’t have the opportunity to play football as there were no ____  for girls.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "teams",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "teams"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "In 2015 she won an award for the  ____  of the sport.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "promotion",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "promotion"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "According to Ana, in the world of football you need to work hard and have enthusiasm in order to  ____  .",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "be successful",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "be successful"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 4
+    },
+    {
+      "n": 10,
+      "title": "Chores",
+      "type": "mcq",
+      "instruction": "Put a tick [3] in the correct box.",
+      "context": "You read the following opinions about chores.\nEleanor\nAcabo de barrer el suelo en la cocina. Tengo un perro así que siempre hay que\nlimpiar la casa.\nCarmen\nCuando era más joven nunca ayudaba a mi madre con los quehaceres\ndomésticos, pero ahora siempre paso la aspiradora y plancho la ropa.\nMarco\nEste fin de semana voy a lavar todas las paredes en casa. Hay demasiadas\ntelarañas y mucho polvo en el salón. La semana pasada limpié la nevera.\nEnrique\nOdio hacer las tareas en casa, pero una vez a la semana saco la basura. La\nsemana pasada decidí arreglar mi dormitorio. No hago mucho en casa porque me\naburre muchísimo.",
+      "options": [],
+      "optionLabels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "Eleanor has just",
+          "options": [
+            {
+              "label": "A",
+              "text": "walked the dog"
+            },
+            {
+              "label": "B",
+              "text": "spent time with her parents"
+            },
+            {
+              "label": "C",
+              "text": "swept the floor."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "C",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "C"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "Carmen never",
+          "options": [
+            {
+              "label": "A",
+              "text": "vacuums"
+            },
+            {
+              "label": "B",
+              "text": "used to help at home"
+            },
+            {
+              "label": "C",
+              "text": "irons."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "Marco is going to",
+          "options": [
+            {
+              "label": "A",
+              "text": "wash the walls"
+            },
+            {
+              "label": "B",
+              "text": "clean the fridge"
+            },
+            {
+              "label": "C",
+              "text": "dust the living room."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "A",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "A"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "Last week Enrique",
+          "options": [
+            {
+              "label": "A",
+              "text": "filled the dishwasher"
+            },
+            {
+              "label": "B",
+              "text": "tidied his room"
+            },
+            {
+              "label": "C",
+              "text": "did the cooking."
+            }
+          ],
+          "marks": 1,
+          "answer": {
+            "raw": "B",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "B"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 4
+    },
+    {
+      "n": 11,
+      "title": "Health and well-being",
+      "type": "short_answer",
+      "instruction": "Answer the following questions in English.",
+      "context": "Read the article about mental health in Argentina.\nHay un aumento en los niveles de estrés que experimentan los jóvenes\nen Argentina. Según la Organización Mundial de la Salud (OMS), una\nde cada tres personas presenta un problema de salud mental a partir de\nlos dieciséis años.\nEl colegio de San Jorge ha iniciado un programa de apoyo para todos\nlos alumnos. Los alumnos han aprendido que es bueno reírse todos los\ndías. Según muchos estudios, hay varios beneficios de reírse. Nos hace\nmás optimistas y mejora el sueño.",
+      "options": [],
+      "optionLabels": [],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "What has increased amongst young people in Argentina? ____",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "stress levels",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "stress levels"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "What is the age range of those who are affected by mental health issues? ____",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "16 and over/from age 16",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "16 and over",
+                  "from age 16"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "What type of programme has the San Jorge school introduced? ____",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "(programme of) support",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "(programme of) support",
+                  "programme of support",
+                  "support"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "Name the two benefits of laughing every day. ____ ____",
+          "options": [],
+          "marks": 2,
+          "answer": {
+            "raw": "makes us more optimistic [1] and improves sleep [1]",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "makes us more optimistic"
+                ]
+              },
+              {
+                "marks": 1,
+                "accept": [
+                  "and improves sleep"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 5
+    },
+    {
+      "n": 12,
+      "title": "Robots in schools",
+      "type": "gapfill",
+      "instruction": "Fill in the gaps in English, according to the information in the text.",
+      "context": "Read the article about robots in schools.\n¿¿SSeerráánn llooss rroobboottss llooss pprrooffeessoorreess ddeell ffuuttuurroo??\nEn España muchas escuelas primarias ya emplean robots en sus clases\npara mejorar el proceso de aprender. Los robots pueden deletrear palabras\ny captar la atención de los alumnos.\nCarlos Rodríguez, maestro en el Colegio Europeo de Valencia afirma “Para\nlos pequeños, los robots sirven para mejorar la interacción con el lenguaje.\nNuria, una alumna de nueve años, dice que le gustaría tener robots en vez\nde profes porque los robots serían más divertidos y podrían contar más\nchistes.",
+      "options": [
+        {
+          "label": "A",
+          "text": "pesar de esto, el profesor no va a desaparecer.”"
+        }
+      ],
+      "optionLabels": [],
+      "wordbank": [],
+      "parts": [
+        {
+          "part": "a",
+          "stem": "Robots in the classroom improve the  ____ process.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "learning",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "learning"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "b",
+          "stem": "As well as capturing the attention of the pupils, robots can ____  words.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "spell",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "spell"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "c",
+          "stem": "In spite of having a robot in class, the teacher is not ____  .",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "going to disappear",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "going to disappear"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": "d",
+          "stem": "According to Nuria, robots would be able to tell more ____  . use only Question Marks Number 1 2 3 4 5 6 7 8 9 10 11 12 Total Marks Examiner Number Permission to reproduce all copyright material has been applied for. In some cases, efforts to contact copyright holders may have been unsuccessful and CCEA will be happy to rectify any omissions of acknowledgement in future if notified.",
+          "options": [],
+          "marks": 1,
+          "answer": {
+            "raw": "jokes",
+            "points": [
+              {
+                "marks": 1,
+                "accept": [
+                  "jokes"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "marks": 4
+    }
+  ]
+}

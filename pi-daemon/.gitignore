@@ -1,0 +1,16 @@
+# Firebase service account key — NEVER commit this
+serviceAccount.json
+
+# OpenRouter API key — NEVER commit this
+ai_config.json
+*.serviceAccount.json
+
+# Dependencies
+node_modules/
+
+# Playwright browser binaries
+/ms-playwright/
+
+# Runtime
+.env
+*.log

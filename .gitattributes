@@ -1,0 +1,5 @@
+# Shell scripts and the Pi's Python run on Linux. Checked out with CRLF from a
+# Windows clone they fail with "bad interpreter: /usr/bin/env bash^M", which
+# costs an afternoon to work out. Pin them to LF regardless of platform.
+*.sh text eol=lf
+*.py text eol=lf

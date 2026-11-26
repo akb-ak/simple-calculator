@@ -1,0 +1,770 @@
+[
+    {
+        "question": "What is the structure and function of animal cells?",
+        "answer": "Animal cells contain a nucleus, cytoplasm, mitochondria (site of cell respiration), and cell and nuclear membranes",
+        "topic": "Cells",
+        "unit": "Unit B1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "Name the additional structures found in plant cells not in animal cells",
+        "answer": "Cellulose cell wall, large permanent vacuole, and chloroplasts",
+        "topic": "Cells",
+        "unit": "Unit B1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "How do bacterial cells differ from plant and animal cells?",
+        "answer": "Bacterial cells have a non-cellulose cell wall, no nucleus, and contain plasmids",
+        "topic": "Cells",
+        "unit": "Unit B1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "State the word equation for photosynthesis",
+        "answer": "carbon dioxide + water \u00e2\u2020\u2019 glucose + oxygen (in the presence of light and chlorophyll)",
+        "topic": "Photosynthesis",
+        "unit": "Unit B1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "State the balanced chemical equation for photosynthesis",
+        "answer": "6CO\u00e2\u201a\u201a + 6H\u00e2\u201a\u201aO \u00e2\u2020\u2019 C\u00e2\u201a\u2020H\u00e2\u201a\udc81\u00e2\u201a\u201aO\u00e2\u201a\u2020 + 6O\u00e2\u201a\u201a (with light and chlorophyll)",
+        "topic": "Photosynthesis",
+        "unit": "Unit B1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "What are the limiting factors affecting the rate of photosynthesis?",
+        "answer": "Temperature, light intensity, and carbon dioxide concentration",
+        "topic": "Photosynthesis",
+        "unit": "Unit B1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure of a mesophytic leaf and its adaptations for gas exchange",
+        "answer": "The epidermis with transparent cell walls, waxy waterproof cuticle, palisade mesophyll cells with many chloroplasts, spongy mesophyll with intercellular spaces, and guard cells with stomata",
+        "topic": "Photosynthesis",
+        "unit": "Unit B1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "Which reagent is used to test for reducing sugars and what color change occurs?",
+        "answer": "Benedict's reagent - blue solution changes to brick-red precipitate for a positive result",
+        "topic": "Nutrition and Food Tests",
+        "unit": "Unit B1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Which reagent is used to test for starch?",
+        "answer": "Iodine solution - yellow-brown solution changes to blue-black for a positive result",
+        "topic": "Nutrition and Food Tests",
+        "unit": "Unit B1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "What is the test for proteins using Biuret reagent?",
+        "answer": "Biuret reagent (blue) changes to lilac/purple for a positive result indicating presence of proteins",
+        "topic": "Nutrition and Food Tests",
+        "unit": "Unit B1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "What is the test for fats using ethanol?",
+        "answer": "Ethanol (colourless) produces a white emulsion when fats are present",
+        "topic": "Nutrition and Food Tests",
+        "unit": "Unit B1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Define enzymes and describe their function",
+        "answer": "Enzymes are proteins that act as biological catalysts, speeding up reaction rates without being consumed in the reaction",
+        "topic": "Enzymes and Digestion",
+        "unit": "Unit B1",
+        "topicNo": "1.4",
+        "tier": ""
+    },
+    {
+        "question": "Explain how temperature affects enzyme activity",
+        "answer": "Low temperatures reduce collision rates between substrate and enzyme. Above the optimum temperature, denaturation occurs - an irreversible change to the active site shape that inhibits enzyme action",
+        "topic": "Enzymes and Digestion",
+        "unit": "Unit B1",
+        "topicNo": "1.4",
+        "tier": ""
+    },
+    {
+        "question": "Name three digestive enzymes and their substrate",
+        "answer": "Amylase (carbohydrates), lipase (fats), protease (proteins)",
+        "topic": "Enzymes and Digestion",
+        "unit": "Unit B1",
+        "topicNo": "1.4",
+        "tier": ""
+    },
+    {
+        "question": "State the word equation for aerobic respiration",
+        "answer": "glucose + oxygen \u00e2\u2020\u2019 energy + carbon dioxide + water",
+        "topic": "Respiration",
+        "unit": "Unit B1",
+        "topicNo": "1.5",
+        "tier": ""
+    },
+    {
+        "question": "State the balanced chemical equation for aerobic respiration",
+        "answer": "C\u00e2\u201a\u2020H\u00e2\u201a\udc81\u00e2\u201a\u201aO\u00e2\u201a\u2020 + 6O\u00e2\u201a\u201a \u00e2\u2020\u2019 energy + 6CO\u00e2\u201a\u201a + 6H\u00e2\u201a\u201aO",
+        "topic": "Respiration",
+        "unit": "Unit B1",
+        "topicNo": "1.5",
+        "tier": ""
+    },
+    {
+        "question": "Compare aerobic and anaerobic respiration in mammalian muscle",
+        "answer": "Aerobic: glucose + oxygen \u00e2\u2020\u2019 energy + CO\u00e2\u201a\u201a + water. Anaerobic in muscle: glucose \u00e2\u2020\u2019 energy + lactic acid",
+        "topic": "Respiration",
+        "unit": "Unit B1",
+        "topicNo": "1.5",
+        "tier": ""
+    },
+    {
+        "question": "Compare aerobic and anaerobic respiration in yeast",
+        "answer": "Aerobic: glucose + oxygen \u00e2\u2020\u2019 energy + CO\u00e2\u201a\u201a + water. Anaerobic in yeast: glucose \u00e2\u2020\u2019 energy + ethanol + CO\u00e2\u201a\u201a",
+        "topic": "Respiration",
+        "unit": "Unit B1",
+        "topicNo": "1.5",
+        "tier": ""
+    },
+    {
+        "question": "Distinguish between voluntary and reflex actions",
+        "answer": "Voluntary actions involve conscious control and are slower. Reflex actions are automatic, rapid responses controlled by the spinal cord without brain involvement",
+        "topic": "Nervous System and Hormones",
+        "unit": "Unit B1",
+        "topicNo": "1.6",
+        "tier": ""
+    },
+    {
+        "question": "Describe the pathway of the spinal reflex arc",
+        "answer": "Stimulus \u00e2\u2020\u2019 receptor \u00e2\u2020\u2019 sensory neurone \u00e2\u2020\u2019 association neurone \u00e2\u2020\u2019 motor neurone \u00e2\u2020\u2019 effector (muscle or gland) \u00e2\u2020\u2019 response",
+        "topic": "Nervous System and Hormones",
+        "unit": "Unit B1",
+        "topicNo": "1.6",
+        "tier": ""
+    },
+    {
+        "question": "Explain the roles of insulin in blood glucose control",
+        "answer": "Insulin is produced by the pancreas in response to high blood glucose. It causes the liver to absorb more glucose and convert it to glycogen for storage, lowering blood glucose concentration",
+        "topic": "Nervous System and Hormones",
+        "unit": "Unit B1",
+        "topicNo": "1.6",
+        "tier": ""
+    },
+    {
+        "question": "State the key differences between Type 1 and Type 2 diabetes",
+        "answer": "Type 1: usually early onset, pancreas stops producing insulin, requires lifelong medication. Type 2: progressive, linked to lifestyle and obesity, pancreas gradually produces less insulin, can initially be controlled by diet",
+        "topic": "Nervous System and Hormones",
+        "unit": "Unit B1",
+        "topicNo": "1.6",
+        "tier": ""
+    },
+    {
+        "question": "Explain phototropism in plant stems",
+        "answer": "Phototropism is differential growth of cells caused by uneven distribution of auxin in response to directional light. Auxin accumulates on the shaded side, causing cells there to elongate more, bending the stem toward light",
+        "topic": "Nervous System and Hormones",
+        "unit": "Unit B1",
+        "topicNo": "1.6",
+        "tier": ""
+    },
+    {
+        "question": "Define the terms: biodiversity, population, habitat, ecosystem",
+        "answer": "Biodiversity: variety of organisms; Population: organisms of one species in an area; Habitat: place where organism lives; Ecosystem: community of organisms and their environment",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Describe how organisms are adapted to their environment",
+        "answer": "Organisms have physical and behavioral adaptations that allow them to compete for resources including water, light, space, and food, improving survival and reproduction",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Explain the role of the Sun in ecosystems",
+        "answer": "The Sun is the energy source for most ecosystems. Green plants capture this light energy through photosynthesis and make it available to other organisms through feeding relationships",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Describe the differences between producers and consumers",
+        "answer": "Producers (plants) capture light energy and produce food. Consumers eat other organisms: primary consumers eat plants, secondary consumers eat primary consumers",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Describe the roles of decomposers in ecosystems",
+        "answer": "Decomposers (fungi and bacteria) secrete enzymes for extracellular digestion, absorb nutrients, recycle nutrients between biotic and abiotic components, and form humus",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "What is the carbon cycle?",
+        "answer": "The cycling of carbon through the environment via photosynthesis, respiration, combustion, fossilization, feeding, excretion, egestion, and decomposition",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Describe the nitrogen cycle including the role of microorganisms",
+        "answer": "Microorganisms carry out nitrogen fixation (converting N\u00e2\u201a\u201a to nitrates), nitrification (converting ammonia to nitrates), and denitrification (returning nitrogen to atmosphere)",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Explain how minerals are absorbed by plants",
+        "answer": "Plants absorb minerals like nitrates through root hair cells by active uptake, which requires energy from respiration to transport minerals against the concentration gradient",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Describe the process and effects of eutrophication",
+        "answer": "Sewage and fertilizer runoff adds nitrates, stimulating algal growth. Subsequent algal die-off and decomposition consumes oxygen, killing aquatic organisms",
+        "topic": "Ecological Relationships",
+        "unit": "Unit B1",
+        "topicNo": "1.7",
+        "tier": ""
+    },
+    {
+        "question": "Define osmosis",
+        "answer": "Osmosis is the diffusion of water molecules from a dilute solution to a more concentrated solution through a selectively permeable membrane",
+        "topic": "Osmosis and Plant Transport",
+        "unit": "Unit B2",
+        "topicNo": "2.1",
+        "tier": ""
+    },
+    {
+        "question": "Explain how osmosis causes plant cells to become plasmolysed",
+        "answer": "In hypertonic solutions, water diffuses out of the cell. The cytoplasm shrinks away from the cell wall due to water loss, becoming plasmolysed",
+        "topic": "Osmosis and Plant Transport",
+        "unit": "Unit B2",
+        "topicNo": "2.1",
+        "tier": ""
+    },
+    {
+        "question": "Explain how osmosis causes plant cells to become turgid",
+        "answer": "In hypotonic solutions, water diffuses into the cell. The vacuole fills with water, pushing the cytoplasm against the cell wall, causing turgidity. The cell wall limits excessive entry of water",
+        "topic": "Osmosis and Plant Transport",
+        "unit": "Unit B2",
+        "topicNo": "2.1",
+        "tier": ""
+    },
+    {
+        "question": "Define transpiration",
+        "answer": "Transpiration is evaporation of water from mesophyll cells followed by diffusion through intercellular spaces and stomata",
+        "topic": "Osmosis and Plant Transport",
+        "unit": "Unit B2",
+        "topicNo": "2.1",
+        "tier": ""
+    },
+    {
+        "question": "List factors that affect transpiration rate",
+        "answer": "Surface area, wind speed, temperature, humidity, and light intensity",
+        "topic": "Osmosis and Plant Transport",
+        "unit": "Unit B2",
+        "topicNo": "2.1",
+        "tier": ""
+    },
+    {
+        "question": "State three uses of water in plants",
+        "answer": "Support (turgor), transport of minerals and food, transpiration, and photosynthesis",
+        "topic": "Osmosis and Plant Transport",
+        "unit": "Unit B2",
+        "topicNo": "2.1",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and function of red blood cells",
+        "answer": "Red blood cells are biconcave, lack a nucleus, and contain haemoglobin which binds to oxygen for transport around the body",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and function of white blood cells",
+        "answer": "White blood cells have a nucleus and provide defense against disease by engulfing pathogens and producing antibodies",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Explain the roles of platelets in blood",
+        "answer": "Platelets convert the protein fibrinogen to fibrin, forming blood clots and scabs that prevent blood loss and infection",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure of arteries and how this relates to their function",
+        "answer": "Arteries have thick muscular walls with elastic fibers to withstand high pressure and carry blood away from the heart (usually oxygenated)",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure of veins and how this relates to their function",
+        "answer": "Veins have thin walls, a large lumen, and valves. They carry blood under low pressure toward the heart (usually deoxygenated), with valves preventing backflow",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Explain the function of capillaries",
+        "answer": "Capillaries have thin permeable walls allowing exchange of materials (glucose, oxygen, carbon dioxide, urea) between blood and tissues",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the effects of exercise on the circulatory system",
+        "answer": "Regular exercise strengthens the heart muscle and increases cardiac output at rest, improving overall circulatory function",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure of the heart and relate it to its function as a pump",
+        "answer": "The heart has four chambers with valves ensuring unidirectional blood flow. Thick muscular walls pump blood, and coronary blood vessels supply the heart muscle",
+        "topic": "Circulatory System",
+        "unit": "Unit B2",
+        "topicNo": "2.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and function of male reproductive organs",
+        "answer": "Testes produce sperm; sperm tube carries sperm; scrotum maintains temperature; prostate gland produces secretions; penis transfers sperm",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and function of female reproductive organs",
+        "answer": "Ovaries produce eggs; oviducts allow fertilization; uterus provides implantation site; cervix controls access; vagina receives sperm",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe sperm cell adaptations for function",
+        "answer": "Sperm have a haploid nucleus, many mitochondria for energy, and a flagellum for swimming",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Explain fertilization and early development after fertilization",
+        "answer": "Haploid sperm and egg nuclei fuse to form a diploid zygote. The zygote divides by mitosis repeatedly, forming a ball of cells that implants in the uterus",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and function of the placenta",
+        "answer": "The placenta has a large surface area with villi for diffusing nutrients, oxygen, carbon dioxide, and urea between maternal and fetal blood without mixing",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "State the roles of testosterone and estrogen",
+        "answer": "Testosterone (from testes) and estrogen (from ovaries) are sex hormones that cause secondary sexual characteristics",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe the events of the menstrual cycle",
+        "answer": "Menstruation (shedding of uterine lining), ovulation (egg release), period of fertility, roles of estrogen and progesterone in cycle control",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Explain methods of contraception and their mechanisms",
+        "answer": "Barrier methods (condoms) prevent sperm passage; chemical (pill) prevents ovum development; surgical (sterilization) prevents sperm/ovum passage",
+        "topic": "Reproduction and Fertility",
+        "unit": "Unit B2",
+        "topicNo": "2.3",
+        "tier": ""
+    },
+    {
+        "question": "Define genome, chromosome, gene, and allele",
+        "answer": "Genome: all genetic material; chromosome: structure containing genes; gene: section of DNA controlling characteristics; allele: different forms of same gene",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure of DNA",
+        "answer": "DNA has a phosphate and sugar (deoxyribose) backbone with interlinking bases forming a double helix. Base pairing rules ensure individual DNA uniqueness",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Explain the relationship between DNA, genes, and protein synthesis",
+        "answer": "DNA code in triplets controls amino acid sequence in proteins through the base triplet hypothesis. Different proteins result from different amino acid sequences",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Describe mitosis and its outcomes",
+        "answer": "Mitosis is exact chromosome duplication producing two genetically identical daughter cells with same chromosome number. Used for growth, replacing worn cells, and tissue repair",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Describe meiosis and its outcomes",
+        "answer": "Meiosis is reduction division producing four genetically different haploid cells from one diploid cell. Through independent assortment, it provides genetic variation",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Define dominant, recessive, homozygous, and heterozygous alleles",
+        "answer": "Dominant allele is expressed over recessive. Homozygous: two identical alleles. Heterozygous: two different alleles",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Explain how to interpret a Punnett square for monohybrid crosses",
+        "answer": "A Punnett square shows all possible genotype combinations from parent gametes, allowing prediction of offspring genotype and phenotype ratios",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Describe the inheritance of cystic fibrosis and haemophilia",
+        "answer": "Cystic fibrosis is autosomal recessive. Haemophilia is X-linked recessive, more common in males",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Explain the role of genetic engineering in producing insulin",
+        "answer": "A human insulin gene is transferred into a bacterial plasmid, creating a genetically modified bacterium cultured in a fermenter to produce human insulin",
+        "topic": "Genome and Genetics",
+        "unit": "Unit B2",
+        "topicNo": "2.4",
+        "tier": ""
+    },
+    {
+        "question": "Distinguish between continuous and discontinuous variation",
+        "answer": "Continuous variation (height) shows a range of values. Discontinuous variation (tongue rolling) shows distinct categories",
+        "topic": "Variation and Selection",
+        "unit": "Unit B2",
+        "topicNo": "2.5",
+        "tier": ""
+    },
+    {
+        "question": "Explain genetic and environmental causes of variation",
+        "answer": "Genetic: mutations and sexual reproduction produce different phenotypes. Environmental: factors affect phenotype development (e.g., height influenced by nutrition)",
+        "topic": "Variation and Selection",
+        "unit": "Unit B2",
+        "topicNo": "2.5",
+        "tier": ""
+    },
+    {
+        "question": "Explain how natural selection leads to evolution",
+        "answer": "Variation in phenotypes \u00e2\u2020\u2019 competition for resources \u00e2\u2020\u2019 differential survival of best-adapted \u00e2\u2020\u2019 surviving organisms reproduce and pass genes \u00e2\u2020\u2019 gradual change over time",
+        "topic": "Variation and Selection",
+        "unit": "Unit B2",
+        "topicNo": "2.5",
+        "tier": ""
+    },
+    {
+        "question": "Explain selective breeding in food plants and domesticated animals",
+        "answer": "Humans select individuals with desirable traits (appearance, food quality, disease resistance) and breed them. Repeated selection over generations produces desired characteristics",
+        "topic": "Variation and Selection",
+        "unit": "Unit B2",
+        "topicNo": "2.5",
+        "tier": ""
+    },
+    {
+        "question": "Define health in terms of communicable and non-communicable disease",
+        "answer": "Health is being free from both communicable disease (infections spread person-to-person) and non-communicable disease (lifestyle-related conditions)",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Name three communicable diseases, their causative organism, and transmission method",
+        "answer": "Bacteria: tuberculosis (TB); Virus: HIV/AIDS; Fungus: athlete's foot. Spread through air, body fluids, or contact",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Describe how the immune system defends against pathogens",
+        "answer": "Skin and mucous membranes prevent entry. White blood cells produce antibodies that bind antigens, causing clumping and reduced spread. Phagocytes engulf pathogens",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Explain how vaccines work",
+        "answer": "Vaccines contain modified pathogens that stimulate antibody and memory lymphocyte production without causing disease, providing active immunity",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Explain how antibiotic resistance develops and its implications",
+        "answer": "Overuse of antibiotics selects for resistant bacteria (superbugs like MRSA). Resistant strains survive and spread, making infections harder to treat",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Describe the causes and effects of a blockage in blood vessels",
+        "answer": "Cholesterol buildup causes blood clots. Blocked coronary vessels cause heart attacks (death of heart muscle). Blocked brain vessels cause strokes (death of brain cells)",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "State treatments for cardiovascular disease",
+        "answer": "Angioplasty widens vessels. Stents keep vessels open. Statins lower cholesterol. Aspirin reduces clotting",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Explain how lifestyle factors affect the risk of heart disease",
+        "answer": "Excess dietary fats, smoking, stress, and lack of exercise increase heart disease risk",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Distinguish between benign and malignant tumors",
+        "answer": "Benign tumors are encapsulated and do not spread. Malignant tumors can spread (metastasize) to other parts of the body",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Explain how lifestyle choices affect cancer risk",
+        "answer": "Smoking increases lung cancer risk. UV radiation increases skin cancer risk. HPV vaccine prevents cervical cancer",
+        "topic": "Health and Disease",
+        "unit": "Unit B2",
+        "topicNo": "2.6",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure of an atom",
+        "answer": "An atom has a positively charged nucleus containing protons and neutrons (most mass) surrounded by orbiting electrons in shells",
+        "topic": "Atomic Structure",
+        "unit": "Unit C1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "State the relative charges and masses of subatomic particles",
+        "answer": "Proton: +1 charge, mass 1. Neutron: no charge, mass 1. Electron: -1 charge, mass negligible",
+        "topic": "Atomic Structure",
+        "unit": "Unit C1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "Define atomic number and mass number",
+        "answer": "Atomic number = number of protons. Mass number = total number of protons and neutrons",
+        "topic": "Atomic Structure",
+        "unit": "Unit C1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "Explain why atoms have no electrical charge overall",
+        "answer": "The number of protons (positive) equals the number of electrons (negative), making the atom electrically neutral",
+        "topic": "Atomic Structure",
+        "unit": "Unit C1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "Define isotopes",
+        "answer": "Isotopes are atoms of the same element with the same atomic number but different mass numbers (different number of neutrons)",
+        "topic": "Atomic Structure",
+        "unit": "Unit C1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "Explain how to write the electronic configuration of atoms with atomic number 1-20",
+        "answer": "Electrons fill shells in order: first shell max 2, second max 8, third max 18. Write as 2,8,7 or 2.8.7 format",
+        "topic": "Atomic Structure",
+        "unit": "Unit C1",
+        "topicNo": "1.1",
+        "tier": ""
+    },
+    {
+        "question": "Define ionic bonding and explain how ions form",
+        "answer": "Ionic bonding is attraction between oppositely charged ions. Ions form when atoms gain or lose electrons to achieve stable electron configurations",
+        "topic": "Bonding",
+        "unit": "Unit C1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "Define cation and anion",
+        "answer": "Cation: positively charged ion (lost electron). Anion: negatively charged ion (gained electron)",
+        "topic": "Bonding",
+        "unit": "Unit C1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "Describe a covalent bond",
+        "answer": "A covalent bond is a shared pair of electrons between two atoms",
+        "topic": "Bonding",
+        "unit": "Unit C1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "Explain how metallic bonding works",
+        "answer": "Metallic bonding results from attraction between positive metal ions in a regular lattice and delocalized electrons",
+        "topic": "Bonding",
+        "unit": "Unit C1",
+        "topicNo": "1.2",
+        "tier": ""
+    },
+    {
+        "question": "Explain how the structure of ionic compounds relates to their properties",
+        "answer": "Giant ionic lattices have high melting points (strong ionic bonds), conduct electricity when molten, and most dissolve in water",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Explain how the structure of molecular covalent compounds relates to their properties",
+        "answer": "Weak van der Waals forces between molecules result in low melting points, poor electrical conductivity, and often insoluble in water",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and properties of diamond",
+        "answer": "Diamond is giant covalent structure where each carbon forms four covalent bonds. Very hard, high melting point, not electrically conductive",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe the structure and properties of graphite",
+        "answer": "Graphite is layers of carbon atoms with three covalent bonds each. Layers are held by weak forces, making it soft and slippery. Good electrical conductor",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Explain how metals and their alloys relate to structure and properties",
+        "answer": "Metallic structure gives metals high melting points, malleability, ductility, and electrical conductivity. Alloys are mixtures with at least one metal",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Define allotropes and give examples",
+        "answer": "Allotropes are different forms of the same element. Examples: diamond, graphite, and graphene (all carbon)",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Describe graphene structure and properties",
+        "answer": "Graphene is a single atom-thick layer of graphite. Very strong, conducts electricity well. Uses: batteries, solar cells",
+        "topic": "Structures",
+        "unit": "Unit C1",
+        "topicNo": "1.3",
+        "tier": ""
+    },
+    {
+        "question": "Define nanoparticles",
+        "answer": "Nanoparticles are structures 1-100 nm in size containing a few hundred atoms",
+        "topic": "Nanoparticles",
+        "unit": "Unit C1",
+        "topicNo": "1.4",
+        "tier": ""
+    },
+    {
+        "question": "Explain the benefits and risks of nanoparticles in sunscreens",
+        "answer": "Benefits: better skin coverage, more effective UV protection. Risks: potential cell damage in the body, harmful environmental effects",
+        "topic": "Nanoparticles",
+        "unit": "Unit C1",
+        "topicNo": "1.4",
+        "tier": ""
+    }
+]

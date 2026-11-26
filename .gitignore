@@ -1,0 +1,33 @@
+node_modules
+dist
+.env
+.env.local
+.env*.local
+.firebase
+*.log
+.DS_Store
+Thumbs.db
+.vite
+
+__pycache__/
+*.pyc
+
+# scraper artifacts + secrets
+scraper/snapshots/
+scraper/bitesize/
+pi-daemon/r2_config.json
+pi-daemon/serviceAccount.json
+pi-daemon/ai_config.json
+pi-daemon/trello_config.json
+pi-daemon/vapid_config.json
+.claude/settings.local.json
+
+# scraper test/diagnostic dumps
+scraper/*_lines.txt
+scraper/*_result.json
+scraper/out_js.json
+scraper/spec_output/
+scraper/spec_test/
+
+# Spec text and generated decks stay out of this repo (CCEA copyright).
+scraper/spec_output/

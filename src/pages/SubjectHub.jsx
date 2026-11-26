@@ -1,0 +1,574 @@
+import { useEffect, useMemo, useState } from 'react';
+import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
+import {
+  Box, Card, CardContent, Typography, Stack, Button, Chip, Tabs, Tab, IconButton,
+  alpha, Divider, Collapse, TextField, Dialog, DialogTitle, DialogContent, DialogActions,
+} from '@mui/material';
+import { useTheme } from '@mui/material/styles';
+import ArrowBackIcon from '@mui/icons-material/ArrowBack';
+import StyleIcon from '@mui/icons-material/Style';
+import QuizIcon from '@mui/icons-material/Quiz';
+import MenuBookIcon from '@mui/icons-material/MenuBook';
+import NoteAltIcon from '@mui/icons-material/NoteAlt';
+import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
+import AddIcon from '@mui/icons-material/Add';
+import ChevronRightIcon from '@mui/icons-material/ChevronRight';
+import CheckCircleIcon from '@mui/icons-material/CheckCircle';
+import OpenInNewIcon from '@mui/icons-material/OpenInNew';
+import DeleteOutlineIcon from '@mui/icons-material/DeleteOutline';
+import LockOutlinedIcon from '@mui/icons-material/LockOutlined';
+import DeleteSweepIcon from '@mui/icons-material/DeleteSweep';
+import EditIcon from '@mui/icons-material/Edit';
+import UploadFileIcon from '@mui/icons-material/UploadFile';
+import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import ExpandLessIcon from '@mui/icons-material/ExpandLess';
+import dayjs from 'dayjs';
+import { useData } from '../contexts/DataContext.jsx';
+import { useAuth } from '../contexts/AuthContext.jsx';
+import { daysBetween, fmtNice } from '../lib/dates.js';
+import { cleanTopicLabel } from '../lib/units.js';
+import { stageAllows, subjectStage, countHeldBack } from '../lib/stage.js';
+import { DifficultyChip, TierChip, OverdueChip, EmptyState, BUTTON_RESET } from '../components/common.jsx';
+import FlashcardStudy from '../components/FlashcardStudy.jsx';
+import { cardApplies } from '../lib/topicCards.js';
+import { studyQueue, NEW_CARDS_PER_SESSION } from '../lib/cardSchedule.js';
+import NotesToCardsDialog from '../components/NotesToCardsDialog.jsx';
+import UploadToCardsDialog from '../components/UploadToCardsDialog.jsx';
+import Practice from './Practice.jsx';
+import { CountUp } from '../components/motion.jsx';
+
+const CCEA_FALLBACK = 'https://ccea.org.uk/about/past-papers-mark-schemes';
+
+// ?tab=… deep links, so a link elsewhere in the app can open the right section.
+// Previously only "papers" was understood and every other value silently landed
+// on Revise, which is why "study these cards" links opened the topic list.
+const TAB_PARAM = { revise: 0, cards: 1, papers: 2, notes: 3 };
+
+function naturalCmp(a, b) {
+  const split = (s) => String(s).split(/(\d+)/).map((p) => (/^\d+$/.test(p) ? Number(p) : p.toLowerCase()));
+  const pa = split(a), pb = split(b);
+  for (let i = 0; i < Math.max(pa.length, pb.length); i++) {
+    const x = pa[i] ?? '', y = pb[i] ?? '';
+    if (x < y) return -1; if (x > y) return 1;
+  }
+  return 0;
+}
+
+// Small stat tile in the hub header.
+function Stat({ value, label, colour, onClick }) {
+  return (
+    // Only a real button when it actually does something — an unclickable tile
+    // in the tab order is noise for a keyboard user (Trello #180).
+    <Box {...(onClick ? { component: 'button', type: 'button', onClick } : {})} sx={{
+      flex: 1, textAlign: 'center', py: 1.25, borderRadius: 2.5,
+      ...(onClick
+        ? { appearance: 'none', px: 0, font: 'inherit', cursor: 'pointer' }
+        : { cursor: 'default' }),
+      bgcolor: alpha(colour, 0.11), border: `1.5px solid ${alpha(colour, 0.25)}`,
+      transition: 'background-color 0.12s, transform 0.12s',
+      ...(onClick ? {
+        '&:hover': { bgcolor: alpha(colour, 0.18), transform: 'translateY(-1px)' },
+        // Presses in. Suppressed for anyone who asked their OS for less motion.
+        '&:active': { transform: 'scale(0.96)' },
+        '@media (prefers-reduced-motion: reduce)': { transition: 'none', '&:hover': { transform: 'none' }, '&:active': { transform: 'none' } },
+      } : {}),
+    }}>
+      <Typography component="span" display="block" variant="h5" sx={{ fontWeight: 800, lineHeight: 1, color: colour }}>
+        {typeof value === 'number' ? <CountUp value={value} /> : value}
+      </Typography>
+      <Typography component="span" display="block" variant="caption" color="text.secondary" sx={{ fontWeight: 600 }}>{label}</Typography>
+    </Box>
+  );
+}
+
+export default function SubjectHub() {
+  const { id } = useParams();
+  const nav = useNavigate();
+  const [searchParams] = useSearchParams();
+  const theme = useTheme();
+  const { user } = useAuth();
+  const {
+    subjects, topics, flashcards, questions, notes, reviews,
+    addNote, addTopic, deleteFlashcard, updateFlashcard,
+  } = useData();
+
+  const subject = subjects.find((s) => s.id === id);
+  const [tab, setTab] = useState(TAB_PARAM[searchParams.get('tab')] ?? 0);
+  // false | 'all' | 'due' — which deck the fullscreen study run is using.
+  const [studying, setStudying] = useState(false);
+  const [genOpen, setGenOpen] = useState(false);
+  const [uploadOpen, setUploadOpen] = useState(false);
+
+  // ── derived data (hooks must run before any early return) ───────────────────
+  const cards = useMemo(
+    () => flashcards.filter((c) => c.subjectId === id && cardApplies(c, subject)),
+    [flashcards, id, subject]);
+
+  // The cards the schedule says are ready: everything whose due date has come
+  // round, then new cards up to the daily cap (plan S1, S4). This is the
+  // number that should drive a student's day, so it gets its own stat and its
+  // own button rather than being buried inside the deck.
+  const dueCards = useMemo(() => studyQueue(cards), [cards]);
+
+  // Topics follow the same AS/A2 rule as the cards do. They didn't, so a
+  // first-year A-level student saw "14 topics · 6 cards": thirteen A2 topics
+  // listed, with every one of their cards hidden underneath.
+  const allSubjectTopics = useMemo(
+    () => topics.filter((t) => t.subjectId === id).sort((a, b) => naturalCmp(a.name, b.name)),
+    [topics, id]);
+  const subjectTopics = useMemo(
+    () => allSubjectTopics.filter((t) => stageAllows(t.unit || t.name, subject)),
+    [allSubjectTopics, subject]);
+  // What the AS/A2 filter is holding back, so the numbers can explain themselves.
+  const heldBack = useMemo(() => ({
+    topics: allSubjectTopics.length - subjectTopics.length,
+    cards: countHeldBack(flashcards.filter((c) => c.subjectId === id), subject),
+  }), [allSubjectTopics, subjectTopics, flashcards, id, subject]);
+
+  const subjectNotes = useMemo(
+    () => notes.filter((n) => n.subjectId === id), [notes, id]);
+
+  const paperCount = useMemo(() => {
+    const s = new Set();
+    for (const q of questions) if (q.subjectId === id) s.add(q.paperId || 'unknown');
+    return s.size;
+  }, [questions, id]);
+
+  const dueTodayIds = useMemo(() => {
+    const today = dayjs().format('YYYY-MM-DD');
+    const done = new Set(reviews.filter((r) => r.date === today).map((r) => r.topicId));
+    return new Set(subjectTopics
+      .filter((t) => !done.has(t.id) && (!t.nextReview || t.nextReview <= today))
+      .map((t) => t.id));
+  }, [subjectTopics, reviews]);
+
+  // Spec coverage (plan C7): "cards for 84% of your spec" makes the content
+  // gap visible instead of a silent "14 cards" that could mean anything.
+  // Lives on the curriculum doc rather than the subject, so it stays current
+  // with the library without a migration every time more decks ship.
+  const [specCoverage, setSpecCoverage] = useState(null);
+  useEffect(() => {
+    let alive = true;
+    setSpecCoverage(null);
+    if (subject) {
+      import('../lib/curriculum.js').then(({ getCurriculum }) => getCurriculum(subject))
+        .then((cur) => { if (alive) setSpecCoverage(typeof cur?.specCoverage === 'number' ? cur.specCoverage : null); })
+        .catch(() => {});
+    }
+    return () => { alive = false; };
+  }, [subject?.id, subject?.name, subject?.level]);
+
+  if (!subject) {
+    return <EmptyState icon="🤔" title="Subject not found"
+      subtitle="It may have been removed. Head back home to pick another."
+      action={<Button variant="contained" onClick={() => nav('/')}>Back home</Button>} />;
+  }
+
+  const colour = subject.colour || theme.palette.primary.main;
+  const examDays = subject.examDate ? daysBetween(dayjs(), subject.examDate) : null;
+
+  // Fullscreen card study takes over the hub.
+  if (studying) {
+    const deck = studying === 'due' ? dueCards : cards;
+    return (
+      <FlashcardStudy subject={subject}
+        label={studying === 'due' ? `${subject.name} · due now` : subject.name}
+        cards={deck} userId={user?.uid} onExit={() => setStudying(false)} />
+    );
+  }
+
+  const TABS = [
+    { label: 'Revise', icon: <MenuBookIcon fontSize="small" /> },
+    { label: 'Cards', icon: <StyleIcon fontSize="small" /> },
+    { label: 'Papers', icon: <QuizIcon fontSize="small" /> },
+    { label: 'Notes', icon: <NoteAltIcon fontSize="small" /> },
+  ];
+
+  const createNote = async () => {
+    const ref = await addNote({ title: 'Untitled note', body: '', subjectId: id });
+    nav(`/note/${ref.id}`);
+  };
+
+  const openTopic = async (t) => nav(`/topic/${t.id}`);
+
+  return (
+    <Box>
+      {/* Header */}
+      <Stack direction="row" alignItems="center" spacing={1} sx={{ mb: 1.5 }}>
+        <IconButton size="small" aria-label="Back to subjects" onClick={() => nav('/subjects')}><ArrowBackIcon /></IconButton>
+        <Box sx={{ flex: 1, minWidth: 0 }}>
+          <Stack direction="row" spacing={1} alignItems="center" flexWrap="wrap" useFlexGap>
+            <Typography variant="h6" sx={{ fontWeight: 800 }} noWrap>{subject.name}</Typography>
+            <Chip size="small" label={subject.level} />
+            <TierChip tier={subject.tier} />
+          </Stack>
+          {subject.examDate && (
+            <Typography variant="caption" color={examDays != null && examDays <= 14 ? 'error.main' : 'text.secondary'}>
+              Exam {fmtNice(subject.examDate)}{examDays != null && examDays >= 0 ? ` · ${examDays} days` : ''}
+            </Typography>
+          )}
+        </Box>
+      </Stack>
+
+      {/* At-a-glance stats */}
+      <Stack direction="row" spacing={1} sx={{ mb: 2 }}>
+        <Stat value={subjectTopics.length} label="topics" colour={colour}
+          onClick={() => setTab(0)} />
+        <Stat value={cards.length} label="cards" colour={colour} onClick={() => setTab(1)} />
+        <Stat value={dueCards.length} label="due"
+          colour={dueCards.length ? theme.palette.error.main : colour}
+          onClick={() => setTab(1)} />
+        <Stat value={paperCount} label="papers" colour={colour} onClick={() => setTab(2)} />
+        <Stat value={subjectNotes.length} label="notes" colour={colour} onClick={() => setTab(3)} />
+      </Stack>
+
+      {specCoverage != null && (
+        <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mb: 2, mt: -1 }}>
+          You have cards for {Math.round(specCoverage * 100)}% of the CCEA spec for {subject.name}.
+        </Typography>
+      )}
+
+      {/* Never silently short-change them: say what's held back and why. */}
+      {(heldBack.topics > 0 || heldBack.cards > 0) && subjectStage(subject) === 'AS' && (
+        <Typography variant="caption" color="text.secondary"
+          sx={{ display: 'block', mb: 2, mt: -1 }}>
+          Second-year (A2) material is hidden while you&apos;re on AS:{' '}
+          {heldBack.topics > 0 && `${heldBack.topics} topic${heldBack.topics === 1 ? '' : 's'}`}
+          {heldBack.topics > 0 && heldBack.cards > 0 && ' and '}
+          {heldBack.cards > 0 && `${heldBack.cards} card${heldBack.cards === 1 ? '' : 's'}`}
+          {'. '}
+          <Button size="small" sx={{ p: 0, minWidth: 0, verticalAlign: 'baseline', textTransform: 'none' }}
+            onClick={() => nav('/you')}>
+            Studying A2 already?
+          </Button>
+        </Typography>
+      )}
+
+      {/* Section tabs */}
+      <Tabs value={tab} onChange={(_, v) => setTab(v)} variant="fullWidth"
+        sx={{ mb: 2, minHeight: 44, '& .MuiTab-root': { minHeight: 44, textTransform: 'none', fontWeight: 600 } }}>
+        {TABS.map((t) => <Tab key={t.label} icon={t.icon} iconPosition="start" label={t.label} />)}
+      </Tabs>
+
+      {/* ── Revise ── */}
+      {tab === 0 && (
+        <Box>
+          {dueTodayIds.size > 0 && (
+            <Card sx={{ mb: 1.5, bgcolor: alpha(colour, 0.06), border: `1px solid ${alpha(colour, 0.2)}` }}>
+              <CardContent sx={{ py: '12px !important', display: 'flex', alignItems: 'center', gap: 1.5 }}>
+                <Typography variant="body2" sx={{ flex: 1 }}>
+                  <b>{dueTodayIds.size}</b> topic{dueTodayIds.size !== 1 ? 's' : ''} due for review today.
+                </Typography>
+                <Button size="small" variant="contained"
+                  onClick={() => openTopic(subjectTopics.find((t) => dueTodayIds.has(t.id)))}>
+                  Start
+                </Button>
+              </CardContent>
+            </Card>
+          )}
+          {subjectTopics.length === 0 ? (
+            <EmptyState icon="📓" title="No topics yet"
+              subtitle="Add a topic to start a spaced-repetition revision plan for this subject."
+              action={<Button variant="contained" startIcon={<AddIcon />}
+                onClick={() => addTopic({ subjectId: id, name: `${subject.name}, general revision` })}>
+                Add a topic
+              </Button>} />
+          ) : (
+            <Stack spacing={0.75}>
+              {subjectTopics.map((t) => {
+                const due = dueTodayIds.has(t.id);
+                return (
+                  <Card key={t.id} variant="outlined" component="button" type="button" sx={{
+                    ...BUTTON_RESET, display: 'block', width: '100%',
+                    borderColor: due ? alpha(colour, 0.4) : 'divider',
+                  }} onClick={() => openTopic(t)}>
+                    <CardContent sx={{ py: 1.25, '&:last-child': { pb: 1.25 }, display: 'flex', alignItems: 'center', gap: 1 }}>
+                      <Box sx={{ flex: 1, minWidth: 0 }}>
+                        {/* Library topics carry the full "Unit A2 2: Applied
+                            Mathematics - Mechanics" string; the topic page and the
+                            session already show the clean half (Trello #209). */}
+                        <Typography variant="body2" sx={{ fontWeight: 500 }} noWrap title={t.name}>
+                          {cleanTopicLabel(t.name)}
+                        </Typography>
+                        <Stack direction="row" spacing={0.75} sx={{ mt: 0.5 }} flexWrap="wrap" useFlexGap>
+                          <DifficultyChip value={t.difficulty} />
+                          {due
+                            ? <Chip size="small" color="warning" label="Due today" />
+                            : <Chip size="small" variant="outlined" label={`Next ${fmtNice(t.nextReview)}`} />}
+                          <OverdueChip days={t._overdueDays} />
+                        </Stack>
+                      </Box>
+                      <ChevronRightIcon fontSize="small" sx={{ color: 'text.secondary' }} />
+                    </CardContent>
+                  </Card>
+                );
+              })}
+            </Stack>
+          )}
+        </Box>
+      )}
+
+      {/* ── Cards ── */}
+      {tab === 1 && (
+        <Box>
+          <Stack direction="row" spacing={1} sx={{ mb: 1.5 }} flexWrap="wrap" useFlexGap>
+            {/* What's due leads, because that's the whole point of a
+                schedule. "All cards" stays for a student who wants a
+                straight run through the deck before a test. */}
+            {dueCards.length > 0 && (
+              <Button variant="contained" color="error" startIcon={<StyleIcon />}
+                onClick={() => setStudying('due')}>
+                Review {dueCards.length} due
+              </Button>
+            )}
+            {dueCards.length >= NEW_CARDS_PER_SESSION && (
+              <Typography variant="caption" color="text.secondary" sx={{ alignSelf: 'center' }}>
+                New cards are introduced {NEW_CARDS_PER_SESSION} at a time, so the
+                pile coming back next week stays something you can finish.
+              </Typography>
+            )}
+            <Button variant={dueCards.length > 0 ? 'outlined' : 'contained'} startIcon={<StyleIcon />}
+              disabled={cards.length === 0} onClick={() => setStudying('all')}>
+              Study all {cards.length} cards
+            </Button>
+            <Button variant="outlined" startIcon={<AutoAwesomeIcon />}
+              onClick={() => setGenOpen(true)}>
+              Make from own notes
+            </Button>
+            <Button variant="outlined" startIcon={<UploadFileIcon />}
+              onClick={() => setUploadOpen(true)}>
+              Upload PDF / image
+            </Button>
+          </Stack>
+          {cards.length === 0 ? (
+            <EmptyState icon="🃏" title="No flashcards yet"
+              subtitle="Turn your own notes into cards, upload a PDF or image, or they'll appear automatically when published for this subject." />
+          ) : (
+            <CardsByUnit cards={cards} colour={colour} onDelete={deleteFlashcard} onUpdate={updateFlashcard} />
+          )}
+          <NotesToCardsDialog open={genOpen} onClose={() => setGenOpen(false)} subject={subject} />
+          <UploadToCardsDialog open={uploadOpen} onClose={() => setUploadOpen(false)} subject={subject} />
+        </Box>
+      )}
+
+      {/* ── Papers ── (embeds the scoped Practice experience) */}
+      {tab === 2 && (
+        <Box>
+          <Practice subjectId={id} embedded />
+          <Divider sx={{ my: 2 }} />
+          <Button fullWidth variant="text" endIcon={<OpenInNewIcon />}
+            component="a" href={subject.papersUrl ? subject.papersUrl + '/past-papers-mark-schemes' : CCEA_FALLBACK} target="_blank" rel="noopener">
+            Get more {subject.name} papers from CCEA
+          </Button>
+        </Box>
+      )}
+
+      {/* ── Notes ── */}
+      {tab === 3 && (
+        <Box>
+          <Button variant="contained" startIcon={<AddIcon />} sx={{ mb: 1.5 }} onClick={createNote}>
+            New note
+          </Button>
+          {subjectNotes.length === 0 ? (
+            <EmptyState icon="📝" title="No notes yet"
+              subtitle="Write rich study notes for this subject, then turn them into flashcards in one tap." />
+          ) : (
+            <Stack spacing={0.75}>
+              {subjectNotes.map((n) => (
+                <Card key={n.id} variant="outlined" component="button" type="button"
+                  sx={{ ...BUTTON_RESET, display: 'block', width: '100%' }}
+                  onClick={() => nav(`/note/${n.id}`)}>
+                  <CardContent sx={{ py: 1.25, '&:last-child': { pb: 1.25 }, display: 'flex', alignItems: 'center', gap: 1 }}>
+                    <NoteAltIcon fontSize="small" sx={{ color: colour }} />
+                    <Typography variant="body2" sx={{ flex: 1, minWidth: 0, fontWeight: 500 }} noWrap>
+                      {n.title || 'Untitled note'}
+                    </Typography>
+                    {n.updatedAt?.toDate && (
+                      <Typography variant="caption" color="text.secondary">
+                        {dayjs(n.updatedAt.toDate()).format('D MMM')}
+                      </Typography>
+                    )}
+                  </CardContent>
+                </Card>
+              ))}
+            </Stack>
+          )}
+        </Box>
+      )}
+    </Box>
+  );
+}
+
+// Inline edit dialog for user-created cards.
+function EditCardDialog({ card, onSave, onClose }) {
+  const [front, setFront] = useState(card.front);
+  const [back, setBack] = useState(card.back);
+  return (
+    <Dialog open onClose={onClose} fullWidth maxWidth="sm">
+      <DialogTitle>Edit card</DialogTitle>
+      <DialogContent>
+        <Stack spacing={2} sx={{ mt: 1 }}>
+          <TextField label="Front (question)" multiline minRows={2} fullWidth
+            value={front} onChange={(e) => setFront(e.target.value)} />
+          <TextField label="Back (answer)" multiline minRows={3} fullWidth
+            value={back} onChange={(e) => setBack(e.target.value)} />
+        </Stack>
+      </DialogContent>
+      <DialogActions>
+        <Button onClick={onClose}>Cancel</Button>
+        <Button variant="contained" disabled={!front.trim() || !back.trim()}
+          onClick={() => onSave(front.trim(), back.trim())}>
+          Save
+        </Button>
+      </DialogActions>
+    </Dialog>
+  );
+}
+
+// Flashcards grouped by unit → topic, expandable to list individual cards with delete/edit.
+function CardsByUnit({ cards, colour, onDelete, onUpdate }) {
+  const [expanded, setExpanded] = useState(new Set());
+  const [pendingDelete, setPendingDelete] = useState(null); // card id awaiting confirm
+  const [pendingDeckDelete, setPendingDeckDelete] = useState(null); // unit name awaiting deck delete
+  const [editCard, setEditCard] = useState(null); // card object being edited
+
+  const units = useMemo(() => {
+    const m = new Map();
+    for (const c of cards) {
+      const u = c.unit || 'General';
+      if (!m.has(u)) m.set(u, []);
+      m.get(u).push(c);
+    }
+    return [...m.entries()]
+      .sort((a, b) => naturalCmp(a[0], b[0]))
+      .map(([u, unitCards]) => ({
+        unit: u,
+        cards: unitCards.sort((a, b) => naturalCmp(a.topic || 'General', b.topic || 'General')),
+        // A unit is "user-created" if ALL its cards lack libraryItemId (came from notes/upload)
+        userCreated: unitCards.every((c) => !c.libraryItemId),
+      }));
+  }, [cards]);
+
+  const toggle = (unit) => setExpanded((prev) => {
+    const next = new Set(prev);
+    next.has(unit) ? next.delete(unit) : next.add(unit);
+    return next;
+  });
+
+  const confirmDelete = async (id) => {
+    await onDelete(id);
+    setPendingDelete(null);
+  };
+
+  const confirmDeckDelete = async (unitName) => {
+    const targets = cards.filter((c) => (c.unit || 'General') === unitName);
+    await Promise.all(targets.map((c) => onDelete(c.id)));
+    setPendingDeckDelete(null);
+  };
+
+  const saveEdit = async (front, back) => {
+    await onUpdate(editCard.id, { front, back });
+    setEditCard(null);
+  };
+
+  return (
+    <>
+      <Stack spacing={1}>
+        {units.map((u) => (
+          <Box key={u.unit} sx={{ borderRadius: 2, border: '1px solid', borderColor: 'divider', overflow: 'hidden' }}>
+            <Stack direction="row" alignItems="center" spacing={1} sx={{ p: 1.5, cursor: 'pointer' }}
+              onClick={() => toggle(u.unit)}>
+              <CheckCircleIcon sx={{ fontSize: 16, color: colour }} />
+              <Typography variant="body2" sx={{ fontWeight: 700, flex: 1 }}>{u.unit}</Typography>
+              <Chip size="small" label={`${u.cards.length} cards`} />
+              {u.userCreated && (
+                pendingDeckDelete === u.unit ? (
+                  <Stack direction="row" spacing={0.5} onClick={(e) => e.stopPropagation()}>
+                    <Button size="small" color="error" variant="contained"
+                      sx={{ minWidth: 0, px: 1, py: 0.25, fontSize: '0.7rem' }}
+                      onClick={() => confirmDeckDelete(u.unit)}>Delete deck</Button>
+                    <Button size="small" sx={{ minWidth: 0, px: 1, py: 0.25, fontSize: '0.7rem' }}
+                      onClick={() => setPendingDeckDelete(null)}>Cancel</Button>
+                  </Stack>
+                ) : (
+                  <IconButton size="small"
+                    sx={{ opacity: 0.35, '&:hover': { opacity: 1, color: 'error.main' } }}
+                    title="Delete whole deck" aria-label="Delete whole deck"
+                    onClick={(e) => { e.stopPropagation(); setPendingDeckDelete(u.unit); }}>
+                    <DeleteSweepIcon fontSize="small" />
+                  </IconButton>
+                )
+              )}
+              {expanded.has(u.unit) ? <ExpandLessIcon fontSize="small" sx={{ color: 'text.secondary' }} /> : <ExpandMoreIcon fontSize="small" sx={{ color: 'text.secondary' }} />}
+            </Stack>
+            <Collapse in={expanded.has(u.unit)}>
+              <Stack spacing={0} sx={{ borderTop: '1px solid', borderColor: 'divider' }}>
+                {u.cards.map((c) => {
+                  const isUserCard = !c.libraryItemId;
+                  return (
+                    <Box key={c.id} sx={{
+                      px: 1.5, py: 1, display: 'flex', alignItems: 'flex-start', gap: 1,
+                      borderBottom: '1px solid', borderColor: 'divider',
+                      '&:last-child': { borderBottom: 'none' },
+                      bgcolor: pendingDelete === c.id ? 'error.light' : 'transparent',
+                      transition: 'background-color 0.15s',
+                    }}>
+                      <Box sx={{ flex: 1, minWidth: 0 }}>
+                        <Typography variant="body2" sx={{ fontWeight: 500 }}>{c.front}</Typography>
+                        <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 0.25 }}>{c.back}</Typography>
+                        {c.topic && c.topic !== u.unit && (
+                          <Chip size="small" variant="outlined" label={c.topic} sx={{ mt: 0.5, fontSize: '0.65rem', height: 18 }} />
+                        )}
+                      </Box>
+                      <Stack direction="row" spacing={0} sx={{ flexShrink: 0 }}>
+                        {isUserCard && pendingDelete !== c.id && (
+                          <IconButton size="small"
+                            sx={{ opacity: 0.4, '&:hover': { opacity: 1, color: 'primary.main' } }}
+                            title="Edit card" aria-label="Edit card"
+                            onClick={() => setEditCard(c)}>
+                            <EditIcon fontSize="small" />
+                          </IconButton>
+                        )}
+                        {/* Premade spec cards aren't the student's to delete —
+                            they re-import themselves from the library, so a
+                            delete only leaves the deck wrong until the next
+                            sync (Trello #164). Whole-deck delete was already
+                            gated the same way. */}
+                        {!isUserCard ? (
+                          <IconButton size="small" disabled
+                            title="Premade card, part of the CCEA deck, so it can't be deleted"
+                            aria-label="Premade card, part of the CCEA deck, so it can't be deleted">
+                            <LockOutlinedIcon fontSize="small" sx={{ opacity: 0.35 }} />
+                          </IconButton>
+                        ) : pendingDelete === c.id ? (
+                          <Stack direction="row" spacing={0.5} alignItems="center">
+                            <Button size="small" color="error" variant="contained"
+                              sx={{ minWidth: 0, px: 1, py: 0.25, fontSize: '0.7rem' }}
+                              onClick={() => confirmDelete(c.id)}>Delete</Button>
+                            <Button size="small" sx={{ minWidth: 0, px: 1, py: 0.25, fontSize: '0.7rem' }}
+                              onClick={() => setPendingDelete(null)}>Cancel</Button>
+                          </Stack>
+                        ) : (
+                          <IconButton size="small"
+                            sx={{ opacity: 0.4, '&:hover': { opacity: 1, color: 'error.main' } }}
+                            title="Delete card" aria-label="Delete card"
+                            onClick={() => setPendingDelete(c.id)}>
+                            <DeleteOutlineIcon fontSize="small" />
+                          </IconButton>
+                        )}
+                      </Stack>
+                    </Box>
+                  );
+                })}
+              </Stack>
+            </Collapse>
+          </Box>
+        ))}
+      </Stack>
+
+      {editCard && (
+        <EditCardDialog card={editCard} onClose={() => setEditCard(null)} onSave={saveEdit} />
+      )}
+    </>
+  );
+}

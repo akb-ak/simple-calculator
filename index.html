@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B0C0F" />
+
+    <!--
+      The icon used to be a data: URI. Browsers render those fine, which is why
+      it looked correct in a tab and nobody noticed, but a search engine's
+      favicon crawler needs a real, separately fetchable URL, so Google had
+      nothing to index and fell back to the generic globe. These are files.
+      /favicon.ico carries 16/32/48 so the crawler gets the 48px it asks for.
+    -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="RevizeNAI" />
+    <meta name="application-name" content="RevizeNAI" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- The title has to earn the click from a search page, not just look good in
+         a browser tab: "RevizeNAI_ // revise like you mean it" contained not one
+         word anybody types into a search box. The exam board and the levels are
+         the terms students actually search for. -->
+    <title>RevizeNAI, CCEA GCSE &amp; A-level revision, past papers &amp; flashcards</title>
+    <meta name="description" content="Free spaced-repetition revision for CCEA GCSE and A-level students in Northern Ireland. A daily study plan built around your exam dates, real past-paper questions marked instantly, and flashcards." />
+    <link rel="canonical" href="https://revizenai.co.uk/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+
+    <!-- Open Graph. Bing and DuckDuckGo both read these for their result cards,
+         as does every chat app a student pastes the link into. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="RevizeNAI" />
+    <meta property="og:title" content="RevizeNAI, CCEA GCSE &amp; A-level revision" />
+    <meta property="og:description" content="A daily revision plan built around your CCEA exam dates, real past-paper questions marked instantly, and flashcards. Free." />
+    <meta property="og:url" content="https://revizenai.co.uk/" />
+    <meta property="og:image" content="https://revizenai.co.uk/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="RevizeNAI, CCEA GCSE and A-level revision" />
+    <meta property="og:locale" content="en_GB" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="RevizeNAI, CCEA GCSE &amp; A-level revision" />
+    <meta name="twitter:description" content="A daily revision plan built around your CCEA exam dates, real past-paper questions marked instantly, and flashcards. Free." />
+    <meta name="twitter:image" content="https://revizenai.co.uk/og.png" />
+
+    <!-- Structured data. Bing leans on schema.org far more heavily than Google
+         does, and it is what makes the "free" and "education" facets legible to
+         a crawler that can't sign in and see the app. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "RevizeNAI",
+      "url": "https://revizenai.co.uk/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript",
+      "inLanguage": "en-GB",
+      "description": "Free spaced-repetition revision app for CCEA GCSE and A-level students in Northern Ireland. Builds a daily study plan from your exam dates, marks real past-paper questions instantly, and generates flashcards.",
+      "image": "https://revizenai.co.uk/og.png",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+      "audience": {
+        "@type": "EducationalAudience",
+        "educationalRole": "student",
+        "audienceType": "CCEA GCSE and A-level students"
+      },
+      "educationalLevel": ["GCSE", "A-level"],
+      "about": [
+        { "@type": "Thing", "name": "CCEA" },
+        { "@type": "Thing", "name": "GCSE revision" },
+        { "@type": "Thing", "name": "A-level revision" },
+        { "@type": "Thing", "name": "Past papers" },
+        { "@type": "Thing", "name": "Spaced repetition" }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--
+      Bing and DuckDuckGo render JavaScript far less reliably than Google does,
+      and this page ships an empty #root. Without this block their crawlers see
+      a blank document and have only the meta tags to go on. It is real content
+      for a real (if rare) no-JS visitor, and the words a student would actually
+      search for, in the markup, without waiting on a bundle.
+    -->
+    <noscript>
+      <h1>RevizeNAI, CCEA GCSE &amp; A-level revision</h1>
+      <p>
+        RevizeNAI is a free revision app built around the CCEA specification, the
+        exam board used in Northern Ireland, rather than AQA, Edexcel or OCR. It
+        builds a daily revision plan from your own exam dates using spaced
+        repetition, marks real CCEA past-paper questions against the official mark
+        scheme, and turns your notes into flashcards.
+      </p>
+      <ul>
+        <li>A prioritised daily study plan that pulls overdue and weak topics to the top.</li>
+        <li>Real past-paper questions, marked instantly, with the mark scheme shown.</li>
+        <li>Flashcards, quiz and match modes with spaced-repetition scheduling.</li>
+        <li>Homework, class tests and mocks from your timetable feed the plan.</li>
+        <li>Free, and it needs JavaScript enabled to run.</li>
+      </ul>
+      <p>Please enable JavaScript to use RevizeNAI.</p>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

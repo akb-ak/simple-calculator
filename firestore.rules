@@ -1,0 +1,437 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      // email_verified: with email + password sign-up enabled, anyone could
+      // register an unclaimed admin address and never confirm it. Google
+      // accounts are always verified, so real admins are unaffected.
+      return request.auth != null
+          && request.auth.token.email_verified == true
+          && request.auth.token.email in ['a.kavanaghbrown1@gmail.com', 'cilliankeers45@gmail.com'];
+    }
+
+    // Mirrors src/lib/social.js's pairId(a, b) = [a, b].sort().join('__'),
+    // so this can look up the same friendships/{pair} doc the client writes.
+    function friendPairId(a, b) {
+      return a < b ? a + '__' + b : b + '__' + a;
+    }
+
+    // Used to gate encouragements and challenges: a stranger (anyone whose
+    // request hasn't been accepted) must never be able to reach a student
+    // this way. See Trello "Enforce friendship or add block/report before a
+    // stranger can message or challenge a student".
+    function isAcceptedFriend(a, b) {
+      return exists(/databases/$(database)/documents/friendships/$(friendPairId(a, b)))
+          && get(/databases/$(database)/documents/friendships/$(friendPairId(a, b))).data.status == 'accepted';
+    }
+
+    // Block primitive (prerequisite for So1 groups, So5 shared decks — Trello
+    // "Add a block/report-a-user primitive"): a block lives at
+    // users/{uid}/blocks/{blockedUid}, inside the blocker's own subtree, so
+    // the existing /users/{userId}/{document=**} rule already lets them write
+    // and read it with no schema of its own. `get()` here can still read the
+    // *other* person's blocks subtree even though the catch-all rule above
+    // would refuse that to a normal client read — the same bypass
+    // isAcceptedFriend already relies on — so a block in EITHER direction can
+    // gate a create below without needing its own collection or rule.
+    function isBlockedEither(a, b) {
+      return exists(/databases/$(database)/documents/users/$(a)/blocks/$(b))
+          || exists(/databases/$(database)/documents/users/$(b)/blocks/$(a));
+    }
+
+    // Every user can only read/write their own subtree.
+    // The content admin can also read/write any user's subtree (for data deletion).
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null
+          && (request.auth.uid == userId || isAdmin());
+    }
+
+    // Encouragements: any signed-in user can drop a pre-set phrase into a friend's
+    // inbox; only the recipient can read or delete their own messages.
+    //
+    // `create` used to be a bare `request.auth != null`, which let any signed-in
+    // user write ARBITRARY fields of arbitrary size into someone else's subtree,
+    // and — worse — set `fromUid` to anyone, so encouragements could be forged to
+    // look like they came from another student. The shape is fixed and tiny, so
+    // it is pinned here rather than trusted from the client. It also let any
+    // signed-in stranger message any uid they discovered, since nothing checked
+    // the two were actually friends — `isAcceptedFriend` below closes that.
+    match /users/{userId}/encouragements/{msgId} {
+      allow read, delete: if request.auth != null && request.auth.uid == userId;
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['fromUid', 'fromName', 'phrase', 'ts', 'read'])
+        && request.resource.data.keys().hasAll(['fromUid', 'phrase'])
+        && request.resource.data.fromUid == request.auth.uid
+        && isAcceptedFriend(request.auth.uid, userId)
+        && !isBlockedEither(request.auth.uid, userId)
+        && request.resource.data.phrase is string
+        && request.resource.data.phrase.size() <= 120
+        && (!('fromName' in request.resource.data)
+            || (request.resource.data.fromName is string
+                && request.resource.data.fromName.size() <= 80));
+    }
+
+    // Public profile cards used by friends + leaderboards.
+    // Readable by any signed-in user; writable only by the owner or admin.
+    //
+    // The owner check alone let anyone write ARBITRARY fields and values to the
+    // doc every other student reads: a leaderboard entry of xp: 9e99, or a
+    // megabyte of junk in a doc that gets fetched on every Crew visit. The
+    // shape and the bounds are pinned here, same as encouragements.
+    //
+    // NOTE this makes forgery bounded, not impossible: XP is computed on the
+    // client from the user's own history, so a determined student can still
+    // write a plausible-but-untrue number. Fixing that properly means deriving
+    // XP server-side, which is a much larger change than this card.
+    match /publicProfiles/{uid} {
+      allow read: if request.auth != null;
+      allow delete: if request.auth != null && (request.auth.uid == uid || isAdmin());
+      allow create, update: if isAdmin() || (
+        request.auth != null && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly([
+             'uid', 'name', 'photo', 'streak', 'studied', 'minutes', 'xp', 'level',
+             'weeklyXp', 'weeklyCards', 'weekKey', 'recentStudyDays',
+             'updatedAt', 'handle', 'displayHandle', 'handleChangedAt'
+           ])
+        && (!('uid' in request.resource.data) || request.resource.data.uid == uid)
+        && (!('name' in request.resource.data)
+            || (request.resource.data.name is string && request.resource.data.name.size() <= 80))
+        && (!('photo' in request.resource.data)
+            || request.resource.data.photo == null
+            || (request.resource.data.photo is string && request.resource.data.photo.size() <= 500))
+        && (!('displayHandle' in request.resource.data)
+            || (request.resource.data.displayHandle is string && request.resource.data.displayHandle.size() <= 20))
+        && (!('handle' in request.resource.data)
+            || (request.resource.data.handle is string && request.resource.data.handle.size() <= 120))
+        && (!('streak' in request.resource.data)
+            || (request.resource.data.streak is int
+                && request.resource.data.streak >= 0 && request.resource.data.streak <= 3650))
+        && (!('level' in request.resource.data)
+            || (request.resource.data.level is int
+                && request.resource.data.level >= 1 && request.resource.data.level <= 1000))
+        && (!('studied' in request.resource.data)
+            || (request.resource.data.studied is int
+                && request.resource.data.studied >= 0 && request.resource.data.studied <= 1000000))
+        && (!('minutes' in request.resource.data)
+            || (request.resource.data.minutes is number
+                && request.resource.data.minutes >= 0 && request.resource.data.minutes <= 2000000))
+        && (!('xp' in request.resource.data)
+            || (request.resource.data.xp is number
+                && request.resource.data.xp >= 0 && request.resource.data.xp <= 50000000))
+        && (!('weeklyXp' in request.resource.data)
+            || (request.resource.data.weeklyXp is number
+                && request.resource.data.weeklyXp >= 0 && request.resource.data.weeklyXp <= 5000000))
+        // Study-group shared goal (plan So1): cards reviewed this week,
+        // same bound and reset cadence as weeklyXp above.
+        && (!('weeklyCards' in request.resource.data)
+            || (request.resource.data.weeklyCards is number
+                && request.resource.data.weeklyCards >= 0 && request.resource.data.weeklyCards <= 5000000))
+        && (!('weekKey' in request.resource.data)
+            || (request.resource.data.weekKey is string && request.resource.data.weekKey.size() <= 20))
+        // Friend-streak support (plan So3): a rolling window of this user's own
+        // recent study days, read by a friend's client to compute a mutual
+        // streak. Capped well under a year of daily entries so the doc can't
+        // be grown unboundedly; the client only ever writes ~21.
+        && (!('recentStudyDays' in request.resource.data)
+            || (request.resource.data.recentStudyDays is list
+                && request.resource.data.recentStudyDays.size() <= 21))
+      );
+    }
+
+    // Usernames — the doc ID *is* the lowercased username, which is the only
+    // way to get uniqueness out of Firestore. `create` is allowed only when the
+    // doc does not already exist (Firestore evaluates create rules only for
+    // non-existent docs, and a transaction re-checks on commit), so two people
+    // racing for the same name cannot both succeed. You may only claim a name
+    // for yourself, and only release one you actually hold.
+    match /usernames/{name} {
+      allow read: if request.auth != null;          // availability check + lookup
+      allow create: if request.auth != null
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['uid', 'createdAt'])
+        && name.size() >= 3 && name.size() <= 20
+        && name.matches('^[a-z0-9_]+$');
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+      allow update: if false;                        // rename = delete + create
+    }
+
+    // Friendships: one doc per pair, id = sorted uids joined by "__".
+    // Only the two people involved can see or change it.
+    match /friendships/{pair} {
+      allow read: if request.auth != null && request.auth.uid in resource.data.users;
+      allow create: if request.auth != null
+        && request.auth.uid in request.resource.data.users
+        && request.resource.data.requestedBy == request.auth.uid
+        && !isBlockedEither(
+             request.resource.data.users[0],
+             request.resource.data.users[1]);
+      allow update, delete: if request.auth != null && request.auth.uid in resource.data.users;
+    }
+
+    // Challenges (Trello So4): "beat my score" between two friends, played
+    // asynchronously — one doc per challenge, { fromUid, toUid, users, ... }.
+    // Same two-party shape as friendships, so read/delete reuse that exact
+    // `auth.uid in resource.data.users` check. Unlike friendships there's a
+    // real lifecycle to the fields themselves (status, two separate scores),
+    // so create/accept/score-submit are each pinned as their own clause
+    // below rather than one loose `allow update`.
+    match /challenges/{id} {
+      allow read, delete: if request.auth != null && request.auth.uid in resource.data.users;
+
+      // Create: only the challenger can open one, and only as themselves —
+      // `fromUid` can never be set to anyone else, which is what would let a
+      // challenge be forged to look like it came from somebody it didn't.
+      // The recipient doesn't have to accept the *challenge* existing (same
+      // as before), but the two must already be accepted friends — without
+      // that, any signed-in stranger could challenge any uid they discover.
+      // Nothing about a new challenge can be half-finished already: both
+      // scores must be unset and status must start 'pending', so there is
+      // exactly one state a brand new challenge can be created in.
+      // `cardKeys` is bounded to the fixed 10-card shape this feature
+      // actually uses — there is no reason for a client to ever send more.
+      allow create: if request.auth != null
+        && request.resource.data.fromUid == request.auth.uid
+        && request.resource.data.toUid is string
+        && request.resource.data.toUid != request.auth.uid
+        && isAcceptedFriend(request.auth.uid, request.resource.data.toUid)
+        && !isBlockedEither(request.auth.uid, request.resource.data.toUid)
+        // `users` just has to actually be the pair {fromUid, toUid} (order
+        // doesn't matter — unlike friendships' doc id there's no uniqueness
+        // to derive from it, it only exists so watchChallenges can query
+        // "every challenge involving me" with a single array-contains).
+        && request.resource.data.users is list && request.resource.data.users.size() == 2
+        && request.resource.data.fromUid in request.resource.data.users
+        && request.resource.data.toUid in request.resource.data.users
+        && request.resource.data.keys().hasOnly([
+             'fromUid', 'toUid', 'users', 'subjectId', 'topicId', 'cardKeys',
+             'status', 'fromScore', 'toScore', 'createdAt', 'updatedAt'
+           ])
+        && request.resource.data.keys().hasAll(['fromUid', 'toUid', 'users', 'subjectId', 'cardKeys', 'status'])
+        && request.resource.data.status == 'pending'
+        && (!('fromScore' in request.resource.data) || request.resource.data.fromScore == null)
+        && (!('toScore' in request.resource.data) || request.resource.data.toScore == null)
+        && request.resource.data.subjectId is string && request.resource.data.subjectId.size() <= 120
+        && (!('topicId' in request.resource.data)
+            || (request.resource.data.topicId is string && request.resource.data.topicId.size() <= 120))
+        && request.resource.data.cardKeys is list
+        && request.resource.data.cardKeys.size() > 0 && request.resource.data.cardKeys.size() <= 10;
+
+      // Update: exactly three legitimate transitions, each checked against
+      // `resource.data` (what's already saved) so none of them can be used to
+      // sneak past the others. `diff().affectedKeys()` pins precisely which
+      // fields may change in that transition — cardKeys/fromUid/toUid/users/
+      // subjectId can never move again after create, in any clause, because
+      // none of them ever appears in an allowed affected-keys list below.
+      allow update: if request.auth != null && request.auth.uid in resource.data.users && (
+        // 1) The recipient accepts a pending challenge. Nothing else changes.
+        (request.auth.uid == resource.data.toUid
+          && resource.data.status == 'pending'
+          && request.resource.data.status == 'accepted'
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt']))
+        ||
+        // 2) The challenger submits ONLY their own score, exactly once, and
+        //    only once the recipient has accepted — never the recipient's
+        //    `toScore`, never a second time (fromScore must have been unset),
+        //    and never a score outside the card count it's actually out of.
+        //    Status may only become 'completed' when the other side's score
+        //    is already in, and must otherwise stay 'accepted' — this clause
+        //    can never invent any other status.
+        // `fromTotal`/`toTotal` are optional: how many cards that side
+        // actually resolved and played (resolveChallengeCards), which can be
+        // fewer than cardKeys.size() if the library changed since creation.
+        // Recorded so a shortfall shows up instead of being silently compared
+        // as if both sides played the same count — see challenges.js.
+        (request.auth.uid == resource.data.fromUid
+          && resource.data.status == 'accepted'
+          && resource.data.fromScore == null
+          && request.resource.data.fromScore is int
+          && request.resource.data.fromScore >= 0
+          && request.resource.data.fromScore <= resource.data.cardKeys.size()
+          && (!('fromTotal' in request.resource.data)
+              || (request.resource.data.fromTotal is int
+                  && request.resource.data.fromTotal > 0
+                  && request.resource.data.fromTotal <= resource.data.cardKeys.size()
+                  && request.resource.data.fromScore <= request.resource.data.fromTotal))
+          && request.resource.data.status == (resource.data.toScore == null ? 'accepted' : 'completed')
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['fromScore', 'fromTotal', 'status', 'updatedAt']))
+        ||
+        // 3) Symmetric to (2): the recipient submits only their own toScore.
+        (request.auth.uid == resource.data.toUid
+          && resource.data.status == 'accepted'
+          && resource.data.toScore == null
+          && request.resource.data.toScore is int
+          && request.resource.data.toScore >= 0
+          && request.resource.data.toScore <= resource.data.cardKeys.size()
+          && (!('toTotal' in request.resource.data)
+              || (request.resource.data.toTotal is int
+                  && request.resource.data.toTotal > 0
+                  && request.resource.data.toTotal <= resource.data.cardKeys.size()
+                  && request.resource.data.toScore <= request.resource.data.toTotal))
+          && request.resource.data.status == (resource.data.fromScore == null ? 'accepted' : 'completed')
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['toScore', 'toTotal', 'status', 'updatedAt']))
+      );
+    }
+
+    // Report-a-user queue (Trello "Add a block/report-a-user primitive"):
+    // mirrors the admin-review shape of the card-content report pipeline
+    // (C4 — but that one lives on the Pi, since it's about *library* cards;
+    // reports about a *student* belong with the rest of the social graph,
+    // here). Any signed-in user can file a report about someone else, never
+    // themselves; only the admin can read the queue or change its status —
+    // the reporter gets no read-back, same as card reports give no
+    // confirmation beyond the client-side toast.
+    match /userReports/{id} {
+      allow read: if isAdmin();
+      allow create: if request.auth != null
+        && request.resource.data.reportedBy == request.auth.uid
+        && request.resource.data.reportedUid is string
+        && request.resource.data.reportedUid != request.auth.uid
+        && request.resource.data.status == 'open'
+        && request.resource.data.reason in ['bullying', 'inappropriate', 'impersonation', 'spam', 'other']
+        && request.resource.data.keys().hasOnly(['reportedUid', 'reportedBy', 'reason', 'status', 'ts']);
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'resolvedAt']);
+      allow delete: if isAdmin();
+    }
+
+    // Study groups (plan So1): joined only by code, never discoverable any
+    // other way — safeguarding rule, not just a UX choice (most users are
+    // under 18). `codes/{code}` mirrors usernames/{name}'s uniqueness trick:
+    // the doc id IS the code, `create` only succeeds when it doesn't already
+    // exist, so two groups can never collide on one code. It carries no
+    // owner — nothing here identifies who the code belongs to, only which
+    // group it opens, so simply reading a code doc (which any signed-in user
+    // can, the same as a username lookup) reveals nothing about a person.
+    match /codes/{code} {
+      // `get` (fetching one doc you already have the ID for) is fine — the
+      // whole join flow depends on it. `list` is a different operation: with
+      // a bare `allow read`, Firestore would also pass every document in an
+      // unfiltered `collection(db, 'codes')` query, which would let any
+      // signed-in client enumerate every code (and the groupId it unlocks)
+      // in one query instead of being handed one at a time. Splitting the
+      // two keeps the single-doc lookup working and closes that off.
+      allow get: if request.auth != null;
+      allow list: if false;
+      allow create: if request.auth != null
+        && code.matches('^[A-Z2-9]{6}$')
+        && request.resource.data.keys().hasOnly(['groupId'])
+        && request.resource.data.groupId is string;
+      allow update, delete: if false; // a group is left to expire via its own doc, codes aren't recycled
+
+      // Proof that *this* request's caller supplied the real code string,
+      // checked by groups/{id}'s own update rule below (Trello "Make the
+      // Groups join-code rule actually enforce the code, not just the
+      // client"). The path segment `{code}` here is fixed by whatever the
+      // calling client passed as the collection path, not by anything
+      // readable from the document being updated — so the only way to
+      // create a doc at `codes/<real code>/joinProofs/<uid>` that also
+      // passes the `groupId` check below is to already hold that exact
+      // code (codes aren't listable, see above, and a 6-character code from
+      // a 33-character alphabet is impractical to brute-force one write at
+      // a time). `groups/{id}`'s join branch then only has to check this
+      // doc exists under the group's own `code` field — a value the server
+      // already trusts, never supplied by the joining client — which means
+      // knowing a leaked `groupId` alone can no longer join a group.
+      match /joinProofs/{uid} {
+        allow read: if false; // nobody needs to read it back; it's a one-way proof
+        allow create: if request.auth != null
+          && uid == request.auth.uid
+          && request.resource.data.keys().hasOnly(['groupId'])
+          && request.resource.data.groupId is string
+          && exists(/databases/$(database)/documents/codes/$(code))
+          && get(/databases/$(database)/documents/codes/$(code)).data.groupId == request.resource.data.groupId;
+        allow update, delete: if false; // same code+uid pair never needs to be re-proven
+      }
+    }
+
+    // groups/{id}: { name, code, goalCards, createdBy, memberUids, createdAt }.
+    // Readable only by a current member (like friendships/{pair} is readable
+    // only by its two uids) — so membership itself is private, not just the
+    // content inside. `update` is pinned to exactly one shape of change:
+    // adding yourself (joining) or removing yourself (leaving). Nobody may
+    // add or remove anyone else, rename the group, change its goal or move
+    // its code once created — small enough surface that none of those need
+    // their own clause yet, and a client that wants them should get its own
+    // PR rather than this rule growing more cases to reason about.
+    match /groups/{id} {
+      allow read: if request.auth != null && request.auth.uid in resource.data.memberUids;
+      allow create: if request.auth != null
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.memberUids is list
+        && request.resource.data.memberUids.size() == 1
+        && request.resource.data.memberUids[0] == request.auth.uid
+        && request.resource.data.keys().hasOnly(['name', 'code', 'goalCards', 'createdBy', 'memberUids', 'createdAt'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 40
+        && request.resource.data.code.matches('^[A-Z2-9]{6}$')
+        && request.resource.data.goalCards is int
+        && request.resource.data.goalCards >= 10 && request.resource.data.goalCards <= 100000;
+      allow update: if request.auth != null
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['memberUids'])
+        && (
+          // Join: exactly one member added, it's you, and you've already
+          // proven (via codes/{resource.data.code}/joinProofs/{uid} above)
+          // that you hold this exact group's real code — not just its ID.
+          (request.resource.data.memberUids.size() == resource.data.memberUids.size() + 1
+            && request.auth.uid in request.resource.data.memberUids
+            && !(request.auth.uid in resource.data.memberUids)
+            && resource.data.memberUids.size() < 40
+            && exists(/databases/$(database)/documents/codes/$(resource.data.code)/joinProofs/$(request.auth.uid)))
+          ||
+          // Leave: exactly one member removed, and it's you.
+          (request.resource.data.memberUids.size() == resource.data.memberUids.size() - 1
+            && !(request.auth.uid in request.resource.data.memberUids)
+            && request.auth.uid in resource.data.memberUids)
+        );
+      allow delete: if false; // no delete flow yet — an empty/abandoned group is inert, not harmful
+    }
+
+    // Central content library (past papers / mark schemes / specs).
+    // Any signed-in user can browse + load; only admins can publish or delete.
+    match /library/{id} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+    }
+
+    // Curriculum structure (units/topics per subject) scraped from BBC
+    // Bitesize. Read-only for students; written by the upload script via the
+    // Admin SDK (bypasses rules) or by admins.
+    match /curricula/{id} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+    }
+
+    // Official CCEA exam timetable (one doc per subject+unit sitting), imported by
+    // scraper/timetable_scraper.py via the Admin SDK. Read-only for students; used
+    // to pre-fill exam dates on subject add.
+    match /examDates/{id} {
+      allow read: if request.auth != null;
+      allow write: if isAdmin();
+    }
+
+    // Global app config. The examiner AI key used to live here and was readable
+    // by every signed-in student (Trello #127) — it now lives only on the Pi in
+    // ai_config.json and the client never reads this collection. Locked to
+    // admins so nothing can quietly start depending on it again.
+    match /config/{doc} {
+      allow read, write: if isAdmin();
+    }
+
+    // CCEA auto-scrape jobs.
+    // Admins can read all jobs and create new ones (to trigger the Pi daemon).
+    // The Pi daemon uses the Admin SDK and bypasses these rules entirely.
+    // Regular clients can never modify or delete job docs.
+    match /scrapeJobs/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin();           // admin panel queues jobs
+      allow delete: if isAdmin();           // admin panel can clear job history
+      allow update: if false;               // only Pi daemon (Admin SDK) may update
+    }
+
+    // CCEA scrape error queue — admin-readable only; written by the Pi daemon.
+    match /scrapeQueue/{id} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+  }
+}

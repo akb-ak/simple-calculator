@@ -1,0 +1,7 @@
+{
+  "key": "your-trello-api-key",
+  "token": "your-trello-token",
+  "feedbackListId": "6a5a278307829d82371ca6d9",
+  "crashListId": "6a5a278307829d82371ca6d9",
+  "doneListIds": ["6a257b97e00d0ac92131331b", "6a259fc8f8a887eba50efa5c"]
+}

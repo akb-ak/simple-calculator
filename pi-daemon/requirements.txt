@@ -1,0 +1,18 @@
+# Pinned exact versions rather than left open (Trello #250): setup.sh and
+# setup_server.sh both run `pip install -r requirements.txt` on a fresh
+# install or reinstall, and with no version pins that could silently pick up
+# a breaking major-version bump between deploys with nothing to diagnose
+# "what changed" against. Pinned to what was current and verified installing
+# together cleanly (pip check) on 21 Sept 2026 — this freezes today's
+# behaviour, it isn't a claim that these match whatever's already running on
+# the Pi, so treat a reinstall against this file as a deliberate upgrade and
+# smoke-test the daemon (health check, a scrape/PDF import) afterwards, same
+# as any other dependency bump. Bump deliberately, not by leaving this open again.
+patchright==1.63.0
+pdfplumber==0.11.10
+pdfminer.six==20260107
+firebase-admin==7.6.0
+aiohttp==3.14.3
+fastapi==0.141.1
+uvicorn[standard]==0.53.0
+pywebpush==2.5.0

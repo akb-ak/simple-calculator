@@ -1,0 +1,6 @@
+{
+  "deployedCommit": "09534040f4e99116345f6611b2743d082afac677",
+  "deployedSha256": "ab2608f7a1709738225aa699965c32865d7e4d6da918e5a55153c6d192e15fe4",
+  "deployedAt": "2026-09-26T13:00:35+01:00",
+  "note": "Last commit whose firestore.rules a human is confirmed to have deployed (Trello 'Track pending Firestore rules deploys'). Update this by running `node scripts/check_firestore_deploy.mjs --mark-deployed` right after `firebase deploy --only firestore:rules` — never hand-edit the hash."
+}

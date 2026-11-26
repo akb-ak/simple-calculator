@@ -1,0 +1,29 @@
+# RevizeNAI — https://revizenai.co.uk
+#
+# This is a single-page app: firebase.json rewrites every path to the same
+# index.html, and everything past the landing page is behind Google sign-in.
+# So a crawler that follows an in-app route finds no new content — just another
+# copy of the front page. Keeping them out of the index protects crawl budget
+# and stops a wall of identical "sign in" results.
+
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /session
+Disallow: /subjects
+Disallow: /subject/
+Disallow: /topic/
+Disallow: /note/
+Disallow: /practice
+Disallow: /progress
+Disallow: /stats
+Disallow: /calendar
+Disallow: /timetable
+Disallow: /mock
+Disallow: /crystal
+Disallow: /friends
+Disallow: /you
+Disallow: /settings
+Disallow: /library
+
+Sitemap: https://revizenai.co.uk/sitemap.xml
