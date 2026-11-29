@@ -1,0 +1,3462 @@
+GCE
+
+CCEA GCE Specification in
+Professional 
+Business Services
+
+Version 2: 28 May 2026
+
+For first teaching from September 2023 
+For first award of AS level in Summer 2024 
+For first award of A level in Summer 2025 
+Subject Code: 3210
+
+
+---page---
+
+---page---
+Contents 
+1 
+1.1 
+1.2 
+1.3 
+1.4 
+
+Introduction 
+Aims 
+Key features 
+Prior attainment 
+Classification codes and subject combinations 
+
+2 
+
+Specification at a Glance 
+
+3 
+3.1 
+3.2 
+3.3 
+3.4 
+3.5 
+3.6 
+
+4 
+4.1 
+4.2 
+4.3 
+4.4 
+4.5 
+4.6 
+4.7 
+
+Subject Content 
+Unit AS 1: Introduction to Professional Business Services 
+Unit AS 2: Human Resource Services 
+Unit AS 3: Financial Decision Making 
+Unit A2 1: Technology in Business 
+Unit A2 2: Leadership and Management 
+Unit A2 3: Project Management Skills and Processes 
+
+Scheme of Assessment 
+Assessment opportunities 
+Assessment objectives 
+Assessment objective weightings 
+Quality of written communication 
+Synoptic assessment at A2 
+Higher order thinking skills 
+Reporting and grading 
+
+5 
+
+Grade Descriptions 
+
+6 
+6.1 
+6.2 
+6.3 
+6.4 
+
+7 
+7.1 
+7.2 
+7.3 
+7.4 
+7.5 
+7.6 
+7.7 
+
+Guidance on External Assessment 
+Unit AS 1: Introduction to Professional Business Services 
+Unit AS 3: Financial Decision Making 
+Unit A2 1: Technology in Business  
+Unit A2 2: Leadership and Management 
+
+Guidance on Internal Assessment 
+Skills assessed by internal assessment 
+Task setting 
+Task taking 
+Task marking 
+Internal standardisation 
+Moderation 
+Internal assessment review 
+
+Version 2: 28 May 2026 
+
+3 
+4 
+4 
+4 
+4 
+
+5 
+
+6 
+6 
+12 
+20 
+24 
+29 
+32 
+
+36 
+36 
+36 
+36 
+37 
+37 
+37 
+38 
+
+39 
+
+43 
+43 
+43 
+43 
+43 
+
+44 
+44 
+44 
+45 
+45 
+46 
+46 
+46 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+8 
+8.1 
+8.2 
+8.3 
+8.4 
+8.5 
+
+Links and Support 
+Support 
+Curriculum objectives 
+Examination entries 
+Equality and inclusion 
+Contact details 
+
+47 
+47 
+47 
+48 
+48 
+49 
+
+Subject Code 
+QAN AS Level 
+QAN A Level 
+
+3210 
+610/2048/5 
+610/2049/7 
+
+A CCEA Publication © 2023 
+
+This specification is available online at www.ccea.org.uk
+
+Version 2: 28 May 2026 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Introduction 
+
+1 
+This specification sets out the content and assessment details for our Advanced 
+Subsidiary (AS) and Advanced GCE courses in Professional Business Services.  
+First teaching is from September 2023. 
+
+Students can take: 
+
+•  the AS course as a final qualification; or 
+•  the AS units plus the A2 units for a full GCE A level qualification. 
+
+We assess the AS units at a standard appropriate for students who have completed 
+the first part of the full course. A2 units have an element of synoptic assessment  
+(to assess students’ understanding of the subject as a whole), as well as more 
+emphasis on assessment objectives that reflect higher order thinking skills. 
+
+The full Advanced GCE award is based on students’ marks from the AS (40 percent) 
+and the A2 (60 percent). The guided learning hours for this specification, as for all 
+GCEs, are: 
+
+•  180 hours for the Advanced Subsidiary level award; and 
+•  360 hours for the Advanced level award. 
+
+We will make the first AS awards for the specification in 2024 and the first A level 
+awards in 2025. The specification builds on the broad objectives of the Northern 
+Ireland Curriculum. 
+
+If there are any major changes to this specification, we will notify centres in writing. 
+The online version of the specification will always be the most up to date; to view 
+and download this please go to www.ccea.org.uk 
+
+Version 2: 28 May 2026 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+1.1  Aims  
+This specification aims to encourage students to: 
+
+•  develop their interest in and enthusiasm for professional business services, 
+including developing an interest in further study and careers in the subject; 
+
+•  develop and draw together different areas of knowledge, skills and understanding 
+
+of different aspects of the subject; 
+
+•  develop competence and confidence in a number of skills, including independent 
+
+learning, creative thinking, practical, mathematical and problem solving; 
+•  carry out practical tasks and present their findings in different formats;  
+•  appreciate the needs of business professionals operating in the marketplace of 
+
+Northern Ireland and beyond; and  
+
+•  progress to relevant higher education programmes. 
+
+1.2  Key features 
+The following are important features of this specification.  
+
+•  It includes six assessment units. Four are externally assessed and two are 
+
+internally assessed and externally moderated by CCEA. 
+
+•  The topics in each unit are organised in a logical sequence, building on previous 
+
+knowledge and understanding as appropriate. 
+
+•  Key practical tasks and the skills required are clearly identified. 
+•  Assessment at A2 includes more question types, more demanding evaluative 
+tasks, extended writing, and synoptic assessment that encourages students to 
+develop their understanding of the subject as a whole. 
+
+•  A range of support is available, including specimen assessment materials, 
+
+exemplar planning frameworks and teacher guidance. 
+
+1.3  Prior attainment 
+Students do not need to have reached a particular level of attainment before 
+beginning to study this specification. However, the AS specification builds on some 
+of the knowledge, understanding and skills developed in GCSE Business Studies and 
+other similar courses at the same level. Knowledge, understanding and skills 
+developed in GCSE Mathematics are also relevant. The A2 section of this GCE builds 
+on the knowledge, understanding and skills developed at AS level. 
+
+1.4  Classification codes and subject combinations 
+Every specification has a national classification code that indicates its subject area. 
+The classification code for this qualification is 3210. 
+
+Please note that if a student takes two qualifications with the same classification 
+code, universities and colleges that they apply to may take the view that they have 
+achieved only one of the two GCEs. The same may occur with any two GCE 
+qualifications that have a significant overlap in content, even if the classification 
+codes are different. Because of this, students who have any doubts about their 
+subject combinations should check with the universities and colleges that they would 
+like to attend before beginning their studies. 
+
+Version 2: 28 May 2026 
+
+4 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+2  Specification at a Glance 
+The table below summarises the structure of the AS and A level courses: 
+
+Content 
+
+Assessment 
+
+Unit AS 1: 
+Introduction to 
+Professional Business 
+Services 
+
+Unit AS 2: 
+Human Resource 
+Services  
+
+Unit AS 3: 
+Financial Decision 
+Making 
+
+External written examination  
+
+1 hour 30 mins 
+(80 marks) 
+
+Internal assessment 
+Portfolio based on a  
+pre-release case study 
+(100 marks) 
+
+External written examination  
+
+1 hour 30 mins 
+(80 marks) 
+
+Weightings 
+
+30% of AS 
+12% of A level 
+
+40% of AS 
+16% of A level 
+
+30% of AS 
+12% of A level 
+
+Unit A2 1: 
+Technology in 
+Business 
+
+Unit A2 2:  
+Leadership and 
+Management  
+
+External written examination  
+
+18% of A level 
+
+2 hours 
+(90 marks) 
+
+External written examination  
+
+18% of A level 
+
+2 hours 
+(90 marks) 
+
+Unit A2 3: 
+Project Management 
+Skills and Processes 
+
+Internal assessment 
+Portfolio of evidence for a project 
+management task 
+(120 marks) 
+
+24% of A level 
+
+Version 2: 28 May 2026 
+
+5 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+3  Subject Content 
+We have divided this course into six units: three units at AS level and three units at 
+A2. This section sets out the content and learning outcomes for each unit. 
+
+This specification introduces students to a wide selection of topics relevant to 
+prospective professional business service providers operating in Northern Ireland, 
+the UK and beyond. The course is an industry-endorsed specification, appropriate for 
+school leavers considering entry into bespoke business training programmes or 
+apprenticeships as well as those seeking progression to relevant higher and further 
+education programmes.  
+
+3.1  Unit AS 1: Introduction to Professional Business 
+
+Services 
+
+This unit introduces students to the environment that professional business services 
+firms operate in. It establishes the nature of the service they provide for clients. 
+Students also investigate the consultancy process professional business services 
+firms use. They explore the range of techniques they adopt to inform and formulate 
+the advice they provide to their clients. They also explore the broader context of the 
+professional services market to enhance their understanding.  
+
+Assessment for this unit is a 1 hour 30 minute written examination. It is worth  
+12 percent of the A level qualification. 
+
+Content 
+
+Learning Outcomes 
+
+The business 
+environment 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the client’s 
+
+business environment, including: 
+−  types of production: primary, secondary, tertiary and 
+
+quaternary; and 
+
+−  sectors of the economy: private, public and voluntary; 
+
+•  identify and discuss the objectives of organisations in the 
+
+private, public and voluntary sectors; and 
+
+•  demonstrate knowledge and understanding of the 
+
+following types of business ownership: 
+−  sole trader; 
+−  partnerships; 
+−  private limited companies; and 
+−  public limited companies; 
+
+Version 2: 28 May 2026 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+The business 
+environment 
+(cont.) 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the main 
+features of the types of business ownership, including: 
+−  ownership; 
+−  source of finance; 
+−  degree of control;  
+−  liability status (limited or unlimited); and 
+−  distribution or use of profits; 
+
+•  identify key stakeholders and explain their interest in a 
+
+business, including:  
+−  owner or shareholder;  
+−  employees; 
+−  managers; 
+−  customers; 
+−  suppliers; 
+−  lenders;  
+−  government;  
+−  local communities; and 
+−  competitors; 
+
+•  demonstrate knowledge and understanding of conflicting 
+
+objectives between stakeholders; 
+
+•  demonstrate knowledge and understanding of a business’s 
+
+resources (factors of production), including:  
+−  land;  
+−  labour;  
+−  capital; and 
+−  enterprise; and 
+
+•  demonstrate knowledge and understanding of the nature 
+of the professional business services sector and the range 
+of consultancy services professional business services firms 
+provide, including: 
+−  human resources; 
+−  financial;  
+−  business technology; 
+−  leadership and management; and 
+−  project management. 
+
+The professional 
+business services 
+sector 
+
+Version 2: 28 May 2026 
+
+7 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+The professional 
+business services 
+sector (cont.) 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+differences between tangible and intangible goods and 
+services;  
+
+•  identify professional business services firms that operate 
+
+locally, nationally and globally and consider why a business 
+might use the consultancy services they provide; 
+
+The consultancy 
+process 
+
+•  define the term consultancy process; 
+
+Understanding 
+the client’s 
+market 
+
+•  apply and analyse the five phases of the consultancy 
+
+process that professional business services firms use with 
+their clients: 
+−  entry; 
+−  diagnosis; 
+−  action planning; 
+−  implementation; and 
+−  termination;  
+
+•  demonstrate knowledge and understanding of market size, 
+
+market share and market growth;  
+
+•  demonstrate knowledge and understanding of the 
+
+following reasons for market research: 
+−  descriptive; 
+−  explanatory; 
+−  predictive; and 
+−  exploratory; 
+
+•  demonstrate knowledge and understanding of primary 
+research methods to collect information about a client’s 
+market, including: 
+−  questionnaires; 
+−  interviews; 
+−  focus groups; 
+−  consumer panels; and 
+−  surveys (postal, face-to-face, telephone and online); 
+
+Version 2: 28 May 2026 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Understanding 
+the client’s 
+market (cont.) 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of secondary 
+research methods to collect information about a client’s 
+market, including: 
+−  existing market research reports;  
+−  published accounts and business reports; 
+−  government and agency publications; and  
+−  online information; 
+
+•  evaluate the use of primary and secondary research 
+
+methods in a given business scenario; 
+
+•  demonstrate knowledge and understanding of sampling 
+
+methods used in market research, including: 
+−  random; 
+−  quota; and  
+−  stratified; 
+
+•  evaluate these sampling methods in a given business 
+
+scenario; and 
+
+•  evaluate information collected using market research to 
+
+inform decision making by a business. 
+
+•  analyse the following ways in which a market might be 
+
+segmented: 
+−  age; 
+−  gender; 
+−  socioeconomic class; 
+−  lifestyle; 
+−  geographical region; and 
+
+•  analyse the benefits and drawbacks of segmenting a 
+
+market. 
+
+Version 2: 28 May 2026 
+
+9 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Client 
+relationships 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+importance of building relationships between professional 
+business services firms and their clients; 
+
+Business ethics 
+
+•  analyse the following key elements of effective 
+
+relationships with clients for professional business services 
+firms: 
+−  good communication;  
+−  personal contact;  
+−  responding to client needs; 
+−  understanding types of business culture;  
+−  professionalism; 
+−  trust; 
+−  ethical behaviour; and 
+−  intellect and ideas; 
+
+•  demonstrate knowledge and understanding of the ethical 
+responsibilities of a professional business services firm 
+when dealing with a client, including the principles of: 
+−  fairness and integrity; 
+−  trust and confidentiality; 
+−  transparency and openness; and 
+−  freedom from bias or influence;  
+
+•  analyse how having an ethical code benefits a professional 
+
+business services firm, including: 
+−  public relationships; 
+−  corporate image; and 
+−  protection; 
+
+Persuading, 
+negotiating and 
+influencing 
+
+•  demonstrate knowledge and understanding of the 
+
+importance of persuading, negotiating and influencing skills 
+for a professional business services firm consultant; and 
+
+•  analyse how persuasion and negotiation can be used to 
+
+influence others in a given business scenario. 
+
+Version 2: 28 May 2026 
+
+10 
+
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Techniques for 
+business planning  
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding and apply a 
+range of techniques for strategic planning and decision 
+making, including: 
+−  cost–benefit analysis;  
+−  strengths, weaknesses, opportunities, threats (SWOT) 
+
+analysis;  
+
+−  political, economic, social, technological, environmental, 
+
+legal (PESTEL) analysis;  
+
+−  Ansoff matrix; and 
+−  Boston matrix; 
+
+Risk management  •  demonstrate knowledge and understanding of the need to 
+assess and manage risk for a client; 
+
+•  apply and analyse the elements of a risk assessment, 
+
+including: 
+−  identification and description; 
+−  estimation using an appropriate risk assessment matrix, 
+
+including quantitative and qualitative scoring; and 
+
+−  evaluation; 
+
+Government 
+regulation  
+
+•  demonstrate knowledge and understanding of the purpose 
+
+of business regulation; and 
+
+•  evaluate the benefits to a client’s business of a code of 
+
+conduct versus external regulation. 
+
+Version 2: 28 May 2026 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+3.2  Unit AS 2: Human Resource Services 
+In this unit, students focus on the services provided by professional business services 
+firms to support human resources in a client business. Students explore the need for 
+effective human resources management in a business. They also investigate how 
+professional business services firms can advise clients on improvements to their 
+human resources processes in: 
+
+•  organisational structure and culture; 
+•  recruitment; 
+•  learning and development; 
+•  employee well-being;  
+•  employee motivation; and 
+•  managing conflict. 
+
+Students also develop their research and report writing skills and then submit a 
+report using a given format. The report is based on a pre-release case study. 
+
+Students carry out primary and/or secondary research related to the case study. 
+
+Teachers assess the reports and we moderate them. This unit is worth 16 percent of 
+the A level qualification. 
+
+Content 
+
+Learning Outcomes 
+
+Human resource 
+services 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the term 
+
+human resources; 
+
+•  demonstrate knowledge and understanding of the 
+
+importance of effective human resources management in a 
+business; 
+
+Organisational 
+structure and 
+culture 
+
+•  demonstrate knowledge and understanding of types of 
+
+organisational structure, including centralised, 
+decentralised, tall and flat structures; 
+
+•  demonstrate knowledge and understanding of roles in an 
+
+organisation, including director, manager, supervisor, team 
+leader and employee; and 
+
+•  demonstrate knowledge and understanding of chain of 
+
+command, span of control and delayering. 
+
+Version 2: 28 May 2026 
+
+12 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Organisational 
+structure and 
+culture (cont.) 
+
+Students should be able to: 
+
+•  analyse ways to change organisational structure to improve 
+
+business performance, including: 
+−  centralisation or decentralisation; 
+−  delayering; and  
+−  flexible and adaptable working; 
+
+•  evaluate different organisational structures comparing: 
+
+−  levels of hierarchy;  
+−  span of control;  
+−  flow of communication;  
+−  workloads; and  
+−  delegation; 
+
+•  demonstrate knowledge and understanding of factors that 
+
+influence the culture of an organisation, for example 
+management style, organisational structure and 
+organisational strategy; 
+
+•  analyse the culture in a business organisation, using the 
+
+Schein organisational culture model; 
+
+•  demonstrate knowledge, understanding and application of 
+
+the McKinsey 7S framework; 
+
+•  demonstrate knowledge and understanding of recruitment 
+
+methods, including: 
+−  internal: email; newsletters; noticeboards; 
+−  external: media (newspapers, magazines, websites, social 
+
+media); job centres; private employment agencies; 
+
+•  demonstrate knowledge and understanding of the purpose 
+and content of a person specification and job description; 
+and 
+
+•  analyse the following methods of selection: 
+
+−  interviews;  
+−  psychometric testing; 
+−  competency profiling; 
+−  situational judgement tests; and 
+−  emotional intelligence questionnaires. 
+
+Recruitment 
+processes 
+
+Version 2: 28 May 2026 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Recruitment 
+processes (cont.) 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the key 
+
+terms of a contract of employment; and 
+
+•  analyse how effective recruitment and selection can help an 
+
+organisation’s performance; 
+
+Learning and 
+development 
+
+•  demonstrate knowledge and understanding of the 
+
+importance of effective learning and development for a 
+business; 
+
+•  analyse learning and development methods, including 
+
+induction training, on-the-job training, off-the-job training 
+and continuing professional development;  
+
+•  evaluate the possible outcomes of learning and 
+development for employees in client businesses; 
+
+Employee  
+well-being 
+
+•  define the term employee well-being; 
+
+•  demonstrate knowledge and understanding of why 
+
+employers should value the concept of employee well-being 
+in their organisations;  
+
+•  explore methods used to support employee well-being,  
+
+for example:  
+−  flexible working hours;  
+−  workplace counselling;  
+−  resilience training;  
+−  stress management training; and  
+−  workplace wellness programmes; and 
+
+•  explain the causes of low levels of workplace well-being, for 
+
+example:  
+−  role overload;  
+−  shift work;  
+−  work relationships;  
+−  limited career development; and 
+−  redundancies. 
+
+Version 2: 28 May 2026 
+
+14 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Motivation 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding and apply the 
+
+motivation theories of:  
+−  Maslow;  
+−  Taylor;  
+−  Herzberg; and  
+−  Mayo; 
+
+•  evaluate the following methods of motivating employees:  
+−  financial, for example performance related pay, bonus, 
+
+profit sharing or share ownership; and 
+
+−  non-financial, for example job rotation, job enlargement, 
+
+team working, job enrichment, empowerment and 
+employee well-being initiatives; 
+
+•  demonstrate knowledge and understanding of the two 
+
+types of conflict:  
+−  functional; and  
+−  dysfunctional;  
+
+•  demonstrate knowledge and understanding of the causes of 
+
+Managing 
+conflict 
+
+conflict at work, for example:  
+−  poor leadership and management;  
+−  unclear job roles;  
+−  poor communication;  
+−  inadequate training; 
+−  poor work environment; 
+−  lack of equal opportunities; and 
+−  bullying and harassment; and 
+
+•  evaluate how conflict affects:  
+−  employee performance; 
+−  motivation; and 
+−  behaviour. 
+
+Version 2: 28 May 2026 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Managing 
+conflict (cont.) 
+
+Students should be able to: 
+
+•  analyse the different approaches a professional business 
+
+services firm may advise a client to take to improve 
+employer–employee relations, for example:  
+−  improved communication;  
+−  employee representative groups;  
+−  employee representatives on the board of directors; and 
+−  employee survey; 
+
+Research 
+processes  
+
+•  explain the aims and objectives of a specific piece of 
+
+research; 
+
+•  carry out a literature search using secondary sources to 
+
+inform primary research; 
+
+•  select, use and justify primary research methods, including 
+
+questionnaire and interview, to collect data; 
+
+•  design a suitable research tool to collect data and meet 
+
+objectives, using a questionnaire and interview schedule; 
+
+•  apply the concepts of reliability and validity; 
+
+•  understand the importance of confidentiality and consent 
+
+in primary research; 
+
+•  use appropriate sampling techniques to select participants 
+for primary research, including random, stratified and 
+quota; 
+
+•  collect data; 
+
+•  present data using a variety of suitable formats; 
+
+•  analyse research findings and draw conclusions on the 
+
+objectives; and 
+
+•  evaluate the research methods used. 
+
+Version 2: 28 May 2026 
+
+16 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Report writing 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the issues 
+
+associated with the pre-release case study; 
+
+•  plan and evaluate a variety of research methods 
+
+appropriate to a given context, including questionnaires 
+and interviews; 
+
+•  analyse and critically evaluate information, including their 
+
+own research evidence; and 
+
+•  present, analyse and evaluate research findings in a report 
+
+format. 
+
+Version 2: 28 May 2026 
+
+17 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Report Format 
+
+Students must structure their reports to include the following: 
+
+Heading 
+
+Description 
+
+Word 
+Count 
+guidelines 
+
+Report 
+
+•  Structured as required 
+•  Completed with appropriate 
+
+recommendation, including appendices, 
+references and bibliography 
+
+Executive summary  •  Summarising the whole report logically and 
+
+concisely 
+
+Introduction 
+
+•  Providing a clear aim and relevant background 
+information about the client organisation and 
+context for the report 
+
+Research methods  •  Describing the research objectives 
+
+400 
+
+400 
+
+Analysis and 
+discussion of 
+findings 
+
+•  Describing and justifying the research 
+
+methods used (primary and secondary as 
+appropriate) 
+
+•  Primary research includes questionnaires 
+
+and/or interviews relevant to the context and 
+issues raised in the case study 
+
+•  Using a variety of formats to present research 
+
+2000 
+
+findings  
+
+•  Analysing and discussing the findings, drawing 
+together primary and secondary evidence as 
+appropriate  
+
+•  Evaluating research methods used including a 
+
+clear discussion and analysis of findings, 
+supported by relevant knowledge, theory and 
+concepts 
+
+Conclusion and 
+recommendations 
+
+•  Reviewing the original research objectives and 
+
+1200 
+
+drawing key findings together 
+
+•  Making recommendations for improvement 
+supported by research evidence and relevant 
+theory 
+
+Bibliography 
+
+•  Acknowledging and itemising references in the 
+report using the Harvard referencing system 
+
+No limit 
+
+Appendices 
+
+•  Including any evidence of primary research 
+
+No limit 
+
+tools used, for example interview schedules, 
+questionnaires and/or letters written or 
+received 
+
+Version 2: 28 May 2026 
+
+18 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Quality of written communication is assessed in this report. 
+
+Students should write their reports: 
+
+•  in the third person and passive voice;  
+•  in 12 point font on single-sided A4 paper; and 
+•  using 1.5 line spacing. 
+
+The reports should have numbered pages and be secured in a flat A4 folder.  
+
+As a guide, the report should be 3500 to 4000 words, excluding the executive 
+summary, appendices and referencing of secondary sources. 
+
+Version 2: 28 May 2026 
+
+19 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+3.3  Unit AS 3: Financial Decision Making 
+This unit focuses on the services provided by professional business services firms to 
+support financial decision making within a client business. Students explore the 
+sources of finance available to a business and key areas of good financial 
+management, including budgeting and cash flow. Students also analyse and interpret 
+final accounts using ratio analysis and use investment appraisal methods to consider 
+how professional business services firms can advise clients on financial decision 
+making. 
+
+The examination paper provides equations for all ratios. 
+
+This unit is assessed by a 1 hour 30 minute written examination. It is worth  
+12 percent of the A level qualification. 
+
+Content 
+
+Learning Outcomes 
+
+Introduction to 
+financial decision 
+making 
+
+Finance 
+management 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+importance of effective financial decision making for 
+business operations; 
+
+•  identify, analyse and evaluate the sources of finance 
+available to a business, including the advantages and 
+disadvantages of: 
+−  internal financial sources, including retained profits, 
+
+capital and disposal of assets; and 
+
+−  external financial sources, including loan capital, 
+
+overdraft, share issue, leasing, hire purchase, and trade 
+credit; and 
+
+•  evaluate the appropriate source of finance for a given 
+
+purpose, considering: 
+−  cost; 
+−  time; 
+−  flexibility of the finance; 
+−  status and size of the business; and 
+−  financial situation. 
+
+Version 2: 28 May 2026 
+
+20 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Budgeting 
+
+Students should be able to: 
+
+•  explain the types of budget (including master, production, 
+sales, labour and raw materials) a business might use; 
+
+•  demonstrate knowledge and understanding of the reasons 
+
+for setting a budget;  
+
+•  calculate and interpret adverse and favourable variances; 
+
+•  analyse the reasons for and implications of adverse and 
+
+favourable variances;  
+
+Cash flow 
+
+•  define the term cash flow; 
+
+•  demonstrate knowledge and understanding of the 
+
+distinction between cash flow and profit; 
+
+•  demonstrate knowledge and understanding of the purpose 
+
+of a cash flow forecast; 
+
+•  demonstrate knowledge and understanding of the 
+
+importance of cash flow forecasting for financial decision 
+making;  
+
+•  construct and complete a cash flow forecast for a business, 
+
+including: 
+−  receipts (cash inflows); 
+−  payments (cash outflows); 
+−  opening bank balance; and 
+−  closing bank balance;  
+
+•  analyse a cash flow forecast; and 
+
+•  analyse the benefits and limitations of cash flow forecasting 
+
+for a business. 
+
+Version 2: 28 May 2026 
+
+21 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Financial 
+statements  
+
+Students should be able to: 
+
+•  analyse and interpret the following elements of the 
+
+financial statements of a sole trader: 
+−  income statement, including: 
+
+Ratio analysis for 
+decision making 
+
+sales revenue; 
+cost of sales/goods sold; 
+gross profit; 
+expenses; and 
+net profit; and 
+
+−  statement of financial position, including: 
+
+non-current assets;  
+current assets; 
+equity; 
+non-current liabilities; and 
+current liabilities;  
+
+(Students do not need to construct a set of financial 
+statements.) 
+
+•  explain the following key performance indicators (KPIs) 
+used by a business to measure financial performance: 
+−  profitability or performance; 
+−  liquidity; 
+−  gearing; 
+−  financial efficiency; and 
+−  shareholder earning; 
+
+•  calculate, analyse and interpret ratios to determine: 
+
+−  profitability or performance, including gross and net 
+
+profit margin, and return on capital employed (ROCE); 
+
+−  liquidity, including current ratio; 
+−  gearing; 
+−  financial efficiency, including trade payables and trade 
+
+receivables; and 
+
+−  shareholder earnings, including earnings per share and 
+
+return on equity; 
+
+•  Use the outcomes of ratio analysis to assess the financial 
+
+performance of a business and make recommendations for 
+improvement; 
+
+Version 2: 28 May 2026 
+
+22 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Ratio analysis for 
+decision making 
+(cont.) 
+
+Investment 
+appraisal 
+
+Financial decision 
+making process 
+
+Students should be able to: 
+
+•  evaluate the benefits and limitations of ratio analysis for 
+
+financial decision making;  
+
+•  demonstrate knowledge and understanding of the 
+
+following methods of investment appraisal for financial 
+decision making: 
+−  payback; and  
+−  net present value (NPV); 
+
+•  conduct an investment appraisal in a given business 
+
+context; 
+
+•  analyse the outcomes of an investment appraisal and make 
+
+recommendations;  
+
+•  evaluate the methods of investment appraisal a 
+
+professional business services firm can use with a client 
+when advising on financial decision making; and 
+
+•  analyse how a business uses financial data for making 
+
+decisions on: 
+−  investing; 
+−  expanding;  
+−  diversifying; and  
+−  increasing employee numbers. 
+
+Version 2: 28 May 2026 
+
+23 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+3.4  Unit A2 1: Technology in Business 
+In this unit, students focus on the technology services that professional business 
+services firms provide to support business operations in a client business. Students 
+explore the range of technology and Information Technology (IT) systems available 
+for communications, managing people, financial management and business 
+operations. They also examine the issues professional business services firms must 
+consider when advising a client on business technology, including security, data 
+storage, and social, moral and ethical issues. 
+
+This unit is assessed by a 2 hour written examination. It is worth 18 percent of the  
+A Level qualification. 
+
+Content 
+
+Learning Outcomes 
+
+Role of 
+technology in 
+business 
+
+IT systems in a 
+business 
+
+Technology for 
+communications 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of how 
+businesses use technology in the following areas: 
+−  communications;  
+−  managing people;  
+−  business operations; and 
+−  financial management; 
+
+•  describe, analyse and evaluate different IT systems used by 
+
+professional business services firms and their client 
+businesses: 
+−  management information systems (MIS); 
+−  performance management systems (PMS); 
+−  customer relationship management systems (CRM); 
+−  transaction processing systems (TPS); and 
+−  inventory management systems (IMS); 
+
+•  demonstrate knowledge and understanding of the 
+
+following technology available to support communications 
+in a business: 
+−  email; 
+−  instant messaging; 
+−  telephone and smartphone; 
+−  voicemail; 
+−  document sharing;  
+−  text; 
+−  websites; 
+−  web conferencing; 
+−  conference calls (voice, video and web); and  
+−  social media; 
+
+Version 2: 28 May 2026 
+
+24 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Technology for 
+communications 
+(cont.) 
+
+Students should be able to: 
+
+•  evaluate this technology in terms of: 
+
+−  professional business services firms’ client needs; 
+−  users; 
+−  time;  
+−  cost; and 
+−  security. 
+
+Technology for 
+managing people 
+
+•  demonstrate knowledge and understanding of how 
+
+technology is used to support performance management 
+
+•  evaluate this technology in terms of: 
+
+−  professional business services firms’ client needs; 
+−  users; 
+−  time;  
+−  cost; and 
+−  security; 
+
+Technology for 
+business 
+operations  
+
+•  demonstrate knowledge and understanding of the range of 
+technology available to support the following business 
+operations:  
+−  marketing or customer relationship management (CRM);  
+−  transaction processing systems (TPS); and 
+−  inventory management systems (IMS); 
+
+•  evaluate this technology in terms of: 
+
+−  professional business services firms’ client needs; 
+−  users; 
+−  time;  
+−  cost; and 
+−  security. 
+
+Version 2: 28 May 2026 
+
+25 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Technology for 
+financial 
+management 
+
+•  demonstrate knowledge and understanding of the 
+
+technology available to support financial decision making, 
+including: 
+−  spreadsheets; and 
+−  databases;  
+
+•  evaluate this technology in terms of: 
+
+−  professional business services firms’ client needs; 
+−  users; 
+−  time;  
+−  cost; and 
+−  security. 
+
+Version 2: 28 May 2026 
+
+26 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Security issues 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+principles of keeping data safe, including: 
+−  confidentiality; 
+−  integrity; and 
+−  availability; 
+
+•  demonstrate knowledge and understanding of the types of 
+
+threats associated with cyber security, including: 
+−  data theft; 
+−  phishing; 
+−  malware; and 
+−  zero day attacks; 
+
+•  demonstrate knowledge and understanding of the 
+
+following cyber security technology: 
+−  secure socket layer (SSL); 
+−  hypertest transfer protocol secure (https); 
+−  two factor authentication (2FA); 
+
+•  demonstrate knowledge and understanding of how cyber 
+security technology can make the following systems more 
+secure: 
+−  email; 
+−  cloud computing; and 
+−  transaction processing systems; 
+
+•  evaluate cyber security technology, including: 
+
+−  secure socket layer (SSL);  
+−  hypertext transfer protocol secure (https); and 
+−  two factor authentication (2FA); 
+
+•  demonstrate knowledge and understanding of relevant 
+
+legislation on: 
+−  data protection; 
+−  copyright; 
+−  health and safety; 
+−  computer misuse; and 
+−  communications. 
+
+Version 2: 28 May 2026 
+
+27 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Disaster Recovery 
+Plan 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+following aspects of a disaster recovery plan: 
+−  files backed up; 
+−  timescale for backup; 
+−  location of backup; 
+−  storage method; and 
+−  key personnel and roles identified; 
+
+•  demonstrate knowledge and understanding of common 
+
+backup and recovery strategies; and 
+
+•  analyse the main features of a disaster recovery plan;  
+
+Technology and 
+data  
+
+•  demonstrate knowledge and understanding of the use of 
+
+big data in a business;  
+
+•  evaluate the use of data analytics to support and influence 
+decision making, for example key performance indicators 
+(KPIs); 
+
+•  evaluate a range of data storage systems in terms of 
+
+capacity, cost and speed of access and retrieval including: 
+−  on-premises such as hard drives and external drives;  
+−  data centres; and 
+−  cloud storage;  
+
+•  evaluate the social, moral and ethical issues for a business 
+
+using technology, including: 
+−  automated decision making; 
+−  online censorship; 
+−  monitoring personal behaviour;  
+−  capturing, storing and analysing personal information;  
+−  the digital divide; and 
+−  acceptable use. 
+
+Social, moral and 
+ethical issues 
+
+Version 2: 28 May 2026 
+
+28 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+3.5  Unit A2 2: Leadership and Management  
+In this unit, students examine the key concepts of leadership and management and 
+a range of leadership styles and theories. They investigate how professional 
+business services firms can advise client businesses to meet some of the challenges 
+of management, including performance management, managing teams and 
+managing change. 
+
+This unit is assessed by a 2 hour written examination. It is worth 18 percent of the  
+A Level qualification. 
+
+Content 
+
+Learning Outcomes 
+
+Leadership and 
+management 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+similarities and differences between leadership and 
+management;  
+
+•  demonstrate knowledge and understanding of Goleman’s 
+
+concept of Emotional Intelligence. 
+
+•  demonstrate knowledge and understanding of: 
+−  Fayol’s Five Functions of Management; and  
+−  Mintzberg’s Ten Managerial Roles;  
+
+•  analyse Fayol’s Five Functions of Management and 
+
+Mintzberg’s Ten Managerial Roles; 
+
+•  demonstrate knowledge, understanding and application of 
+
+Tannenbaum-Schmidt’s Continuum of Leadership; 
+
+•  evaluate the following leadership styles;  
+
+−  autocratic; 
+−  democratic; and 
+−  laissez-faire; 
+
+•  demonstrate knowledge, understanding and application of 
+
+the following theories of leadership: 
+−  transformational; and  
+−  transactional; 
+
+•  evaluate the following two models: 
+−  Blake Mouton Managerial Grid; 
+−  Adairs Action Centered Leadership Model; 
+
+Version 2: 28 May 2026 
+
+29 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Leadership and 
+management 
+(cont.) 
+
+Performance 
+management 
+
+•  evaluate the usefulness of the following two models for 
+
+professional business services firms:  
+−  Blake Mouton Managerial Grid; and  
+−  Adair's Action Centered Leadership Model; 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the purpose 
+
+of performance review as a part of performance 
+management; 
+
+•  explain the role of the manager in the performance review 
+
+process; 
+
+•  analyse the importance of the following in the performance 
+
+review process: 
+−  performance standards; 
+−  effective feedback; and  
+−  setting objectives; 
+
+•  evaluate performance review for an employee and an 
+employer, for example recognition, promotion and 
+identifying learning and development needs; 
+
+Managing teams 
+
+•  evaluate the benefits and drawbacks of team working; 
+
+•  use the Tuckman Team Development model to examine the 
+stages of team development that professional business 
+services firms use with client businesses; 
+
+•  demonstrate knowledge and understanding of the different 
+roles in a team according to the Belbin nine team roles 
+model; 
+
+•  analyse how a professional business services firm might use 
+the Belbin nine team roles model in a client organisation;  
+
+•  evaluate the Belbin nine team roles model for developing 
+
+effective teams; and 
+
+Version 2: 28 May 2026 
+
+30 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Managing change  Students should be able to: 
+
+•  demonstrate knowledge, understanding and application 
+
+(drawing from real life business situations and contexts) of 
+the reasons for change in the business environment 
+including: 
+−  organic growth; 
+−  mergers and takeovers; 
+−  economic recession; 
+−  technological change; 
+−  new owners or leaders; 
+−  customer tastes; and 
+−  poor performance; 
+
+•  analyse reasons for resistance to change, including: 
+
+−  fear; 
+−  insufficient information; 
+−  uncertainty; and 
+−  peer pressure;  
+
+•  analyse the following models used to manage change 
+
+effectively: 
+−  Kurt Lewin’s unfreeze–change–refreeze model; and 
+−  Kotter’s 8-step process for leading change; and 
+−  Galbraith’s star model; 
+
+•  evaluate the benefits and challenges of managing change 
+
+effectively for a business in a given context: 
+
+Benefits 
+
+−  reduced absenteeism. 
+−  reduced labour turnover. 
+−  improved communication. 
+−  increased productivity. 
+−  increased employee engagement and motivation.  
+−  reduced conflict.  
+
+Challenges 
+
+−  increased financial costs. 
+−  timely management of change measures/models 
+
+implemented. 
+
+−  increased resistance to change. 
+−  differing personal beliefs and attitudes. 
+−  impact of the external environment.  
+−  increased employee dissatisfaction. 
+−  planned change may not succeed 
+
+Version 2: 28 May 2026 
+
+31 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+3.6  Unit A2 3: Project Management Skills and Processes 
+In this unit, students explore the stages and processes involved in successful project 
+management. They examine the components of project management methodology 
+and apply this methodology to a specific project. To enhance teaching and learning 
+in this unit, teachers should give students opportunities to engage with business 
+organisations that use project management methodology. 
+
+Students produce a portfolio of evidence for a project. The project should be a 
+one-off activity or event to deliver specific objectives. It should have a defined start 
+and end. 
+
+The evidence required in the portfolio focuses on the methodology used when 
+initiating, planning, executing and closing a project. Although centres should give 
+students the opportunity to execute a ‘live’ project, students may provide evidence 
+to meet the assessment criteria without executing the project. Students will not be 
+disadvantaged if execution of a ‘live’ project is not possible in their particular setting.  
+
+Students take on the role of the project manager and provide individual evidence to 
+meet the assessment criteria.  
+
+This is an internally assessed unit. Centres assess this unit and we moderate it. It is 
+worth 24 percent of the A level qualification. 
+
+Version 2: 28 May 2026 
+
+32 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Introduction to 
+project 
+management 
+
+Students should be able to: 
+
+•  demonstrate understanding of the nature of a project and 
+
+why a business needs project management; 
+
+•  demonstrate understanding of the following project roles: 
+
+−  project manager; 
+−  project management team; 
+−  team manager; 
+−  project users;  
+−  project suppliers; and 
+−  project board; 
+
+•  demonstrate knowledge and understanding of the key 
+
+components of the following project management stages: 
+−  initiation; 
+−  planning; 
+−  execution; and  
+−  closure and evaluation; 
+
+•  demonstrate knowledge and understanding of the purpose 
+
+and content of the following project management 
+documents: 
+−  business case; 
+−  project brief; 
+−  project initiation document (PID); 
+−  project progress report; 
+−  project closure report; and 
+−  plans and registers, including project plans, risk register, 
+
+issues register and lessons learned register; 
+
+Project 
+documentation 
+
+Feasibility of the 
+project 
+
+•  identify client needs and objectives; 
+
+•  carry out research relevant to the project, including:  
+
+−  primary research; 
+−  secondary research; 
+−  market analysis using the PESTEL framework or SWOT 
+analysis as appropriate depending on the nature of the 
+project; 
+
+•  analyse research findings to verify the need for the project. 
+
+Version 2: 28 May 2026 
+
+33 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Feasibility of the 
+project (cont.) 
+
+Students should be able to: 
+
+•  develop a business case, including project justification, 
+
+timescales, risks and costs versus benefits of each option; 
+and 
+
+•  develop a project brief for a given or chosen project, 
+including project overview, scope and objectives; 
+
+Initiation 
+
+•  explain the importance of the initiation stage in project 
+
+management; 
+
+•  explain the importance of the PID in the initiation stage; 
+
+and 
+
+•  identify and explain the tolerances allowed within a project, 
+
+for example time, costs, quality and risk; 
+
+Planning 
+
+•  explain the importance of the planning stage in project 
+
+management; 
+
+•  develop a plan for a given or chosen project including: 
+
+−  project definition; 
+−  scope; 
+−  objectives; 
+−  deliverables; 
+−  resources (staff, equipment and materials); 
+−  activities; 
+−  timescales and milestones; 
+−  team structures; 
+−  roles and responsibilities; 
+−  quality plan (quality targets and methods of quality 
+
+control); 
+
+−  financial plan (estimated expenditure); 
+−  risk plan (risks, actions to minimise risks, and roles and 
+
+responsibilities for managing risk); and 
+
+−  stage review to assess if the project should proceed to 
+
+the execution stage; and 
+
+•  use a project planning tool, such as a Gantt chart, to plan 
+
+project tasks. 
+
+Version 2: 28 May 2026 
+
+34 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Content 
+
+Learning Outcomes 
+
+Execution 
+
+Students should be able to:  
+
+•  demonstrate knowledge and understanding of how to 
+
+review a project at specific points, considering: 
+−  achievement of planned objectives; 
+−  time; 
+−  cost; 
+−  quality; 
+−  change; 
+−  risk; 
+−  issues; 
+−  communications; and  
+−  client acceptance of deliverables; 
+
+•  demonstrate knowledge and understanding of relevant 
+
+registers and reports to provide evidence of monitoring and 
+review, including: 
+−  project progress report; 
+−  risk register, detailing risks and their status; 
+−  issues register (all issues being managed formally); 
+−  lessons learned register; and 
+
+•  demonstrate knowledge and understanding of a stage 
+
+review to assess whether the project should continue or 
+close; 
+
+Closure and 
+evaluation 
+
+•  explain the importance of the closure stage in project 
+
+management; 
+
+•  demonstrate understanding of the steps required to close a 
+
+project;  
+
+•  explain the importance of the evaluation stage in project 
+
+management; and 
+
+•  prepare a suitable test to gather feedback from a client, 
+users, team(s) and other stakeholders (as appropriate) to 
+assess the success of the project. 
+
+Version 2: 28 May 2026 
+
+35 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+4  Scheme of Assessment  
+
+4.1  Assessment opportunities 
+Each unit is available for assessment in summer each year. It is possible to resit 
+individual AS and A2 assessment units once and count the better result for each unit 
+towards an AS or A level qualification. Candidates’ results for individual assessment 
+units can count towards a qualification until we withdraw the specification. 
+
+4.2  Assessment objectives 
+There are three assessment objectives for this specification. Candidates must: 
+
+•  demonstrate knowledge and understanding of terms, concepts, theories, methods 
+
+and models used by professional business services firms and their client 
+businesses (AO1); 
+
+•  apply knowledge and understanding of concepts, theories, methods and models 
+
+used by professional business services firms and their client businesses (AO2); and 
+•  investigate, analyse and evaluate concepts, theories, methods and models as used 
+
+by professional business services firms and their client businesses (AO3). 
+
+4.3  Assessment objective weightings 
+The table below sets out the assessment objective weightings for each assessment 
+unit and the overall A level qualification: 
+
+Percentage Assessment Objective Weightings 
+
+AO1 
+
+AO2 
+
+AO3 
+
+AS 
+
+12 
+
+16 
+
+12 
+
+A level 
+
+12 
+
+16 
+
+12 
+
+18 
+
+18 
+
+24 
+
+4 
+
+6 
+
+4 
+
+7 
+
+7 
+
+9 
+
+37 
+
+40 
+
+100 
+
+AS 1 
+
+AS 2 
+
+AS 3 
+
+A2 1 
+
+A2 2 
+
+A2 3 
+
+4 
+
+4 
+
+4 
+
+4 
+
+4 
+
+4 
+
+Total 
+
+24 
+
+4 
+
+6 
+
+4 
+
+7 
+
+7 
+
+11 
+
+39 
+
+Version 2: 28 May 2026 
+
+36 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+4.4  Quality of written communication 
+In AS and A level Professional Business Services, candidates must demonstrate their 
+quality of written communication. They need to: 
+
+•  ensure that text is legible and that spelling, punctuation and grammar are 
+
+accurate so that meaning is clear; 
+
+•  select and use a form and style of writing that suit their purpose and complex 
+
+subject matter; and 
+
+•  organise information clearly and coherently, using specialist vocabulary where 
+
+appropriate. 
+
+Quality of written communication is assessed in responses to questions and tasks 
+that require extended writing. 
+
+4.5  Synoptic assessment at A2 
+The A2 assessment units include elements of synoptic assessment, which encourages 
+candidates to develop their understanding of the subject as a whole. In our GCE 
+Professional Business Services, synoptic assessment allows candidates to 
+demonstrate essential knowledge, understanding and skills so that they can:  
+
+•  draw together the knowledge, understanding and skills learned in different parts 
+
+of the A level course;  
+
+•  gain a holistic understanding of professional business services;  
+•  develop the ability to deal with factors affecting professional business services in 
+
+different contexts and manage a project in response to a client problem; 
+
+•  bring together and make connections between the areas of knowledge learned 
+
+throughout the course;  
+
+•  communicate with reasoned arguments supported by evidence; and  
+•  use appropriate language and terminology in context. 
+
+4.6  Higher order thinking skills 
+The A2 assessment units provide opportunities to demonstrate higher order thinking 
+skills by incorporating: 
+
+•  a wider range of question types to address different skills, for example case 
+
+studies and open-ended questions; 
+•  extended writing where appropriate; 
+•  questions constructed with a deliberate incline of difficulty and decrease in 
+
+structuring; and 
+
+•  synoptic assessment. 
+
+Version 2: 28 May 2026 
+
+37 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+4.7  Reporting and grading 
+We report the results of individual assessment units on a uniform mark scale that 
+reflects the assessment weighting of each unit. 
+
+We award AS qualifications on a five grade scale from A to E, with A being the 
+highest. We award A level qualifications on a six grade scale from A* to E, with A* 
+being the highest. To determine candidates’ grades, we add the uniform marks 
+obtained in individual assessment units. 
+
+To be awarded an A*, candidates need to achieve a grade A on their full A level 
+qualification and at least 90 percent of the maximum uniform marks available for the 
+A2 units. If candidates fail to attain a grade E, we report their results as unclassified (U). 
+
+The grades we award match the grade descriptions in Section 5 of this specification. 
+
+Version 2: 28 May 2026 
+
+38 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+5  Grade Descriptions 
+Grade descriptions are provided to give a general indication of the standards of 
+achievement likely to have been shown by candidates awarded particular grades. 
+The descriptions must be interpreted in relation to the content in the specification; 
+they are not designed to define that content. The grade awarded depends in practice 
+upon the extent to which the candidate has met the assessment objectives overall. 
+Shortcomings in some aspects of candidates’ performance in the assessment may be 
+balanced by better performances in others.  
+
+The requirement for all AS and A level specifications to assess candidates’ quality of 
+written communication will be met through all four assessment objectives. 
+
+AS Grade Descriptions 
+
+Grade 
+
+Description 
+
+AS 
+
+For AO1, candidates characteristically:  
+
+Grade A 
+
+  demonstrate in depth knowledge and understanding of terms, 
+
+concepts, theories, methods and models relevant to 
+professional business services firms, their client businesses and 
+the scenarios presented in the specification content. 
+
+For AO2, candidates characteristically:  
+
+  use appropriate subject-specific terms, concepts, theories, 
+
+methods and models confidently and accurately;  
+
+  demonstrate a high level of competency in applying relevant 
+
+knowledge and understanding to various professional business 
+services contexts; and  
+
+  demonstrate a high level of competence in an appropriate 
+
+range of skills. 
+
+For AO3, candidates characteristically:  
+
+•  demonstrate the ability to analyse and investigate concepts, 
+theories, methods and models used by professional business 
+services firms and their clients by: 
+−  building logical and well developed arguments; and 
+−  using numerical and non-numerical techniques appropriately 
+
+and accurately; and 
+
+•  demonstrate the ability to evaluate by: 
+
+−  presenting logical arguments; 
+−  making reasoned judgements; and 
+−  making valid conclusions and recommendations. 
+
+Version 2: 28 May 2026 
+
+39 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Grade 
+
+Description 
+
+AS 
+
+For AO1, candidates characteristically:  
+
+Grade E 
+
+•  demonstrate basic knowledge of terms, concepts, theories, 
+methods and models contained in the AS units, with few 
+significant omissions; and  
+
+•  demonstrate some understanding of terminology, concepts, 
+
+theories, methods and models. 
+
+For AO2, candidates characteristically:  
+
+•  demonstrate the ability to apply a basic level of relevant 
+
+knowledge and understanding of concepts, theories, methods 
+and models to various professional business services contexts. 
+
+For AO3, candidates characteristically:  
+
+•  offer limited analysis and investigation of concepts, theories, 
+methods and models used by professional business services 
+firms and their clients by: 
+−  building simple arguments; and 
+−  using numerical and non-numerical techniques; and 
+•  demonstrate the ability to evaluate at a simple level by: 
+
+−  offering judgements; and 
+−  stating limited conclusions and recommendations. 
+
+Version 2: 28 May 2026 
+
+40 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+A2 Grade Descriptions 
+
+Grade 
+
+Description 
+
+A2 
+
+For AO1, candidates characteristically:  
+
+Grade A 
+
+•  demonstrate in depth knowledge and understanding of terms, 
+
+concepts, theories, methods and models relevant to 
+professional business services firms, their client businesses and 
+the scenarios presented in the specification content; and 
+
+•  demonstrate clear understanding of the links between business 
+concepts and links between different elements of the subject 
+content. 
+
+For AO2, candidates characteristically:  
+
+  use appropriate subject-specific terms, concepts, theories, 
+
+methods and models confidently and accurately;  
+
+  demonstrate a high level of competency in applying relevant 
+
+knowledge and understanding to various professional business 
+services contexts; and  
+
+  demonstrate a high level of competence in an appropriate 
+
+range of skills. 
+
+For AO3, candidates characteristically:  
+
+•  demonstrate the ability to analyse and investigate concepts, 
+theories, methods and models used by professional business 
+services firms and their clients by: 
+−  building logical and well developed arguments; and 
+−  using numerical and non-numerical techniques appropriately 
+
+and accurately; and 
+
+•  demonstrate the ability to evaluate by: 
+
+−  presenting logical arguments; 
+−  making reasoned judgements; and 
+  making valid conclusions and recommendations. 
+
+Version 2: 28 May 2026 
+
+41 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Grade 
+
+Description 
+
+A2 
+
+For AO1, candidates characteristically:  
+
+Grade E 
+
+•  demonstrate some knowledge of some terms, concepts, 
+
+theories, methods and models contained in this specification; 
+
+•  demonstrate basic understanding of terminology, concepts, 
+
+theories, methods and models; and 
+
+•  demonstrate some understanding of the links between 
+
+business concepts and links between different elements of the 
+subject content. 
+
+For AO2, candidates characteristically:  
+
+•  demonstrate the ability to apply a basic level of knowledge and 
+understanding of concepts, theories, complex methods and 
+models to various professional business services contexts. 
+
+For AO3, candidates characteristically:  
+
+•  demonstrate the ability to competently investigate and analyse 
+
+concepts, theories, complex methods and models used by 
+professional business services firms and their clients by: 
+−  building logical arguments; and 
+−  using numerical and non-numerical techniques appropriately 
+
+and accurately; and 
+
+•  demonstrate some evaluative skills by: 
+
+−  presenting basic arguments; 
+−  making judgements; and 
+−  making conclusions and recommendations. 
+
+Version 2: 28 May 2026 
+
+42 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+6  Guidance on External Assessment 
+There are four external assessment units in this specification, two at AS level and 
+two at A2: 
+
+•  Unit AS 1: Introduction to Professional Business Services;  
+•  Unit AS 3: Financial Decision Making; 
+•  Unit A2 1: Technology in Business; and 
+•  Unit A2 2: Leadership and Management. 
+
+The external assessment focuses on candidates’ knowledge, understanding and 
+analysis of the content of each unit. 
+
+6.1   Unit AS 1: Introduction to Professional Business 
+
+Services 
+
+This unit is assessed through a one hour 30 minute external written examination. 
+The examination includes both extended writing and short response questions and is 
+worth 80 marks.  
+
+6.2  Unit AS 3: Financial Decision Making 
+Assessment for this unit is a one hour 30 minute external written examination. The 
+examination includes both extended writing and short response questions and is worth 
+80 marks. 
+
+6.3  Unit A2 1: Technology in Business  
+This unit is assessed through a two hour external written examination. The examination 
+includes both extended writing and short response questions and is worth 90 marks. 
+
+6.4  Unit A2 2: Leadership and Management 
+This unit is assessed through a two hour external written examination. The examination 
+includes both extended writing and short response questions and is worth 90 marks. 
+
+Version 2: 28 May 2026 
+
+43 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+7  Guidance on Internal Assessment  
+There are two internal assessment units in this specification, one at AS level and one 
+at A2: 
+
+•  Unit AS 2: Human Resource Services; and 
+•  Unit A2 3: Project Management Skills and Processes. 
+
+The internal assessment focuses on candidates’ ability to apply their knowledge and 
+skills in relation to a work context. 
+
+7.1  Skills assessed by internal assessment 
+Teachers must assess the following skills through internal assessment: 
+
+•  working independently to select and interpret appropriate information; 
+•  applying knowledge, understanding and skills to a range of contexts; 
+•  researching, using primary and secondary sources, and analysing and presenting 
+
+findings from the research undertaken; 
+
+•  analysing, evaluating and drawing conclusions and making reasoned arguments; 
+
+and 
+
+•  writing succinctly, clearly and coherently using specialist terms with appropriate 
+
+referencing. 
+
+There may also be external assessment of elements of all these skills. 
+
+7.2  Task setting  
+We set the tasks for Unit AS 2 and Unit A2 3. We provide centres with details of the 
+internal assessment tasks and guidance on how to complete and submit them. 
+Teachers must ensure that the completed tasks conform to the unit requirements. 
+
+For Unit AS 2, we will issue a new case study and task in June 2026 for first teaching 
+in September 2026 and first submission in Summer 2027. Centres must ensure that 
+the task they complete is appropriate to the year they intend to submit for 
+moderation. 
+
+Unit A2 3 has a set task that remains the same each year. Teachers must refer to the 
+specimen assessment materials for guidance on tasks and marking criteria. 
+
+Version 2: 28 May 2026 
+
+44 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+7.3  Task taking 
+Internal assessment is likely to involve both work in the classroom and independent 
+study. It is essential to manage the assessment conditions in a way that ensures the 
+assessment remains reliable and fair. Please note the requirements below.  
+
+Area 
+
+Assessment Conditions 
+
+Supervision 
+
+Teachers should supervise candidates’ work to:  
+
+•  monitor their progress; 
+•  prevent plagiarism and check that the work that candidates 
+
+submit is their own; 
+
+•  comply with health and safety requirements; 
+•  provide advice and guidance if there are any problems; and 
+•  ensure that the work aligns with the specification 
+
+requirements and can be marked using the criteria set out 
+for each unit. 
+
+Authenticity 
+
+Teachers must be aware of any third party copyright or 
+intellectual property issues in candidates’ work. 
+
+Time Limit/ 
+Word Limit 
+
+Collaboration 
+
+They must sign a declaration to certify that, to the best of 
+their knowledge, all the work that candidates have submitted 
+for assessment is their own. 
+
+There is a guideline word limit for AS Unit 2, see page 18. 
+
+The work of individual candidates may be informed by 
+working with others, but each candidate must provide an 
+individual response. 
+
+Resources 
+
+Candidates must appropriately reference all the materials 
+they use in their work, including any online resources. 
+
+7.4  Task marking 
+Teachers should use their professional judgement to apply the criteria in the mark 
+bands appropriately and fairly to candidates’ work. They should take a ‘best fit’ 
+approach to award the appropriate mark within a range, balancing strengths and 
+weaknesses in each response. 
+
+For up-to-date advice on plagiarism, or any kind of candidate malpractice, see 
+Suspected Malpractice in Examinations and Assessments: Policies and Procedures on 
+the Joint Council for Qualifications website at www.jcq.org.uk 
+
+Version 2: 28 May 2026 
+
+45 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Internal standardisation 
+
+7.5 
+Centres with more than one teaching group must carry out internal standardisation 
+of their internal assessment tasks before submitting their marks to us. This is to 
+ensure, as far as possible, that each teacher has applied the assessment criteria 
+consistently. It may be necessary to adjust an individual teacher’s marking: 
+
+•  to bring it into line with that of other teachers in the centre; and 
+•  to match the standards established at the agreement trial. 
+
+If marks do change, centres must amend the total/final marks on their Candidate 
+Record Sheets. 
+
+7.6  Moderation 
+Centres must submit their marks and samples to us by May in any year. We may 
+adjust centres’ marking to bring the assessment of candidates’ work into line with 
+our agreed standards. 
+
+We issue full instructions each year on: 
+
+•  our moderation procedures; 
+•  which samples we require; and 
+•  the deadlines for submitting marks and samples to us. 
+
+Teachers and centre staff may contact us at any stage for advice or support relating 
+to internal assessment. 
+
+Internal assessment review 
+
+7.7 
+We will review our internal assessment arrangements every two years to ensure that 
+they continue to set an appropriate challenge and remain valid, reliable and 
+stimulating. 
+
+Version 2: 28 May 2026 
+
+46 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+8  Links and Support 
+
+8.1  Support 
+The following resources are available to support this specification: 
+
+•  our Professional Business Services microsite at www.ccea.org.uk 
+•  specimen assessment materials; and 
+•  guidance notes for teachers. 
+
+We also intend to provide: 
+
+•  planning frameworks; 
+•  centre support visits; 
+•  support days for teachers; 
+•  portfolio clinics; 
+•  agreement trials; 
+•  a resource list; and 
+•  exemplification of standards. 
+
+8.2  Curriculum objectives  
+This specification supports centres to build on the broader Northern Ireland 
+Curriculum objectives to develop the young person: 
+
+•  as an individual; 
+•  as a contributor to society; and 
+•  as a contributor to the economy and environment. 
+
+It can contribute to meeting the requirements of the Northern Ireland Entitlement 
+Framework at post-16 and the provision of a broad and balanced curriculum.  
+
+Curriculum Progression from Key Stage 4 
+This specification builds on learning from Key Stage 4 and gives students 
+opportunities to develop their subject knowledge and understanding further.  
+
+Students will also have opportunities to continue to develop the Cross-Curricular 
+Skills and the Thinking Skills and Personal Capabilities shown below. The extent of 
+this development depends on the teaching and learning methodology the teacher 
+uses. 
+
+Cross-Curricular Skills 
+•  Communication: 
+
+−  Talking and Listening 
+−  Reading 
+−  Writing  
+
+•  Using Mathematics 
+•  Using ICT 
+
+Version 2: 28 May 2026 
+
+47 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Thinking Skills and Personal Capabilities 
+•  Problem Solving 
+•  Working with Others 
+•  Self-Management 
+
+For further guidance on the skills and capabilities in this subject, please refer to the 
+supporting planning frameworks. 
+
+8.3  Examination entries 
+Entry codes for this subject and details on how to make entries are available on our 
+Qualifications Administration Handbook microsite, which you can access at 
+www.ccea.org.uk 
+
+Alternatively, you can telephone our Examination Entries, Results and Certification 
+team using the contact details provided. 
+
+8.4  Equality and inclusion 
+We have considered the requirements of equality legislation in developing this 
+specification and designed it to be as free as possible from ethnic, gender, religious, 
+political and other forms of bias. 
+
+GCE qualifications often require the assessment of a broad range of competences. 
+This is because they are general qualifications that prepare students for a wide range 
+of occupations and higher level courses. 
+
+During the development process, an external equality panel reviewed the 
+specification to identify any potential barriers to equality and inclusion. Where 
+appropriate, we have considered measures to support access and mitigate barriers. 
+
+We can make reasonable adjustments for students with disabilities to reduce 
+barriers to accessing assessments. For this reason, very few students will have a 
+complete barrier to any part of the assessment. 
+
+It is important to note that where access arrangements are permitted, they must not 
+be used in any way that undermines the integrity of the assessment. You can find 
+information on reasonable adjustments in the Joint Council for Qualifications 
+document Access Arrangements and Reasonable Adjustments available at 
+www.jcq.org.uk 
+
+Version 2: 28 May 2026 
+
+48 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+8.5  Contact details 
+If you have any queries about this specification, please contact the relevant CCEA 
+staff member or department: 
+
+•  Specification Support Officer: Arlene Ashfield 
+
+(email: aashfield@ccea.org.uk) 
+
+•  Education Manager: Donal Gallagher 
+(email dgallagher@ccea.org.uk) 
+
+•  For a full list of contacts within CCEA visit our website at 
+
+www.ccea.org.uk/examiner-centre-support/examinations-support/key-contacts   
+
+Version 2: 28 May 2026 
+
+49 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Professional Business Services from September 2023 
+
+Summary of Changes since First Issue 
+
+(all document changes are marked in red) 
+
+Revision History 
+Number 
+
+Date of Change 
+
+Page Number 
+
+Change Made 
+
+Version 2 
+
+28 May 2026 
+
+44 
+
+Insertion and 
+deletion of text 
+
+Version 2: 28 May 2026 
+
+50 
+
+ 
+ 
+
+---page---
+
+---page---
+© CCEA 2026
+
+COUNCIL FOR THE CURRICULUM, EXAMINATIONS AND ASSESSMENT
+29 Clarendon Road, Clarendon Dock, Belfast BT1 3BG
+Tel: +44(0)28 9026 1200  Email: info@ccea.org.uk
+Web: ccea.org.uk
+
+
+---page---

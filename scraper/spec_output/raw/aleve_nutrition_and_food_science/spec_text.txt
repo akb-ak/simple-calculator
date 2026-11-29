@@ -1,0 +1,3236 @@
+GCE
+
+CCEA GCE Specification in
+Nutrition and 
+Food Science
+
+Version 2:  17 September 2018
+
+For first teaching from September 2016
+For first award of AS level in Summer 2017
+For first award of A level in Summer 2018
+Subject Code: 3310
+
+
+---page---
+
+---page---
+Contents 
+1 
+1.1 
+1.2 
+1.3 
+1.4 
+
+Introduction 
+Aims 
+Key features 
+Prior attainment 
+Classification codes and subject combinations  
+
+2 
+
+Specification at a Glance 
+
+3 
+3.1 
+3.2 
+3.3 
+
+3.4 
+
+Subject Content 
+Unit AS 1: Principles of Nutrition 
+Unit AS 2: Diet, Lifestyle and Health 
+Unit A2 1 Option A: Food Security and Sustainability 
+or 
+Unit A2 1 Option B: Food Safety and Quality 
+Unit A2 2: Research Project 
+
+Scheme of Assessment 
+Assessment opportunities 
+Assessment objectives 
+Assessment objective weightings 
+
+4 
+4.1 
+4.2 
+4.3 
+4.4  Quality of written communication  
+Synoptic assessment at A2 
+4.5 
+Higher order thinking skills 
+4.6 
+Reporting and grading 
+4.7 
+
+5 
+
+Grade Descriptions 
+
+6 
+6.1 
+6.2 
+6.3 
+
+Guidance on External Assessment 
+Unit AS 1: Principles of Nutrition 
+Unit AS 2: Diet, Lifestyle and Health 
+Unit A2 1 Option A: Food Security and Sustainability  
+or  
+Unit A2 1 Option B: Food Safety and Quality 
+
+Guidance on Internal Assessment  
+Skills assessed by internal assessment 
+Setting the task 
+Taking the task 
+
+7 
+7.1 
+7.2 
+7.3 
+7.4  Marking the task 
+7.5 
+7.6  Moderation 
+
+Internal standardisation 
+
+Version 2:  17 September 2018 
+
+3 
+4 
+4 
+4 
+4 
+
+5 
+
+6 
+6 
+10 
+14 
+
+19 
+
+21 
+21 
+21 
+21 
+21 
+22 
+22 
+22 
+
+23 
+
+27 
+27 
+27 
+27 
+
+28 
+28 
+28 
+28 
+29 
+29 
+29 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+8 
+8.1 
+8.2 
+8.3 
+8.4 
+8.5 
+
+Links and Support 
+Support  
+Curriculum objectives 
+Examination entries 
+Equality and inclusion  
+Contact details 
+
+Appendix 1 
+A2 2: Research Project Assessment Criteria 
+
+31 
+31 
+31 
+32 
+32 
+33 
+
+34 
+34 
+
+Subject Code 
+QAN AS Level 
+QAN A Level 
+
+3310 
+601/8370/6 
+601/8371/8 
+
+A CCEA Publication © 2016 
+
+This specification is available online at www.ccea.org.uk 
+
+Version 2:  17 September 2018 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Introduction 
+
+1 
+This specification sets out the content and assessment details for our Advanced 
+Subsidiary (AS) and Advanced GCE courses in Nutrition and Food Science.  
+First teaching is from September 2016. 
+
+Students can take: 
+
+•  the AS course as a final qualification; or 
+•  the AS units plus the A2 units for a full GCE A level qualification. 
+
+We assess the AS units at a standard appropriate for students who have completed 
+the first part of the full course. A2 units have an element of synoptic assessment  
+(to assess students’ understanding of the subject as a whole), as well as more 
+emphasis on assessment objectives that reflect higher order thinking skills. 
+
+The full Advanced GCE award is based on students’ marks from the AS (40 percent) 
+and the A2 (60 percent). The guided learning hours for this specification, as for all 
+GCEs, are: 
+
+•  180 hours for the Advanced Subsidiary level award; and 
+•  360 hours for the Advanced level award. 
+
+We will make the first AS awards for the specification in 2017 and the first A level 
+awards in 2018. The specification builds on the broad objectives of the Northern 
+Ireland Curriculum. 
+
+If there are any major changes to this specification, we will notify centres in writing. 
+The online version of the specification will always be the most up to date; to view 
+and download this please go to www.ccea.org.uk 
+
+Version 2:  17 September 2018 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+1.1  Aims 
+This specification aims to encourage students to: 
+
+•  develop and apply knowledge, understanding and skills to meet human needs in a 
+
+broad range of activities; 
+
+•  develop an awareness of how to manage resources to meet an identified human 
+
+need in a diverse and ever-changing society; 
+
+•  develop higher order critical thinking skills such as problem-solving and decision making; 
+•  develop personal capabilities such as self-management and working with others; 
+•  become independent and lifelong learners; 
+•  develop Cross-Curricular Skills of Communication, Using Mathematics and Using ICT; 
+•  take account of and develop an awareness of rapid technological changes and the 
+
+growth of scientific knowledge and understanding; 
+
+•  carry out research and present their findings in different formats; and 
+•  demonstrate through challenging internal and external assessments that they 
+
+understand and can apply key concepts. 
+
+1.2  Key features 
+The following are important features of this specification.  
+
+•  There are four assessment units: three externally assessed and one internally 
+
+assessed.  
+
+•  It allows students to develop their subject knowledge, understanding and skills in 
+
+nutrition and food science in relation to a work context.  
+
+•  Assessment at A2 includes more question types, more demanding evaluative 
+tasks, extended writing, and synoptic assessment that encourages students to 
+develop their understanding of the subject as a whole. 
+
+•  It can give students a sound basis for progression to higher education. 
+•  A range of support is available, including specimen assessment materials, 
+
+exemplar schemes of work and teacher guidance. 
+
+1.3  Prior attainment 
+Students do not need to have reached a particular level of attainment before 
+beginning to study this specification. However, the specification builds on 
+knowledge, understanding and skills developed in GCSE Food and Nutrition. 
+
+1.4  Classification codes and subject combinations 
+Every specification has a national classification code that indicates its subject area. 
+The classification code for this qualification is 3310. 
+
+Please note that if a student takes two qualifications with the same classification 
+code, universities and colleges that they apply to may take the view that they have 
+achieved only one of the two GCEs. The same may occur with any two GCE 
+qualifications that have a significant overlap in content, even if the classification 
+codes are different. Because of this, students who have any doubts about their 
+subject combinations should check with the universities and colleges that they would 
+like to attend before beginning their studies. 
+
+Version 2:  17 September 2018 
+
+4 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+2  Specification at a Glance 
+The table below summarises the structure of the AS and A level courses: 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+AS 1: Principles of 
+Nutrition 
+
+External written examination 
+
+50% of AS  
+
+1 hour 30 mins 
+
+20% of A level 
+
+Students answer all short questions 
+in Section A and two extended 
+writing questions from a choice of 
+three in Section B. 
+
+AS 2: Diet, 
+Lifestyle and 
+Health 
+
+External written examination 
+
+50% of AS  
+
+1 hour 30 mins 
+
+20% of A level 
+
+A2 1:  
+Option A: Food 
+Security and 
+Sustainability 
+or 
+Option B: 
+Food Safety and 
+Quality 
+
+A2 2: Research 
+Project 
+
+Students answer all short questions 
+in Section A and three extended 
+writing questions from a choice of 
+four in Section B. 
+
+External written examination 
+
+30% of A level 
+
+2 hours 30 mins 
+
+Students answer a compulsory 
+structured question in Section A 
+and three extended writing 
+questions from a choice of four in 
+Section B.  
+
+Internal assessment 
+
+30% of A level 
+
+Students complete a 4000 word 
+research-based project. 
+
+Teachers mark the projects, and we 
+moderate the results. 
+
+Version 2:  17 September 2018 
+
+5 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+3  Subject Content 
+We have divided this course into four units: two units at AS level and two units at A2. 
+This section sets out the content and learning outcomes for each unit. 
+
+3.1  Unit AS 1: Principles of Nutrition 
+In this unit, students learn about macronutrients and micronutrients and other 
+dietary constituents. They also study nutritional requirements and current dietary 
+recommendations for each life stage. The assessment for this unit is a written 
+examination that includes both short answer and extended writing questions.        
+See Section 6 for more details.  
+
+Content 
+
+Learning Outcomes 
+
+Protein 
+
+Students should be able to:  
+
+•  demonstrate knowledge and understanding of the 
+
+functions of protein as a nutrient; 
+
+•  identify plant, animal and novel sources of protein in the 
+
+diet; 
+
+•  compare and contrast plant, animal and novel sources of 
+
+protein in relation to nutrition, health, versatility and cost; 
+
+•  demonstrate knowledge and understanding of the 
+
+following terms:  
+−  dispensable and indispensable amino acids; 
+−  biological value; and 
+−  complementation; and 
+
+•  explain nitrogen balance in relation to protein 
+
+requirements.  
+
+Version 2:  17 September 2018 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Fat 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+functions of fat as a nutrient;  
+
+•  demonstrate knowledge and understanding of the 
+
+structure, sources and effects on blood cholesterol of the 
+following fatty acids: 
+−  saturated; 
+−  monounsaturated; and 
+−  polyunsaturated (omega-3, omega-6 and trans fatty 
+
+acids);  
+
+•  demonstrate knowledge and understanding of the role of 
+
+essential fatty acids in the diet; 
+
+Carbohydrate 
+
+•  demonstrate knowledge and understanding of the sources 
+
+and functions of carbohydrate as a nutrient; 
+
+•  demonstrate knowledge and understanding of the 
+
+nutritional significance of the following carbohydrates: 
+−  sugars – intrinsic, extrinsic and non-milk extrinsic sugars 
+
+(NMES); 
+−  starch; and 
+−  non-starch polysaccharides (NSP);  
+
+•  demonstrate knowledge and understanding of the effects 
+of different carbohydrates on blood sugar levels; and 
+
+•  explain the terms glycaemic index and glycaemic loading in 
+
+relation to carbohydrate absorption.  
+
+Version 2:  17 September 2018 
+
+7 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Vitamins 
+Fat-soluble 
+vitamins 
+vitamin A 
+vitamin D 
+vitamin E 
+vitamin K  
+
+Water-soluble 
+vitamins 
+vitamin B1 
+vitamin B2 
+niacin 
+vitamin B6 
+vitamin B12 
+folate 
+vitamin C 
+
+Minerals 
+Major minerals 
+calcium 
+magnesium 
+phosphorus 
+potassium  
+sodium 
+
+Trace minerals 
+fluorine 
+iodine 
+iron 
+selenium  
+zinc 
+
+Students should be able to: 
+
+•  describe the role of fat-soluble and water-soluble vitamins 
+
+in the body; 
+
+•  identify valuable food sources of the listed vitamins; 
+
+•  describe the effects on health of deficiencies and excesses 
+
+of each vitamin;  
+
+•  demonstrate knowledge and understanding of factors 
+affecting bioavailability and absorption of vitamins; 
+
+•  describe the functions of the listed major minerals and 
+
+trace minerals; 
+
+•  identify valuable sources of the listed major minerals and 
+
+trace minerals;  
+
+•  describe the effects on health of deficiencies and excesses 
+
+of each major mineral and trace mineral; and 
+
+•  demonstrate knowledge and understanding of factors 
+
+affecting bioavailability and absorption of major minerals 
+and trace minerals. 
+
+Version 2:  17 September 2018 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Water and other 
+fluids 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the sources 
+
+and functions of water and other fluids in the diet;  
+
+Nutrition through 
+life 
+
+•  consider the nutritional benefits derived from consuming 
+
+fluids other than water; 
+
+•  discuss factors that impact on hydration;  
+
+•  demonstrate knowledge and understanding of the effects 
+
+of dehydration and water intoxication; 
+
+•  demonstrate knowledge and understanding of the specific 
+
+nutritional needs and energy requirements for: 
+−  pre-conception, pregnancy and lactation; 
+−  infants and pre-school children; 
+−  school-age children and teenagers; 
+−  adult men and women; and 
+−  older adults and the frail elderly;  
+
+•  explain how to achieve these specific nutritional needs and 
+energy requirements through appropriate food choices 
+and/or the use of supplements; 
+
+Nutrient 
+requirements 
+
+•  describe Dietary Reference Values (DRVs) for nutrients and 
+Estimated Average Requirements (EARs) for energy; and 
+
+•  demonstrate knowledge and understanding of how DRVs 
+
+and EARs should be used to evaluate diets. 
+
+Version 2:  17 September 2018 
+
+9 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+3.2  Unit AS 2: Diet, Lifestyle and Health 
+In this unit, students investigate current research on diet, lifestyle and health. 
+Assessment is a written examination that includes both short answer and extended 
+writing questions. See Section 6 for more details. 
+
+Content 
+
+Learning Outcomes 
+
+Eating patterns  
+
+Students should be able to: 
+
+•  explore the trends in food consumption that have led to 
+
+increased prevalence of diet-related disorders, for example: 
+−  demographics; 
+−  social change; 
+−  employment; and 
+−  leisure patterns;  
+
+•  discuss the barriers that prevent consumers from making 
+
+healthy food choices, for example: 
+−  resources; 
+−  availability; 
+−  food labelling; and 
+−  food advertising; 
+
+Energy and 
+energy balance 
+
+•  explain why the body needs energy; 
+
+•  examine factors affecting energy expenditure; 
+
+•  interpret and comment on the EARs for energy through life; and 
+
+•  demonstrate knowledge and understanding of the concept 
+
+of energy balance. 
+
+Version 2:  17 September 2018 
+
+10 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Diet-related 
+disorders 
+Overweight and 
+obesity 
+
+Students should be able to: 
+
+•  define overweight and obesity and describe ways these can 
+
+be measured; 
+
+•  interpret and comment on possible reasons for trends in 
+
+childhood and adult obesity; 
+
+•  discuss possible barriers to achieving a healthy weight;  
+
+•  demonstrate knowledge and understanding of the health 
+problems associated with being overweight and obesity in 
+children and adults; 
+
+•  propose and justify dietary and lifestyle recommendations 
+to achieve a healthy weight in childhood and adulthood;  
+
+Cardiovascular 
+disease  
+
+•  define cardiovascular disease (CVD) and describe its 
+
+development; 
+
+•  outline the non-modifiable risk factors for CVD: 
+
+−  genetics; 
+−  gender; 
+−  age;  
+−  socio-economic status;  
+−  ethnicity; and 
+−  low birth weight; and 
+
+•  explain how the following modifiable risk factors may be 
+
+involved in the development of CVD: 
+−  smoking; 
+−  reduced physical activity; 
+−  low fruit and vegetable intake; 
+−  excessive alcohol intake; 
+−  high blood cholesterol;  
+−  low antioxidant status; 
+−  high sodium intake; and 
+−  low soluble fibre intake.  
+
+Version 2:  17 September 2018 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Cardiovascular 
+disease (cont.) 
+
+Students should be able to: 
+
+•  discuss the effects of the following on the development of 
+
+CVD: 
+−  overweight and obesity; 
+−  hypertension; 
+−  Type 2 diabetes;  
+−  saturated and unsaturated fatty acids; and 
+−  homocysteine;  
+
+•  propose and justify dietary and lifestyle recommendations 
+
+to prevent CVD; 
+
+Cancer 
+
+•  define cancer and outline how it can develop; 
+
+•  explain how the following may influence an individual’s 
+
+cancer risk: 
+−  fat; 
+−  salt; 
+−  meat;  
+−  wholegrain plant foods; 
+−  fruit and vegetables; and 
+−  antioxidant nutrients;  
+
+•  consider the possible influence of the following in the 
+
+development of cancer: 
+−  body fat; 
+−  physical activity; 
+−  alcohol;  
+−  breastfeeding; 
+−  smoking; and 
+−  sun exposure; and 
+
+•  propose and justify dietary and lifestyle recommendations 
+
+to reduce the risk of cancer.  
+
+Version 2:  17 September 2018 
+
+12 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Type 2 diabetes 
+
+Students should be able to: 
+
+•  define Type 2 diabetes and outline its symptoms; 
+
+•  outline the risk factors for Type 2 diabetes: 
+
+−  obesity; 
+−  diet; 
+−  genetics; and 
+−  physical inactivity;  
+
+•  propose and justify dietary and lifestyle recommendations 
+for the prevention and management of Type 2 diabetes;  
+
+Alcohol 
+
+•  demonstrate knowledge and understanding of the 
+
+relationship between alcohol and: 
+−  obesity;  
+−  cardiovascular disease; and  
+−  cancer;  
+
+•  explain how alcohol consumption in pregnancy can affect 
+
+the baby; 
+
+•  explain the nutritional consequences for adult men and 
+women of excessive alcohol consumption, for example: 
+−  fat metabolism; 
+−  control of blood glucose levels; 
+−  impact on vitamin K, vitamin D and B vitamins; and 
+−  impact on zinc and iron; 
+
+Physical activity 
+
+•  identify the current guidelines for physical activity for 
+
+children and adults; and 
+
+•  discuss the health benefits of regular physical activity for 
+
+children and adults such as: 
+−  cardiovascular function;  
+−  bone and joint health;  
+−  skeletal muscular health; 
+−  energy balance; and 
+−  mental health. 
+
+Version 2:  17 September 2018 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+3.3  Unit A2 1 Option A: Food Security and Sustainability 
+In this unit, students examine consumer behaviour when making food purchasing 
+decisions and consider the issues and implications of consumer food choice. 
+Assessment for this unit is a written examination that includes both structured and 
+extended writing questions. See Section 6 for more details.  
+
+Content 
+
+Learning Outcomes 
+
+Food security 
+
+Students should be able to: 
+
+•  outline the challenges to achieving food security: 
+
+−  climate change and severe weather; 
+−  land degradation through intensive farming; and 
+−  population growth; 
+
+Food poverty 
+
+•  demonstrate knowledge and understanding of food 
+
+poverty as a global issue;  
+
+Food 
+sustainability  
+
+•  demonstrate knowledge and understanding of food 
+
+poverty as a local and national issue;  
+
+•  describe what is being done to reduce food poverty in the 
+
+UK, for example: 
+−  food banks; 
+−  Fare Share; and 
+−  The Trussel Trust;  
+
+•  discuss the impact of the following ethical and 
+
+environmental factors on climate change and natural 
+resources (water, soil): 
+−  animal farming; 
+−  locally and seasonally produced food; and  
+−  organic farming; and 
+
+•  explain how the following contribute positively to local 
+
+economies in the UK and producer countries: 
+−  locally and seasonally produced food; and 
+−  Fairtrade. 
+
+Version 2:  17 September 2018 
+
+14 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Food 
+sustainability 
+(cont.) 
+
+Students should be able to:  
+
+•  explain how the following schemes help consumers who 
+
+want to make sustainable food choices: 
+− Northern Ireland Beef and Lamb Farm Quality Assurance; 
+− Red Tractor; 
+− Carbon Footprint; 
+− Conservation Grade; 
+− Linking Environment and Farming (LEAF); 
+− Rainforest Alliance; and 
+− Marine Stewardship Council;  
+
+•  discuss how the environmental claims made by the food 
+
+industry influence consumer food choice;  
+
+Food waste 
+
+•  explore food and associated packaging waste as an 
+
+environmental and ethical issue; 
+
+•  examine the role of the following as contributors to the 
+
+problem of food and associated packaging waste: 
+− primary producers; 
+− food manufacturers; 
+− retailers; and 
+− consumers;  
+
+•  describe how the following organisations aim to reduce 
+
+food and associated packaging waste: 
+− WRAP UK; 
+− Courtauld Commitment; and 
+− Love Food Hate Waste NI; 
+
+Changing 
+consumer 
+behaviour 
+
+•  propose and justify advice to consumers on how to make 
+food choices that have a positive impact on food security 
+and sustainability; 
+
+•  discuss the barriers that prevent consumers from making 
+food choices that have a positive impact on food security 
+and sustainability; and 
+
+•  consider the environmental and social cost of shopping for 
+
+food in supermarkets. 
+
+Version 2:  17 September 2018 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Unit A2 1 Option B: Food Safety and Quality 
+In this unit, students explore securing a safe food supply from the primary producer 
+to the consumer. The assessment for this unit is a written examination that includes 
+both structured and extended writing questions. See Section 6 for more details.  
+
+Content 
+
+Learning Outcomes 
+
+Food safety 
+
+Students should be able to:  
+
+•  demonstrate knowledge and understanding of food safety 
+as a public health priority as defined by the World Health 
+Organisation (WHO); 
+
+Safety through 
+the food chain 
+
+•  demonstrate knowledge and understanding of the concept 
+of food safety as a shared responsibility throughout the 
+food chain; 
+
+•  explain the potential risks to food safety in relation to: 
+−  animal health, for example veterinary medicines and 
+
+animal feed; and 
+
+−  plant health, for example pesticide residues and    
+
+mycotoxins;  
+
+•  explain the work of the Food Standards Agency (FSA) and 
+Department of Agriculture, Environment and Rural Affairs 
+(DAERA) in relation to animal and plant health and food 
+safety; 
+
+•  explain how food manufacturers ensure safe food 
+
+production by using the following quality assurance 
+systems: 
+−  Good Manufacturing Practice (GMP); 
+−  quality assurance standards; and  
+−  food traceability;  
+
+•  explain the following in relation to food safety in 
+
+establishments that serve food: 
+−  Hazard Analysis Critical Control Point (HACCP); 
+−  food hygiene rating schemes; and  
+−  food law inspections; and 
+
+•  explain the work of the Environmental Health Practitioner 
+
+(EHP) in relation to food safety. 
+
+Version 2:  17 September 2018 
+
+16 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Microbiological 
+contamination 
+
+Students should be able to: 
+
+•  describe the possible risks to public health of each of the 
+
+following bacteria: 
+−  salmonella;  
+−  campylobacter;  
+−  listeria; and 
+−  escherichia coli;  
+
+•  identify and discuss the foods that pose the greatest risk of 
+
+food-borne illness;  
+
+•  outline how the risk of microbial contamination can be 
+
+minimised by: 
+−  primary producers; 
+−  food manufacturers;  
+−  establishments that serve food; and  
+−  the consumer; 
+
+•  describe the possible risks to public health of each of the 
+
+following chemical contaminants: 
+−  acrylamide; 
+−  arsenic in rice; 
+−  Bisphenol-A (BPA); 
+−  dioxins; and 
+−  heavy metals, for example mercury, lead and cadmium;  
+
+•  discuss what is being done to minimise the risk to public 
+
+health of each of the chemical contaminants listed above; 
+
+Chemical 
+contamination 
+
+Additives 
+
+•  evaluate the use of additives in food and explore the 
+
+controversy surrounding the use of the following food 
+additives: 
+−  colours; 
+−  flavour enhancers; 
+−  sweeteners; and 
+−  preservatives; and 
+
+•  explain how food additives are regulated in Europe. 
+
+Version 2:  17 September 2018 
+
+17 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+Allergens 
+
+Students should be able to: 
+
+•  discuss the possible theories influencing the increased 
+
+incidence of food allergies;  
+
+•  explain food allergen labelling and information regulations 
+and demonstrate knowledge and understanding of the 
+work of the Food Standards Agency in relation to food 
+allergy and intolerance;  
+
+Controls and 
+legislation 
+
+•  examine the work of the European Food Safety Authority 
+(EFSA) in relation to risk assessment and food safety; and 
+
+•  demonstrate knowledge and understanding of the key 
+principles of EC regulations No. 852, 853, 854/2004     
+(Food Hygiene Package).  
+
+Version 2:  17 September 2018 
+
+18 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+3.4  Unit A2 2: Research Project  
+In this unit, students submit a report on a research project of their own choice.     
+The report should not exceed 4000 words. Students must take their research area 
+from AS 1, AS 2 or A2 1. The project gives students opportunities to demonstrate 
+appropriate knowledge, understanding and skills demanded by the process.  
+
+In this project, students: 
+
+•  identify and discuss issues associated with their chosen research area; 
+•  select and interpret appropriate and relevant information; 
+•  analyse information and judge its relevance to their chosen research area; 
+•  plan and conduct primary research; 
+•  present and interpret findings from research they have undertaken; 
+•  draw conclusions using reasoned arguments; and 
+•  make recommendations for future study. 
+
+This unit includes synoptic assessment. Students demonstrate an understanding of 
+the connections between different elements of the subject. Their project should 
+combine the knowledge, understanding and skills they have acquired in the different 
+parts of the course.  
+
+Content 
+
+Learning Outcomes 
+
+Focus of the 
+research 
+project 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the issues 
+
+associated with their project title; 
+
+•  analyse and critically evaluate the information and 
+
+outcomes; and 
+
+•  present their research findings in report format                 
+
+(see next page).  
+
+Version 2:  17 September 2018 
+
+19 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Report Format 
+Students must structure their reports to include:  
+
+Heading 
+
+Description 
+
+Approximate 
+word count 
+
+Title 
+
+•  clearly identifying the precise nature of the 
+
+research undertaken;  
+
+Abstract 
+
+Introduction 
+
+•  summarising the entire report; 
+•  stating a rationale for the chosen research 
+
+150 words 
+
+350 words 
+
+Literature review 
+
+Methodology 
+
+Discussion of 
+results 
+
+area;  
+
+•  outlining the research aim(s) and objective(s); 
+•  critically reviewing and clearly referencing the 
+information gained from secondary sources;  
+•  describing and justifying the primary research 
+
+1000 words 
+
+700 words 
+
+method and tool(s) chosen; 
+
+•  discussing and evaluating research and 
+
+1500 words 
+
+findings, including: 
+−  a presentation of results; and 
+−  a detailed analysis of the results from the 
+primary research; highlighting similarities 
+and comparisons with the findings from 
+secondary sources, where possible; 
+
+Conclusions 
+
+•  reviewing the original research aim; 
+•  drawing together the key findings from 
+
+primary and secondary sources; 
+
+150 words 
+
+Recommendations  •  making recommendations for improvement; 
+•  making recommendations for future research 
+
+150 words 
+
+on the topic; 
+
+Bibliography 
+
+•  acknowledging references in the text and 
+
+itemising these in a bibliography at the end of 
+the report, using the Harvard reference style; and 
+
+Appendices 
+
+•  including any evidence that supports the 
+
+primary research undertaken, for example: 
+−  a final copy of the research tool such as a 
+questionnaire or interview schedule; 
+
+−  collated primary research data; or 
+−  an example of letters written and received. 
+
+Students should write their reports in the third person and passive voice in 12 point 
+font on one side of each A4 sheet. They should number the pages and secure them in 
+a flat A4 folder. The report should not exceed 4000 words, excluding the appendices 
+and referencing of secondary sources. 
+
+Version 2:  17 September 2018 
+
+20 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+4  Scheme of Assessment 
+
+4.1  Assessment opportunities 
+All units are available for assessment in summer each year. It is possible to resit 
+individual AS and A2 assessment units once and the better result for each unit 
+counts towards an AS or A level qualification. Candidates’ results for individual 
+assessment units can count towards a qualification until we withdraw the 
+specification. 
+
+4.2  Assessment objectives 
+There are three assessment objectives for this specification. Candidates must be able 
+to demonstrate: 
+
+•  knowledge and understanding of the specified content (AO1); 
+•  the ability to apply knowledge, understanding and skills in a variety of situations 
+and to analyse problems, issues and situations using appropriate skills (AO2); and 
+
+•  the ability to gather, organise and select information, evaluate acquired 
+
+knowledge and understanding, and present and justify an argument (AO3). 
+
+4.3  Assessment objective weightings 
+The table below sets out the assessment objective weightings for each assessment 
+unit and the overall A level qualification: 
+
+Percentage Assessment Objective Weightings 
+
+AS 1 
+
+AS 2 
+
+A2 1 
+
+A2 2 
+
+Total 
+
+AO1 
+
+7.0 
+
+6.0 
+
+6.0 
+
+6.0 
+
+25 
+
+AO2 
+
+10.0 
+
+10.0 
+
+15.0 
+
+15.0 
+
+50 
+
+AO3 
+
+3.0 
+
+4.0 
+
+9.0 
+
+9.0 
+
+25 
+
+AS 
+
+20 
+
+20 
+
+A level 
+
+20 
+
+20 
+
+30 
+
+30 
+
+40 
+
+100 
+
+4.4  Quality of written communication 
+In AS and A level Nutrition and Food Science, candidates must demonstrate their 
+quality of written communication. They need to: 
+
+•  ensure that text is legible and that spelling, punctuation and grammar are 
+
+accurate so that meaning is clear; 
+
+•  select and use a form and style of writing appropriate to the purpose and the 
+
+complexity of the subject matter; and 
+
+•  organise information clearly and coherently, using specialist vocabulary where 
+
+appropriate. 
+
+Version 2:  17 September 2018 
+
+21 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Quality of written communication is assessed in responses to questions that require 
+extended writing and the research project. 
+
+4.5  Synoptic assessment at A2 
+The A2 assessment units include some synoptic assessment, which encourages 
+candidates to develop their understanding of the subject as a whole. In our GCE 
+Nutrition and Food Science synoptic assessment involves: 
+
+•  building on material from the AS units; 
+•  bringing together and making connections between areas of knowledge and skills 
+
+that they have explored throughout the course; 
+
+•  selecting and presenting work for examination that demonstrates their strengths 
+
+in each area; 
+
+•  following their own lines of enquiry and recording and observing from primary 
+
+sources; and 
+
+•  responding to one or more of the following: 
+
+−  a stimulus or scenario; and/or 
+−  a brief or problem. 
+
+4.6  Higher order thinking skills 
+The A2 assessment units provide opportunities to demonstrate higher order thinking 
+skills by incorporating: 
+
+•  a range of question types to address different skills, for example open-ended 
+
+questions; 
+
+•  more demanding evaluative tasks; and 
+•  questions that require candidates to make more connections between sections of 
+
+the specification. 
+
+4.7  Reporting and grading 
+We report the results of individual assessment units on a uniform mark scale that 
+reflects the assessment weighting of each unit. 
+
+We award AS qualifications on a five grade scale from A to E, with A being the 
+highest. We award A level qualifications on a six grade scale from A* to E, with A* 
+being the highest. To determine candidates’ grades, we add the uniform marks 
+obtained in individual assessment units. 
+
+To be awarded an A*, candidates need to achieve a grade A on their full A level 
+qualification and at least 90 percent of the maximum uniform marks available for the 
+A2 units. If candidates fail to attain a grade E, we report their results as unclassified (U). 
+
+The grades we award match the grade descriptions in Section 5 of this specification. 
+
+Version 2:  17 September 2018 
+
+22 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+5  Grade Descriptions 
+Grade descriptions are provided to give a general indication of the standards of 
+achievement likely to have been shown by candidates awarded particular grades. 
+The descriptions must be interpreted in relation to the content in the specification; 
+they are not designed to define that content. The grade awarded depends in practice 
+upon the extent to which the candidate has met the assessment objectives overall. 
+Shortcomings in some aspects of candidates’ performance in the assessment may be 
+balanced by better performances in others. 
+
+The requirement for all AS and A level specifications to assess candidates’ quality of 
+written communication will be met through all three assessment objectives AO1, 
+AO2 and AO3.  
+
+AS Grade Descriptions 
+
+Grade 
+
+Description 
+
+AS 
+
+Grade A 
+
+For AO1, candidates characteristically: 
+
+•  demonstrate an in-depth knowledge and understanding of 
+the concepts, principles, theories and issues relevant to 
+individuals presented in the specification content. 
+
+For AO2, candidates characteristically: 
+
+•  use appropriate subject-specific terminology confidently and 
+
+accurately; 
+
+•  demonstrate a high level of competence in an appropriate 
+
+range of skills; and 
+
+•  show clear understanding by appropriately applying their 
+
+knowledge and skills when analysing a variety of situations. 
+
+For AO3, candidates characteristically: 
+
+•  display competence in gathering, organising and selecting 
+
+information and data from a range of primary and secondary 
+sources; and 
+
+•  present arguments and make reasoned judgements about 
+the relevance of evidence to particular situations and 
+present appropriate, evidenced conclusions. 
+
+Version 2:  17 September 2018 
+
+23 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Grade 
+
+Description 
+
+AS 
+
+Grade E 
+
+For AO1, candidates characteristically demonstrate some 
+knowledge and understanding of the concepts, principles, 
+theories and issues relevant to individuals presented in the 
+specification content. 
+
+For AO2, candidates characteristically: 
+
+•  show some use of subject-specific terminology; 
+•  demonstrate some competence in an appropriate range of 
+
+skills; and 
+
+•  show their understanding by appropriately applying their 
+
+knowledge when analysing some situations. 
+
+For AO3, candidates characteristically: 
+
+•  display competence in gathering and organising information 
+and data from a limited range of primary and secondary 
+sources; and 
+
+•  make judgements about the relevance of evidence to 
+
+particular situations and present conclusions.  
+
+Version 2:  17 September 2018 
+
+24 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+A2 Grade Descriptions 
+
+Content 
+
+Learning Outcomes 
+
+A2 
+
+Grade A  
+
+For AO1, candidates characteristically: 
+
+•  display an in-depth knowledge and understanding of a 
+
+range of appropriate social, historical, design, scientific and 
+technological facts, concepts and principles; 
+
+•  demonstrate an understanding of relevant theories, 
+
+legislation and developments; and 
+
+•  display clear knowledge and understanding of the 
+management of resources to meet human needs. 
+
+For AO2, candidates characteristically: 
+
+•  use appropriate subject-specific terminology confidently 
+
+and accurately; 
+
+•  demonstrate a well-developed ability to apply their 
+knowledge, understanding and skills to a variety of 
+situations; 
+
+•  demonstrate a high level of competence in an appropriate 
+
+range of skills;  
+
+•  analyse the complexity of interrelationships between areas 
+
+of the specification; and 
+
+•  analyse the effectiveness of their methodology and the 
+validity of the outcomes, recognising the limitations of 
+both.  
+
+For AO3, candidates characteristically: 
+
+•  select, analyse and interpret information after employing a 
+range of research methods and show a developed and 
+refined ability to organise material from a range of primary 
+and secondary sources during research-based assignments;  
+
+•  demonstrate the ability to effectively evaluate knowledge, 
+understanding and information from a range of sources;  
+•  evaluate the effectiveness of methodology and the validity 
+of outcomes, recognising the limitations of both, during 
+research-based assignments; 
+
+•  communicate clear, objective and accurate conclusions in a 
+
+concise, logical and relevant manner; 
+
+•  present arguments, evaluate and justify judgements, 
+
+decisions and/or choices; and 
+
+•  show a well-developed understanding of the connections 
+
+and relationships between the different aspects of 
+Nutrition and Food Science presented in the specification. 
+
+Version 2:  17 September 2018 
+
+25 
+
+ 
+ 
+ 
+  
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Content 
+
+Learning Outcomes 
+
+A2 
+
+Grade E  
+
+For AO1, candidates characteristically: 
+
+•  display some relevant knowledge and understanding of 
+
+social, historical, design, scientific and technological facts; 
+
+•  demonstrate some understanding of relevant theories, 
+
+legislation and developments; and 
+
+•  display an outline knowledge and understanding of the 
+
+management of resources to meet human needs. 
+
+For AO2, candidates characteristically: 
+
+•  demonstrate some use of subject-specific terminology; 
+•  demonstrate some competence in the skills necessary to 
+
+address the task;  
+
+•  demonstrate ability to apply their knowledge, 
+
+understanding and skills to some situations; and 
+
+•  analyse the effectiveness of their methodology and the 
+validity of the outcomes, recognising the limitations of 
+both.  
+
+For AO3, candidates characteristically: 
+
+•  gather, organise and select information after employing 
+some basic research methods and show an ability to 
+manage material from a limited range of sources in 
+research-based assignments; 
+
+•  demonstrate a basic ability to evaluate knowledge, 
+
+understanding and information; 
+
+•  evaluate the potential of evidence and make some 
+
+judgements;  
+
+•  evaluate the validity of outcomes;  
+•  communicate some conclusions in a logical and relevant 
+
+way; 
+
+•  present decisions, judgements and/or choices; and 
+•  show some understanding of the connections between the 
+different aspects of Nutrition and Food Science presented 
+in the specification. 
+
+Version 2:  17 September 2018 
+
+26 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+6  Guidance on External Assessment 
+There are three external assessment units in this specification, two at AS level and 
+one at A2: 
+
+•  Unit AS 1: Principles of Nutrition  
+•  Unit AS 2: Diet, Lifestyle and Health 
+•  Unit A2 1: 
+
+−  Option A: Food Security and Sustainability or  
+−  Option B: Food Safety and Quality.    
+
+The external assessment focuses on candidates’ knowledge, understanding and 
+analysis of the content of each unit. 
+
+6.1  Unit AS 1: Principles of Nutrition  
+Candidates answer all short questions in Section A and two extended writing 
+questions from a choice of three in Section B. The paper is 1 hour 30 minutes long 
+and has 80 marks. 
+
+6.2  Unit AS 2: Diet, Lifestyle and Health  
+Candidates answer all short questions in Section A and three extended writing 
+questions from a choice of four in Section B. The paper is 1 hour 30 minutes long and 
+has 80 marks. 
+
+6.3  Unit A2 1 
+
+Option A: Food Security and Sustainability or  
+Option B: Food Safety and Quality 
+
+In each option, candidates answer a compulsory structured question in Section A and 
+three extended writing questions from a choice of four in Section B. The paper is  
+2 hours 30 minutes long and has 85 marks. 
+
+Version 2:  17 September 2018 
+
+27 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+7  Guidance on Internal Assessment  
+There is one internal assessment unit in this specification at A2 level:  
+
+•  Unit A2 2: Research Project. 
+
+The internal assessment focuses on candidates’ ability to apply their knowledge, 
+understanding and skills. The research project has a total of 120 marks. 
+
+7.1  Skills assessed by internal assessment 
+Teachers must assess the following skills through internal assessment: 
+
+•  identifying and discussing issues associated with the chosen research area; 
+•  selecting and interpreting appropriate and relevant information; 
+•  analysing information and assessing its relevance to the chosen research area; 
+•  planning and conducting primary research; 
+•  presenting and interpreting findings from research undertaken; 
+•  drawing conclusions using reasoned arguments and making recommendations for 
+
+future study; and  
+
+•  demonstrating an appropriate quality of written communication (QWC). 
+
+There may also be external assessment of elements of all these skills. 
+
+7.2  Setting the task 
+Candidates choose an appropriate area of study for research from AS 1, AS 2 or A2 1. 
+
+We provide centres with details of the requirements of the internal assessment task 
+and guidance on how to complete and submit it. 
+
+7.3  Taking the task 
+Internal assessment is likely to involve both work in the classroom and independent 
+study. It is essential to manage the assessment conditions in a way that ensures the 
+assessment remains reliable and fair. Please note the requirements below.  
+
+Area 
+
+Assessment Conditions 
+
+Supervision 
+
+Teachers should supervise candidates’ work to:  
+
+•  monitor their progress; 
+•  prevent plagiarism and check that the work which 
+
+candidates submit is their own; 
+
+•  comply with health and safety requirements; 
+•  provide advice and guidance if there are any problems; and 
+•  ensure that the work aligns with the specification 
+
+requirements and can be marked using the assessment 
+criteria. 
+
+Version 2:  17 September 2018 
+
+28 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Area 
+
+Assessment Conditions 
+
+Authenticity 
+
+Teachers must be aware of any third party copyright or 
+intellectual property issues in candidates’ work. 
+
+They must sign a declaration to certify that, to the best of their 
+knowledge, all the work that candidates have submitted for 
+assessment is their own. 
+
+Each report should be a maximum of 4000 words. 
+
+Candidates must work independently when completing their 
+internal assessment project.  
+
+Time Limit/ 
+Word Limit 
+
+Collaboration 
+
+Resources 
+
+Candidates must appropriately reference all the materials they 
+use in their work, including any online resources. 
+
+7.4  Marking the task 
+Teachers should use their professional judgement to apply the assessment criteria in 
+the mark bands appropriately and fairly to candidates’ work. They should take a 
+‘best fit’ approach to award the appropriate mark within a range, balancing 
+strengths and weaknesses in each response.  
+
+The descriptions assume the continued demonstration of the qualities described in 
+the lower mark bands. 
+
+When making assessments, teachers should follow the procedure set out below. 
+
+•  Make a broad judgement by identifying the mark band that best describes the 
+
+candidate’s achievement, for example Mark Band 4: 19−24 marks. 
+
+•  This initial judgement should then be further refined. If the criteria have only just 
+been fulfilled then, for the example above, the work is likely to be worth 19−20 
+marks, the bottom of the mark band. 
+
+•  If the work demonstrates fulfilment of most of the criteria in a reasonably 
+
+competent manner then, for the example above, the work is likely to be worth 
+21−22 marks, the middle of the mark band. 
+
+•  Where the criteria are very competently fulfilled and some evidence of 
+
+achievement of the higher mark band may be apparent then, for the example 
+above, the work may be judged to be worth 23−24 marks, the top of the mark band. 
+
+•  Teachers must annotate internally assessed projects in detail to ensure fairness 
+
+for candidates and to assist with the moderation process. Annotation should take 
+the form of: 
+−  summative comments on the work, usually at the end of each section, and on 
+
+the Candidate Record Sheet; and 
+
+−  key pieces of evidence identified throughout the work by annotation either in 
+
+the margin or in the text. 
+
+Version 2:  17 September 2018 
+
+29 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+For up-to-date advice on plagiarism, or any kind of candidate malpractice, see 
+Suspected Malpractice in Examinations and Assessments: Policies and Procedures on 
+the Joint Council for Qualifications website at www.jcq.org.uk 
+
+Internal standardisation 
+
+7.5 
+Centres with more than one teaching group must carry out internal standardisation 
+of their internal assessment tasks before submitting marks to us. This is to ensure, as 
+far as possible, that each teacher has applied the assessment criteria consistently.    
+It may be necessary to adjust an individual teacher’s marking: 
+
+•  to bring it into line with that of other teachers in the centre; and 
+•  to match the standards established at the agreement trial. 
+
+If marks do change, centres must amend the total/final marks on their Candidate 
+Record Sheets. 
+
+7.6  Moderation 
+Centres must submit their marks and samples to us by May in any year. We may 
+adjust centres’ marking to bring the assessment of candidates’ work into line with 
+our agreed standards. 
+
+We issue full instructions each year on: 
+
+•  our moderation procedures; 
+•  which samples we require; and 
+•  the deadlines for submitting marks and samples to us. 
+
+Teachers and centre staff may contact us at any stage for advice or support relating 
+to internal assessment. 
+
+Version 2:  17 September 2018 
+
+30 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+8  Links and Support 
+
+8.1  Support 
+The following resources are available to support this specification: 
+
+•  our Nutrition and Food Science microsite at www.ccea.org.uk 
+•  specimen assessment materials; and 
+•  guidance notes for teachers. 
+
+We also intend to provide: 
+
+•  past papers and mark schemes; 
+•  Chief Examiner’s reports; 
+•  Principal Moderator’s reports; 
+•  schemes of work; 
+•  centre support visits; 
+•  support days for teachers; 
+•  portfolio clinics; 
+•  agreement trials; 
+•  a resource list; and 
+•  exemplification of standards. 
+
+8.2  Curriculum objectives 
+This specification supports centres to build on the broader Northern Ireland 
+Curriculum objectives to develop the young person: 
+
+•  as an individual; 
+•  as a contributor to society; and 
+•  as a contributor to the economy and environment. 
+
+It can contribute to meeting the requirements of the Northern Ireland Entitlement 
+Framework at post-16 and the provision of a broad and balanced curriculum.  
+
+Curriculum Progression from Key Stage 4 
+This specification builds on learning from Key Stage 4 and gives students 
+opportunities to develop their subject knowledge and understanding further.  
+
+Students will also have opportunities to continue to develop the Cross-Curricular 
+Skills and the Thinking Skills and Personal Capabilities shown on the next page.  
+The extent of this development depends on the teaching and learning methodology 
+the teacher uses. 
+
+Version 2:  17 September 2018 
+
+31 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Cross-Curricular Skills  
+•  Communication: 
+
+−  Talking and Listening 
+−  Reading 
+−  Writing 
+
+•  Using Mathematics  
+•  Using ICT 
+
+Thinking Skills and Personal Capabilities  
+•  Problem Solving  
+•  Working with Others 
+•  Self-Management  
+
+For further guidance on the skills and capabilities in this subject, please refer to the 
+supporting schemes of work. 
+
+8.3  Examination entries 
+Entry codes for this subject and details on how to make entries are available on our 
+Qualifications Administration Handbook microsite, which you can access at 
+www.ccea.org.uk 
+
+Alternatively, you can telephone our Examination Entries, Results and Certification 
+team using the contact details provided.  
+
+8.4  Equality and inclusion 
+We have considered the requirements of equality legislation in developing this 
+specification and designed it to be as free as possible from ethnic, gender, religious, 
+political and other forms of bias. 
+
+GCE qualifications often require the assessment of a broad range of competences. 
+This is because they are general qualifications that prepare students for a wide range 
+of occupations and higher level courses. 
+
+During the development process, an external equality panel reviewed the 
+specification to identify any potential barriers to equality and inclusion. Where 
+appropriate, we have considered measures to support access and mitigate barriers. 
+
+We can make reasonable adjustments for students with disabilities to reduce 
+barriers to accessing assessments. For this reason, very few students will have a 
+complete barrier to any part of the assessment. 
+
+It is important to note that where access arrangements are permitted, they must not 
+be used in any way that undermines the integrity of the assessment. You can find 
+information on reasonable adjustments in the Joint Council for Qualifications 
+document Access Arrangements and Reasonable Adjustments: General and 
+Vocational Qualifications, available at www.jcq.org.uk 
+
+Version 2:  17 September 2018 
+
+32 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+8.5  Contact details 
+If you have any queries about this specification, please contact the relevant CCEA 
+staff member or department: 
+
+•  Specification Support Officer: Louise Millar 
+
+(email: lmillar@ccea.org.uk) 
+
+•  Education Manager: Dorothee Wagner 
+
+(email: dwagner@ccea.org.uk) 
+
+•  For a full list of contacts within CCEA visit our website at 
+
+www.ccea.org.uk/examiner-centre-support/examinations-support/key-contacts   
+
+Version 2:  17 September 2018 
+
+33 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Appendix 1  
+
+A2 2: Research Project Assessment Criteria 
+
+Assessment 
+Objectives 
+
+Mark Band 1 
+
+Mark 
+Range 
+
+Mark Band 2 
+
+Mark 
+Range 
+
+Mark Band 3 
+
+Mark 
+Range 
+
+Mark Band 4 
+
+Mark 
+Range 
+
+Very basic and limited 
+
+Minimally competent to 
+adequate 
+
+Competent 
+
+Highly competent 
+
+The candidate: 
+
+The candidate: 
+
+The candidate: 
+
+The candidate: 
+
+• makes only a limited 
+attempt to select and 
+use an appropriate form 
+and style of writing; 
+
+• organises the material in 
+a way that lacks clarity 
+and coherence; 
+• makes little use of 
+
+specialist vocabulary; 
+and 
+
+• uses presentation, 
+
+spelling, punctuation 
+and grammar that may 
+not make the intended 
+meaning clear. 
+
+• makes a reasonable 
+
+attempt to select and use 
+an appropriate form and 
+style of writing; 
+• organises relevant 
+material with some 
+clarity and coherence; 
+
+• makes some use of 
+
+• successfully selects and 
+
+uses an appropriate form 
+and style of writing; 
+
+• organises relevant 
+
+material with a high 
+degree of clarity and 
+coherence;  
+
+• uses appropriate 
+
+specialist vocabulary; and 
+
+specialist vocabulary; and 
+
+• uses presentation, 
+
+• uses presentation, 
+
+spelling, punctuation and 
+grammar sufficiently 
+competently to make 
+meaning evident. 
+
+spelling, punctuation and 
+grammar of a sufficiently 
+high standard to make 
+meaning clear. 
+
+• successfully selects and 
+
+uses the most appropriate 
+form and style of writing; 
+• organises relevant material 
+succinctly and displays the 
+highest degree of clarity 
+and coherence;  
+
+• uses appropriate specialist 
+vocabulary extensively and 
+accurately; and 
+
+• uses presentation, spelling, 
+punctuation and grammar 
+of the highest standard 
+and ensures that meaning 
+is absolutely clear. 
+
+Version 2:  17 September 2018 
+
+34 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Assessment 
+Objectives 
+
+Mark Band 1 
+
+Mark 
+Range 
+
+Mark Band 2 
+
+Mark 
+Range 
+
+Mark Band 3 
+
+Mark 
+Range 
+
+Mark Band 4 
+
+Mark 
+Range 
+
+Candidates may require 
+support and guidance to 
+produce: 
+• a basic abstract  
+
+Candidates may require 
+guidance to produce: 
+
+Candidates may only 
+require little guidance to 
+produce: 
+
+Candidates work 
+independently to produce: 
+
+1–2  • a minimally competent 
+
+   3–4  • a competent abstract 
+
+5–6  • a coherent abstract 
+
+7–8 
+
+abstract 
+
+• a basic introduction, 
+including a limited 
+rationale for the chosen 
+research area with 
+limited engagement and 
+aim and objective(s) 
+
+• a literature review, with 
+limited relevance to the 
+research aim 
+
+   1–3  • an adequate 
+
+   4–6  • a competent 
+
+introduction, including a 
+rationale for the chosen 
+research area with 
+adequate engagement 
+and aim and objective(s) 
+
+introduction, including a 
+very well argued 
+rationale for the chosen 
+research area with 
+competent engagement 
+and aim and objective(s) 
+
+1–6  • an adequate literature 
+
+  7–12  • a competent literature 
+
+Methodology 
+AO1 
+AO2 
+AO3 
+
+• a methodology that 
+provides a basic 
+description and limited 
+justification of the 
+research procedure. 
+
+1–3  • a methodology that 
+
+provides an adequate 
+description and limited 
+justification of the 
+research procedure. 
+
+review, with some 
+relevance to the research 
+aim, using mostly 
+relevant sources with 
+some referencing 
+
+review, with a clear focus 
+on the research aim, 
+using relevant sources 
+that are accurately 
+referenced 
+4–6  • a methodology that 
+
+provides a competent 
+description and 
+justification of the 
+research procedure. 
+
+10–12 
+
+19–24 
+
+7–9  • a sound introduction, 
+including a very well 
+argued rationale for the 
+chosen research area with 
+highly competent 
+engagement and aim and 
+objective(s) 
+
+ 13–18  • a sound, well researched, 
+clearly referenced literary 
+review, with a consistent 
+focus on the research aim, 
+using relevant sources that 
+are accurately referenced 
+
+7–9  • a methodology that 
+
+10–12 
+
+provides a  highly 
+competent description and 
+sound justification of the 
+research procedure. 
+
+Abstract 
+AO1 
+AO2 
+AO3 
+
+Introduction 
+AO1 
+AO2 
+AO3 
+
+Literature 
+Review  
+AO1 
+AO2 
+AO3 
+
+Version 2:  17 September 2018 
+
+35 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Assessment 
+Objectives 
+
+Mark Band 1 
+
+Mark 
+Range 
+
+Mark Band 2 
+
+Mark 
+Rang
+e 
+
+Mark Band 3 
+
+Mark 
+Range 
+
+Mark Band 4 
+
+Mark 
+Range 
+
+Very basic and limited 
+
+  Minimally competent to 
+
+Competent 
+
+Highly competent 
+
+Candidates may require 
+support and guidance to 
+produce: 
+
+adequate 
+
+Candidates may require 
+guidance to produce: 
+
+Candidates may only 
+require little guidance to 
+produce: 
+
+Candidates work 
+independently to produce: 
+
+Research 
+tools 
+AO1 
+AO2 
+AO3 
+
+• a basic research tool or 
+
+1–3 
+
+tools with limited 
+consideration of the 
+aim 
+
+• an adequately designed 
+research tool or tools 
+with reasonable 
+consideration of the aim 
+
+4–6 
+
+• a competently designed 
+research tool or tools 
+with good consideration 
+of the aim 
+
+7–9 
+
+• a very competently 
+
+10–12 
+
+designed research tool or 
+tools with very good 
+consideration of the aim 
+
+Presentation 
+of results  
+AO1 
+AO2 
+AO3 
+
+• a basic set of collated 
+results demonstrating 
+limited understanding 
+of suitable ways to 
+visually present 
+findings in the text  
+
+1−2 
+
+• an adequate set of 
+collated results 
+demonstrating an 
+understanding of 
+suitable ways to visually 
+present findings in the 
+text 
+
+3−4 
+
+• a competent set of 
+
+5−6 
+
+• a highly competent set of 
+
+7−8 
+
+results demonstrating a 
+clear understanding of 
+suitable ways to visually 
+present findings in the 
+text 
+
+collated results 
+demonstrating a sound 
+understanding of suitable 
+ways to visually present 
+findings in the text 
+
+Discussion of 
+results  
+AO1 
+AO2 
+AO3 
+
+• a discussion that 
+includes a basic 
+analysis of the results 
+and limited highlighting 
+of similarities and 
+comparisons with 
+findings from other 
+sources 
+
+1−6 
+
+• a discussion that 
+
+7−12  • a discussion that 
+
+includes an adequate 
+analysis of the results 
+and adequate 
+highlighting of 
+similarities and 
+comparisons with 
+findings from other 
+sources 
+
+includes a competent 
+analysis of the results 
+and clear highlighting of 
+similarities and 
+comparisons with 
+findings from other 
+sources 
+
+19−24 
+
+13−18  • a discussion that includes 
+a very competent analysis 
+of the results and sound 
+highlighting of similarities 
+and comparisons with 
+findings from other 
+sources 
+
+Conclusions 
+AO1 
+AO2 
+AO3 
+
+• basic conclusions based 
+on a limited review of 
+the original research 
+aim. 
+
+1−2 
+
+• adequate conclusions 
+based on an adequate 
+review of the original 
+research aim. 
+
+3−4 
+
+• sound conclusions 
+
+5−6 
+
+• detailed conclusions 
+
+7−8 
+
+based on a competent 
+review of the original 
+research aim. 
+
+based on a 
+comprehensive review of 
+the original research aim. 
+
+Version 2:  17 September 2018 
+
+36 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Assessment 
+Objectives 
+
+Mark Band 1 
+
+Mark 
+Range 
+
+Mark Band 2 
+
+Mark 
+Range 
+
+Mark Band 3 
+
+Mark 
+Range 
+
+Mark Band 4 
+
+Mark 
+Range 
+
+Very basic and limited 
+
+Candidates may require 
+support and guidance to 
+produce: 
+
+Minimally 
+competent to 
+adequate 
+
+Candidates may 
+require guidance to 
+produce: 
+
+Recommendations  
+AO1 
+AO2 
+AO3 
+
+• basic recommendations 
+for improvements and 
+for future research on 
+the topic. 
+
+1–2 
+
+• adequate 
+
+3–4 
+
+recommendations 
+for improvements 
+and for future 
+research on the 
+topic. 
+
+Competent 
+
+Highly competent 
+
+Candidates may only 
+require little guidance to 
+produce: 
+
+• clear recommendations 
+for improvements and 
+for future research on 
+the topic. 
+
+Candidates work 
+independently to produce: 
+
+    5–6 
+
+• sound recommendations 
+for improvements and for 
+future research on the 
+topic. 
+
+   7–8 
+
+Version 2:  17 September 2018 
+
+37 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+Assessment 
+Objectives 
+
+Mark Band 1 
+
+Mark Band 2 
+
+Mark 
+Rang
+e 
+
+Mark Band 3 
+
+Mark 
+Rang
+e 
+
+Mark Band 4 
+
+Mark 
+Rang
+e 
+
+Mark 
+Range 
+
+Very basic and limited 
+
+Minimally 
+competent to 
+adequate 
+
+Competent 
+
+Highly competent 
+
+4 
+
+Award 4 marks for word limits 
+within tolerance, Harvard 
+style referencing throughout 
+and the inclusion of a Harvard 
+reference style bibliography 
+as follows.  
+
+ Word Count 
+ Instruction 
+• Award 1 mark if the word 
+count for the report is 
+within +/- 10% of 4000 
+words 
+
+References/Bibliography 
+Instruction 
+• Award 2 marks for excellent 
+Harvard style referencing 
+throughout the report, 1 
+mark for inconsistent 
+referencing, and 0 marks 
+for no referencing. 
+
+• Award 1 mark for inclusion 
+
+of Harvard style 
+bibliography. 
+
+Total marks available 
+
+120 
+
+Version 2:  17 September 2018 
+
+38 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCE Nutrition and Food Science from September 2016 
+
+(Amendments shown in red) 
+
+Revision History 
+Number 
+Version 1 
+
+Date of Change 
+
+Page Number 
+
+Change Made 
+
+N/A 
+
+N/A 
+
+First issue 
+
+Version 2 
+
+18 September 2018 
+
+16 
+
+20 
+
+33 
+
+35 & 38 
+
+DARD amended to 
+DAERA 
+Word count 
+amended 
+Contact details 
+amended 
+Amendments to 
+text 
+
+Version 2:  17 September 2018 
+
+39 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+© CCEA 2016
+
+
+---page---

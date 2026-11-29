@@ -1,0 +1,254 @@
+[
+  {
+    "subject": "Agriculture and Land Use",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Agriculture%20and%20Land%20Use%20%282019%29/GCSE%20Agriculture%20and%20Land%20Use%20%282019%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Art and Design",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Art%20and%20Design%20%282017%29/GCSE%20Art%20and%20Design%20%282017%29-specification-Standard_1.pdf"
+  },
+  {
+    "subject": "Biology",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Biology%20%282017%29/GCSE%20Biology%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Business and Communication Systems",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Business%20and%20Communication%20Systems%20%282017%29/GCSE%20Business%20and%20Communication%20Systems%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Business Studies",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Business%20Studies%20%282017%29/GCSE%20Business%20Studies%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Chemistry",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Chemistry%20%282017%29/GCSE%20Chemistry%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Construction and the Built Environment",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Construction%20and%20the%20Built%20Environment%20%282017%29/GCSE%20Construction%20and%20the%20Built%20Environment%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Contemporary Crafts",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Contemporary%20Crafts%20%282017%29/GCSE%20Contemporary%20Crafts%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Digital%20Technology%20%282017%29/GCSE%20Digital%20Technology%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Drama",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Drama%20%282017%29/GCSE%20Drama%20%282017%29-specification-Standard_3.pdf"
+  },
+  {
+    "subject": "Economics",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Economics%20%282017%29/GCSE%20Economics%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Engineering and Manufacturing",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Engineering%20and%20Manufacturing%20%282017%29/GCSE%20Engineering%20and%20Manufacturing%20%282017%29-specification-Standard_3.pdf"
+  },
+  {
+    "subject": "English Language",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20English%20Language%20%282017%29/GCSE%20English%20Language%20%282017%29-specification-Standard_3.pdf"
+  },
+  {
+    "subject": "English Literature",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20English%20Literature%20%282017%29/GCSE%20English%20Literature%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "French",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20French%20%282017%29/GCSE%20French%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Further Mathematics",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Further%20Mathematics%20%282017%29/GCSE%20Further%20Mathematics%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Gaeilge",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Gaeilge%20%282017%29/GCSE%20Gaeilge%20%282017%29-specification-Standard_2.pdf"
+  },
+  {
+    "subject": "Geography",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Geography%20%282017%29/GCSE%20Geography%20%282017%29-specification-Standard_2.pdf"
+  },
+  {
+    "subject": "German",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20German%20%282017%29/GCSE%20German%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Government and Politics",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Government%20and%20Politics%20%282017%29/GCSE%20Government%20and%20Politics%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Health and Social Care",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Health%20and%20Social%20Care%20%282017%29/GCSE%20Health%20and%20Social%20Care%20%282017%29-specification-Standard_3.pdf"
+  },
+  {
+    "subject": "History",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20History%20%282017%29/GCSE%20History%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Home Economics: Food and Nutrition",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Home%20Economics%3A%20Food%20and%20Nutrition%20%282017%29/GCSE%20Home%20Economics%3A%20Food%20and%20Nutrition%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Hospitality",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Hospitality%20%282017%29/GCSE%20Hospitality%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Irish",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Irish%20%282017%29/GCSE%20Irish%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Leisure, Travel and Tourism",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Leisure%2C%20Travel%20and%20Tourism%20%282017%29/GCSE%20Leisure%2C%20Travel%20and%20Tourism%20%282017%29-specification-Standard_3.pdf"
+  },
+  {
+    "subject": "Mathematics",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Mathematics%20%282017%29/GCSE%20Mathematics%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Motor Vehicle and Road User Studies",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Motor%20Vehicle%20and%20Road%20User%20Studies%20%282017%29/GCSE%20Motor%20Vehicle%20and%20Road%20User%20Studies%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Moving Image Arts",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Moving%20Image%20Arts%20%282017%29/GCSE%20Moving%20Image%20Arts%20%282017%29-specification-Standard_1.pdf"
+  },
+  {
+    "subject": "Music",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Music%20%282017%29/GCSE%20Music%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Physical Education",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Physical%20Education%20%282017%29/GCSE%20Physical%20Education%20%282017%29-specification-Standard_2.pdf"
+  },
+  {
+    "subject": "Physics",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Physics%20%282017%29/GCSE%20Physics%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Religious Studies",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Religious%20Studies%20%282017%29/GCSE%20Religious%20Studies%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Spanish",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Spanish%20%282017%29/GCSE%20Spanish%20%282017%29-specification-Standard_0.pdf"
+  },
+  {
+    "subject": "Statistics",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Statistics%20%282017%29/GCSE%20Statistics%20%282017%29-specification-Standard_2.pdf"
+  },
+  {
+    "subject": "Technology and Design",
+    "level": "GCSE",
+    "board": "CCEA",
+    "source": "ccea-spec",
+    "spec_url": "https://ccea.org.uk/downloads/docs/Specifications/GCSE/GCSE%20Technology%20and%20Design%20%282017%29/GCSE%20Technology%20and%20Design%20%282017%29-specification-Standard_7.pdf"
+  }
+]

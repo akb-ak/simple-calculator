@@ -28,6 +28,4 @@ scraper/*_result.json
 scraper/out_js.json
 scraper/spec_output/
 scraper/spec_test/
-
-# Spec text and generated decks stay out of this repo (CCEA copyright).
-scraper/spec_output/
+.env.trello.local

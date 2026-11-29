@@ -1,0 +1,2345 @@
+CCEA GCSE Specification in
+English Literature
+
+Version 3:  5 May 2018
+
+For first teaching from September 2017 
+For first assessment in Summer 2018 
+For first award in Summer 2019 
+Subject Code: 5110
+
+GCSE
+---page---
+
+---page---
+Contents 
+1 
+1.1 
+1.2 
+1.3 
+1.4 
+
+Introduction 
+Aims 
+Key features 
+Prior attainment 
+Classification codes and subject combinations  
+
+2 
+
+Specification at a Glance 
+
+3 
+3.1 
+3.2 
+3.3 
+
+Subject Content 
+Unit 1: The Study of Prose 
+Unit 2: The Study of Drama and Poetry 
+Unit 3: The Study of Shakespeare 
+
+Scheme of Assessment 
+Assessment opportunities 
+Assessment objectives 
+Assessment objective weightings 
+
+4 
+4.1 
+4.2 
+4.3 
+4.4  Quality of written communication  
+4.5 
+
+Reporting and grading 
+
+5 
+
+Grade Descriptions 
+
+Guidance on Controlled Assessment 
+Controlled assessment review 
+Skills assessed by controlled assessment 
+Level of control 
+Task setting   
+Task taking  
+Task marking  
+Internal standardisation 
+
+6 
+6.1 
+6.2 
+6.3 
+6.4 
+6.5 
+6.6 
+6.7 
+6.8  Moderation 
+
+7 
+7.1 
+7.2 
+
+Curriculum Objectives  
+Cross-Curricular Skills at Key Stage 4 
+Thinking Skills and Personal Capabilities at Key Stage 4 
+
+Summary of Changes since First Issue 
+
+Version 3:  5 May 2018 
+
+3 
+4 
+4 
+4 
+4 
+
+5 
+
+7 
+7 
+9 
+11 
+
+12 
+12 
+12 
+13 
+13 
+13 
+
+14 
+
+15 
+15 
+15 
+15 
+15 
+16 
+18 
+18 
+18 
+
+19 
+19 
+20 
+
+32 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+8 
+8.1 
+8.2 
+8.3 
+8.4 
+
+Links and Support 
+Support  
+Examination entries 
+Equality and inclusion  
+Contact details 
+
+Appendix 1 
+Glossary of Terms for Controlled Assessment Regulations  
+
+Appendix 2  
+Additional Details on Texts for Unit 2: The Study of Drama and Poetry 
+
+Appendix 3 
+Controlled Assessment Themes and Tasks for Unit 3: The Study of 
+Shakespeare 
+
+Appendix 4 
+Assessment Criteria for Unit 3: The Study of Shakespeare 
+
+22 
+22 
+22 
+22 
+23 
+
+24 
+
+26 
+
+28 
+
+30 
+
+Subject Code 
+QAN  
+
+5110 
+603/0784/5 
+
+A CCEA Publication © 2017 
+
+This specification is available online at www.ccea.org.uk 
+
+Version 3:  5 May 2018 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Introduction 
+
+1 
+This specification sets out the content and assessment details for our GCSE course in 
+English Literature. We have designed this specification to meet the requirements of: 
+
+•  Northern Ireland GCSE Design Principles; 
+•  Northern Ireland GCE and GCSE Qualifications Criteria; and 
+•  Subject Criteria and Requirements for English. 
+
+First teaching is from September 2017. We will make the first award based on this 
+specification in Summer 2019. 
+
+This specification is a unitised course. The guided learning hours, as for all our GCSEs, 
+are 120 hours. 
+
+The specification supports the aim of the Northern Ireland Curriculum to empower 
+young people to achieve their potential and to make informed and responsible 
+decisions throughout their lives, as well as its objectives: 
+
+•  to develop the young person as an individual; 
+•  to develop the young person as a contributor to society; and 
+•  to develop the young person as a contributor to the economy and environment. 
+
+If there are any major changes to this specification, we will notify centres in writing. 
+The online version of the specification will always be the most up to date; to view 
+and download this please go to www.ccea.org.uk 
+
+Version 3: 02 May 2018 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+1.1  Aims 
+This specification aims to encourage students to: 
+
+•  become critical readers of prose, drama and poetry; 
+•  develop the ability to analyse the impact of language, structure and form in a 
+
+range of texts; 
+
+•  connect ideas, themes and issues in a range of texts; 
+•  explore contexts and experience different times, cultures, viewpoints and 
+
+situations in texts; and 
+
+•  read for enjoyment and nurture a lifelong love of literature. 
+
+1.2  Key features 
+The following are important features of this specification.  
+
+•  It offers opportunities to build on the skills and capabilities developed through the 
+
+delivery of the Northern Ireland Curriculum at Key Stage 3.  
+
+•  It is a unitised specification, allowing students flexibility in preparing for 
+
+assessment; students can enter for a unit when they are ready to be assessed and 
+can resit each unit individually. 
+
+•  It allows students to study English Literature and related subjects at a more 
+
+advanced level and to develop the skills they need to progress to employment. 
+•  Students can use texts that they are studying for GCSE English Literature as the 
+
+stimulus for GCSE English Language controlled assessment tasks. 
+
+1.3  Prior attainment 
+This specification builds on the knowledge, understanding and skills developed 
+through the statutory requirements for the following areas of Key Stage 3 in the 
+Northern Ireland Curriculum: 
+
+•  Language and Literacy: English with Media Education; and  
+•  The Arts: Drama at Key Stage 3. 
+
+Students do not need to have reached a particular level of attainment before 
+beginning to study this specification.  
+
+1.4  Classification codes and subject combinations 
+Every specification has a national classification code that indicates its subject area. 
+The classification code for this qualification is 5110. 
+
+Please note that if a student takes two qualifications with the same classification 
+code, schools, colleges and universities that they apply to may take the view that 
+they have achieved only one of the two GCSEs. The same may occur with any two 
+GCSE qualifications that have a significant overlap in content, even if the 
+classification codes are different. Because of this, students who have any doubts 
+about their subject combinations should check with the schools, colleges and 
+universities that they would like to attend before beginning their studies. 
+
+Version 3: 02 May 2018 
+
+4 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+2  Specification at a Glance 
+The table below summarises the structure of this GCSE course.  
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Unit 1: 
+The Study of Prose 
+
+External written 
+examination 
+
+30% 
+
+Summer from 
+2018 
+
+Untiered 
+
+1 hour 45 mins 
+
+Students answer two 
+questions, one from 
+Section A and the set 
+question in Section B. 
+
+Section A is closed book. 
+
+Unit 2: 
+The Study of Drama 
+and Poetry 
+
+External written 
+examination 
+
+50% 
+
+Summer from 
+2019 
+
+Untiered 
+
+2 hours 
+
+Students answer two 
+questions, one from 
+Section A and one from 
+Section B. 
+
+Section A is open book. 
+Section B is open book. 
+
+Version 3: 02 May 2018 
+
+5 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Content 
+
+Assessment 
+
+Weightings  Availability 
+
+Unit 3: 
+The Study of 
+Shakespeare 
+
+Controlled assessment 
+
+20% 
+
+Summer from 
+2019 
+
+Untiered 
+
+2 hours 
+
+Students complete one 
+task: an extended writing 
+question based on a 
+theme. For the themes 
+for first teaching in 
+September 2017,  
+see Appendix 3. 
+
+Teachers mark the tasks, 
+and we moderate the 
+results. 
+
+Students must take at least 40 percent of the assessment (based on unit weightings) 
+at the end of the course as terminal assessment. 
+
+Version 3: 02 May 2018 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+3  Subject Content 
+We have divided this course into three units. The content of each unit and the 
+respective learning outcomes appear below. 
+
+3.1  Unit 1: The Study of Prose 
+
+Section A: Novel 
+In this section, students explore and respond to a modern novel they have studied. 
+They communicate their knowledge and understanding of the novel.  
+
+Assessment for this unit is a written examination that lasts 1 hour 45 minutes. The 
+Section A part of the examination lasts 1 hour and is worth 20 percent of the marks 
+for this qualification. Students answer one question from a choice of two on each novel. 
+
+Content 
+
+Learning Outcomes 
+
+Lord of the Flies 
+William Golding 
+
+Students should be able to: 
+
+•  read and understand a novel; 
+
+•  respond to the novel critically and imaginatively; 
+
+•  select and evaluate relevant textual material; 
+
+•  use details from the novel to illustrate interpretations; and 
+
+•  explain and evaluate how the author uses narrative 
+
+techniques, language, structure and form to present ideas, 
+themes, characters and settings. 
+
+or 
+
+About A Boy 
+Nick Hornby 
+
+or 
+
+How Many Miles 
+to Babylon? 
+Jennifer Johnston 
+
+or 
+
+To Kill a 
+Mockingbird 
+Harper Lee 
+
+or 
+
+Of Mice and Men 
+John Steinbeck 
+
+or 
+
+Paddy Clarke Ha 
+Ha Ha  
+Roddy Doyle 
+
+or 
+
+Animal Farm 
+George Orwell 
+
+Version 3: 02 May 2018 
+
+7 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+3.1  Unit 1: The Study of Prose 
+
+Section B: Unseen Prose 
+In this section, students explore, respond to, and learn how to analyse and evaluate 
+an unseen nineteenth-century prose extract.  
+
+The Section B part of the examination lasts 45 minutes and is worth 10 percent of 
+the marks for this qualification. Students should spend 15 minutes reading the 
+extract and 30 minutes writing their response to the set question. 
+
+Content 
+
+Learning Outcomes 
+
+Unseen prose 
+
+Students should be able to: 
+
+•  read and understand a prose extract; 
+
+•  use details from the prose extract to illustrate 
+
+interpretations; and 
+
+•  explain and evaluate how the author uses narrative 
+
+techniques, language, structure and form to present ideas, 
+themes, characters and settings.  
+
+Version 3: 02 May 2018 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+3.2  Unit 2: The Study of Drama and Poetry 
+
+Section A: Drama 
+In this section, students explore and respond to a play they have studied. They 
+communicate their knowledge and understanding of a play by a modern dramatist.  
+
+Assessment for this unit is a written examination that lasts 2 hours. The Section A 
+part of the examination lasts 1 hour and is worth 25 percent of the marks for this 
+qualification. Students are permitted to bring an unannotated copy of their chosen 
+play into the examination. They answer one question from a choice of two on each 
+play. See Appendix 2 for more information on the prescribed texts.  
+
+Content 
+
+Learning Outcomes 
+
+Juno and the 
+Paycock 
+Sean O’Casey 
+
+or 
+
+An Inspector Calls 
+J B Priestley 
+
+or 
+
+Students should be able to: 
+
+•  read and understand a play; 
+
+•  respond to the play critically and imaginatively; 
+
+•  select and evaluate relevant textual material; 
+
+•  use details from the play to illustrate interpretations; and 
+
+Philadelphia, Here I 
+Come! 
+Brian Friel 
+
+•  explain and evaluate how the dramatist uses dramatic 
+
+techniques, language, structure and form to present ideas, 
+themes, characters and settings. 
+
+or 
+
+Blood Brothers 
+Willy Russell 
+
+or 
+
+Journey’s End 
+R C Sherriff 
+
+or 
+
+The Curious Incident 
+of the Dog in the  
+Night-Time   
+Simon Stephens 
+
+or 
+
+Our Town 
+Thornton Wilder 
+
+Version 3: 02 May 2018 
+
+9 
+
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+3.2  Unit 2: The Study of Drama and Poetry 
+
+Section B: Poetry 
+In this section, students explore and respond to a collection of poems they have 
+studied in one of the three anthologies we provide. They learn how to analyse, 
+evaluate, and compare and contrast.  
+
+The Section B part of the examination lasts 1 hour and is worth 25 percent of the 
+marks for this qualification. Students are permitted to bring an unannotated copy of 
+their chosen anthology into the examination. There is a choice of two questions on 
+each anthology and students must answer one. Each question involves analysing two 
+poems from their chosen anthology. See Appendix 2 for the list of poems in each 
+anthology.  
+
+Content 
+
+Learning Outcomes 
+
+Anthology One:  
+IDENTITY 
+
+or 
+
+Anthology Two: 
+RELATIONSHIPS 
+
+or 
+
+Anthology Three:  
+CONFLICT 
+
+Students should be able to: 
+
+•  read and understand an anthology of poems; 
+
+•  respond to the poems critically and imaginatively; 
+
+•  select and evaluate relevant textual material; 
+
+•  use details from the poems to illustrate interpretations; 
+
+•  explain and evaluate the ways in which the poets express 
+
+meaning and achieve effects;  
+
+•  make comparisons and explain links between the poems; 
+
+and 
+
+•  relate the poems to their social, cultural and historical 
+
+contexts. 
+
+Version 3: 02 May 2018 
+
+10 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+3.3  Unit 3: The Study of Shakespeare 
+In this unit, students explore and respond to a Shakespeare play they have studied. 
+They communicate their knowledge and understanding of the play.  
+
+Assessment for this section is a controlled assessment task that lasts 2 hours.  
+For more details, see Section 6 and Appendix 3. See Appendix 4 for the assessment 
+criteria. 
+
+Content 
+
+Learning Outcomes 
+
+A Shakespeare 
+play 
+
+Students should be able to: 
+
+•  read and understand a Shakespeare play; 
+
+•  respond to the play critically and imaginatively; 
+
+•  select and evaluate relevant textual material; 
+
+•  use details from the play to illustrate interpretations; 
+
+•  explain and evaluate how the dramatist uses dramatic 
+
+techniques, language, structure and form to present ideas, 
+themes, characters and settings; and 
+
+•  relate the play to its social, cultural and historical contexts. 
+
+Version 3: 02 May 2018 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+4  Scheme of Assessment 
+
+4.1  Assessment opportunities 
+For the availability of examinations and controlled assessment, see Section 2.  
+There will be one examination series each year, in Summer. 
+
+This is a unitised specification; candidates must complete at least 40 percent of the 
+overall assessment requirements at the end of the course, in the examination series 
+in which they request a final subject grade. This is the terminal rule. 
+
+Candidates may resit individual assessment units once before cash-in. The better of 
+the two results will count towards their final GCSE grade unless a unit is required to 
+meet the 40 percent terminal rule. If it is, the more recent mark will count (whether 
+or not it is the better result). Results for individual assessment units remain available 
+to count towards a GCSE qualification until we withdraw the specification. 
+
+4.2  Assessment objectives 
+There are four assessment objectives for this specification. Candidates must: 
+
+AO1 
+
+respond to texts critically and imaginatively, and select and evaluate relevant 
+textual detail to illustrate and support interpretations;  
+
+AO2  explain how language, structure and form contribute to writers’ presentation 
+
+of ideas, themes, characters and settings;  
+
+AO3  make comparisons and explain links between texts, evaluating writers’ 
+differing ways of expressing meaning and achieving effects; and 
+relate texts to their social, cultural and historical contexts, and explain how 
+texts have been influential and significant to themselves and other readers in 
+different contexts and at different times.  
+
+AO4 
+
+Version 3: 02 May 2018 
+
+12 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+4.3  Assessment objective weightings 
+The table below sets out the assessment objective weightings for each assessment 
+component and the overall GCSE qualification. 
+
+Assessment 
+Objective 
+
+AO1 
+
+AO2 
+
+AO3 
+
+AO4 
+
+Total                 
+Weighting 
+
+Unit Weighting (%) 
+
+External Assessment 
+
+Controlled 
+Assessment 
+
+Unit 1 
+
+Unit 2 
+
+Unit 3 
+
+Overall 
+Weighting (%) 
+
+15 
+
+15 
+
+30 
+
+17.5 
+
+22.5 
+
+7 
+
+3 
+
+50 
+
+7.5 
+
+7.5 
+
+5 
+
+20 
+
+40 
+
+45 
+
+7 
+
+8 
+
+100 
+
+4.4  Quality of written communication 
+In GCSE English Literature, candidates must demonstrate their quality of written 
+communication. They need to: 
+
+•  ensure that text is legible and that spelling, punctuation and grammar are 
+
+accurate so that meaning is clear; 
+
+•  select and use a form and style of writing that suit their purpose and complex 
+
+subject matter; and  
+
+•  organise information clearly and coherently, using specialist vocabulary where 
+
+appropriate.  
+
+Quality of written communication is assessed in responses to questions and tasks 
+that require extended writing.  
+
+4.5  Reporting and grading 
+We report the results of individual assessment units on a uniform mark scale that 
+reflects the assessment weighting of each unit. We determine the grades awarded 
+by aggregating the uniform marks that candidates obtain in individual assessment 
+units. 
+
+We award GCSE qualifications on a grade scale from A* to G, with A* being the 
+highest. The nine grades available are as follows: 
+
+Grade  A* 
+
+A 
+
+B 
+
+C* 
+
+C 
+
+D 
+
+E 
+
+F 
+
+G 
+
+If candidates fail to attain a grade G or above, we report their result as unclassified (U). 
+
+Version 3: 02 May 2018 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+5  Grade Descriptions 
+Grade descriptions are provided to give a general indication of the standards of 
+achievement likely to have been shown by candidates awarded particular grades. 
+The descriptions must be interpreted in relation to the content in the specification; 
+they are not designed to define that content. The grade awarded depends in practice 
+upon the extent to which the candidate has met the assessment objectives 
+overall. Shortcomings in some aspects of candidates’ performance in the assessment 
+may be balanced by better performances in others. 
+
+Grade 
+
+Description 
+
+A  
+
+C  
+
+F 
+
+Candidates respond critically to texts, showing imagination and 
+originality in developing alternative approaches and 
+interpretations. They confidently explore and evaluate how 
+language, structure and form contribute to writers’ varied ways of 
+presenting ideas, themes, characters and settings, and how they 
+achieve specific effects on readers. Candidates make illuminating 
+connections and comparisons between texts. They identify and 
+comment on the impact of the social, cultural and historical 
+contexts of texts on different readers at different times. They 
+convey ideas persuasively and cogently, supporting them with 
+suitable textual references. 
+
+Candidates understand and demonstrate how writers use ideas, 
+themes and settings to affect readers. They respond personally to 
+the effects of language, structure and form, referring to textual 
+detail to support their views and reactions. They explain the 
+relevance and impact of connections and comparisons between 
+texts. They show awareness of some of the social, cultural and 
+historical contexts of texts and of how this influences their 
+meanings for contemporary readers. They convey ideas clearly  
+and appropriately. 
+
+Candidates respond to the effects of language, structure and form 
+in texts, showing some awareness of key ideas, themes and/or 
+arguments. They support their views by referring to textual 
+features or details. They make straightforward connections and 
+comparisons between texts and suggest how these contribute to 
+readers’ understanding and enjoyment. They are aware that some 
+aspects of texts relate to their specific social, cultural and 
+historical contexts, and suggest why this may be significant in 
+some texts. 
+
+Version 3: 02 May 2018 
+
+14 
+
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+6  Guidance on Controlled Assessment 
+
+6.1  Controlled assessment review 
+We will replace our controlled assessment tasks every year to ensure that they 
+continue to set an appropriate challenge and remain valid, reliable and stimulating.  
+Centres must ensure that the theme selected is appropriate to the year they intend 
+to submit for moderation. These will appear on our English Literature microsite at 
+www.ccea.org.uk 
+
+6.2  Skills assessed by controlled assessment 
+Teachers must assess the following skills through controlled assessment: 
+
+•  showing knowledge and understanding of texts; 
+•  organising and supporting ideas in a logical manner;  
+•  reasoning and coming to well-informed conclusions; 
+•  exploring and analysing language; 
+•  using external contextual information to inform and enhance writing; 
+•  thinking independently; and 
+•  writing accurately and clearly, in a literary register. 
+
+6.3  Level of control 
+Rules for controlled assessment in GCSE English Literature are defined for the three 
+stages of the assessment: 
+
+•  task setting; 
+•  task taking; and  
+•  task marking. 
+
+6.4  Task setting   
+The level of control for task setting is high. This means that we set the tasks. Centres 
+must choose their task from the list we provide. The question must enable a 
+response to the whole play. See Appendix 3 for the list of tasks.  
+
+Centres have the opportunity to contextualise the controlled assessment tasks to 
+suit their specific circumstances. This includes the availability of and access  
+to resources. 
+
+Version 3: 02 May 2018 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+6.5  Task taking   
+There are different levels of control for task taking. The level of control for research, 
+planning and preparation is limited. The level of control for the timed assessment is 
+high.  
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+•  Candidates carry out the research, planning and 
+
+preparation under limited supervision (limited level of 
+control).  
+
+•  Responsibility for researching, planning and preparing the 
+piece of work for assessment lies entirely with candidates. 
+Teachers must not provide model answers or writing 
+frames. 
+
+•  Candidates must produce the piece under formal 
+
+supervision (high level of control). Work produced under 
+formal supervision cannot be removed from the classroom.  
+
+•  During the timed assessment, teachers must control 
+candidates’ access to resources so that they can 
+authenticate candidates’ work.  
+
+•  Candidates are not allowed to augment notes and 
+
+resources between sessions.  
+
+•  If the centre wishes candidates to word process the work, 
+the centre is responsible for having a procedure for secure 
+storage.  
+
+•  If candidates produce the piece over more than one 
+
+session, their work must be collected and stored after each 
+session; candidates are not allowed access to their work 
+between sessions. 
+
+Feedback 
+
+•  During candidates’ research, planning and preparation, 
+
+teachers:  
+−  can review candidates’ progress and provide verbal 
+
+advice at a general level, for example proposing broad 
+areas for improvement; 
+
+−  must not give detailed verbal feedback on errors or areas 
+
+for improvement;  
+
+−  must not intervene personally to improve work;  
+−  must not provide detailed advice on how to improve the 
+research, planning and preparation to meet assessment 
+criteria; and  
+
+−  must not accept a draft of the task from a candidate to 
+
+review. 
+
+Version 3: 02 May 2018 
+
+16 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Areas of Control 
+
+Detail of Control 
+
+Feedback (cont.) 
+
+•  During the timed assessment, teachers must not give 
+
+feedback or assistance of any description.  
+
+•  Once candidates have produced the piece, they cannot 
+
+make any further changes. 
+
+Time Limit 
+
+•  Candidates are allowed a maximum of 2 hours for 
+
+producing the piece. Centres can divide this into as many 
+sessions as they deem appropriate. Centres are responsible 
+for ensuring that candidates adhere to the specified time 
+limit.   
+
+Collaboration 
+
+•  During their research, planning and preparation, 
+
+candidates work under limited supervision. They can access 
+electronic and printed resources, use the internet and work 
+in groups.   
+
+•  For the timed assessment, candidates must complete an 
+
+independent response. They must work on their own, with 
+no assistance of any description. They must be in the direct 
+sight of a supervisor. 
+
+Resources 
+
+•  During candidates’ research, planning and preparation, 
+
+they: 
+−  should gather information from a variety of sources; and 
+−  are allowed access to the internet and any other 
+
+resources available to them.  
+
+•  During the timed assessment, candidates:  
+
+−  are allowed access to unannotated copies of their chosen 
+
+Shakespeare play; and 
+
+−  are not allowed access to the internet or to electronic 
+
+devices. 
+
+•  Candidates must reference material from published 
+
+sources. They must not plagiarise. 
+
+•  Classroom display materials must be removed or covered 
+
+during the timed assessment. 
+
+Version 3: 02 May 2018 
+
+17 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+6.6  Task marking   
+The level of control for task marking is medium. Teachers mark the controlled 
+assessment tasks using assessment criteria that we provide. They must add notes in 
+the form of ticks, comments or reference to the assessment objectives, with a 
+summative comment at the end. They should use professional judgement to select 
+and apply the criteria in each successive mark band appropriately and fairly to 
+candidates’ work. They should follow a ‘best fit’ approach when selecting a 
+candidate’s mark, making allowance for balancing strengths and weaknesses in each 
+response. 
+
+Teachers must ensure that the work they mark is the candidate’s own.  
+For up-to-date advice on plagiarism, or any kind of candidate malpractice, see 
+Suspected Malpractice in Examinations and Assessments: Policies and Procedures on 
+the Joint Council for Qualifications website at www.jcq.org.uk 
+
+Internal standardisation 
+
+6.7 
+Centres with more than one teaching group must carry out internal standardisation 
+of controlled assessment tasks before submitting their marks to us. This is to ensure, 
+as far as possible, that each teacher has applied the assessment criteria consistently 
+when marking assessments. Centres may need to adjust an individual teacher’s 
+marking: 
+
+•  to bring assessments into line with those of other teachers in the centre; and  
+•  to match the standards established at the agreement trial.   
+
+If marks do change, centres must amend the total/final mark on their Candidate 
+Record Sheet. 
+
+6.8  Moderation  
+Centres must submit their marks and samples to us by May in any year. We may 
+adjust centres’ marking to bring the assessment of the candidates’ work into line 
+with our agreed standards. 
+
+We issue full instructions each year on: 
+
+•  our moderation procedures; 
+•  which samples we require; and 
+•  the deadlines for submitting marks and samples to us. 
+
+Teachers and centre staff may contact us at any stage if they require advice, 
+assistance or support relating to any aspect of controlled assessment.  
+
+See Appendix 1 for a glossary of controlled assessment terms. For more details, see 
+the Joint Council for Qualifications document Instructions for Conducting Controlled 
+Assessments, available at www.jcq.org.uk   
+
+Version 3: 02 May 2018 
+
+18 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+7  Curriculum Objectives 
+This specification builds on the learning experiences from Key Stage 3 as required for 
+the statutory Northern Ireland Curriculum. It also offers opportunities for students to 
+contribute to the aim and objectives of the Curriculum at Key Stage 4, and to 
+continue to develop the Cross-Curricular Skills and the Thinking Skills and Personal 
+Capabilities. The extent of the development of these skills and capabilities will be 
+dependent on the teaching and learning methodology used. 
+
+7.1  Cross-Curricular Skills at Key Stage 4 
+
+Communication 
+
+Students should be able to: 
+
+•  communicate meaning, feelings and viewpoints in a logical and coherent 
+
+manner, for example compare and contrast poetry based on similar themes by 
+presenting views in a critical essay; 
+
+•  make oral and written summaries, reports and presentations, taking account of 
+audience and purpose, for example present to peers a summary of dramatic 
+techniques that the dramatist uses; 
+
+•  participate in discussions, debates and interviews, for example argue an 
+
+interpretation of a character from a novel by using a range of textual evidence; 
+•  interpret, analyse and present information in oral, written and ICT formats, for 
+
+example use ICT to present an analysis of the significance of recurring imagery in 
+their chosen Shakespeare play; and 
+
+•  explore and respond, both imaginatively and critically, to a variety of texts, for 
+example evaluate the ways authors express meaning and achieve effects in 
+unseen prose. 
+
+Using ICT 
+
+•  Students should be able to make effective use of information and 
+
+communications technology in a wide range of contexts to access, manage, 
+select and present information, including mathematical information, for 
+example use ICT to research the social or historical context of a Shakespeare play 
+for controlled assessment. 
+
+Version 3: 02 May 2018 
+
+19 
+
+ 
+ 
+  
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+7.2  Thinking Skills and Personal Capabilities at Key Stage 4 
+
+Self-Management 
+
+Students should be able to: 
+
+•  plan work, for example plan and organise research in preparation for controlled 
+
+assessment; 
+
+•  set personal learning goals and targets to meet deadlines, for example identify 
+
+and prioritise skills and knowledge to develop competence; 
+
+•  monitor, review and evaluate their progress and improve their learning, for 
+example self-evaluate performance and understanding; identify personal 
+strengths and areas for improvement; seek support when required; and 
+•  effectively manage their time, for example identify and prioritise research to 
+
+meet deadlines and complete controlled assessment.  
+
+Working with Others 
+
+Students should be able to: 
+
+•  learn with and from others through co-operation, for example engage in 
+discussions; express and explain opinions; challenge the opinions and 
+interpretations of others; 
+
+•  participate in effective teams and accept responsibility for achieving collective 
+
+goals, for example participate constructively in group discussions to explore texts 
+and work collaboratively on tasks with shared goals but individual 
+accountability; and 
+
+•  listen actively to others and influence group thinking and decision-making, 
+
+taking account of others’ opinions, for example prepare a group presentation on 
+a poem, through initial discussion and debate of individual viewpoints, taking 
+responsibility for a specific role in the task. 
+
+Version 3: 02 May 2018 
+
+20 
+
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Problem Solving 
+
+Students should be able to: 
+
+•  identify and analyse relationships and patterns, for example understand 
+
+comparisons and links between styles that the poets use to express meaning and 
+achieve effects;  
+
+•  propose justified explanations, for example use textual evidence to justify a 
+
+viewpoint on a character from a novel;  
+
+•  reason, form opinions and justify their views, for example analyse language in 
+
+an unseen prose extract; 
+
+•  analyse critically and assess evidence to understand how information or 
+
+evidence can be used to serve different purposes or agendas, for example 
+engage in debate on the effectiveness of a writer’s narrative technique, arguing 
+an individual viewpoint;  
+
+•  explore unfamiliar views without prejudice, for example in group discussion, 
+listen and respond to others’ views on characters, themes and ideas; and 
+
+•  weigh up options and justify decisions, for example explain and illustrate their 
+
+interpretation of a character in a play. 
+
+Although not referred to separately as a statutory requirement at Key Stage 4 in the 
+Northern Ireland Curriculum, Managing Information and Being Creative may also 
+remain relevant to learning. 
+
+Version 3: 02 May 2018 
+
+21 
+
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+8  Links and Support 
+
+8.1  Support 
+The following resources are available to support this specification: 
+
+•  our English Literature microsite at www.ccea.org.uk and 
+•  specimen assessment materials. 
+
+We also intend to provide: 
+
+•  past papers;  
+•  mark schemes; 
+•  Chief Examiner’s reports; 
+•  Principal Moderator’s reports; 
+•  guidance on progression from Key Stage 3; 
+•  planning frameworks;  
+•  centre support visits;  
+•  support days for teachers;  
+•  agreement trials;  
+•  controlled assessment guidance for teachers;  
+•  controlled assessment guidance for candidates;  
+•  a resource list; and 
+•  exemplification of examination performance. 
+
+8.2  Examination entries 
+Entry codes for this subject and details on how to make entries are available on our 
+Qualifications Administration Handbook microsite, which you can access at 
+www.ccea.org.uk 
+
+Alternatively, you can telephone our Examination Entries, Results and Certification 
+team using the contact details provided. 
+
+8.3  Equality and inclusion 
+We have considered the requirements of equality legislation in developing this 
+specification and designed it to be as free as possible from ethnic, gender, religious, 
+political and other forms of bias. 
+
+GCSE qualifications often require the assessment of a broad range of competences. 
+This is because they are general qualifications that prepare students for a wide range 
+of occupations and higher level courses. 
+
+During the development process, an external equality panel reviewed the 
+specification to identify any potential barriers to equality and inclusion. Where 
+appropriate, we have considered measures to support access and mitigate barriers. 
+
+Version 3: 02 May 2018 
+
+22 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+We can make reasonable adjustments for students with disabilities to reduce 
+barriers to accessing assessments. For this reason, very few students will have a 
+complete barrier to any part of the assessment. 
+
+It is important to note that where access arrangements are permitted, they must not 
+be used in any way that undermines the integrity of the assessment. You can find 
+information on reasonable adjustments in the Joint Council for Qualifications 
+document Access Arrangements and Reasonable Adjustments, available at 
+www.jcq.org.uk 
+
+8.4  Contact details 
+If you have any queries about this specification, please contact the relevant CCEA 
+staff member or department: 
+
+•  Specification Support Officer: Joan Jennings 
+
+(email: jjennings@ccea.org.uk) 
+
+•  Education Manager for Units 1 and 2: Olivia McNeill 
+
+(email: omcneill@ccea.org.uk) 
+
+•  Education Manager for Unit 3: Ryan McAuley 
+
+(email: rmcauley@ccea.org.uk) 
+
+•  For a full list of contacts within CCEA visit our website at 
+
+www.ccea.org.uk/examiner-centre-support/examinations-support/key-contacts   
+
+Version 3: 02 May 2018 
+
+23 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Appendix 1 
+
+Glossary of Terms for Controlled Assessment Regulations 
+
+Term 
+
+Definition 
+
+Component  
+
+Controlled assessment 
+
+External assessment 
+
+Formal supervision  
+(High level of control) 
+
+A discrete, assessable element within a controlled 
+assessment/qualification that is not itself formally 
+reported and for which the awarding organisation 
+records the marks 
+
+May contain one or more tasks 
+
+A form of internal assessment where the control 
+levels are set for each stage of the assessment 
+process: task setting, task taking, and task marking 
+
+A form of independent assessment in which 
+question papers, assignments and tasks are set by 
+the awarding organisation, taken under specified 
+conditions (including detailed supervision and 
+duration) and marked by the awarding 
+organisation 
+
+The candidate must be in direct sight of the 
+supervisor at all times. Use of resources and 
+interaction with other candidates is tightly 
+prescribed. 
+
+Informal supervision  
+(Medium level of control) 
+
+Questions/Tasks are outlined, the use of resources 
+is not tightly prescribed and assessable outcomes 
+may be informed by group work.   
+
+Supervision is confined to: 
+
+•  ensuring that the contributions of individual 
+candidates are recorded accurately; and  
+•  ensuring that plagiarism does not take place.  
+
+The supervisor may provide limited guidance to 
+candidates. 
+
+Requirements are clearly specified, but some work 
+may be completed without direct supervision and 
+will not contribute directly to assessable 
+outcomes. 
+
+Limited supervision  
+(Limited level of control) 
+
+Version 3: 02 May 2018 
+
+24 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Term 
+
+Definition 
+
+Mark scheme 
+
+A scheme detailing how credit is to be awarded in 
+relation to a particular unit, component or task 
+
+Normally characterises acceptable answers or 
+levels of response to questions/tasks or parts of 
+questions/tasks and identifies the amount of 
+credit each attracts 
+
+May also include information about unacceptable 
+answers 
+
+A discrete element of external or controlled 
+assessment that may include examinations, 
+assignments, practical activities and projects 
+
+Task  
+
+Task marking   
+
+Specifies the way in which credit is awarded for 
+candidates’ outcomes 
+
+Involves the use of mark schemes and/or marking 
+criteria produced by the awarding organisation 
+
+Task setting 
+
+The specification of the assessment requirements 
+
+Task taking 
+
+Unit 
+
+Tasks may be set by awarding organisations 
+and/or teachers. Teacher-set tasks must be 
+developed in line with awarding organisation 
+specified requirements. 
+
+The conditions for candidate support and 
+supervision, and the authentication of candidates’ 
+work 
+
+Task taking may involve different parameters from 
+those used in traditional written examinations. For 
+example, candidates may be allowed supervised 
+access to sources such as the internet. 
+
+The smallest part of a qualification that is formally 
+reported 
+
+May comprise separately assessed components 
+
+Version 3: 02 May 2018 
+
+25 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Appendix  2  
+
+Additional Details on Texts for Unit 2: The Study of Drama and 
+Poetry 
+
+Prescribed editions for Section A: Drama 
+
+Dramatist 
+
+Title 
+
+Publisher 
+
+ISBN Number 
+
+Sean O’Casey 
+
+Three Dublin Plays 
+
+Faber & Faber 
+
+9780571195527 
+
+J B Priestley 
+
+An Inspector Calls 
+
+Heinemann 
+Plays for 14-16+ 
+
+9780435232825 
+
+Brian Friel 
+
+Philadelphia, Here I Come! 
+
+Faber & Faber 
+
+0571085865 
+
+Willy Russell 
+
+Blood Brothers 
+
+R C Sherriff 
+
+Journey’s End 
+
+Simon Stephens  The Curious Incident of the 
+
+Dog in the Night-Time 
+
+Methuen 
+Drama 
+
+Samuel French 
+(London) or 
+Penguin 
+
+Methuen 
+Drama 
+
+9780413767707 
+
+0573040036 
+
+9780141183268 
+
+9781408185216 
+
+Thornton 
+Wilder 
+
+Our Town 
+
+Penguin 
+
+9780141184586 
+
+Prescribed texts for Section B: Poetry 
+
+Anthology One: IDENTITY  
+
+Sonnet 29 
+Dover Beach 
+Invictus 
+The Road Not Taken 
+Piano 
+Prayer Before Birth 
+I Remember, I Remember 
+Catrin 
+Belfast Confetti 
+In Mrs Tilscher’s Class 
+Kid 
+Here 
+Docker 
+Genetics 
+Efface 
+
+Version 3: 02 May 2018 
+
+26 
+
+William Shakespeare 
+Matthew Arnold 
+William Ernest Henley 
+Robert Frost 
+D H Lawrence 
+Louis MacNeice 
+Philip Larkin 
+Gillian Clarke 
+Ciaran Carson 
+Carol Ann Duffy 
+Simon Armitage 
+R S Thomas 
+Seamus Heaney 
+Sinéad Morrissey 
+Paul Maddern 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Anthology Two: RELATIONSHIPS 
+
+On My First Son 
+Sonnet 130 
+How do I love thee? 
+To His Coy Mistress 
+The Laboratory 
+Remember 
+When You Are Old 
+I carry your heart 
+Funeral Blues 
+Long Distance II 
+Wild Oats 
+Symptoms of Love 
+Before you were Mine 
+Clearances 7: In the last minutes 
+I am very bothered 
+
+Anthology Three: CONFLICT 
+
+The Charge of the Light Brigade 
+Vitaï Lampada 
+The Man He Killed 
+Who’s for the Game? 
+Easter Monday (In Memoriam E.T.) (1917) 
+Anthem for Doomed Youth 
+An Irish Airman Foresees His Death 
+What lips my lips have kissed, and where,  
+
+and why (Sonnet XLIII) 
+
+Vergissmeinnicht 
+Bayonet Charge 
+Requiem for the Croppies  
+Mametz Wood  
+Last Post 
+Poppies 
+Out of the Blue – 12 
+
+Ben Jonson 
+William Shakespeare 
+Elizabeth Barrett Browning 
+Andrew Marvell 
+Robert Browning 
+Christina Rossetti 
+W B Yeats 
+E E Cummings  
+W H Auden 
+Tony Harrison 
+Philip Larkin  
+Robert Graves 
+Carol Ann Duffy 
+Seamus Heaney  
+Simon Armitage 
+
+Alfred, Lord Tennyson 
+Henry Newbolt 
+Thomas Hardy 
+Jessie Pope 
+Eleanor Farjeon 
+Wilfred Owen 
+W B Yeats 
+Edna St. Vincent Millay 
+
+Keith Douglas 
+Ted  Hughes 
+Seamus Heaney 
+Owen Sheers 
+Carol Ann Duffy 
+Jane Weir 
+Simon Armitage 
+
+Version 3: 02 May 2018 
+
+27 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Appendix 3 
+
+Controlled Assessment Themes and Tasks for  
+Unit 3: The Study of Shakespeare  
+
+We replace the tasks for Unit 3 each year. Below are the themes for first teaching in 
+September 2017 and for first moderation in 2019. Centres must ensure that the 
+theme selected is appropriate to the moderation date. For themes and tasks please 
+see the Task List in the Controlled Assessment section of the English Literature 
+microsite at www.ccea.org.uk 
+
+Theme 1: Conflict  
+
+or 
+
+Theme 2: Love  
+
+List of tasks 
+Candidates must complete one of the four options below. 
+
+1.  Examine the way Shakespeare presents the theme of conflict in your chosen 
+
+play. You should: 
+
+•  communicate a response to and understanding of meanings and features 
+
+identified in the play; 
+
+•  identify dramatic methods, show understanding of them and comment on 
+
+them; and 
+
+•  provide contextual information to enhance understanding of the play. 
+
+2.  Examine the way Shakespeare presents conflict between characters in your 
+
+chosen play. You should: 
+
+•  communicate a response to and understanding of meanings and features 
+
+identified in the play; 
+
+•  identify dramatic methods, show understanding of them and comment on 
+
+them; and 
+
+•  provide contextual information to enhance understanding of the play. 
+
+3.  Examine the way Shakespeare presents the theme of love in your chosen play. 
+
+You should: 
+
+•  communicate a response to and understanding of meanings and features 
+
+identified in the play; 
+
+•  identify dramatic methods, show understanding of them and comment on 
+
+them; and 
+
+•  provide contextual information to enhance understanding of the play. 
+
+Version 3: 02 May 2018 
+
+28 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+4.  Examine the way Shakespeare presents love between characters in your chosen 
+
+play. You should: 
+
+•  communicate a response to and understanding of meanings and features 
+
+identified in the play; 
+
+•  identify dramatic methods, show understanding of them and comment on 
+
+them; and 
+
+•  provide contextual information to enhance understanding of the play. 
+
+Version 3: 02 May 2018 
+
+29 
+
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Appendix 4 
+
+Assessment Criteria for Unit 3: The Study of Shakespeare 
+
+Band 
+
+General Criteria 
+
+AO1 (Interpretation) 
+
+1: Very Little 
+(1–8 marks) 
+
+2: Emerging 
+(9–16 marks) 
+
+3: Competent 
+(17–24 marks) 
+
+Shows basic awareness of the play, outlining 
+narrative and selecting some details. There 
+may be a little awareness of contexts. Writing 
+demonstrates a basic control of form, 
+organisation and accuracy (including spelling, 
+punctuation and grammar). 
+
+Attempts to engage with the play, methods 
+and contexts, to link them and to reflect on 
+them. Discusses explicit meanings. Writing 
+demonstrates a general control of form, 
+organisation and accuracy (including spelling, 
+punctuation and grammar). 
+
+Engages with the play, methods and contexts, 
+links them and explains their own views. 
+Discusses explicit and some implicit meanings. 
+Writing demonstrates a competent control of 
+form, and competent organisation and 
+accuracy (including spelling, punctuation and 
+grammar). 
+
+AO2 (Dramatic Methods, 
+Form and Language) 
+
+AO4 (Context) 
+
+Identifies dramatic 
+methods with basic 
+understanding. 
+
+Provides contextual 
+information with some 
+basic comment. 
+
+Communicates a basic 
+understanding of and 
+response to meanings 
+identified in the play. 
+
+Communicates a general 
+response to and 
+understanding of meanings 
+identified in the play. 
+
+Identifies a few dramatic 
+methods with a general 
+understanding of their 
+relevance. 
+
+Provides contextual 
+information with 
+straightforward comment. 
+
+Communicates a 
+competent response to and 
+understanding of meanings 
+identified in the play. 
+
+Identifies quite a few 
+dramatic methods with 
+clear understanding and a 
+more deliberate attempt to 
+comment on them. 
+
+Provides competent 
+contextual information and 
+begins to apply it to texts. 
+
+Version 3: 02 May 2018 
+
+30 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Band 
+
+General Criteria 
+
+AO1 (Interpretation) 
+
+4: Good 
+(25–32 marks) 
+
+Explores and analyses the play, methods and 
+contexts and the links between them. 
+Responds in an appropriate form, in a 
+coherent and organised way, with accurate 
+written expression and good spelling, 
+punctuation and grammar. 
+
+Communicates a good, 
+detailed and informed 
+response to and 
+understanding of meanings 
+identified in the play. 
+
+5: Excellent 
+(33–40 marks) 
+
+Responds critically and imaginatively to the 
+play, exploring and evaluating methods and 
+the influence of contexts on the play. Writing 
+is in an appropriate form, clearly constructed, 
+fluent, logical and precise with excellent 
+spelling, punctuation and grammar. 
+
+Communicates a very 
+good, critical response to 
+and understanding of 
+meanings identified in the 
+play.  
+
+AO2 (Dramatic Methods, 
+Form and Language) 
+
+AO4 (Context) 
+
+Identifies a range of 
+dramatic methods and 
+offers analysis of them.  
+
+Provides good contextual 
+information to illuminate 
+understanding of the play. 
+
+Identifies a very good 
+range of dramatic methods 
+and offers very good 
+analysis of them.  
+
+Provides very good 
+contextual information to 
+illuminate understanding 
+of the play. 
+
+Award zero for work not worthy of credit. 
+
+Version 3: 02 May 2018 
+
+31 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE English Literature from September 2017 
+
+Summary of Changes since First Issue 
+
+(Most recent changes are indicated in red on the latest version) 
+
+Revision History  
+Number 
+Version 1 
+Version 2 
+Version 3  
+Version 3 
+Version 3 
+
+Date of Change 
+
+Page Number  Change Made 
+
+N/A 
+19 September 2017 
+2 May 2018 
+2 May 2018 
+2 May 2018 
+
+N/A 
+26 
+9 
+26 
+30, 31 
+
+First issue 
+Publisher added 
+Content added 
+Additional texts added 
+Text edited 
+
+Version 3: 02 May 2018 
+
+32 
+
+ 
+ 
+ 
+
+---page---
+© CCEA 2016
+
+
+---page---

@@ -1,0 +1,3013 @@
+CCEA GCSE Specification in
+Mathematics
+
+Version 2: 8 June 2017
+
+For first teaching from September 2017
+For first assessment in Summer 2018
+For first award in Summer 2019
+Subject Code: 2210
+
+GCSE
+---page---
+
+---page---
+Contents 
+1 
+1.1 
+1.2 
+1.3 
+1.4 
+
+Introduction 
+Aims 
+Key features 
+Prior attainment 
+Classification codes and subject combinations  
+
+2 
+
+3 
+3.1 
+3.2 
+3.3 
+3.4 
+3.5 
+3.6 
+3.7 
+3.8 
+
+4 
+4.1 
+4.2 
+4.3 
+4.4 
+4.5 
+4.6 
+
+5 
+
+6 
+6.1 
+6.2 
+
+7 
+7.1 
+7.2 
+7.3 
+7.4 
+
+Specification at a Glance 
+
+Subject Content 
+Unit M1: Foundation Tier 
+Unit M5: Foundation Tier Completion Test 
+Unit M2: Foundation Tier  
+Unit M6: Foundation Tier Completion Test 
+Unit M3: Higher Tier  
+Unit M7: Higher Tier Completion Test 
+Unit M4: Higher Tier  
+Unit M8: Higher Tier Completion Test 
+
+Scheme of Assessment 
+Assessment opportunities 
+Assessment objectives 
+Assessment objective weightings 
+Functional mathematics 
+Reporting and grading 
+Use of calculators 
+
+Grade Descriptions 
+
+Curriculum Objectives  
+Cross-Curricular Skills at Key Stage 4 
+Thinking Skills and Personal Capabilities at Key Stage 4 
+
+Links and Support 
+Support  
+Examination entries 
+Equality and inclusion  
+Contact details 
+
+Summary of Changes Since First Issue 
+
+Version 2: 8 June 2017 
+
+3 
+4 
+4 
+4 
+5 
+
+6 
+
+8 
+8 
+14 
+17 
+20 
+22 
+24 
+26 
+27 
+
+29 
+29 
+29 
+30 
+30 
+31 
+32 
+
+34 
+
+36 
+36 
+38 
+
+40 
+40 
+40 
+40 
+41 
+
+42 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+Subject Code 
+QAN  
+
+2210 
+603/1688/3 
+
+A CCEA Publication © 2017 
+
+This specification is available online at www.ccea.org.uk 
+
+Version 2: 8 June 2017 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Introduction 
+
+1 
+This specification sets out the content and assessment details for our GCSE course in 
+Mathematics. We have designed this specification to meet the requirements of: 
+
+  Northern Ireland GCSE Design Principles;  
+  Northern Ireland GCE and GCSE Qualifications Criteria; and 
+  Northern Ireland Subject Criteria and Requirements for Mathematics. 
+
+First teaching is from September 2017. We will make the first award based on this 
+specification in Summer 2019. 
+
+This specification is a unitised course. The guided learning hours, as for all GCSEs, are 
+120 hours. 
+
+The specification supports the aim of the Northern Ireland Curriculum to empower 
+young people to achieve their potential and to make informed and responsible 
+decisions throughout their lives, as well as its objectives: 
+
+  to develop the young person as an individual; 
+  to develop the young person as a contributor to society; and 
+  to develop the young person as a contributor to the economy and environment. 
+
+If there are any major changes to this specification, we will notify centres in writing. 
+The online version of the specification will always be the most up to date; to view 
+and download this please go to www.ccea.org.uk 
+
+Version 2: 8 June 2017 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+1.1  Aims 
+This specification aims to encourage students to: 
+
+  develop fluent knowledge, skills and understanding of mathematical methods and 
+
+concepts; 
+
+  acquire, select and apply mathematical techniques to solve problems; 
+  reason mathematically, make deductions and inferences and draw conclusions; 
+
+and 
+
+  comprehend, interpret and communicate mathematical information in a variety of 
+
+forms appropriate to the information and context. 
+
+1.2  Key features 
+The following are important features of this specification.  
+
+  It offers opportunities to build on the skills and capabilities developed through the 
+
+delivery of the Northern Ireland Curriculum at Key Stage 3. 
+
+  It provides a strong foundation for progression to GCSE Further Mathematics 
+
+and/or AS level Mathematics and for other disciplines where understanding and 
+application of mathematics is essential. 
+
+  It gives students the appropriate mathematical skills, knowledge and 
+
+understanding to help them progress to further academic and vocational study 
+and to employment. 
+
+  This specification has two tiers: Foundation and Higher. 
+  Each tier offers a choice of units that are suited to a wide range of abilities and 
+
+enable students to demonstrate achievement. 
+
+  At Foundation Tier, students can achieve a Level 1 or Level 2 in Functional 
+
+Mathematics as well as a grade in GCSE Mathematics. 
+
+  The assessment model enables students to monitor their progress and offers 
+
+opportunities to improve their results. 
+
+  Each assessment unit gives students enough time to consider various  
+
+problem-solving strategies and to decide on the best approach. 
+
+1.3  Prior attainment 
+This specification builds on the knowledge, understanding and skills developed 
+through the statutory requirements for Mathematics (including Financial Capability) 
+in the Northern Ireland Curriculum at Key Stage 3. Students do not need to have 
+reached a particular level before beginning to study this specification. 
+
+Version 2: 8 June 2017 
+
+4 
+
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+1.4  Classification codes and subject combinations 
+Every specification has a national classification code that indicates its subject area. 
+The classification code for this qualification is 2210. 
+
+Please note that if a student takes two qualifications with the same classification 
+code, schools, colleges and universities that they apply to may take the view that 
+they have achieved only one of the two GCSEs. The same may occur with any two 
+GCSE qualifications that have a significant overlap in content, even if the 
+classification codes are different. Because of this, students who have any doubts 
+about their subject combinations should check with the schools, colleges and 
+universities that they would like to attend before beginning their studies. 
+
+Students who enter for this GCSE may also enter for GCSE Further Mathematics and 
+GCSE Statistics in the same examination series. 
+
+Version 2: 8 June 2017 
+
+5 
+
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+2  Specification at a Glance 
+The tables below and on the next page summarise the structure of this GCSE course. 
+All units address the three assessment objectives and, where appropriate, questions 
+may require students to know and use problem-solving strategies. Each written 
+paper has a range of question types. Questions are set in both mathematical and  
+non-mathematical contexts. Students take two units, one from M1, M2, M3 or M4 
+and one from M5, M6, M7 or M8. To receive an award, one of these must be a 
+completion test. Recommended pathways are summarised below. 
+
+Foundation Tier Option 1 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Unit M1: 
+Foundation Tier 
+
+External written examination 
+with calculator 
+
+45% 
+
+1 hour 45 mins 
+
+Unit M5: 
+Foundation Tier 
+Completion Test  
+
+Two external written 
+examinations: 
+•  Paper 1 without calculator 
+  1 hour  
+
+55% 
+
+Summer from 
+2018 and 
+January from 
+2019 
+
+Summer from 
+2019 and 
+January from 
+2020 
+
+•  Paper 2 with calculator 
+  1 hour  
+
+Foundation Tier Option 2 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Unit M2: 
+Foundation Tier 
+
+External written examination 
+with calculator 
+
+45% 
+
+1 hour 45 mins 
+
+Unit M6: 
+Foundation Tier 
+Completion Test  
+
+Two external written 
+examinations: 
+•  Paper 1 without calculator 
+
+55% 
+
+1 hour 
+
+•  Paper 2 with calculator 
+  1 hour 
+
+Summer from 
+2018 and 
+January from 
+2019 
+
+Summer from 
+2019 and 
+January from 
+2020 
+
+Version 2: 8 June 2017 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Higher Tier Option 1 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Unit M3: 
+Higher Tier 
+
+External written examination 
+with calculator 
+
+45% 
+
+2 hours 
+
+Unit M7: 
+Higher Tier 
+Completion Test  
+
+Two external written 
+examinations: 
+•  Paper 1 without calculator 
+  1 hour 15 mins 
+
+55% 
+
+Summer from 
+2018 and 
+January from 
+2019 
+
+Summer from 
+2019 and 
+January from 
+2020 
+
+•  Paper 2 with calculator 
+  1 hour 15 mins 
+
+Higher Tier Option 2 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Unit M4:  
+Higher Tier 
+
+External written examination 
+with calculator 
+
+45% 
+
+2 hours 
+
+Unit M8: 
+Higher Tier 
+Completion Test  
+
+Two external written 
+examinations: 
+•  Paper 1 without calculator 
+  1 hour 15 mins 
+
+55% 
+
+Summer from 
+2018 and 
+January 2019 
+
+Summer from 
+2019 and 
+January from 
+2020 
+
+•  Paper 2 with calculator 
+  1 hour 15 mins 
+
+Students must take at least 40 percent of the assessment (based on unit weightings) 
+at the end of the course as terminal assessment. 
+
+Version 2: 8 June 2017 
+
+7 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3  Subject Content 
+We have divided this course into eight units. The content of each unit and the 
+respective learning outcomes appear below. 
+
+An important element of the revised GCSE Mathematics is the assessment and 
+reporting of Functional Mathematics in the Foundation Tier. Functional Mathematics 
+refers to the skills and abilities students need to develop as a young person and as an 
+individual, as a contributor to society and as a contributor to the economy and 
+environment. These skills enable learners to operate confidently, effectively and 
+independently in education, work and everyday life.  
+
+3.1  Unit M1: Foundation Tier 
+This unit targets grades D, E, F and G at GCSE level and Level 1 in Functional 
+Mathematics. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  use the 4 operations applied to positive and negative 
+
+integers, including efficient written methods; 
+
+  order positive and negative integers, decimals and 
+
+fractions; 
+
+  use symbols =, ≠, <, >,    and    ; 
+
+  use calculators effectively and efficiently; 
+
+  understand and use conventional notation for the priority 
+
+of operations, including brackets, powers, roots and 
+reciprocals; 
+
+  recognise and use relationships between operations, 
+
+including inverse operations; 
+
+  use index notation for squares, cubes and powers of 10; 
+
+  use the concepts and vocabulary of factor, multiple, 
+common factor, common multiple and prime; and 
+
+  use the terms square, positive and negative square root, 
+
+cube and cube root. 
+
+Version 2: 8 June 2017 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra (cont.) 
+
+Students should be able to: 
+
+  understand place value and decimal places; 
+
+  read, write and compare decimals up to three decimal 
+
+places; 
+
+  add, subtract, multiply and divide decimals up to 3 decimal 
+
+places; 
+
+  round to a specified or appropriate degree of accuracy, 
+
+number of decimal places or 1 significant figure, including a 
+given power of 10; 
+
+  use correct decimal notation when working with money; 
+
+  understand and use equivalent fractions; 
+
+  write a simple fraction as a terminating decimal; 
+
+  add and subtract simple fractions and simple mixed 
+
+numbers; 
+
+  calculate a fraction of a quantity; 
+
+  express one quantity as a fraction of another; 
+
+  understand that percentage means number of parts per 
+
+100; 
+
+  calculate a percentage of a quantity; 
+
+  express one quantity as a percentage of another; 
+
+  calculate percentage increase/decrease; and 
+
+  use equivalences between fractions, decimals and 
+
+percentages in a variety of contexts. 
+
+Version 2: 8 June 2017 
+
+9 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra (cont.) 
+
+Students should be able to: 
+
+  calculate with money and solve simple problems in the 
+
+context of finance, for example profit and loss, discount, 
+wages and salaries, bank accounts, simple interest, 
+budgeting, debt, annual percentage rate (APR) and annual 
+equivalent rate (AER); 
+
+  distinguish the different roles that letter symbols play in 
+
+algebra, using the correct notation; 
+
+  understand and use the concepts and vocabulary of 
+
+expressions, equations, formulae, inequalities, terms and 
+factors; 
+
+  interpret simple expressions as functions with inputs and 
+
+outputs; 
+
+  simplify and manipulate algebraic expressions by collecting 
+
+like terms and multiplying a constant over a bracket; 
+
+  manipulate algebraic expressions by taking out common 
+
+factors that are constants; 
+
+  write simple formulae and expressions from real-life 
+
+contexts; 
+
+  substitute numbers into formulae (which may be expressed 
+
+in words or algebraically) and expressions; 
+
+  use standard formulae; 
+
+  set up and solve linear equations in one unknown; 
+
+  work with co-ordinates in all 4 quadrants; 
+
+  recognise and plot equations that correspond to straight 
+
+line graphs in the co-ordinate plane; and 
+
+  construct and interpret linear graphs in real world contexts. 
+
+Version 2: 8 June 2017 
+
+10 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Geometry and 
+measures  
+
+Students should be able to: 
+
+  use conventional terms and notations such as points, lines, 
+
+vertices, edges, parallel lines, perpendicular lines, right 
+angles, polygons, regular polygons and polygons with 
+reflection and/or rotation symmetries;  
+
+  use the standard conventions for labelling and referring to 
+
+the sides and angles of shapes; 
+
+  draw diagrams from a written description; 
+
+  apply the properties of angles: 
+−  at a point;  
+−  at a point on a straight line; and  
+−  vertically opposite;  
+
+  understand and use alternate and corresponding angles on 
+
+parallel lines; 
+
+  identify and apply circle definitions and properties, 
+
+including centre, radius, chord, diameter and 
+circumference; 
+
+  apply the properties and definitions of triangles and 
+
+quadrilaterals, including square, rectangle, parallelogram, 
+trapezium, and kite and rhombus; 
+
+  identify properties of the faces, surfaces, edges and 
+
+vertices of cubes, cuboids, prisms, cylinders, pyramids, 
+cones and spheres; 
+
+  draw and interpret 2D representations of 3D shapes, for 
+
+example nets, plans and elevations; 
+
+  understand and use metric units of measurement; 
+
+  make sensible estimates of a range of measures; 
+
+  convert metric measurements from one unit to another; 
+
+and 
+
+  solve problems involving length, area, volume/capacity, 
+
+mass, time, and temperature. 
+
+Version 2: 8 June 2017 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Geometry and 
+measures (cont.) 
+
+Students should be able to: 
+
+  measure line segments and angles in geometric figures; 
+
+  use compound measures/units such as speed, heart beats 
+
+per minute and miles per gallon;  
+
+  calculate perimeters and areas of triangles and rectangles 
+and simple compound shapes made from triangles and 
+rectangles; 
+
+  calculate circumferences and areas of circles; 
+
+  calculate surface area and volumes of cubes and cuboids; 
+
+Handling data 
+
+  understand and use the handling data cycle to solve 
+
+problems; 
+
+  understand what is meant by a sample and a population; 
+
+  understand simple random sampling and the effect of 
+
+sample size on the reliability of conclusions; 
+
+  design an experiment or survey to test hypotheses; 
+
+  design data-collection sheets, distinguishing between 
+
+different types of data; 
+
+  identify possible sources of bias; 
+
+  sort, classify and tabulate qualitative (categorical) data and 
+discrete or continuous quantitative data, including the use 
+of 2 circle Venn diagrams to sort data; 
+
+  extract data from printed tables and lists; 
+
+  design and use two-way tables for discrete and grouped data; 
+
+  find mean, median, mode and range from a list of values 
+
+and understand their uses; and 
+
+  calculate mean from an ungrouped frequency table and 
+
+identify the mode and median. 
+
+Version 2: 8 June 2017 
+
+12 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Handling data 
+(cont.) 
+
+Students should be able to: 
+
+  construct and interpret a wide range of graphs and 
+diagrams including frequency tables and diagrams, 
+pictograms, bar charts, pie charts, line graphs, frequency 
+trees and flow charts, recognising that graphs may be 
+misleading; 
+
+  examine data to find patterns and exceptions; 
+
+  compare distributions and make inferences; and 
+
+  plot and interpret scatter diagrams and recognise 
+
+correlation. 
+
+Version 2: 8 June 2017 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.2  Unit M5: Foundation Tier Completion Test 
+This unit targets grades D, E, F and G at GCSE level.  
+
+Students should know the content of Unit M1 before taking this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  solve problems involving whole numbers, fractions, 
+
+decimals and percentages without a calculator; 
+
+  estimate answers and check calculations using 
+
+approximation and estimation; 
+
+  use ratio notation, including reduction to its simplest form 
+
+and its various links to fraction notation; 
+
+  divide a quantity in a given ratio; 
+
+  apply ratio and proportion to real-life contexts and 
+
+problems such as conversion, best-buy, comparison, 
+scaling, mixing, concentrations and exchange rates; 
+
+  recognise and use sequences of, for example, triangular, 
+
+square and cube numbers; 
+
+  generate terms of a sequence using term-to-term or a 
+
+position-to-term rule; and 
+
+  plot and interpret graphs modelling real situations, for 
+example conversion graphs, distance/time graphs and 
+intersecting travel graphs. 
+
+Version 2: 8 June 2017 
+
+14 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Geometry and 
+measures 
+
+Students should be able to: 
+
+  interpret scales on a range of measuring instruments and 
+
+recognise the continuous nature of measure and 
+approximate nature of measurement; 
+
+  know and use imperial measures still in common use and 
+
+their approximate metric equivalents; 
+
+  use and interpret maps, scale factors and scale drawings;  
+
+  use the sum of angles in a triangle, for example to deduce 
+
+the angle sum in any polygon; 
+
+  describe and transform 2D shapes using single 
+
+transformations; 
+
+  describe and transform 2D shapes using reflections about 
+
+the x and y axes; 
+
+  describe and transform 2D shapes using single rotations 
+
+about the origin; 
+
+  describe and transform 2D shapes using translations; 
+
+  describe and transform 2D shapes using enlargements by a 
+
+positive whole number scale factor; and 
+
+  draw triangles and other 2D shapes using a ruler and 
+
+protractor. 
+
+Version 2: 8 June 2017 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+  Learning Outcomes 
+
+Handling data 
+
+Students should be able to: 
+
+  understand and use the vocabulary of probability,  
+
+including notions of uncertainty and risk; 
+
+  use the terms fair, random, evens, certain, likely, unlikely 
+
+and impossible; 
+
+  understand and use the probability scale from 0 to 1; 
+
+  list all outcomes for single events, and for two successive 
+
+events; 
+
+  apply systematic listing strategies; 
+
+  work out probabilities expressed as fractions or decimals 
+
+from simple experiments with equally likely outcomes and 
+simple combined events; 
+
+  identify different mutually exclusive outcomes and know 
+
+that the sum of the probabilities of all these outcomes is 1; 
+
+  understand the probability of an event not occurring is one 
+
+minus the probability that it occurs; and 
+
+  use probabilities to calculate expectation. 
+
+Version 2: 8 June 2017 
+
+16 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.3  Unit M2: Foundation Tier 
+This unit targets grades C*, C, D, E, F and G at GCSE Level and Level 2 in Functional 
+Mathematics. 
+
+Students should know the content of Unit M1 before taking this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  use index notation and index laws for positive, whole 
+
+number powers; 
+
+  use the concepts and vocabulary of divisor, highest 
+
+common factor, least (lowest) common multiple and prime 
+factor decomposition; 
+
+  add, subtract, multiply and divide decimals of any size; 
+
+  round to a specified or appropriate number of significant 
+
+figures; 
+
+  recognise that recurring decimals are exact fractions and 
+
+that some exact fractions are recurring decimals; 
+
+  add, subtract, multiply and divide fractions, including 
+
+mixed numbers; 
+
+  use percentage and repeated proportional change; 
+
+  calculate with money and solve problems in a finance 
+context, for example compound interest, insurance, 
+taxation, mortgages and investments; 
+
+  simplify and manipulate algebraic expressions by 
+
+multiplying a single term over a bracket; and 
+
+  manipulate algebraic expressions by taking out common 
+
+factors that are terms. 
+
+Version 2: 8 June 2017 
+
+17 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra (cont.) 
+
+Students should be able to: 
+
+  set up and solve linear equations in one unknown, 
+
+including those with the unknown on both sides of the 
+equation and equations of the form: 
+
+𝑥𝑥
+  find the midpoint and length of a line given in 2D  
+4
+
++ 3 = 7
+
+co-ordinates; 
+
+  find and interpret gradients and intercepts of linear graphs, 
+for example plot and interpret the graph of the cost of car 
+hire at £40 per day plus a cost of 20 p per mile; 
+
+Geometry and 
+measures 
+
+  use compound measures or units such as density; 
+
+  calculate perimeters and areas of kite, parallelogram, 
+
+rhombus and trapezium; 
+
+  calculate perimeters and areas of composite shapes; 
+
+  calculate volumes of right prisms; and 
+
+  use Pythagoras’ theorem in 2D problems. 
+
+Version 2: 8 June 2017 
+
+18 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Handling data 
+
+Students should be able to: 
+
+  use 3 circle Venn diagrams to sort data; 
+
+  estimate mean from a grouped frequency distribution; 
+
+  identify the modal class and the median class from a 
+
+grouped frequency distribution; 
+
+  draw and/or use lines of best fit by eye, understanding 
+
+what these lines represent; 
+
+  draw conclusions from scatter diagrams; 
+
+  use terms such as positive correlation, negative correlation 
+
+and little or no correlation; 
+
+  interpolate and extrapolate from data and know the 
+
+dangers of doing so;  
+
+  identify outliers; and 
+
+  appreciate that correlation does not imply causality. 
+
+Version 2: 8 June 2017 
+
+19 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.4  Unit M6: Foundation Tier Completion Test 
+This unit targets grades C*, C, D, E, F and G at GCSE level. 
+
+Students should know the content of Units M1, M2 and M5 before taking this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  understand the principles of number systems; 
+
+  convert numbers from decimal to binary (base 2) and vice 
+
+versa; 
+
+  use index laws in algebra for positive powers; 
+
+  use systematic trial and improvement to find approximate 
+solutions of equations where there is no simple analytical 
+method of solving them; 
+
+  solve linear inequalities in one variable, and represent the 
+
+solution set on a number line; 
+
+  change the subject of a simple formula; 
+
+  find the nth term of a sequence where the rule is linear; 
+
+  solve two linear simultaneous equations graphically; and 
+
+  generate points and plot graphs of simple quadratic 
+
+functions and use these to find approximate solutions for 
+points of intersection with lines of the form 
+only. 
+
+𝑦𝑦 = ±
+
+𝑎𝑎 
+
+Version 2: 8 June 2017 
+
+20 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Geometry and 
+measures 
+
+Students should be able to:  
+
+  understand and use bearings;  
+
+  calculate and use the sums of the interior and exterior 
+
+angles of polygons; 
+
+  distinguish properties that are preserved under particular 
+
+transformations; 
+
+  describe and transform 2D shapes using reflections in lines 
+
+parallel to the x or y axis; 
+
+  describe and transform 2D shapes using rotations about 
+
+any point; 
+
+  describe and transform 2D shapes using translations, to 
+
+include using vector notation; 
+
+  understand and use the effect of enlargement on perimeter 
+
+and area of shapes; 
+
+  understand the term congruent; 
+
+  use the standard ruler and compass constructions;  
+
+  identify the loci of points, including real life problems; 
+
+Handling data 
+
+  systematically list all outcomes for single events and for 
+
+two successive events;  
+
+  understand and use estimates or measures of probability 
+
+from relative frequency; 
+
+  compare experimental data and theoretical probabilities; 
+
+and 
+
+  understand that increasing sample size generally leads to 
+
+better estimates of probability. 
+
+Version 2: 8 June 2017 
+
+21 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.5  Unit M3: Higher Tier  
+This unit targets grades B, C*, C, D and E at GCSE level. 
+
+Students should know the content of Units M1 and M2 before taking this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  find the least common multiples (LCM) and highest 
+
+common factor (HCF) of numbers written as the product of 
+their prime factors; 
+
+  find the original quantity, given the result of a proportional 
+
+change; 
+
+  calculate the upper and lower bounds in calculations 
+
+involving addition and multiplication of numbers expressed 
+to a given degree of accuracy; 
+
+  know the difference between an equation and an identity; 
+
+  multiply two linear expressions; 
+
+  factorise quadratic expressions of the form: 
+
+  factorise using the difference of two squares; 
+𝑥𝑥
+
++ 𝑏𝑏𝑥𝑥 + 𝑐𝑐 
+
+2
+
+  add or subtract algebraic fractions, for example simplify: 
+
+4𝑥𝑥 + 3
++
+  simplify, multiply and divide algebraic fractions with linear 
+10
+or quadratic numerators and denominators; 
+
+6𝑥𝑥 − 5
+5
+
+  set up and solve linear equations of the form:  
+
+•  set up and solve quadratic equations using factors. 
++
+
+=
+
+4𝑥𝑥 + 3
+10
+
+6𝑥𝑥 − 5
+5
+
+13
+2
+
+Version 2: 8 June 2017 
+
+22 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra (cont.) 
+
+Students should be able to: 
+
+  understand that the form 
+
+line and that 
+of the 
+
+ – intercept; 
+𝑚𝑚
+
+ is the gradient of the line and 
+
+𝑦𝑦 = 𝑚𝑚𝑥𝑥 + 𝑐𝑐
+
+𝑐𝑐
+
+ represents a straight 
+ is the value 
+
+  find the equation of a line through two given points or 
+
+𝑦𝑦
+
+through one point with a given gradient; 
+
+  understand and use the gradients of parallel lines; 
+
+Geometry and 
+measures 
+
+  identify and apply circle definitions and properties, 
+
+including tangent, arc, sector and segment; 
+
+  use compound measures or units such as pressure; 
+
+  solve mensuration problems that involve arc length and 
+area of sector, surface area of a cylinder and volume and 
+surface area of a cone and sphere; 
+
+  understand and use the trigonometric ratios of sine, cosine 
+and tangent to solve 2D problems, including those involving 
+angles of elevation and depression; 
+
+Handling data 
+
+  calculate quartiles and interquartile range from a list of 
+
+values and understand their uses; 
+
+  construct and interpret cumulative frequency tables and 
+
+the cumulative frequency curve;  
+
+  estimate the median, quartiles and interquartile range from 
+a cumulative frequency curve and display information using 
+box plots; and 
+
+  infer properties of populations or distributions from a 
+
+sample and know the limitations of doing so. 
+
+Version 2: 8 June 2017 
+
+23 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.6  Unit M7: Higher Tier Completion Test 
+This unit targets grades B, C*, C, D, and E at GCSE level. 
+
+Students should know the content of Units M1, M2, M3, M5 and M6 before taking 
+this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  use surds and π in exact calculations; 
+
+  use index notation and index laws for zero, positive and 
+
+negative powers; 
+
+  interpret, order and calculate with numbers written in 
+
+standard index form; 
+
+  use index laws in algebra for integer powers; 
+
+  set up and solve two linear simultaneous equations 
+
+algebraically; 
+
+  solve linear inequalities in two variables representing the 
+
+solution set on a graph; 
+
+  change the subject of a formula, including cases where a 
+
+power or root of the subject appears and cases where the 
+subject appears in more than one term; 
+
+  find the nth term of non-linear sequences; 
+
+  recognise, sketch and interpret graphs of linear functions, 
+
+quadratic functions, simple cubic functions and the 
+
+reciprocal function 
+
+ with 
+
+; 
+
+𝑦𝑦 = 𝑎𝑎
+  generate points and plot graphs of simple quadratic 
+𝑥𝑥
+
+𝑥𝑥 ≠ 0
+
+functions and use these to find approximate solutions for 
+points of intersection with lines of the form 
+; 
+and  
+
+𝑦𝑦 = 𝑚𝑚𝑥𝑥 + 𝑐𝑐
+
+  set up equations and solve problems involving direct 
+
+proportion, including graphical and algebraic 
+representations. 
+
+Version 2: 8 June 2017 
+
+24 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Geometry and 
+measures  
+
+Students should be able to: 
+
+  describe and transform 2D shapes using combined 
+
+transformations; 
+
+  describe and transform 2D shapes using reflections in the 
+
+lines 
+
+; 
+
+y = ±
+
+x 
+
+  describe and transform 2D shapes using enlargements by a 
+
+fractional scale factor; 
+
+  understand and use the effect of enlargement on the 
+
+volume of solids; 
+
+  use the relationship between the ratios of lengths and 
+
+areas of similar 2D shapes; 
+
+Handling data  
+
+  use the product rule for counting: if there are m ways of 
+doing one task and for each of these, there are n ways of 
+doing another task, then the total number of ways the two 
+tasks can be done is m × n; 
+
+  know when to add or multiply two probabilities: if A and B 
+
+are mutually exclusive, then the probability of A or B 
+occurring is P(A) + P(B), whereas if A and B are independent 
+events, the probability of A and B occurring is P(A) × P(B); 
+and 
+
+  use tree diagrams to represent successive events that are 
+
+independent. 
+
+Version 2: 8 June 2017 
+
+25 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.7  Unit M4: Higher Tier  
+This unit targets grades A, B, C* and C with an allowable grade D at GCSE level. The 
+A* grade is awarded at subject level and is dependent on the total marks gained 
+from the M4 and M8 assessment units. 
+
+Students should know the content of Units M1, M2, and M3 before taking this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  calculate the upper and lower bounds in calculations 
+
+involving subtraction and division of numbers expressed to 
+a given degree of accuracy; 
+
+  factorise quadratic expressions of the form:  
+
+  add or subtract algebraic fractions with linear 
+
++ 𝑏𝑏𝑥𝑥 + 𝑐𝑐
+denominators, for example simplify: 
+
+𝑎𝑎𝑥𝑥
+
+2
+
+3
+  set up and solve equations such as: 
+2𝑥𝑥 − 1
+
+2
+𝑥𝑥 + 2
+
++
+
+3
+  set up and solve quadratic equations using factors and the 
+2𝑥𝑥 − 1
+formula where the coefficient of 
+complex equations; 
+
+2
+𝑥𝑥 + 2
+
+and more 
+
+= 1
+
++
+
+2
+
+𝑥𝑥
+
+≠ 1, 
+
+  understand and use the gradients of perpendicular lines; 
+
+Geometry and 
+measures  
+
+  solve more complex mensuration problems, for example 
+
+frustums; 
+
+  understand and use circle theorems; 
+
+Handling data 
+
+  understand and use stratified sampling techniques; and 
+
+  construct and interpret histograms for grouped continuous 
+
+data with unequal class intervals. 
+
+Version 2: 8 June 2017 
+
+26 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+3.8  Unit M8: Higher Tier Completion Test 
+This unit targets grades A, B, C* and C with an allowable grade D at GCSE level. The 
+A* grade is awarded at subject level and is dependent on the total marks gained 
+from the M4 and M8 assessment units. 
+
+Students should know the content of Units M1, M2, M3, M4, M5, M6 and M7 before 
+taking this unit. 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra 
+
+Students should be able to: 
+
+  distinguish between rational and irrational numbers; 
+
+  change a recurring decimal to a fraction; 
+
+  use index notation and index laws for integer, fractional 
+
+and negative powers; 
+
+  set up, solve and interpret the answers in growth and decay 
+
+problems, for example use the formula for compound 
+interest; 
+
+  simplify numerical expressions involving surds, including 
+
+the rationalisation of the denominator of a fraction such as: 
+
+5
+
+  use index laws in algebra for integer, fractional and 
+
+3√2
+
+negative powers; 
+
+  set up and solve two simultaneous equations, one linear 
+
+and one non-linear; 
+
+  recognise, sketch and interpret graphs of exponential 
+ for positive values of k, for example 
+
+functions 
+growth and decay rates; and 
+
+𝑥𝑥
+
+𝑦𝑦 = 𝑘𝑘
+
+  find the intersection points of the graphs of a linear and 
+
+quadratic function, knowing that these are the approximate 
+solutions of the corresponding simultaneous equations 
+representing the linear and quadratic functions, which may 
+require algebraic manipulation. 
+
+Version 2: 8 June 2017 
+
+27 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Number and 
+algebra (cont.) 
+
+Students should be able to: 
+
+  interpret the gradient at a point on a curve as the 
+
+instantaneous rate of change; 
+
+  recognise and use the equation of a circle, centre the origin 
+
+and radius r; 
+
+  find the equation of a tangent to a circle at a given point on 
+
+the circle; 
+
+  set up equations and solve problems involving indirect 
+
+proportion, including graphical and algebraic 
+representations; 
+
+Geometry and 
+measures  
+
+  understand and use the sine and cosine rules; 
+
+  calculate the area of a triangle using 
+
+  use Pythagoras’ theorem and trigonometry to solve 2D and 
+
+𝐴𝐴 =
+
+1
+2  𝑎𝑎𝑏𝑏 sin 𝐶𝐶 ;
+
+3D problems; 
+
+  enlarge 2D shapes using negative scale factors; 
+
+  use the relationship between the ratios of lengths, areas 
+
+and volumes of similar 3D shapes; 
+
+Handling data  
+
+  use the most appropriate method when solving complex 
+
+probability problems; and 
+
+  use tree diagrams to represent successive events that are 
+
+not independent. 
+
+Version 2: 8 June 2017 
+
+28 
+
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+4  Scheme of Assessment 
+
+4.1  Assessment opportunities 
+For the availability of examination and assessment, see Section 2. 
+
+This is a unitised specification; candidates must complete at least 40 percent of the 
+overall assessment requirements at the end of the course, in the examination series 
+in which they request a final subject grade. This is the terminal rule. 
+
+Candidates may resit individual assessment units once before cash-in. The better of 
+the two results will count towards their final GCSE grade unless a unit is required to 
+meet the 40 percent terminal rule. If it is, the more recent mark will count (whether 
+or not it is the better result). Results for individual assessment units remain available 
+to count towards a GCSE qualification until we withdraw the specification.  
+
+4.2  Assessment objectives 
+There are three assessment objectives for this specification. 
+
+AO1   Use and apply standard techniques  
+Candidates must: 
+
+  accurately recall facts, terminology and definitions; 
+  use and interpret notation correctly; and 
+  accurately carry out routine procedures or set tasks requiring multi-step solutions. 
+
+AO2   Reason, interpret and communicate mathematically  
+Candidates must: 
+
+  make deductions, inferences and draw conclusions from mathematical 
+
+information; 
+
+  construct chains of reasoning to achieve a given result; 
+  interpret and communicate information accurately; 
+  present arguments and proofs; and 
+  assess the validity of an argument and critically evaluate a given way of presenting 
+
+information. 
+
+AO3   Solve problems in mathematics and other contexts  
+Candidates must: 
+
+  translate problems in mathematical or non-mathematical contexts into a process 
+
+or a series of mathematical processes; 
+
+  make and use connections between different parts of mathematics; 
+  interpret results in the context of a given problem; 
+  evaluate methods used and results obtained; and 
+  evaluate solutions to identify how they may have been affected by assumptions 
+
+made. 
+
+Version 2: 8 June 2017 
+
+29 
+
+ 
+ 
+ 
+  
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+4.3  Assessment objective weightings 
+The table below sets out the assessment objective weightings for each assessment 
+component and the overall GCSE qualification. 
+
+Assessment 
+Objective 
+
+AO1 
+
+AO2 
+
+AO3 
+
+Unit Weighting (%) 
+
+Foundation Tier 
+M1 and M5 
+
+or 
+M2 and M6 
+
+47–53 
+
+22–28 
+
+22–28 
+
+Higher Tier 
+M3 and M7 
+
+or 
+M4 and M8 
+
+37–43 
+
+27–33 
+
+27–33 
+
+4.4  Functional mathematics 
+In this specification, the term Functional Mathematics refers to the skills and abilities 
+students need to develop as a young person and as an individual, as a contributor to 
+society and as a contributor to the economy and environment. Functional 
+Mathematics requires students to use mathematics effectively in a wide range of 
+contexts. The introduction of functional mathematics is a response to employers’ 
+perceptions that many students are not achieving a sufficiently firm grounding in the 
+basics. Units M1 and M2 are designed to assess the functional elements in 
+Mathematics.  
+
+The following table details the specific units that we use to determine the award in 
+Functional Mathematics: 
+
+GCSE Units 
+
+Functional Award 
+Available 
+
+M1 
+
+M2 
+
+Level 1 
+
+Level 1 or 
+Level 2 
+
+Version 2: 8 June 2017 
+
+30 
+
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+4.5  Reporting and grading 
+We report the results of individual assessment units on a uniform mark scale that 
+reflects the assessment weighting of each unit.  
+
+Each unit in GCSE Mathematics is targeted at a specific grade range as shown below: 
+
+Assessment unit  Targeted unit grades 
+
+Comment 
+
+M1 
+
+D, E, F and G 
+
+M2 
+
+C*, C, D, E, F and G 
+
+Level 1 Functional Mathematics 
+awarded 
+
+Level 1 or Level 2 Functional 
+Mathematics awarded 
+
+M3 
+
+M4 
+
+M5 
+
+M6 
+
+M7 
+
+M8 
+
+B, C*, C, D and E 
+
+A, B, C*, C and allowable 
+D  
+
+D, E, F and G 
+
+C*, C, D, E, F and G 
+
+B, C*, C, D and E 
+
+A, B, C*, C and allowable 
+D 
+
+A* awarded at qualification level 
+and is dependent on total marks 
+gained from M4 and M8 
+assessment units 
+
+A* awarded at qualification level 
+and is dependent on total marks 
+gained from M4 and M8 
+assessment units 
+
+Candidates may enter any one of Units M1, M2, M3 or M4 together with any one of 
+Units M5, M6 or M8 to receive a GCSE grade. See the table on the next page for the 
+most common combinations. 
+
+We determine the grades awarded by aggregating the uniform marks that 
+candidates obtain in individual assessment units. We award GCSE qualifications on a 
+grade scale from A* to G, with A* being the highest. The nine grades available are as 
+follows: 
+
+Grade 
+
+A* 
+
+A 
+
+B 
+
+C* 
+
+C 
+
+D 
+
+E 
+
+F 
+
+G 
+
+If candidates fail to attain a grade G or above, we report their result as unclassified (U). 
+
+Version 2: 8 June 2017 
+
+31 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+The following table details the overall qualification grades available when units are 
+combined as specified below: 
+
+Assessment Unit 
+Combinations 
+
+Available Final GCSE 
+Grades 
+
+Comment 
+
+M1 and M5 
+
+M2 and M6 
+
+M3 and M7 
+
+M4 and M8 
+
+D–G 
+
+C*–G 
+
+B–E 
+
+A*–D 
+
+All grades in this range 
+are available. 
+
+All grades in this range 
+are available. 
+
+All grades in this range 
+are available. 
+
+All grades in this range 
+are available. 
+
+Examinations for Units M1, M2, M3 and M4 take place at the same time, so 
+candidates can take only one examination. Therefore, candidates may enter only one 
+of these examinations in each session. 
+
+Completion assessment Units M5, M6, M7 and M8 are timetabled concurrently, on a 
+different day to M1, M2, M3 and M4. For both Foundation and Higher Tier 
+completion assessment units, Paper 2 (with calculator) takes place immediately after 
+Paper 1 (without calculator). 
+
+Functional Mathematics 
+The achievement in Functional Mathematics is based on the candidate’s 
+performance in Units M1 and M2. In Unit M1, recognition is at Level 1 and in M2 at 
+Level 1 or Level 2. In Unit M2, where a candidate does not achieve a Level 2, Level 1 
+may be awarded if the required standard is reached. The standard required to 
+achieve a level will be based on a minimum raw mark threshold that we set for each 
+series. Functional Mathematics is awarded within the context of GCSE study and is 
+reported with the results for GCSE Mathematics as a ‘pass’ at either Level 1 or Level 
+2. For candidates achieving Functional Mathematics at Level 2, this achievement will 
+be reported as an endorsement on the GCSE Mathematics certificate. If a candidate 
+does not achieve a level, this will not be reported. 
+
+4.6  Use of calculators 
+Candidates must use calculators in assessment Units M1, M2, M3 and M4 and in 
+Paper 2 of each Completion Test (M5, M6, M7 and M8). Candidates must not use 
+calculators in Paper 1 of each Completion Test. 
+
+Calculators should have the following functions: +, −, x, ÷ , √, xy and single memory. 
+These are the minimum functions required.    
+
+Version 2: 8 June 2017 
+
+32 
+
+ 
+ 
+ 
+ 
+   
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+For the Higher Tier papers, candidates must use electronic calculators with 
+trigonometric and relevant statistical functions. For the Foundation Tier papers, 
+candidates must use electronic calculators with relevant statistical functions. 
+
+Calculators must be: 
+
+•  suitable for use on the desk; 
+•  either battery or solar powered; and  
+•  free of lids, cases and covers that have printed instructions or formulae. 
+
+Calculators must not:  
+
+•  be designed or adapted to offer:  
+
+−  language translators;  
+−  symbolic algebra manipulation;  
+−  symbolic differentiation or integration; or 
+−  communication with other machines or the internet;  
+
+•  be borrowed from another candidate during an assessment by examination for 
+
+any reason; or 
+
+•  have retrievable information stored in them, including (but not limited to):  
+
+−  databanks;  
+−  dictionaries;  
+−  mathematical formulae; or 
+−  text.    
+
+Version 2: 8 June 2017 
+
+33 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Version 2: 8 June 2017 
+
+34 
+
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+5  Grade Descriptions 
+Grade descriptions are provided to give a general indication of the standards of 
+achievement likely to have been shown by candidates awarded particular grades. 
+The descriptions must be interpreted in relation to the content in the specification; 
+they are not designed to define that content. The grade awarded depends in practice 
+upon the extent to which the candidate has met the assessment objectives overall. 
+Shortcomings in some aspects of candidates’ performance in the assessment may be 
+balanced by better performances in others. 
+
+Grade 
+
+Description 
+
+A  
+
+Candidates characteristically: 
+
+•  perform procedures accurately; 
+•  interpret and communicate complex information accurately;  
+•  make deductions and inferences and draw conclusions; 
+•  construct substantial chains of reasoning, including convincing 
+
+arguments and formal proofs; 
+
+•  generate efficient strategies to solve complex mathematical 
+and non-mathematical problems by translating them into a 
+series of mathematical processes; 
+
+•  make and use connections, which may not be immediately 
+
+obvious, between different parts of mathematics; 
+
+•  interpret results in the context of the given problem; and 
+•  critically evaluate methods, arguments, results and the 
+
+assumptions made. 
+
+C 
+
+Candidates characteristically: 
+
+•  perform routine single- and multi-step procedures effectively 
+by recalling, applying and interpreting notation, terminology, 
+facts, definitions and formulae; 
+
+•  interpret and communicate information effectively; 
+•  make deductions and inferences and draw conclusions; 
+•  construct chains of reasoning, including arguments; 
+•  generate strategies to solve mathematical and  
+
+non-mathematical problems by translating them into 
+mathematical processes, realising connections between 
+different parts of mathematics; 
+
+•  interpret results in the context of the given problem; and 
+•  evaluate methods and results. 
+
+Version 2: 8 June 2017 
+
+35 
+
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Grade 
+
+Description 
+
+F 
+
+Candidates characteristically: 
+
+•  recall and use notation, terminology, facts and definitions; 
+•  perform routine procedures, including some multi-step 
+
+procedures; 
+
+•  interpret and communicate basic information;  
+•  make deductions and use reasoning to obtain results; 
+•  solve problems by translating simple mathematical and  
+
+non-mathematical problems into mathematical processes; 
+
+•  provide basic evaluation of methods or results; and 
+•  interpret results in the context of the given problem. 
+
+Version 2: 8 June 2017 
+
+36 
+
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+6  Curriculum Objectives 
+This specification builds on the learning experiences from Key Stage 3 as required for 
+the statutory Northern Ireland Curriculum. It also offers opportunities for students to 
+contribute to the aim and objectives of the Curriculum at Key Stage 4, and to 
+continue to develop the Cross-Curricular Skills and the Thinking Skills and Personal 
+Capabilities. The extent of the development of these skills and capabilities will be 
+dependent on the teaching and learning methodology used. 
+
+6.1  Cross-Curricular Skills at Key Stage 4 
+
+Communication 
+
+Students should be able to: 
+
+•  communicate meaning, feelings and viewpoints in a logical and coherent 
+
+manner, for example by using appropriate mathematical language and notation 
+in response to open-ended tasks, problems, structured questions or examination 
+questions; 
+
+•  make oral and written summaries, reports and presentations, taking account of 
+audience and purpose, for example through the use of varied learning activities 
+applied to a wide range of contexts that require students to organise and record 
+data, justify choice of strategy to solve problems, articulate processes, proofs 
+etc. and provide feedback from collaborative learning activities; 
+
+•  participate in discussions, debates and interviews, for example by sharing ideas, 
+investigating misconceptions, exploring alternative strategies, justifying choice 
+of strategy, negotiating decisions and listening to others; 
+
+•  interpret, analyse and present information in oral, written and ICT formats,  
+
+for example by developing a mathematical solution to a problem and 
+communicating ideas, strategies and solutions; and 
+
+•  explore and respond, both imaginatively and critically, to a variety of texts,  
+
+for example by using open-ended tasks and activities. 
+
+Using Mathematics 
+
+Students should be able to: 
+
+•  use mathematical language and notation with confidence, for example by 
+communicating their ideas and findings mathematically in a consistent and 
+accurate way through the use of vocabulary, symbols, algebra and/or graphical 
+representations to justify their conclusions; 
+
+•  use mental computation to calculate, estimate and make predictions in a range 
+
+of simulated and real-life contexts, for example by using appropriate 
+approximations to estimate the answer to a problem; and 
+
+•  select and apply mathematical concepts and problem-solving strategies in a 
+
+range of simulated and real-life contexts, for example by translating problems in 
+mathematical or non-mathematical contexts into a process or a series of 
+mathematical processes. 
+
+Version 2: 8 June 2017 
+
+37 
+
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Using Mathematics (cont.) 
+
+Students should be able to: 
+
+•  interpret and analyse a wide range of mathematical data, for example by 
+
+choosing the most appropriate measures of central location and dispersion to 
+compare two sets of data; 
+
+•  assess probability and risk in a range of simulated and real-life contexts, for 
+
+example by exploring the link between probability and expected frequency to 
+investigate risk and its impact on life; and 
+
+•  present mathematical data in a variety of formats which take account of 
+
+audience and purpose, for example by choosing the best type of graph, chart or 
+diagram to present their findings. 
+
+Using ICT 
+
+Students should be able to make effective use of information and communications 
+technology in a wide range of contexts to access, manage, select and present 
+information, including mathematical information, for example by researching data 
+online, analysing data and working with formulae in spreadsheets, and using 
+various software applications to explore geometry and algebraic functions.   
+
+Version 2: 8 June 2017 
+
+38 
+
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Version 2: 8 June 2017 
+
+39 
+
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+6.2    Thinking Skills and Personal Capabilities at Key Stage 4 
+
+Self-Management 
+
+Students should be able to: 
+
+•  plan work for example by identifying appropriate strategies, working 
+systematically and persisting with open-ended tasks and problems; 
+
+•  set personal learning goals and targets to meet deadlines for example by 
+identifying, prioritising and managing actions to develop competence and 
+confidence in more challenging mathematics; 
+
+•  monitor, review and evaluate their progress and improve their learning, for 
+
+example through self-evaluating their performance, identifying strengths and 
+areas for improvement and seeking support where required; and 
+
+•  effectively manage their time, for example through planning, prioritising and 
+
+minimising distractions to meet deadlines that teachers set. 
+
+Working with Others 
+
+Students should be able to: 
+
+•  learn with and from others, for example by co-operating, engaging in 
+
+discussions, explaining ideas, challenging and supporting one another, creating 
+and solving each other’s questions and working collaboratively to share methods 
+and results during small group tasks; 
+
+•  participate in effective teams and accept responsibility for achieving collective 
+goals, for example by working together on challenging small group tasks with 
+shared goals but individual accountability; and 
+
+•  listen actively to others and influence group thinking and decision-making, 
+
+taking account of others’ opinions, for example by participating constructively in 
+small group activities, proposing possible problem-solving strategies and 
+presenting a well thought out rationale for one approach. 
+
+Version 2: 8 June 2017 
+
+40 
+
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Problem Solving 
+
+Students should be able to: 
+
+•  identify and analyse relationships and patterns, for example make links between 
+cause and effects by comparing distribution and making inference in statistics; 
+
+•  propose justified explanations, for example by proving a mathematical 
+
+statement is true; 
+
+•  reason, form opinions and justify their views; 
+•  analyse critically and assess evidence to understand how information or 
+
+evidence can be used to serve different purposes or agendas, for example using 
+data to make predictions about the likelihood of future events occurring; 
+•  analyse and evaluate multiple perspectives, for example modelling real-life 
+
+scenarios as mathematics problems; 
+
+•  explore unfamiliar views without prejudice; 
+•  weigh up options and justify decisions, for example using the most appropriate 
+
+method to solve complex mathematical problems; and 
+
+•  apply and evaluate a range of approaches to solve problems in familiar and 
+
+novel contexts, for example by choosing the appropriate diagrammatic method 
+in probability or the use of Pythagoras’ theorem in the solution of problems 
+involving right angled triangles. 
+
+This revised specification has increased emphasis on problem solving, which will 
+require students to further develop these skills.  
+
+Version 2: 8 June 2017 
+
+41 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+7  Links and Support 
+
+7.1  Support 
+The following resources are available to support this specification: 
+
+  our Mathematics microsite at www.ccea.org.uk and 
+  specimen assessment materials. 
+
+We also intend to provide: 
+
+  past papers;  
+  mark schemes; 
+  Chief Examiner’s reports; 
+  Principal Moderator’s reports; 
+  guidance on progression from Key Stage 3; 
+  planning frameworks;  
+  centre support visits;  
+  support days for teachers;  
+  a resource list; and 
+  exemplification of examination performance. 
+
+7.2  Examination entries 
+Entry codes for this subject and details on how to make entries are available on our 
+Qualifications Administration Handbook microsite, which you can access at 
+www.ccea.org.uk 
+
+Alternatively, you can telephone our Examination Entries, Results and Certification 
+team using the contact details provided. 
+
+7.3  Equality and inclusion 
+We have considered the requirements of equality legislation in developing this 
+specification and designed it to be as free as possible from ethnic, gender, religious, 
+political and other forms of bias. 
+
+GCSE qualifications often require the assessment of a broad range of competences. 
+This is because they are general qualifications that prepare students for a wide range 
+of occupations and higher level courses. 
+
+During the development process, an external equality panel reviewed the 
+specification to identify any potential barriers to equality and inclusion. Where 
+appropriate, we have considered measures to support access and mitigate barriers. 
+
+We can make reasonable adjustments for students with disabilities to reduce 
+barriers to accessing assessments. For this reason, very few students will have a 
+complete barrier to any part of the assessment. 
+
+Version 2: 8 June 2017 
+
+42 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+It is important to note that where access arrangements are permitted, they must not 
+be used in any way that undermines the integrity of the assessment. You can find 
+information on reasonable adjustments in the Joint Council for Qualifications 
+document Access Arrangements and Reasonable Adjustments available at 
+www.jcq.org.uk 
+
+7.4  Contact details 
+If you have any queries about this specification, please contact the relevant CCEA 
+staff member or department: 
+
+  Specification Support Officer: Nuala Tierney 
+
+(email: ntierney@ccea.org.uk) 
+
+  Education Manager: Lisa McFarland 
+(email: lmcfarland@ccea.org.uk) 
+
+  For a full list of contacts within CCEA visit our website at 
+
+www.ccea.org.uk/examiner-centre-support/examinations-support/key-contacts   
+
+Version 2: 8 June 2017 
+
+43 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Mathematics from September 2017 
+
+Summary of Changes since First Issue 
+
+(Most recent changes are indicated in red on the latest version) 
+
+Revision 
+History Number 
+Version 1 
+Version 2 
+
+Date of Change 
+
+Page Number  Change Made 
+
+N/A 
+8 June 2017 
+
+N/A 
+6 
+
+First issue 
+Wording changed 
+
+Version 2: 8 June 2017 
+
+44 
+
+ 
+ 
+
+---page---
+© CCEA 2017
+
+
+---page---

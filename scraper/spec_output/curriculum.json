@@ -1,0 +1,3552 @@
+[
+  {
+    "subject": "Software Systems Development",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Unit AS 1: Introduction to Object Oriented Development",
+        "topics": [
+          "Software",
+          "Defining Data",
+          "Program Control Structures",
+          "Objects",
+          "Data Structures",
+          "Exception Handling",
+          "Managing Input/Output",
+          "Testing an Object Oriented Application"
+        ]
+      },
+      {
+        "name": "Unit AS 2: Event Driven Programming",
+        "topics": [
+          "Defining Graphical User Interface (GUI) Objects",
+          "Understanding Events",
+          "Using Multiple Forms",
+          "Designing an Event Driven Application",
+          "Linking an Object Application to Simple Files",
+          "Testing an Event Driven Application",
+          "Evaluating an Event Driven Application"
+        ]
+      },
+      {
+        "name": "Unit A2 1: Systems Approaches and Database Concepts",
+        "topics": [
+          "Reasons for Systems Development",
+          "Systems Methodologies",
+          "Managing Projects",
+          "Testing",
+          "Database Concepts",
+          "Entity Relationship (ER) Models",
+          "Normalisation",
+          "Structured Query Language (SQL)"
+        ]
+      },
+      {
+        "name": "Unit A2 2: Implementing Solutions",
+        "topics": [
+          "Applying Project Management Techniques to the Development Process",
+          "Selecting a Systems Approach to the Solution of a Business Problem",
+          "Defining and Documenting User Requirements",
+          "Documenting the Design of the Solution and Testing the Design",
+          "Developing and Implementing a Desktop Solution Using an RDMS",
+          "Testing the Solution",
+          "Evaluating the Solution"
+        ]
+      }
+    ],
+    "specCoverage": 0.95
+  },
+  {
+    "subject": "Agriculture And Land Use",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1",
+        "topics": [
+          "Composition of Soils",
+          "Horticulture",
+          "Plant Biology",
+          "Crop Production",
+          "Care and Management of the Countryside",
+          "Renewable Energy and Climate Change",
+          "Careers"
+        ]
+      },
+      {
+        "name": "Unit 2",
+        "topics": [
+          "Livestock Farming - Breeding and Reproduction",
+          "Livestock Farming - Breeds and Selective Breeding",
+          "Livestock Farming - Health and Welfare",
+          "Livestock Farming - Nutrition",
+          "Livestock Farming - Food Production",
+          "Livestock Farming - Farm Economics",
+          "Livestock Farming - Health and Safety",
+          "Livestock Farming - Pollution and Waste"
+        ]
+      }
+    ],
+    "specCoverage": 0.77
+  },
+  {
+    "subject": "Art And Design",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Combined Studies Core",
+        "topics": [
+          "Fine Art Disciplines",
+          "Graphic Communication and Two-Dimensional Design"
+        ]
+      },
+      {
+        "name": "Photography and Lens-Based Media",
+        "topics": [
+          "Photography Disciplines and Techniques",
+          "Photographic Techniques and Technical Knowledge"
+        ]
+      },
+      {
+        "name": "Three-Dimensional Design",
+        "topics": [
+          "Three-Dimensional Design Disciplines",
+          "Three-Dimensional Design Processes and Concepts"
+        ]
+      },
+      {
+        "name": "Textiles",
+        "topics": [
+          "Textiles Disciplines and Processes",
+          "Textile Materials and Techniques"
+        ]
+      },
+      {
+        "name": "Core Skills and Knowledge",
+        "topics": [
+          "Drawing and Specialist Vocabulary"
+        ]
+      },
+      {
+        "name": "Units and Assessment",
+        "topics": [
+          "Unit AS 1 and AS 2 Structure",
+          "Unit A2 1 and A2 2 Structure"
+        ]
+      },
+      {
+        "name": "Contexts for Analysis and Critical Writing",
+        "topics": [
+          "Writing About Art and Design"
+        ]
+      },
+      {
+        "name": "Core Skills",
+        "topics": [
+          "Practitioner Research and Contextual Study",
+          "Formal Visual Elements and Design Principles"
+        ]
+      },
+      {
+        "name": "Media and Techniques",
+        "topics": [
+          "Digital and Emerging Technologies"
+        ]
+      },
+      {
+        "name": "Specialist Knowledge",
+        "topics": [
+          "Cultural, Historical, and Social Contexts"
+        ]
+      }
+    ],
+    "specCoverage": 0.8
+  },
+  {
+    "subject": "Art And Design",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Component 1 Part B: Investigating the Creative and Cultural Industries",
+        "topics": [
+          "Creative and Cultural Industries and Practical Tasks"
+        ]
+      },
+      {
+        "name": "Core Knowledge and Understanding",
+        "topics": [
+          "Design Disciplines and Media"
+        ]
+      },
+      {
+        "name": "Formal Visual Elements",
+        "topics": [
+          "Colour, Composition and Space",
+          "Line, Shape, Form, Texture and Tone"
+        ]
+      },
+      {
+        "name": "Core Skills and Drawing",
+        "topics": [
+          "Skills, Annotation and Visual Language"
+        ]
+      },
+      {
+        "name": "Design Process and Creative Development",
+        "topics": [
+          "Design Cycle and Developing Ideas"
+        ]
+      },
+      {
+        "name": "Key Concepts and Aims",
+        "topics": [
+          "Learning Pathways and Curriculum Integration"
+        ]
+      }
+    ],
+    "specCoverage": 0.92
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "A2 1",
+        "topics": [
+          "Homeostasis: Principles",
+          "The Kidney and Excretion",
+          "Osmoregulation and ADH",
+          "Immunity and Antibodies",
+          "Blood Groups and Transfusion",
+          "Nervous System Structure and Neurone Types",
+          "Nerve Impulses and Action Potentials",
+          "Synaptic Transmission",
+          "Structure and Function of the Mammalian Eye",
+          "Rod and Cone Cells and Vision",
+          "Muscle Structure and Contraction",
+          "Nervous and Hormonal Control of Plants",
+          "Ecosystems and Populations",
+          "Succession and Community Change",
+          "Energy Flow in Ecosystems",
+          "Nutrient Cycling and Agriculture",
+          "Thermoregulation: Body Temperature Control",
+          "The Endocrine System: Hormones and Control",
+          "Immune Response: Lymphocytes and Infection",
+          "Sensory Receptors and Sensory Systems",
+          "Muscle Contraction: The Sliding Filament Mechanism"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "ATP and Cellular Respiration Overview",
+          "Glycolysis",
+          "Krebs Cycle (Citric Acid Cycle)",
+          "Electron Transport Chain",
+          "Anaerobic Respiration and Oxygen Debt",
+          "Photosynthesis Overview and Light Reactions",
+          "Calvin Cycle (Light-Independent Reactions)",
+          "Factors Affecting Photosynthesis",
+          "Genes and the Genetic Code",
+          "Transcription and Translation",
+          "Gene Expression and Epigenetics",
+          "Polymerase Chain Reaction (PCR)",
+          "DNA Probes and DNA Fingerprinting",
+          "Gene Technology and Genetic Engineering",
+          "Inheritance and Mendelian Genetics",
+          "Population Genetics and the Hardy-Weinberg Principle",
+          "Evolution and Speciation",
+          "Kingdom Plantae and Kingdom Animalia",
+          "DNA Structure and Replication",
+          "Gene Mutations and DNA Damage",
+          "More Detailed Photosynthesis: Inputs, Outputs, and Limiting Factors",
+          "More Detailed Respiration: Energy Yields and Regulation",
+          "Plant Hormones and Their Role in Growth and Responses"
+        ]
+      },
+      {
+        "name": "A2 3",
+        "topics": [
+          "Practical Skills: Using Microscopy and Microscope Techniques",
+          "Practical Skills: Estimating Biological Populations",
+          "Practical Skills: Enzyme Kinetics and Rate Measurement"
+        ]
+      }
+    ],
+    "specCoverage": 0.56
+  },
+  {
+    "subject": "Biology",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "1",
+        "topics": [
+          "Cells: Microscopy and cell structure",
+          "Cells: Stem cells and specialisation",
+          "Diffusion and transport",
+          "Photosynthesis",
+          "Leaf structure and adaptation",
+          "Nutrition: food molecules and food tests",
+          "Enzymes and digestion",
+          "The digestive system",
+          "Respiration",
+          "The respiratory system",
+          "Nervous system and the eye",
+          "Neurones and synapses",
+          "Reflex actions",
+          "Homeostasis and hormones",
+          "Osmoregulation and kidney function",
+          "Plant hormones",
+          "Ecology: ecosystems and biotic/abiotic factors",
+          "Ecology: sampling organisms",
+          "Ecology: adaptation and competition",
+          "Ecology: food chains and energy flow",
+          "Ecology: pyramids of biomass and numbers",
+          "Ecology: decomposition and nutrient cycles",
+          "Ecology: impacts of environmental change",
+          "Ecology: mineral absorption and biodiversity conservation"
+        ]
+      },
+      {
+        "name": "2",
+        "topics": [
+          "Osmosis and plant transport",
+          "Blood and blood vessels",
+          "The circulatory system and the heart",
+          "Reproduction: male and female reproductive systems",
+          "Reproduction: pregnancy and fetal development",
+          "Reproduction: hormones, menstrual cycle, and contraception",
+          "Reproduction: infertility and assisted reproduction",
+          "Genetics: DNA structure and genes",
+          "Cell division: mitosis",
+          "Cell division: meiosis",
+          "Genetics: monohybrid crosses and inheritance",
+          "Genetics: sex determination and inheritance",
+          "Genetics: genetic conditions",
+          "Genetics: genetic engineering",
+          "Variation and natural selection",
+          "Evolution and selective breeding",
+          "Health and disease",
+          "The body's defence mechanisms",
+          "Plant defence mechanisms",
+          "Antibiotics and antibiotic resistance",
+          "Medicines and drug development",
+          "Vaccinations and immunity",
+          "Non-communicable diseases: lifestyle factors",
+          "Cardiovascular disease",
+          "Cancer: cell division and risk factors",
+          "Cancer: detection and treatment",
+          "Aseptic techniques and culturing microorganisms"
+        ]
+      }
+    ],
+    "specCoverage": 0.78
+  },
+  {
+    "subject": "Business And Communication Systems",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Software Applications for Business",
+        "topics": [
+          "File Management",
+          "Common Software Application Tasks",
+          "Word Processing Software",
+          "Spreadsheet Software",
+          "Spreadsheet Charts and Data",
+          "Database Software",
+          "Presentation Software",
+          "Web Authoring and Internet Software",
+          "Email Software"
+        ]
+      },
+      {
+        "name": "Unit 2: The Business Environment",
+        "topics": [
+          "Types of Business Ownership",
+          "Stakeholders",
+          "Communication",
+          "Digital Trading and Recruitment",
+          "Selection and Training",
+          "Training and Development",
+          "Off-the-Job Training and Digital Technology",
+          "Digital Technology Impact and Legislation",
+          "Marketing and Market Research",
+          "Marketing Mix and Pricing",
+          "Promotion, Place and Distribution"
+        ]
+      },
+      {
+        "name": "Unit 3: Developing Digital Solutions",
+        "topics": [
+          "Planning and Research",
+          "Using Software Applications and Evaluation"
+        ]
+      }
+    ],
+    "specCoverage": 0.95
+  },
+  {
+    "subject": "Business Studies",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Unit AS 1: Introduction to Business",
+        "topics": [
+          "Enterprise and Entrepreneurship",
+          "Adding Value and Competitive Advantage",
+          "Forms of Business Ownership",
+          "Stakeholder Groups",
+          "Markets and Market Forces",
+          "Quality Management",
+          "Productivity and Investment",
+          "Investing in People",
+          "Motivation",
+          "Management and Leadership Styles",
+          "Motivation - Herzberg's Theory",
+          "Technology and Business Operations",
+          "Workplace Culture and Motivation",
+          "Competitive Advantage Strategies",
+          "Stakeholder Relationships",
+          "Recruitment and Selection Process",
+          "Performance Appraisal Systems"
+        ]
+      },
+      {
+        "name": "Unit AS 2: Growing the Business",
+        "topics": [
+          "Spectrum of Competition",
+          "Market Research",
+          "Marketing Mix",
+          "Product Life Cycle",
+          "Market Planning and Strategy",
+          "E-Business and E-Commerce",
+          "Break-Even Analysis",
+          "Cash Flow",
+          "Budgeting",
+          "Financial Statements and Performance",
+          "Financial Analysis - Profitability Ratios",
+          "Market Research Methods - Detailed",
+          "Pricing Strategies and Elasticity",
+          "Production Methods and Efficiency",
+          "New Product Development",
+          "Financial Management and Control",
+          "Market Segmentation and Targeting"
+        ]
+      },
+      {
+        "name": "Unit A2 1: Strategic Decision Making",
+        "topics": [
+          "Business Objectives and Organisational Culture",
+          "Communication and Stakeholder Management",
+          "Economies of Scale and Strategic Planning",
+          "Financial Decision Making",
+          "Investment Appraisal Methods",
+          "Ratio Analysis - Detailed",
+          "Strategic Analysis Tools",
+          "Handy's Culture Model",
+          "Hofstede's Multi-Focus Culture Model",
+          "Decision Tree Analysis Application",
+          "SWOT Analysis Detailed",
+          "PESTEL Analysis"
+        ]
+      },
+      {
+        "name": "Unit A2 2: The Competitive Business Environment",
+        "topics": [
+          "Macroeconomic Framework",
+          "Government Policies and Business",
+          "Globalisation",
+          "Business Ethics and Sustainability",
+          "Organisational Design and Change",
+          "Market Structures and Competition",
+          "Stakeholder Conflict and Ethics",
+          "Organisational Change Management",
+          "Global Business Strategy",
+          "Economic Indicators and Business",
+          "Mergers, Acquisitions and Competition"
+        ]
+      }
+    ],
+    "specCoverage": 0.89
+  },
+  {
+    "subject": "Business Studies",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Starting a Business",
+        "topics": [
+          "Entrepreneurs",
+          "Business Ownership",
+          "Public Sector and Social Enterprise",
+          "Business Location",
+          "Business Aims and Objectives",
+          "Stakeholders",
+          "Marketing and Market Research",
+          "Pricing Strategies",
+          "Product Strategies",
+          "Promotion Methods",
+          "Place - Distribution Channels",
+          "Competition and Customer Service",
+          "International Business and E-business",
+          "Mobile Business (M-business)",
+          "Types of Production",
+          "Methods of Manufacturing",
+          "Inventory Control and Technology",
+          "Quality Assurance",
+          "Health and Safety in Manufacturing"
+        ]
+      },
+      {
+        "name": "Unit 2: Developing a Business",
+        "topics": [
+          "Recruitment",
+          "Selection Methods",
+          "Appraisal and Training",
+          "Motivation",
+          "Business Success and Failure",
+          "Business Growth",
+          "Growth Advantages, Disadvantages and Economies of Scale",
+          "Sources of Finance",
+          "Cash Flow Forecasts",
+          "Financial Statements",
+          "Ratio Analysis",
+          "Break-Even Analysis"
+        ]
+      }
+    ],
+    "specCoverage": 0.89
+  },
+  {
+    "subject": "Chemistry",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Formulae, equations and amounts of substance",
+          "Atomic structure",
+          "Bonding",
+          "Intermolecular forces",
+          "Structure",
+          "Shapes of molecules and ions",
+          "Redox",
+          "Halogens",
+          "Acid-base titrations",
+          "Qualitative tests"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Further formulae and amounts of substance",
+          "Nomenclature and isomerism in organic compounds",
+          "Alkanes",
+          "Alkenes",
+          "Halogenoalkanes",
+          "Alcohols",
+          "Infrared spectroscopy",
+          "Energetics",
+          "Kinetics",
+          "Equilibrium",
+          "Group II elements and their compounds"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Lattice enthalpy",
+          "Enthalpy, entropy and free energy",
+          "Rates of reaction",
+          "Equilibrium (quantitative)",
+          "Acid-base equilibria",
+          "Isomerism (optical)",
+          "Aldehydes and ketones",
+          "Carboxylic acids",
+          "Derivatives of carboxylic acids",
+          "Aromatic chemistry"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Mass spectrometry",
+          "Nuclear magnetic resonance spectroscopy",
+          "Volumetric analysis",
+          "Chromatography",
+          "Transition metals",
+          "Electrode potentials",
+          "Amines",
+          "Amides",
+          "Amino acids",
+          "Polymer chemistry",
+          "Chemistry in medicine"
+        ]
+      }
+    ],
+    "specCoverage": 0.69
+  },
+  {
+    "subject": "Chemistry",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1",
+        "topics": [
+          "1.1 Atomic structure",
+          "1.2 Bonding - Ionic",
+          "1.2 Bonding - Covalent",
+          "1.2 Bonding - Metallic",
+          "1.3 Structures - Ionic",
+          "1.3 Structures - Covalent and Nanoparticles",
+          "1.3 Structures - Metallic and Classification",
+          "1.5 Symbols, formulae and equations",
+          "1.6 The Periodic Table - Basic Structure and Groups 1, 7, 0",
+          "1.6 The Periodic Table - Transition Metals",
+          "1.7 Quantitative Chemistry - Moles and Formula Mass",
+          "1.7 Quantitative Chemistry - Yield and Water of Crystallisation",
+          "1.8 Acids, Bases and Salts - Indicators and pH",
+          "1.8 Reactions of Acids and Salt Preparation",
+          "1.9 Chemical Analysis and Separating Mixtures",
+          "1.9 Tests for Ions",
+          "1.10 Solubility",
+          "1.1 Atomic structure - Electronic configuration",
+          "1.6 The Periodic Table - Basic Properties and Trends",
+          "1.3 Structures - Properties Summary",
+          "1.8 Acids, Bases and Salts - Reactions Summary"
+        ]
+      },
+      {
+        "name": "Unit 2",
+        "topics": [
+          "2.1 Metals and the Reactivity Series",
+          "2.2 Redox, Rusting and Iron",
+          "2.3 Rates of Reaction",
+          "2.4 Equilibrium and the Haber Process",
+          "2.5 Organic Chemistry - Hydrocarbons and Alkanes",
+          "2.5 Organic Chemistry - Alkenes and Functional Groups",
+          "2.5 Organic Chemistry - Polymers and Environmental Issues",
+          "2.5 Organic Chemistry - Carboxylic Acids and Pollution",
+          "2.6 Quantitative Chemistry - Concentration and Titration",
+          "2.6 Quantitative Chemistry - Gas Volumes and Atom Economy",
+          "2.7 Electrochemistry",
+          "2.8 Energy Changes in Chemistry",
+          "2.9 Gas Chemistry",
+          "2.5 Organic Chemistry - Nomenclature and Isomerism",
+          "2.1 Metals and Reactivity - Extraction Methods",
+          "2.3 Rates of Reaction - Collision Theory Applications",
+          "2.4 Equilibrium - Le Châtelier Applications"
+        ]
+      }
+    ],
+    "specCoverage": 0.82
+  },
+  {
+    "subject": "Construction And The Built Environment",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Introduction to the Built Environment",
+        "topics": [
+          "Introduction to the Built Environment",
+          "Employment in the Construction Industry",
+          "Resource Considerations in Construction",
+          "Health and Safety in Construction",
+          "Materials and Properties: Roof and Structural",
+          "Internal Finishes and Specifications",
+          "Structural Forms and Building Design",
+          "Building Types and Characteristics",
+          "Specific Occupations and Roles",
+          "Craft Occupations and Skills",
+          "Specific Construction Materials",
+          "The RIBA Plan of Work and Forms of Dwelling",
+          "Classifying Construction Materials and Internal Finishes",
+          "Structural Forms: Advantages and Disadvantages by Function",
+          "Construction Occupations by Professional Area",
+          "Health and Safety: Risks and Specific Regulations"
+        ]
+      },
+      {
+        "name": "Unit 2: Sustainable Construction",
+        "topics": [
+          "Technical Skills and Interpreting Drawings",
+          "Sustainable Construction and Renewable Energy",
+          "Renewable Energy and Construction Technology",
+          "Construction Technology and Building Regulations",
+          "Planning Permission and Building Regulations",
+          "Sustainable Materials and Environmental Responsibility",
+          "Detailed Construction Technology and Standards",
+          "Renewable Energy Systems and Performance",
+          "Sectional Details and Technical Drawings",
+          "Sustainable Methods and Evaluating Renewable Energy",
+          "Building Elements: Components and Regulation Compliance",
+          "Technical Drawing: Cutting Lists and Site Interpretation"
+        ]
+      },
+      {
+        "name": "Unit 3: The Construction Craft Project",
+        "topics": [
+          "Craft Project: Materials, Tools and Methods",
+          "Craft Project: Tool Selection, Joints and Quality"
+        ]
+      },
+      {
+        "name": "Unit 4: Computer Aided Design in Construction",
+        "topics": [
+          "Introduction to CAD and Drawing Setup",
+          "Creating Building Components and Drawings",
+          "CAD Modification Commands and Output",
+          "Sectional Drawings and Technical Details",
+          "Floor Plans, Elevations and Final Output",
+          "CAD Commands and Drawing Creation",
+          "CAD Hatching Patterns and Material Representation",
+          "Advanced CAD Techniques and Standards",
+          "CAD Modification, Sectional Detail and Final Output"
+        ]
+      }
+    ],
+    "specCoverage": 0.94
+  },
+  {
+    "subject": "Contemporary Crafts",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Component 1: Making",
+        "topics": [
+          "Exploring Materials, Techniques and Processes",
+          "Health and Safety in Contemporary Crafts",
+          "Business Models and Employability Options",
+          "Ceramics: Materials, Techniques and Processes",
+          "Furniture Craft: Materials, Techniques and Processes",
+          "Glass Work: Materials, Techniques and Processes",
+          "Metal Work: Materials, Techniques and Processes",
+          "Silversmithing and Jewellery: Materials, Techniques and Processes",
+          "Stone Work: Materials, Techniques and Processes",
+          "Textiles: Materials, Techniques and Processes",
+          "Wood Craft: Materials, Techniques and Processes",
+          "Design and Ideas Development in Craft",
+          "Craft Makers, Designers and Artists: Professional Practice",
+          "Creative Industries: Careers and Opportunities"
+        ]
+      },
+      {
+        "name": "Component 2: Examination",
+        "topics": [
+          "Understanding and Responding to a Brief",
+          "Project Planning, Outcomes and Evaluation"
+        ]
+      }
+    ],
+    "specCoverage": 0.94
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Design, development and testing",
+          "Implementation",
+          "Alternative development approaches",
+          "Reasons for Systems Development and Analysis",
+          "Software Project Management and Security",
+          "Programming Fundamentals and Number Representation"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Data representation and validation",
+          "Computer architecture and storage",
+          "Information Quality and Data Validation",
+          "User Interfaces, File Formats and System Software",
+          "Batch and Real-Time Processing in Common Devices"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Databases and SQL",
+          "Networks and security",
+          "Web Technology",
+          "Networking: Resources, Models and Protocols",
+          "Database Modelling and Normalisation",
+          "Artificial Intelligence and Expert Systems",
+          "Mobile Technology, Big Data and Cloud Computing",
+          "Legal and Ethical Issues in Digital Technology"
+        ]
+      }
+    ],
+    "specCoverage": 0.93
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1",
+        "topics": [
+          "Digital data: Representing data",
+          "Digital data: Representing images",
+          "Digital data: Representing sound",
+          "Digital data: Data portability and file formats",
+          "Software: System software and utilities",
+          "Database applications: Concepts and structures",
+          "Database applications: Data types and validation",
+          "Database applications: Queries and big data",
+          "Spreadsheet applications: Structure and features",
+          "Spreadsheet applications: Formulas and data modelling",
+          "Computer hardware: CPU and the fetch-execute cycle",
+          "Computer hardware: CPU performance and memory",
+          "Computer hardware: Input, output and storage devices",
+          "Network technologies: LANs, WANs and network types",
+          "Network technologies: Network components and topologies",
+          "Cyberspace and network security: Threats and malware",
+          "Cyberspace and network security: Protection and data transfer",
+          "Cloud technology",
+          "Ethical and legal impact: Legislation and copyright",
+          "Ethical and legal impact: Moral and social considerations",
+          "Impact on employment and health and safety",
+          "Digital applications and their impact",
+          "Computer hardware: Input and output device characteristics",
+          "Data representation: Binary and character codes",
+          "Network technologies: Communication technologies evaluation",
+          "Network topologies: Advantages and disadvantages comparison",
+          "Network technologies: Wireless and wired communication",
+          "Network design and topology selection",
+          "Spreadsheet formulas and data analysis",
+          "Database validation and data quality"
+        ]
+      }
+    ],
+    "specCoverage": 0.48
+  },
+  {
+    "subject": "Drama",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Component 3: Knowledge and Understanding of Drama",
+        "topics": [
+          "Social, Cultural and Historical Contexts",
+          "Genre, Language, Structure and Style",
+          "Design Elements: Lighting, Sound and Multimedia",
+          "Costume Design",
+          "Rehearsal Techniques and Drama Strategies",
+          "Staging Concepts and Stage Positions",
+          "Character Development and Understanding Roles",
+          "Directorial Skills and Performance Techniques",
+          "Analysing Live and Recorded Theatre",
+          "Theatre Practitioners and Professional Practice",
+          "Drama Strategies and Exploration Techniques",
+          "Vocal and Physical Performance Skills",
+          "Set and Scenery Design",
+          "Comedy Techniques and Comic Timing",
+          "Transitions, Pace and Rhythm",
+          "Analysis and Evaluation of Drama",
+          "Examining Performance Choices and Impact",
+          "The Written Examination and Set Texts"
+        ]
+      }
+    ],
+    "specCoverage": 0.78
+  },
+  {
+    "subject": "Economics",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Key economic concepts",
+          "The basic economic problem of scarcity and choice",
+          "Demand and supply in product markets",
+          "Markets and equilibrium",
+          "Elasticity of demand and supply",
+          "Factor markets: labour",
+          "Market failures and imperfections",
+          "Government intervention in markets"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "The circular flow of income",
+          "Measuring national income",
+          "Aggregate demand",
+          "Aggregate supply",
+          "Macroeconomic equilibrium",
+          "Macroeconomic objectives",
+          "Inflation",
+          "Unemployment",
+          "Economic growth",
+          "Fiscal policy",
+          "Monetary policy",
+          "Supply-side policies",
+          "Exchange rates"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Short run versus long run",
+          "Business objectives",
+          "Business growth",
+          "Measuring markets",
+          "Analysing market structures",
+          "Perfect competition",
+          "Monopoly",
+          "Monopolistic competition",
+          "Oligopoly",
+          "Contestable markets",
+          "Competition policy"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Trade and globalisation",
+          "Economic development",
+          "Balance of payments",
+          "Exchange rates",
+          "European Union (EU)",
+          "Monetary policy and the financial sector",
+          "Macroeconomic policies and objectives in a global economy"
+        ]
+      }
+    ],
+    "specCoverage": 0.95
+  },
+  {
+    "subject": "Economics",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Basic Economic Ideas",
+        "topics": [
+          "Basic economic problem",
+          "Resources and goods",
+          "Specialisation",
+          "The private and public sectors",
+          "Interpreting economic data"
+        ]
+      },
+      {
+        "name": "Producing and Consuming",
+        "topics": [
+          "Markets",
+          "Demand",
+          "Supply",
+          "Price determination",
+          "The labour market",
+          "Costs, revenue and profit",
+          "Productivity",
+          "Business growth",
+          "Competition",
+          "Market failure",
+          "Correcting market failure"
+        ]
+      },
+      {
+        "name": "Financial Capability",
+        "topics": [
+          "Money and financial products",
+          "Managing personal finances",
+          "Financial services industry"
+        ]
+      },
+      {
+        "name": "Managing the Economy",
+        "topics": [
+          "Circular flow of income",
+          "Government economic objectives",
+          "Economic and sustainable growth",
+          "Unemployment",
+          "Inflation",
+          "Government policy instruments",
+          "Effectiveness of government policy"
+        ]
+      },
+      {
+        "name": "The Global Economy",
+        "topics": [
+          "Balance of payments",
+          "Globalisation",
+          "Trade",
+          "Exchange rates",
+          "Development",
+          "European Union"
+        ]
+      }
+    ],
+    "specCoverage": 0.94
+  },
+  {
+    "subject": "Engineering And Manufacturing",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 3: Materials, Processes and Systems",
+        "topics": [
+          "Mechanical Properties of Materials",
+          "Types of Materials and Their Applications",
+          "Finishing Techniques and Material Properties",
+          "Manufacturing Processes",
+          "Technology in Engineering and Manufacturing",
+          "Systems in Engineering - Mechanical Components",
+          "Electronic and Pneumatic Systems",
+          "New and Emerging Technologies",
+          "Specific Material Grades and Specifications",
+          "Electronic Components and Circuits",
+          "Pneumatic System Components",
+          "Material Calculations and Properties",
+          "Quality Standards and Compliance",
+          "Material Form, Size and Shape",
+          "Identifying Electronic Components by Symbol",
+          "Mechanical System Components and Applications",
+          "Stress, Strain and Material Testing",
+          "Polymers and Thermoplastics"
+        ]
+      },
+      {
+        "name": "Unit 2: Production",
+        "topics": [
+          "Engineering Drawings and Projections",
+          "Hand Tools and Marking Out",
+          "Machine Tools and Processes",
+          "Joining Methods",
+          "Health, Safety and Quality Control",
+          "Specific Manufacturing Processes",
+          "Additional Hand Tools and Equipment",
+          "Health and Safety Signs and Procedures",
+          "Semi-Permanent Joining Methods",
+          "Interpreting and Using Engineering Drawings"
+        ]
+      },
+      {
+        "name": "Unit 1: Design",
+        "topics": [
+          "The Design Process",
+          "Design Analysis and Development Skills"
+        ]
+      }
+    ],
+    "specCoverage": 0.88
+  },
+  {
+    "subject": "English Language",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Writing for Purpose and Audience",
+        "topics": [
+          "Writing Forms and Genres",
+          "Vocabulary for Persuasion and Influence",
+          "Accuracy in Written Expression: Grammar, Spelling, and Punctuation",
+          "Grammatical Features for Effect"
+        ]
+      },
+      {
+        "name": "Unit 1: Reading Non-fiction and Media Texts",
+        "topics": [
+          "Understanding Non-fiction and Media Texts",
+          "Language Choices and Effects in Texts",
+          "Structural and Presentational Features",
+          "Interpreting Writers' Ideas and Making Comparisons",
+          "Key Concepts in Text Analysis: Bias, Perspective, and Evidence",
+          "Text Types and Genres in Non-fiction"
+        ]
+      },
+      {
+        "name": "Unit 2: Speaking and Listening",
+        "topics": [
+          "Communicating Clearly and Adapting to Audience",
+          "Structuring Talk and Listening Skills",
+          "Role Play and Character Creation"
+        ]
+      },
+      {
+        "name": "Unit 3: Personal or Creative Writing",
+        "topics": [
+          "Personal and Creative Writing Forms",
+          "Accuracy and Proofreading in Extended Writing",
+          "Genre-Specific Writing Conventions"
+        ]
+      },
+      {
+        "name": "Unit 3: Reading Literary and Non-fiction Texts",
+        "topics": [
+          "Understanding Literary Texts",
+          "Language and Poetic Devices in Literature",
+          "Analysing Text Meaning and Multiple Interpretations",
+          "Comparing and Contrasting Texts",
+          "Narrative Techniques and Storytelling Methods",
+          "Key Literary Concepts: Themes, Motifs, and Literary Devices"
+        ]
+      }
+    ],
+    "specCoverage": 0.69
+  },
+  {
+    "subject": "English Literature",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Poetry 1900-Present: Poetic Methods",
+          "Drama 1900-Present: Dramatic Methods",
+          "Robert Frost: Poetry 1900-Present",
+          "Seamus Heaney: Poetry 1900-Present",
+          "Sylvia Plath: Poetry 1900-Present",
+          "Ted Hughes: Poetry 1900-Present",
+          "Drama 1900-Present: Samuel Beckett's Waiting for Godot",
+          "Drama 1900-Present: Tennessee Williams' A Streetcar Named Desire"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Prose Pre-1900: Narrative Methods",
+          "Mary Shelley: Frankenstein",
+          "Emily Brontë: Wuthering Heights",
+          "Jane Austen: Emma"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Shakespearean Genres: Tragedy",
+          "Shakespearean Genres: Comedy",
+          "Shakespeare: Othello as Tragedy",
+          "Shakespeare: King Lear",
+          "Shakespeare: As You Like It",
+          "Shakespeare: The Taming of the Shrew"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Pre-1900 Poetry: Poetic Traditions and Contexts",
+          "Unseen Poetry: Analysis and Response",
+          "John Donne: Pre-1900 Poetry",
+          "William Blake: Pre-1900 Poetry",
+          "John Keats: Pre-1900 Poetry",
+          "Geoffrey Chaucer: The Wife of Bath's Prologue and Tale",
+          "Emily Dickinson: Pre-1900 Poetry",
+          "Elizabeth Barrett Browning: Pre-1900 Poetry"
+        ]
+      }
+    ],
+    "specCoverage": 0.48
+  },
+  {
+    "subject": "English Literature",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1",
+        "topics": [
+          "Novel Study - Critical Reading",
+          "Unseen Prose - Analysis Skills"
+        ]
+      },
+      {
+        "name": "Unit 2",
+        "topics": [
+          "Drama Study - Dramatic Techniques",
+          "Poetry Study - Analysis and Comparison"
+        ]
+      },
+      {
+        "name": "Unit 3",
+        "topics": [
+          "Shakespeare - Themes and Techniques"
+        ]
+      },
+      {
+        "name": "Cross-unit",
+        "topics": [
+          "Literary Analysis - Skills and Vocabulary"
+        ]
+      }
+    ],
+    "specCoverage": 0.79
+  },
+  {
+    "subject": "Environmental Technology",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Reliance on Fossil Fuels",
+          "Counting the Cost of Reliance on Fossil Fuels",
+          "Global Action on Energy Conservation and Climate Change",
+          "Power Generation: Macrogeneration",
+          "Power Generation: Microgeneration",
+          "Energy from Wind",
+          "Energy from Wind (continued)",
+          "Energy from the Sun",
+          "Energy from the Sun (continued)",
+          "Energy from Biomass",
+          "The Development of Plastics for the Future"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Sustainability and Future Development",
+          "Waste Management",
+          "Waste to Energy Technologies",
+          "Risk Management of Land Contamination: Bioremediation and Phytoremediation",
+          "Hydrogen Fuel Cell Opportunities",
+          "Transport System Challenges",
+          "Energy Building Performance",
+          "Emerging Technologies: Wave and Tidal Energy, Smart Materials and Systems",
+          "The Development of Urban and Rural Sustainable Communities"
+        ]
+      }
+    ],
+    "specCoverage": 0.87
+  },
+  {
+    "subject": "French",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS",
+        "topics": [
+          "Relationships: Family Structures and Changes",
+          "Relationships: Family Roles and Responsibilities",
+          "Relationships: Family Challenges",
+          "Relationships: Intergenerational Issues",
+          "Relationships: Peer Influence and Friendships",
+          "Culture and Lifestyle: Physical Well-being and Health",
+          "Culture and Lifestyle: Risk-taking Behaviour",
+          "Culture and Lifestyle: Stress and Coping",
+          "Culture and Lifestyle: Leisure, Arts and Entertainment",
+          "Culture and Lifestyle: Social Media and Technology",
+          "Culture and Lifestyle: Holidays, Festivals and Tourism",
+          "Relationships: Legal Frameworks and Rights",
+          "Culture and Lifestyle: Substance Misuse Details",
+          "Culture and Lifestyle: Gender and Body Image",
+          "Relationships: Peer Influences on Young People",
+          "Culture and Lifestyle: Specific Well-being and Risk Contexts"
+        ]
+      },
+      {
+        "name": "A2",
+        "topics": [
+          "Young People in Society: Employment and Part-time Work",
+          "Young People in Society: Education and Career Planning",
+          "Young People in Society: Civic Participation and Democracy",
+          "Young People in Society: European Citizenship",
+          "Our Place in a Changing World: Discrimination and Prejudice",
+          "Our Place in a Changing World: Poverty",
+          "Our Place in a Changing World: Immigration and Emigration",
+          "Our Place in a Changing World: Multiculturalism and Cultural Identity",
+          "Our Place in a Changing World: Conflict and Resolution",
+          "Our Place in a Changing World: Sustainable Living and Environment",
+          "Young People in Society: Youth Culture and Identity",
+          "Our Place in a Changing World: Human Rights",
+          "Our Place in a Changing World: Economic Systems",
+          "Our Place in a Changing World: Technology and Society",
+          "Young People in Society: Employment Specifics",
+          "Our Place in a Changing World: Social Justice Issues"
+        ]
+      }
+    ],
+    "specCoverage": 0.34
+  },
+  {
+    "subject": "French",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Context 1: Identity, Lifestyle and Culture",
+        "topics": [
+          "Myself, my family, relationships and choices",
+          "Social media and new technology",
+          "Free time, leisure and daily routine",
+          "Culture, customs, festivals and celebrations"
+        ]
+      },
+      {
+        "name": "Context 2: Local, National, International and Global",
+        "topics": [
+          "My local area and the wider environment",
+          "Community involvement",
+          "Social and global issues",
+          "Travel and tourism"
+        ]
+      },
+      {
+        "name": "Context 3: School Life, Studies and the World of Work",
+        "topics": [
+          "My studies and school life",
+          "Extra-curricular activities",
+          "Part-time jobs and money management",
+          "Future plans and career"
+        ]
+      }
+    ],
+    "specCoverage": 0.26
+  },
+  {
+    "subject": "Further Mathematics",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Further algebra and functions",
+          "Matrices",
+          "Vectors",
+          "Complex numbers - Argand diagrams",
+          "Matrices - 3x3 matrices and transformations"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Mechanics 1 - Hooke's law",
+          "Mechanics 1 - Work and energy",
+          "Mechanics 1 - Power and circular motion",
+          "Statistics - Sampling",
+          "Statistics - Permutations and combinations",
+          "Statistics - Probability distributions",
+          "Statistics - Correlation and regression",
+          "Discrete and Decision Mathematics - Graph theory",
+          "Discrete and Decision Mathematics - Algorithms",
+          "Mechanics 2 - Gravitation",
+          "Statistics - Binomial and Poisson",
+          "Statistics - Hypothesis testing chi-squared"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Proof and further algebra",
+          "Complex numbers and De Moivre's theorem",
+          "Calculus - Integration and improper integrals",
+          "Polar coordinates and hyperbolic functions",
+          "Differential equations",
+          "Calculus - Inverse hyperbolic functions",
+          "Vectors in 3D - Lines and planes",
+          "Differential equations - Second order equations"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Mechanics 1 - Simple harmonic motion",
+          "Mechanics 1 - Centre of mass and equilibrium",
+          "Statistics - Hypothesis testing",
+          "Statistics - Chi-squared tests",
+          "Discrete Mathematics - Group theory and graph coloring",
+          "Discrete Mathematics - Linear programming and generating functions",
+          "Mechanics 2 - Kinematics and force systems",
+          "Discrete Mathematics - Bipartite graphs and matching",
+          "Discrete Mathematics - Recurrence relations"
+        ]
+      }
+    ],
+    "specCoverage": 0.64
+  },
+  {
+    "subject": "Further Mathematics",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Pure Mathematics",
+        "topics": [
+          "Algebraic fractions",
+          "Algebraic manipulation",
+          "Completing the square",
+          "Simultaneous equations",
+          "Quadratic inequalities",
+          "Trigonometric equations",
+          "Differentiation",
+          "Integration",
+          "Logarithms",
+          "Matrices"
+        ]
+      },
+      {
+        "name": "Unit 2: Mechanics",
+        "topics": [
+          "Kinematics",
+          "Vectors",
+          "Forces",
+          "Newton's laws of motion",
+          "Moments"
+        ]
+      },
+      {
+        "name": "Unit 3: Statistics",
+        "topics": [
+          "Central tendency and dispersion",
+          "Probability",
+          "Binomial distribution",
+          "Normal distribution",
+          "Bivariate analysis"
+        ]
+      },
+      {
+        "name": "Unit 4: Discrete and Decision Mathematics",
+        "topics": [
+          "Counting",
+          "Logic",
+          "Linear programming",
+          "Time series",
+          "Critical path analysis"
+        ]
+      }
+    ],
+    "specCoverage": 0.75
+  },
+  {
+    "subject": "Gaeilge",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Context 1: The Individual and Society",
+        "topics": [
+          "Myself and Personal Identity",
+          "School Life and Education",
+          "Gaelscolaíocht and Bilingualism",
+          "Family Life",
+          "Social Life and Friendships",
+          "Hobbies and Pastimes"
+        ]
+      },
+      {
+        "name": "Context 2: The World Around Me",
+        "topics": [
+          "Issues Affecting Teenagers",
+          "Personal Issues and Relationships",
+          "Social Problems and Inequality",
+          "Health and Lifestyle",
+          "Technology and Social Media",
+          "Environmental Issues"
+        ]
+      },
+      {
+        "name": "Context 3: Employability",
+        "topics": [
+          "Jobs and Work",
+          "Communication and Interpersonal Skills",
+          "Financial Awareness and Enterprise",
+          "Educational Pathways",
+          "Self-Employment and Entrepreneurship"
+        ]
+      },
+      {
+        "name": "Context 4: Irish Language Communities",
+        "topics": [
+          "An Ghaeltacht",
+          "Irish Communities Globally",
+          "Aspects of Irish Culture",
+          "Place Names and Local Heritage",
+          "Irish Language Groups and Organizations"
+        ]
+      },
+      {
+        "name": "Context 5: Literature in Irish",
+        "topics": [
+          "Reading and Understanding Literature",
+          "Literary Analysis and Language"
+        ]
+      },
+      {
+        "name": "Grammar and Language Structures",
+        "topics": [
+          "Nouns: Gender, Number and Case",
+          "Verbs: Tenses and Moods",
+          "The Verb 'Bí' (To Be)",
+          "Adjectives: Agreement and Position",
+          "Prepositions and Prepositional Pronouns",
+          "Lenition and Eclipsis"
+        ]
+      },
+      {
+        "name": "Vocabulary and Communication",
+        "topics": [
+          "Describing People and Appearance",
+          "Emotions and Feelings",
+          "Time and Dates",
+          "Travel and Movement",
+          "Food and Drink"
+        ]
+      },
+      {
+        "name": "Context 1 Extended: The Individual and Society",
+        "topics": [
+          "Self, Identity and Values"
+        ]
+      },
+      {
+        "name": "Context 2 Extended: The World Around Me",
+        "topics": [
+          "Modern Issues and Current Affairs"
+        ]
+      },
+      {
+        "name": "Context 3 Extended: Employability",
+        "topics": [
+          "Career Planning and Ambitions"
+        ]
+      },
+      {
+        "name": "Context 4 Extended: Irish Language Communities",
+        "topics": [
+          "Language, Heritage and Identity"
+        ]
+      },
+      {
+        "name": "Practical Communication",
+        "topics": [
+          "Questions and Question Words",
+          "Common Phrases and Courtesies",
+          "Asking for Help and Making Requests"
+        ]
+      },
+      {
+        "name": "Vocabulary Extension",
+        "topics": [
+          "School Subjects and Interests",
+          "Weather and Climate"
+        ]
+      }
+    ],
+    "specCoverage": 0.39
+  },
+  {
+    "subject": "Geography",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1: Physical Geography",
+        "topics": [
+          "Fluvial Processes and Landforms",
+          "Global Biomes and Ecosystems",
+          "Weather and Climate Systems"
+        ]
+      },
+      {
+        "name": "AS 2: Human Geography",
+        "topics": [
+          "Population Dynamics",
+          "Rural Planning and Urban Challenges",
+          "Global Development and Emerging Markets"
+        ]
+      },
+      {
+        "name": "AS 3: Fieldwork Skills and Techniques",
+        "topics": [
+          "Geographical Investigation Methods"
+        ]
+      },
+      {
+        "name": "A2 1: Physical Processes and Landforms",
+        "topics": [
+          "Plate Tectonics and Landforms",
+          "Volcanic and Seismic Hazards",
+          "Tropical Ecosystems and Sustainability",
+          "Coastal Processes and Management",
+          "Climate Change and Glacial Landscapes",
+          "Climate Change Mitigation and Management",
+          "Glacial Processes and Periglacial Environments",
+          "Coastal Geomorphology and Marine Processes",
+          "Rock Weathering and Soil Formation"
+        ]
+      },
+      {
+        "name": "A2 2: Human Geography",
+        "topics": [
+          "Cultural Geography and Migration",
+          "Cyberspace and Sustainable Settlements",
+          "Ethnic Diversity and Conflict",
+          "Tourism Geography",
+          "Urban Planning and Transport Sustainability",
+          "Global Inequality and Development Strategies",
+          "Geopolitics and Global Inequality",
+          "Urban Development and Megacities"
+        ]
+      },
+      {
+        "name": "A2 3: Decision Making",
+        "topics": [
+          "Decision Making Skills and Case Studies"
+        ]
+      },
+      {
+        "name": "AS 3: Fieldwork",
+        "topics": [
+          "Fieldwork Booklet and Investigation Structure"
+        ]
+      }
+    ],
+    "specCoverage": 0.89
+  },
+  {
+    "subject": "Geography",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 3: Fieldwork",
+        "topics": [
+          "Analysing and interpreting data",
+          "Drawing conclusions and evaluating fieldwork",
+          "Fieldwork techniques and methods",
+          "Processing and presenting data",
+          "The geographical enquiry process"
+        ]
+      },
+      {
+        "name": "Unit 1: Understanding Our Natural World",
+        "topics": [
+          "Basic rock types",
+          "Coastal processes and landforms",
+          "Factors affecting climate",
+          "Managing earthquakes",
+          "Measuring the elements of the weather",
+          "Plate tectonics theory",
+          "River processes and landforms",
+          "Sustainable management of coasts",
+          "Sustainable management of rivers",
+          "The drainage basin: a component of the water cycle",
+          "The impacts of extreme weather",
+          "Volcanoes: characteristics and consequences",
+          "Weather systems affecting the British Isles"
+        ]
+      },
+      {
+        "name": "Unit 2: Living in Our World",
+        "topics": [
+          "Causes and impacts of migration",
+          "Issues facing inner city areas in MEDCs",
+          "Managing Our Environment - Human impact",
+          "Population growth, change and structure",
+          "Strategies to manage resources",
+          "Sustainable solutions to unequal development",
+          "Sustainable tourism to preserve the environment",
+          "The development gap",
+          "Urban land use",
+          "Urbanisation in MEDCs and LEDCs"
+        ]
+      },
+      {
+        "name": "Skills and Techniques",
+        "topics": [
+          "Map skills"
+        ]
+      }
+    ],
+    "specCoverage": 0.83
+  },
+  {
+    "subject": "German",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Relationships",
+        "topics": [
+          "Different family structures",
+          "Roles, responsibilities and relationships within families",
+          "Challenges for families",
+          "Intergenerational issues",
+          "Influences on young people"
+        ]
+      },
+      {
+        "name": "Culture and Lifestyle",
+        "topics": [
+          "Physical well-being",
+          "Risk taking behaviour",
+          "Dealing with stress and challenges",
+          "Hobbies and interests",
+          "Arts, film, fashion and design",
+          "Social media and new technology",
+          "Holidays, festivals and tourism"
+        ]
+      },
+      {
+        "name": "Young People and Society",
+        "topics": [
+          "Part-time jobs",
+          "Education and employment",
+          "Career planning",
+          "Young people and democracy",
+          "European citizenship",
+          "Societal attitudes and young people"
+        ]
+      },
+      {
+        "name": "Our Place in a Changing World",
+        "topics": [
+          "Equality, inequality and discrimination",
+          "Poverty at home and abroad",
+          "Immigration and emigration",
+          "Multicultural society and cultural identity",
+          "Causes, consequences and resolution of conflict",
+          "Sustainable living and environmental issues"
+        ]
+      }
+    ],
+    "specCoverage": 0.38
+  },
+  {
+    "subject": "German",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Context for Learning 1: Identity, Lifestyle and Culture",
+        "topics": [
+          "Myself, my family, relationships and choices - Family vocabulary",
+          "Myself, my family, relationships and choices - Describing people",
+          "Social media and new technology",
+          "Free time, leisure and daily routine",
+          "Culture, customs, festivals and celebrations"
+        ]
+      },
+      {
+        "name": "Context for Learning 2: Local, National, International and Global Areas of Interest",
+        "topics": [
+          "My local area and the wider environment",
+          "Travel and tourism",
+          "Social and global issues - Health and environment"
+        ]
+      },
+      {
+        "name": "Context for Learning 3: School Life, Studies and the World of Work",
+        "topics": [
+          "My studies and school life",
+          "Extra-curricular activities",
+          "Part-time jobs and money management",
+          "Future plans and career"
+        ]
+      }
+    ],
+    "specCoverage": 0.06
+  },
+  {
+    "subject": "Government And Politics",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Unit AS 1",
+        "topics": [
+          "The Good Friday Agreement and Northern Ireland Assembly",
+          "The Executive Committee",
+          "Northern Ireland Political Parties"
+        ]
+      },
+      {
+        "name": "Unit AS 2",
+        "topics": [
+          "House of Commons - Functions and Effectiveness",
+          "House of Lords - Functions and Effectiveness",
+          "The Executive - Prime Minister and Cabinet",
+          "The British Judiciary",
+          "Pressure Groups in the UK",
+          "Impact and Effectiveness of Pressure Groups"
+        ]
+      },
+      {
+        "name": "Unit A2 1",
+        "topics": [
+          "US Congress - Senate and House of Representatives",
+          "The US President - Powers and Constraints",
+          "Comparative Government - USA and UK Legislatures",
+          "Irish Legislature - Oireachtas, Seanad and Dáil",
+          "Irish Executive Branch",
+          "Comparative Government - Ireland and UK",
+          "Comparative Government - Executive Powers"
+        ]
+      },
+      {
+        "name": "Unit A2 2",
+        "topics": [
+          "Factors in Political Power - Legitimacy and Coercion",
+          "Theories of Political Power",
+          "Political Ideas - Mill's On Liberty",
+          "Political Ideas - Burke's Reflections on the Revolution in France",
+          "Political Ideas - Marx and Engels' The Communist Manifesto",
+          "Liberalism as a Political Ideology",
+          "Conservatism as a Political Ideology",
+          "Socialism as a Political Ideology",
+          "Democracy, Authority, and Legitimacy"
+        ]
+      }
+    ],
+    "specCoverage": 0.93
+  },
+  {
+    "subject": "Government And Politics",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Democracy in Action",
+        "topics": [
+          "Political ideas and concepts",
+          "Decision-making in a democracy",
+          "Elections and voting in a democracy",
+          "Political parties in a democracy",
+          "Political information in a democracy",
+          "Taking action in a democracy"
+        ]
+      },
+      {
+        "name": "Unit 2: International Politics in Action",
+        "topics": [
+          "Interdependence",
+          "The European Union",
+          "Conflict and its resolution",
+          "Conflict resolution in practice – Northern Ireland",
+          "Migration"
+        ]
+      }
+    ],
+    "specCoverage": 0.94
+  },
+  {
+    "subject": "Health And Social Care",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Values of Care",
+          "Legislation that Promotes Quality Care",
+          "Health and Safety Policies",
+          "The Impact of Poor Practice"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Communication in Health, Social Care and Early Years Settings",
+          "Factors that Support Effective Communication",
+          "Recognising and Overcoming Barriers to Communication",
+          "The Importance of Communication When Working in Teams",
+          "Critical Evaluation of Communication in Interactions"
+        ]
+      },
+      {
+        "name": "AS 3",
+        "topics": [
+          "Concepts of Health and Well-Being",
+          "Factors Affecting Health and Well-Being",
+          "Health Promotion",
+          "The Roles of Organisations Responsible for Health and Well-Being",
+          "Discrimination and Anti-Discriminatory Practice"
+        ]
+      },
+      {
+        "name": "AS 4",
+        "topics": [
+          "Promoting Positive Development in Early Years Settings",
+          "The Influence of Theories in Early Years Settings",
+          "Understanding Abuse",
+          "Factors that Could Put Children at Risk of Abuse"
+        ]
+      },
+      {
+        "name": "AS 5",
+        "topics": [
+          "Concepts Relevant to Adult Service Users",
+          "Identifying and Meeting the Needs of Service Users",
+          "Planning and Providing for Adult Service Users"
+        ]
+      },
+      {
+        "name": "AS 6",
+        "topics": [
+          "Holistic Therapies",
+          "Management and Treatment of Medical Conditions",
+          "Evidence on Using Holistic Therapies",
+          "Use of Holistic Therapies in Health and Social Care Settings"
+        ]
+      },
+      {
+        "name": "AS 7",
+        "topics": [
+          "Cells and Tissues",
+          "The Nervous System",
+          "The Endocrine System",
+          "The Digestive System",
+          "The Urinary System and Water Balance",
+          "Impact of Disorders on Individuals"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "The Research Process and Literature Review"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "The Circulatory and Respiratory Systems"
+        ]
+      },
+      {
+        "name": "A2 3",
+        "topics": [
+          "Legislation and Policy in Service Provision"
+        ]
+      },
+      {
+        "name": "A2 4",
+        "topics": [
+          "Public Health and Health Promotion Approaches"
+        ]
+      },
+      {
+        "name": "A2 5",
+        "topics": [
+          "Family Structures and Changes"
+        ]
+      },
+      {
+        "name": "A2 6",
+        "topics": [
+          "Psychological Perspectives on Behaviour"
+        ]
+      },
+      {
+        "name": "A2 7",
+        "topics": [
+          "Nutrients and Dietary Guidance"
+        ]
+      }
+    ],
+    "specCoverage": 0.71
+  },
+  {
+    "subject": "Health And Social Care",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Personal Development, Health and Well-Being",
+        "topics": [
+          "Life stages and their age ranges",
+          "Patterns of development across life stages",
+          "Definition of health and well-being",
+          "Behavioural factors affecting health and well-being",
+          "Environmental factors affecting health and well-being",
+          "Physical factors: chronic illness and inherited conditions",
+          "Socio-economic factors affecting health and well-being",
+          "Types of relationships",
+          "Positive influence of relationships on development",
+          "Unhealthy and abusive relationships",
+          "Bullying at school or work",
+          "Self-concept and its definition",
+          "Factors affecting self-concept",
+          "Major life changes and their effects",
+          "More major life changes",
+          "Support sectors for life changes",
+          "Types of support for life changes"
+        ]
+      },
+      {
+        "name": "Unit 2: Working in the Health, Social Care and Early Years Sectors",
+        "topics": [
+          "Service user groups and their needs",
+          "Provision of services: statutory, private, and informal",
+          "Accessing health, social care and early years services",
+          "Barriers to accessing services",
+          "How services overcome barriers to access",
+          "Job roles of health, social care and early years practitioners",
+          "Allied health professionals",
+          "Values of care",
+          "Applying values of care in practice",
+          "Safeguarding in health, social care and early years settings"
+        ]
+      }
+    ],
+    "specCoverage": 0.93
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Religious belief and practice in England on the eve of the Reformation",
+          "Henry VIII and the divorce",
+          "The English Reformation",
+          "Political developments 1547-1558",
+          "Religious developments 1547-1558",
+          "Economic and social problems of the period"
+        ]
+      }
+    ],
+    "specCoverage": 0.67
+  },
+  {
+    "subject": "History",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1 Section A: Modern World Studies in Depth",
+        "topics": [
+          "Hitler takes political control, 1933-34",
+          "Control and opposition in Nazi Germany",
+          "Life for workers in Nazi Germany",
+          "Life for women and families in Nazi Germany",
+          "Life for young people in Nazi Germany",
+          "Persecution of the Jewish community and minorities in Nazi Germany",
+          "Germany at war, 1939-45",
+          "Life for minority groups in the USA, 1920-33",
+          "Prohibition in the USA, 1920-33",
+          "Social change and popular entertainment in 1920s USA",
+          "The boom years in 1920s USA",
+          "Economic problems behind the prosperity of 1920s USA",
+          "The Wall Street Crash of October 1929",
+          "The Great Depression and its effects on American workers, 1929-33",
+          "President Hoover and the Great Depression"
+        ]
+      },
+      {
+        "name": "Unit 2: Outline Study",
+        "topics": [
+          "The breakdown of wartime alliance and emergence of the Cold War",
+          "Flashpoints in Europe and impact on international relations",
+          "Flashpoints outside Europe and impact on international relations",
+          "The end of the Cold War, 1985-91",
+          "New tensions, 1991-2003: The War on Terror"
+        ]
+      },
+      {
+        "name": "Unit 1 Section B: Local Study",
+        "topics": [
+          "The partitioning of Ireland and Government of Ireland Act 1920",
+          "From Irish Free State to Éire and the 1937 Constitution",
+          "Northern Ireland and World War II, 1939-45",
+          "Northern Ireland civil rights campaign, 1960s",
+          "Escalating violence in Northern Ireland, 1969-72",
+          "Political changes in Northern Ireland, 1972-98",
+          "Closer cooperation and path to peace, 1980s-90s",
+          "Post-war Northern Ireland and Éire, 1945-49"
+        ]
+      }
+    ],
+    "specCoverage": 0.92
+  },
+  {
+    "subject": "Home Economics: Food and Nutrition",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Component 1: Food and Nutrition",
+        "topics": [
+          "Food provenance",
+          "Food processing and production",
+          "Food and nutrition for good health",
+          "Energy and nutrients",
+          "Macronutrients",
+          "Micronutrients",
+          "Water, fibre and micronutrient deficiencies",
+          "Nutritional and dietary needs by life stage",
+          "Food allergies and intolerances",
+          "Priority health issues and dietary management",
+          "Being an effective consumer when shopping for food",
+          "Factors affecting individual food choice",
+          "Food labelling and quality assurance",
+          "Food safety and bacteria",
+          "Food safety regulations and consumer protection",
+          "Resource management and reducing food waste",
+          "Food preparation, cooking and presentation skills"
+        ]
+      }
+    ],
+    "specCoverage": 0.73
+  },
+  {
+    "subject": "Hospitality",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: The Hospitality Industry",
+        "topics": [
+          "Exploring hospitality",
+          "Career opportunities in hospitality",
+          "Diet and health in the hospitality industry",
+          "Health and safety at work",
+          "First aid"
+        ]
+      },
+      {
+        "name": "Unit 2: Hospitality and the Customer",
+        "topics": [
+          "Customers in hospitality",
+          "Products and services",
+          "Customer care standards and procedures",
+          "Communication",
+          "Marketing and promotions"
+        ]
+      },
+      {
+        "name": "Unit 3: Food and Beverage Preparation and Service",
+        "topics": [
+          "Safe food handling in hospitality outlets",
+          "Selecting, storing, preparing, cooking and serving food",
+          "Cooking methods",
+          "Equipment",
+          "Knife skills",
+          "Sauces and dressings",
+          "Pastry making",
+          "Cake making",
+          "Bread making",
+          "Menu planning",
+          "Cost and portion control",
+          "Food and beverage service",
+          "Food preparation roles",
+          "Food service roles",
+          "Planning an event or function"
+        ]
+      }
+    ],
+    "specCoverage": 0.98
+  },
+  {
+    "subject": "Irish",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS",
+        "topics": [
+          "Relationships",
+          "Culture and Lifestyle",
+          "Different family structures",
+          "Family roles, responsibilities and relationships",
+          "Challenges for families",
+          "Intergenerational issues",
+          "Influences on young people",
+          "Physical well-being and diet",
+          "Risk-taking behaviour",
+          "Dealing with stress and challenges",
+          "Hobbies and interests",
+          "The arts, film, fashion and design",
+          "Social media and new technology",
+          "Holidays, festivals and tourism"
+        ]
+      },
+      {
+        "name": "A2",
+        "topics": [
+          "Young People in Society",
+          "Our Place in a Changing World",
+          "Part-time jobs and young employment",
+          "Education and employment",
+          "Career planning and aspirations",
+          "Young people and democracy",
+          "European citizenship",
+          "Societal attitudes towards young people",
+          "Equality, inequality, discrimination and prejudice",
+          "Poverty at home and abroad",
+          "Immigration and emigration",
+          "Multicultural society and cultural identity",
+          "Conflict: causes, consequences and resolution",
+          "Sustainable living and environmental issues"
+        ]
+      }
+    ],
+    "specCoverage": 0.37
+  },
+  {
+    "subject": "Irish",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Context 1: Identity, Lifestyle and Culture",
+        "topics": [
+          "Myself, my family, relationships and choices",
+          "Social media and new technology",
+          "Free time, leisure and daily routine",
+          "Culture, customs, festivals and celebrations"
+        ]
+      },
+      {
+        "name": "Context 2: Local, National, International and Global Areas of Interest",
+        "topics": [
+          "My local area and the wider environment",
+          "Community involvement",
+          "Social and global issues",
+          "Travel and tourism"
+        ]
+      },
+      {
+        "name": "Context 3: School Life, Studies and the World of Work",
+        "topics": [
+          "My studies and school life",
+          "Extra-curricular activities",
+          "Part-time jobs and money management",
+          "Future plans and career"
+        ]
+      }
+    ],
+    "specCoverage": 0.32
+  },
+  {
+    "subject": "Leisure Travel And Tourism",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Understanding the Leisure, Travel and Tourism Industry",
+        "topics": [
+          "The concepts of leisure, travel and tourism",
+          "Types of tourism",
+          "Why people use leisure and tourism facilities",
+          "Factors that influence the choice of leisure, travel and tourism activity",
+          "Reasons for leisure, travel and tourism visits",
+          "Components of the leisure industry - Sport and physical recreation",
+          "Components of the leisure industry - Arts and entertainment, and countryside recreation",
+          "Components of the leisure industry - Home-based leisure and children's play",
+          "Components of the leisure industry - Catering",
+          "Components of the travel and tourism industry - Tour operators and travel agents",
+          "Components of the travel and tourism industry - Online services and regulatory bodies",
+          "Components of the travel and tourism industry - Tourist information and guiding",
+          "Components of the travel and tourism industry - Accommodation types and board arrangements",
+          "Matching accommodation and board for different customer types",
+          "Components of the travel and tourism industry - Transport",
+          "Factors influencing choice of travel",
+          "Types of attractions and their purposes",
+          "Types of leisure, travel and tourism organisations",
+          "Benefits of working together and factors influencing changes",
+          "Types of holidays and customer types",
+          "Types of leisure, travel and tourism destinations",
+          "The suitability and appeal of leisure, travel and tourism destinations",
+          "Technology in the leisure, travel and tourism industry"
+        ]
+      },
+      {
+        "name": "Unit 2: Promoting and Sustaining the Leisure, Travel and Tourism Industry",
+        "topics": [
+          "Marketing and the marketing mix",
+          "Price strategies and promotional techniques",
+          "Promotional materials and market segmentation",
+          "E-marketing and organisational objectives",
+          "Promotional planning and market research",
+          "Impacts of leisure, travel and tourism development",
+          "Sustainable tourism and responsible tourism",
+          "Safety, security and health considerations for travellers",
+          "Emergency situations and their impacts"
+        ]
+      },
+      {
+        "name": "Unit 3: Working in the Leisure, Travel and Tourism Industry",
+        "topics": [
+          "Customer service fundamentals and meeting customer needs",
+          "Customer service training and personal qualities",
+          "Customer service delivery methods and complaint handling",
+          "Health and safety and organisational structure",
+          "Job opportunities and recruitment",
+          "Qualifications, skills and career development"
+        ]
+      }
+    ]
+  },
+  {
+    "subject": "Life And Health Sciences",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Unit AS 1",
+        "topics": [
+          "Chemistry skills",
+          "Physics skills",
+          "Biology skills"
+        ]
+      },
+      {
+        "name": "Unit AS 2",
+        "topics": [
+          "Cardiovascular system",
+          "Respiratory system",
+          "Respiration",
+          "Homeostatic mechanisms",
+          "Nutrition and physical exercise"
+        ]
+      },
+      {
+        "name": "Unit AS 3",
+        "topics": [
+          "Chemical calculations",
+          "Volumetric analysis",
+          "Energetics",
+          "Kinetics",
+          "Equilibrium and industrial processes"
+        ]
+      },
+      {
+        "name": "Unit AS 4",
+        "topics": [
+          "The healthy and damaged brain",
+          "Stress and mental health",
+          "Memory and cognition",
+          "Abnormality and psychological disorders",
+          "Research methods"
+        ]
+      },
+      {
+        "name": "Unit AS 5",
+        "topics": [
+          "Material properties",
+          "Categorizing materials and structure",
+          "Nanomaterials and semiconductors",
+          "Alloys and biomaterials",
+          "Smart, Bio and Nanomaterials"
+        ]
+      },
+      {
+        "name": "Unit A2 1",
+        "topics": [
+          "Scientific method and investigation design"
+        ]
+      },
+      {
+        "name": "Unit A2 2",
+        "topics": [
+          "Organic compounds nomenclature",
+          "Alkanes and combustion",
+          "Alkenes and alcohols",
+          "Oxidation, polymers and organic analysis"
+        ]
+      },
+      {
+        "name": "Unit A2 3",
+        "topics": [
+          "Medical physics",
+          "Physiological monitoring: temperature, blood pressure and bioelectrical signals",
+          "Diagnostic imaging: X-rays, CT, endoscopy and ultrasound",
+          "Medical uses of radiation"
+        ]
+      },
+      {
+        "name": "Unit A2 5",
+        "topics": [
+          "Genetics and inheritance",
+          "DNA structure and the genetic code",
+          "DNA replication and meiosis",
+          "Genetic engineering: insulin, factor VIII and gene therapy",
+          "Gene cloning, genetic fingerprinting and stem cells"
+        ]
+      },
+      {
+        "name": "Unit A2 6",
+        "topics": [
+          "Microbiology"
+        ]
+      },
+      {
+        "name": "Unit A2 4",
+        "topics": [
+          "Sound and light",
+          "Waves and the ear",
+          "Sound measurement, standing waves and hearing response",
+          "The eye, fibre optics and radio waves"
+        ]
+      },
+      {
+        "name": "Unit A2 7",
+        "topics": [
+          "Oral health and dentistry"
+        ]
+      },
+      {
+        "name": "Unit A2 8",
+        "topics": [
+          "Histology and pathology"
+        ]
+      },
+      {
+        "name": "Unit A2 9",
+        "topics": [
+          "Analytical chemistry techniques"
+        ]
+      },
+      {
+        "name": "Unit AS 6",
+        "topics": [
+          "Medicine, Drugs and Clinical Trials",
+          "Drug discovery, development and trials",
+          "Medicine regulation, safety and ethics",
+          "Pharmacokinetics, administration and drug action",
+          "Quantitative analysis and bioassay of medicines"
+        ]
+      },
+      {
+        "name": "Unit A2 10",
+        "topics": [
+          "Enabling Technology"
+        ]
+      }
+    ],
+    "specCoverage": 0.71
+  },
+  {
+    "subject": "Mathematics",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Algebra and Functions",
+          "Coordinate Geometry in the Plane",
+          "Sequences and Series",
+          "Trigonometry",
+          "Exponentials and Logarithms",
+          "Differentiation",
+          "Integration",
+          "Vectors",
+          "Polynomials and Algebraic Division",
+          "Rational Functions and Asymptotes",
+          "Circle Geometry",
+          "Mathematical Proof and Modelling"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Quantities and Units in Mechanics",
+          "Kinematics",
+          "Forces and Newton's Laws",
+          "Statistical Sampling",
+          "Data Presentation and Interpretation",
+          "Probability",
+          "Statistical Distributions",
+          "Correlation and Regression"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Algebra and Functions - Rational Functions and Transformations",
+          "Sequences and Series - Advanced",
+          "Trigonometry - Advanced",
+          "Coordinate Geometry - Parametric Equations",
+          "Differentiation - Product, Quotient, and Chain Rules",
+          "Integration - Advanced Methods",
+          "Differential Equations and Numerical Methods",
+          "Trigonometric Identities and Proofs",
+          "Partial Fractions"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Mechanics - Kinematics (Calculus-based)",
+          "Mechanics - Moments and Impulse",
+          "Statistics - Probability and Distributions",
+          "Statistics - Hypothesis Testing",
+          "Rational Functions and Partial Fractions Applications"
+        ]
+      }
+    ],
+    "specCoverage": 0.7
+  },
+  {
+    "subject": "Mathematics",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "M1: Foundation Tier",
+        "topics": [
+          "Number and algebra - integers and operations",
+          "Number and algebra - fractions and percentages",
+          "Number and algebra - algebra basics",
+          "Geometry and measures - angles and shapes",
+          "Geometry and measures - measurement",
+          "Handling data - data collection and analysis",
+          "Handling data - graphs and correlation",
+          "Rounding and estimation",
+          "Money and financial problems"
+        ]
+      },
+      {
+        "name": "M5: Foundation Tier Completion Test",
+        "topics": [
+          "Number and algebra - ratio and proportion",
+          "Number and algebra - sequences",
+          "Geometry and measures - transformations",
+          "Handling data - probability"
+        ]
+      },
+      {
+        "name": "M2: Foundation Tier",
+        "topics": [
+          "Number and algebra - indices and surds",
+          "Number and algebra - equations and functions",
+          "Geometry and measures - Pythagoras",
+          "Handling data - grouped data",
+          "Direct and inverse proportion"
+        ]
+      },
+      {
+        "name": "M6: Foundation Tier Completion Test",
+        "topics": [
+          "Number and algebra - number systems and solving methods",
+          "Geometry and measures - bearings and constructions",
+          "Handling data - probability sampling",
+          "Geometry and measures - angles in polygons"
+        ]
+      },
+      {
+        "name": "M3: Higher Tier",
+        "topics": [
+          "Number and algebra - bounds and algebraic manipulation",
+          "Number and algebra - straight lines and quadratics"
+        ]
+      },
+      {
+        "name": "M7: Higher Tier Completion Test",
+        "topics": [
+          "Number and algebra - surds and indices",
+          "Geometry and measures - transformations and similarity"
+        ]
+      },
+      {
+        "name": "M4: Higher Tier",
+        "topics": [
+          "Number and algebra - factorization and equations"
+        ]
+      },
+      {
+        "name": "M8: Higher Tier Completion Test",
+        "topics": [
+          "Number and algebra - advanced topics",
+          "Geometry and measures - trigonometry and 3D"
+        ]
+      }
+    ],
+    "specCoverage": 0.2
+  },
+  {
+    "subject": "Motor Vehicle And Road User Studies",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Motor Vehicle and Road User Theory",
+        "topics": [
+          "The Highway Code",
+          "Driving and Riding Under Adverse Conditions",
+          "Physical and Mental Fitness of the Driver",
+          "Causes and Prevention of Road Traffic Collisions",
+          "Methods to Reduce Road Traffic Collisions",
+          "Motor Insurance",
+          "Insurance Terminology and Documentation",
+          "Vehicle Legal Requirements and Safety Features",
+          "Development of Road Transport and Society",
+          "Environmental Effects of Road Transport",
+          "Motoring Mathematics",
+          "Collision Procedures and First Aid",
+          "Motor Vehicle Components and Engine Systems",
+          "Engine Lubrication, Fuel and Exhaust Systems",
+          "Electrical System and Cooling System",
+          "Transmission System",
+          "Braking and Steering Systems",
+          "Suspension and Tyres"
+        ]
+      },
+      {
+        "name": "Unit 3: Practical Riding Activity",
+        "topics": [
+          "Moped Daily Checks and Starting",
+          "Moped Riding Manoeuvres and Control"
+        ]
+      },
+      {
+        "name": "Unit 2: Investigative Study",
+        "topics": [
+          "Research and Investigation Methods"
+        ]
+      }
+    ],
+    "specCoverage": 0.87
+  },
+  {
+    "subject": "Moving Image Arts",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 2",
+        "topics": [
+          "Classical Hollywood Style - Continuity & Conventions",
+          "Hitchcock's Cinematic Techniques & Pure Cinema",
+          "Realism in Hollywood Narrative",
+          "Hollywood Studio System",
+          "German Expressionism",
+          "Film Noir & American Expressionism",
+          "Soviet Montage"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Italian Neo-Realism",
+          "French New Wave",
+          "Cinéma Vérité & Documentary Realism",
+          "Poetic Realism",
+          "Non-Linear Narrative & Narrative Experimentation"
+        ]
+      }
+    ],
+    "specCoverage": 0.3
+  },
+  {
+    "subject": "Moving Image Arts",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Film Language",
+        "topics": [
+          "Film Genre",
+          "Film Narrative",
+          "Film Representation",
+          "Camera Techniques",
+          "Editing Techniques",
+          "Lighting Design",
+          "Sound Design",
+          "Mise-en-Scène and Production Design",
+          "Animation Techniques"
+        ]
+      },
+      {
+        "name": "Film Production",
+        "topics": [
+          "Storyboarding and Screenplay",
+          "Production Planning and Management"
+        ]
+      },
+      {
+        "name": "Film Industry",
+        "topics": [
+          "Industry Practices and Contexts"
+        ]
+      }
+    ],
+    "specCoverage": 0.0
+  },
+  {
+    "subject": "Music",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 3 / A2 3",
+        "topics": [
+          "Melody: Features and Techniques",
+          "Tonality and Harmony",
+          "Rhythm, Metre and Tempo",
+          "Timbre and Texture",
+          "Vocal Genres",
+          "Instrumental Genres",
+          "Musical Structures and Forms"
+        ]
+      },
+      {
+        "name": "AS 3",
+        "topics": [
+          "Music for Orchestra 1700-1900",
+          "Sacred Vocal Music: Anthems (AS 3)",
+          "Secular Vocal Music: Musicals (AS 3)"
+        ]
+      },
+      {
+        "name": "A2 3",
+        "topics": [
+          "Music for Orchestra: Twentieth Century (A2 3)",
+          "Sacred Vocal Music: Mass/Requiem Mass (A2 3)",
+          "Secular Vocal Music 1600-Present Day (A2 3)"
+        ]
+      }
+    ],
+    "specCoverage": 0.23
+  },
+  {
+    "subject": "Music",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Component 1: Performing and Appraising",
+        "topics": [
+          "Solo performing",
+          "Ensemble performing",
+          "Appraising performances"
+        ]
+      },
+      {
+        "name": "Component 2: Composing",
+        "topics": [
+          "Composing"
+        ]
+      },
+      {
+        "name": "Component 3: Listening and Appraising",
+        "topics": [
+          "Western Classical Music 1600-1910",
+          "Film Music",
+          "Musical Traditions of Ireland",
+          "Popular Music 1980-present",
+          "Melody",
+          "Harmony",
+          "Tonality",
+          "Form and Structure",
+          "Timbre",
+          "Texture",
+          "Tempo, Metre and Rhythm",
+          "Dynamics and Articulation"
+        ]
+      }
+    ],
+    "specCoverage": 0.76
+  },
+  {
+    "subject": "Nutrition And Food Science",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Unit AS 1",
+        "topics": [
+          "Protein",
+          "Fat",
+          "Carbohydrate",
+          "Vitamins",
+          "Minerals",
+          "Water and Other Fluids",
+          "Eating Patterns"
+        ]
+      },
+      {
+        "name": "Unit A2 1 Option A",
+        "topics": [
+          "Food Security"
+        ]
+      },
+      {
+        "name": "Unit A2 1 Option B",
+        "topics": [
+          "Food Safety"
+        ]
+      }
+    ],
+    "specCoverage": 0.68
+  },
+  {
+    "subject": "Performing Arts",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Developing Skills and Repertoire - Performance Discipline Skills",
+          "Developing Skills and Repertoire - Production Disciplines",
+          "Developing Skills and Repertoire - Research and Assessment"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Planning and Realising a Performing Arts Event - Stimulus and Planning",
+          "Planning and Realising a Performing Arts Event - Analysis and Development"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Planning for Employment - Research and Career Development",
+          "Planning for Employment - Evaluation and Portfolio Development"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Performing to a Commission Brief - Overview and Planning",
+          "Performing to a Commission Brief - Administrative Roles and Professional Practice",
+          "Performing to a Commission Brief - Performance and Production Skills"
+        ]
+      }
+    ],
+    "specCoverage": 0.88
+  },
+  {
+    "subject": "Physical Education",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Component 1: Factors Underpinning Health and Performance",
+        "topics": [
+          "Skeletal system",
+          "Muscular system",
+          "Cardiovascular system",
+          "Respiratory system",
+          "Digestive system",
+          "Nervous system",
+          "Health and Lifestyle Decisions - Health and Mental Health",
+          "Health and Lifestyle Decisions - Physical Health: Exercise",
+          "Health and Lifestyle Decisions - Physical Health: Nutrition",
+          "Health and Lifestyle Decisions - Physical Health: Sleep and Drugs",
+          "Health and Lifestyle Decisions - Alcohol and Planning for Health",
+          "The Active Leisure Industry - Leisure and Structure",
+          "The Active Leisure Industry - Career Opportunities and Event Management",
+          "Skeletal system - Synovial joints detailed",
+          "Cardiovascular system - Blood pressure and blood flow",
+          "Respiratory system - Detailed mechanics and processes"
+        ]
+      },
+      {
+        "name": "Component 2: Developing Performance",
+        "topics": [
+          "Physical Fitness and Components",
+          "Principles and Methods of Training",
+          "Assessment of Physical Fitness",
+          "Planning and Evaluating Training Programmes",
+          "Skilled Performance and Skill Classification",
+          "Factors Underpinning the Learning of Skills",
+          "Training Methods - Flexibility and Adaptations",
+          "Skilled Performance - Factors and Assessment",
+          "Physical Fitness Components and Requirements",
+          "Periodisation and Training Planning",
+          "Factors in Fair and Effective Assessment",
+          "Guidance and Feedback in Skill Learning"
+        ]
+      }
+    ],
+    "specCoverage": 0.85
+  },
+  {
+    "subject": "Physics",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Physical quantities",
+          "Scalars and vectors",
+          "Principle of moments",
+          "Linear motion",
+          "Dynamics",
+          "Newton's laws of motion",
+          "Linear momentum and impulse",
+          "Work, energy and power",
+          "Electric charge and current",
+          "Resistance and resistivity",
+          "Circuits: resistors and EMF"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Waves",
+          "Refraction",
+          "Lenses",
+          "Superposition, interference and diffraction",
+          "Quantum physics",
+          "Wave-particle duality",
+          "Astronomy"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Deformation of solids",
+          "Thermal physics",
+          "Uniform circular motion",
+          "Simple harmonic motion",
+          "The nucleus",
+          "Nuclear decay",
+          "Nuclear energy",
+          "Nuclear fission and fusion"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Fields",
+          "Gravitational fields",
+          "Electric fields",
+          "Capacitors",
+          "Magnetic fields",
+          "Transformers",
+          "Charged particles in fields",
+          "Particle accelerators",
+          "Fundamental particles",
+          "Conservation laws in particle physics"
+        ]
+      }
+    ],
+    "specCoverage": 0.7
+  },
+  {
+    "subject": "Physics",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1",
+        "topics": [
+          "Motion",
+          "Vectors and Scalars",
+          "Force",
+          "Mass and Weight",
+          "Hooke's Law",
+          "Pressure",
+          "Moments and Turning Effects",
+          "Centre of Gravity and Stability",
+          "Density and Kinetic Theory",
+          "Energy",
+          "Work and Power",
+          "Kinetic and Potential Energy",
+          "Heat Transfer",
+          "Atomic Structure",
+          "Nuclear Structure and Isotopes",
+          "Radioactivity and Nuclear Decay",
+          "Radioactivity and Health",
+          "Half-life and Uses of Radioactivity",
+          "Nuclear Fission",
+          "Nuclear Fusion"
+        ]
+      },
+      {
+        "name": "Unit 2",
+        "topics": [
+          "Waves",
+          "Reflection and Refraction of Waves",
+          "Echoes, Ultrasound, Sonar and Radar",
+          "Electromagnetic Spectrum",
+          "Reflection of Light",
+          "Refraction of Light",
+          "Dispersion of Light",
+          "Critical Angle and Total Internal Reflection",
+          "Lenses",
+          "Simple Circuits",
+          "Electric Charge and Current",
+          "Ohm's Law and Resistance",
+          "Series and Parallel Circuits",
+          "Calculating Resistance",
+          "Resistance of Conductors",
+          "Electrical Energy and Power",
+          "Electricity in the Home",
+          "Magnetism",
+          "Factors Affecting Electromagnet Strength",
+          "Force on Current-Carrying Conductor",
+          "Alternating and Direct Current",
+          "Electromagnetic Induction",
+          "Transformers",
+          "The Solar System",
+          "Artificial Satellites",
+          "Stars and Their Composition",
+          "Life Cycle of Stars",
+          "Supernovae and Massive Stars",
+          "Black Holes",
+          "The Big Bang",
+          "Evidence for the Big Bang",
+          "Space Travel and Exoplanets"
+        ]
+      }
+    ],
+    "specCoverage": 0.76
+  },
+  {
+    "subject": "Professional Business Services",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Unit AS 1",
+        "topics": [
+          "The business environment",
+          "The professional business services sector",
+          "The consultancy process",
+          "Understanding the client's market",
+          "Client relationships",
+          "Business ethics",
+          "Persuading, negotiating and influencing",
+          "Techniques for business planning",
+          "Risk management",
+          "Government regulation"
+        ]
+      },
+      {
+        "name": "Unit AS 2",
+        "topics": [
+          "Human resource services and organisational structure",
+          "Recruitment processes",
+          "Learning and development"
+        ]
+      },
+      {
+        "name": "Unit AS 3",
+        "topics": [
+          "Finance management and budgeting",
+          "Cash flow",
+          "Ratio analysis for decision making",
+          "Investment appraisal"
+        ]
+      },
+      {
+        "name": "Unit A2 1",
+        "topics": [
+          "IT systems and technology for communications",
+          "Security issues and data protection"
+        ]
+      },
+      {
+        "name": "Unit A2 2",
+        "topics": [
+          "Leadership and management theories"
+        ]
+      },
+      {
+        "name": "Unit A2 3",
+        "topics": [
+          "Project management fundamentals"
+        ]
+      }
+    ],
+    "specCoverage": 0.75
+  },
+  {
+    "subject": "Religious Studies",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Understanding the Gospel of Luke - Background",
+          "Key Narratives - Infancy Narrative",
+          "The Early Ministry of Jesus",
+          "The Kingdom of God - Parables",
+          "The Kingdom of God - Miracles",
+          "Key Themes - Discipleship",
+          "Key Themes - Salvation History"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "The Context of Acts",
+          "The Beginnings of the Church in Jerusalem",
+          "Growth and Expansion of the Church",
+          "Paul the Apostle and Missionary Journeys",
+          "Peter's Ministry and Evangelism to the Gentiles",
+          "Stephen and Philip",
+          "Paul's Speeches at Pisidian Antioch and Athens"
+        ]
+      },
+      {
+        "name": "AS 3",
+        "topics": [
+          "Covenant and Election",
+          "Kingship and Prophecy",
+          "Prophecy and the Prophet Amos",
+          "David's Reign and the Purpose of the Davidic Narratives",
+          "The Monarchy as a System and the Prophetic Challenge of Elijah"
+        ]
+      },
+      {
+        "name": "AS 4",
+        "topics": [
+          "Development of Early Church and Persecution",
+          "Sacraments - Baptism and Eucharist",
+          "Ignatius of Antioch",
+          "Justin Martyr and the Apologists",
+          "Constantine's Rise to Power and Religious Policy"
+        ]
+      },
+      {
+        "name": "AS 5",
+        "topics": [
+          "The Celtic Church - Origins and Development",
+          "Celtic Monasticism, Organisation and the Penitentials",
+          "Celtic Hagiography: Lives of Patrick and Brigit"
+        ]
+      },
+      {
+        "name": "AS 6",
+        "topics": [
+          "Life of Muhammad and the Qur'an",
+          "The Qur'an: Revelation, Structure and Authority",
+          "The Five Pillars of Islam",
+          "Worship and the Mosque in Islam"
+        ]
+      },
+      {
+        "name": "AS 7",
+        "topics": [
+          "Ethical Theories - Natural Moral Law",
+          "Christian Scripture and Biblical Ethics",
+          "Utilitarianism",
+          "Situation Ethics",
+          "Abortion",
+          "Euthanasia and Assisted Dying",
+          "Assisted Conception and New Reproductive Technologies"
+        ]
+      },
+      {
+        "name": "AS 8",
+        "topics": [
+          "Arguments for God's Existence - Ontological and Cosmological",
+          "The Problem of Evil and Theodicies",
+          "The Problem of Miracle",
+          "Religious Experience and Its Credentials"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "The Synoptic Problem and Jesus' Ethics",
+          "Jesus' Ethical Teaching on Wealth, Poverty and the Marginalised",
+          "The Passion and Resurrection Narratives"
+        ]
+      },
+      {
+        "name": "A2 4",
+        "topics": [
+          "Authority and Division in the Early Church",
+          "Tertullian and Cyprian",
+          "Modern Theologians and Challenges to Religious Authority"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Paul's Letter to the Galatians",
+          "Paul's First Letter to the Corinthians",
+          "Paul's Letter to the Ephesians",
+          "Controversy, Division and Reconciliation"
+        ]
+      },
+      {
+        "name": "A2 3",
+        "topics": [
+          "The Compassionate God and the Warrior God in the Old Testament",
+          "The Prophet Jeremiah",
+          "The Book of Ezekiel"
+        ]
+      },
+      {
+        "name": "A2 5",
+        "topics": [
+          "Celtic and Roman Christianity: Whitby and Armagh",
+          "The Peregrini and Columbanus",
+          "Reform and Missionary Outreach in Christian History"
+        ]
+      },
+      {
+        "name": "A2 6",
+        "topics": [
+          "Articles of Faith: God, Angels, Prophets and the Unseen",
+          "Origins and Beliefs of Sunni and Shi'a Islam",
+          "Women and Family Life in Islam",
+          "Islamic Teaching on Respect for Life"
+        ]
+      },
+      {
+        "name": "A2 7",
+        "topics": [
+          "Virtue Ethics and Ethical Relativism",
+          "Free Will and Determinism",
+          "The Nature and Evolution of Human Rights",
+          "Sexual Identity and Gender Justice",
+          "War, Peace and Just War Theory",
+          "Justice, Law and Punishment",
+          "Conscience, the State and Religious Tolerance"
+        ]
+      },
+      {
+        "name": "A2 8",
+        "topics": [
+          "Religious Language and the Challenge of Science",
+          "The Afterlife: Body, Soul and Personal Identity",
+          "Religion, Morality and the Moral Argument for God",
+          "Faith, Freedom and Atheism"
+        ]
+      }
+    ],
+    "specCoverage": 0.94
+  },
+  {
+    "subject": "Religious Studies",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: The Christian Church through a Study of the Catholic Church and the Protestant Church",
+        "topics": [
+          "The birth, development and beliefs of the church",
+          "Christian worship",
+          "Sacraments and ordinances",
+          "The role of the church in contemporary society"
+        ]
+      },
+      {
+        "name": "Unit 2: The Christian Church with a Focus on the Catholic Church",
+        "topics": [
+          "The birth of the Christian Church and Christianity in Ireland",
+          "Worship in the Catholic Church"
+        ]
+      },
+      {
+        "name": "Unit 3: The Revelation of God and the Christian Church",
+        "topics": [
+          "The identity of Jesus",
+          "The teaching of Jesus",
+          "The death and resurrection of Jesus"
+        ]
+      },
+      {
+        "name": "Unit 4: Christianity through a Study of the Gospel of Matthew",
+        "topics": [
+          "The identity of Jesus in Matthew's Gospel",
+          "Jesus the miracle worker",
+          "The Kingdom of God",
+          "The role and nature of Christian discipleship"
+        ]
+      },
+      {
+        "name": "Unit 5: Christianity through a Study of the Gospel of Mark",
+        "topics": [
+          "The identity of Jesus in Mark's Gospel",
+          "Jesus the miracle worker and the Kingdom of God",
+          "The death and resurrection and the role of discipleship"
+        ]
+      },
+      {
+        "name": "Unit 6: An Introduction to Christian Ethics",
+        "topics": [
+          "Personal and family issues",
+          "Matters of life and death",
+          "Developments in bioethics",
+          "Contemporary issues and modern warfare"
+        ]
+      },
+      {
+        "name": "Unit 7: An Introduction to Philosophy of Religion",
+        "topics": [
+          "The existence of God",
+          "The nature of God",
+          "The problem of evil and suffering",
+          "Experiencing God and revelation",
+          "Life after death"
+        ]
+      },
+      {
+        "name": "Unit 8: Islam",
+        "topics": [
+          "The formative history and sacred writings of Islam",
+          "Beliefs and practices of Islam",
+          "Festivals, rites of passage, and contemporary issues"
+        ]
+      },
+      {
+        "name": "Unit 9: Judaism",
+        "topics": [
+          "Formative history and sacred writings",
+          "Beliefs and practices of Judaism",
+          "Rites of passage and contemporary issues"
+        ]
+      }
+    ],
+    "specCoverage": 0.84
+  },
+  {
+    "subject": "Spanish",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS",
+        "topics": [
+          "Family structures and relationships",
+          "Physical well-being and lifestyle",
+          "Risk-taking behaviour",
+          "Hobbies, interests and leisure activities",
+          "The arts, film, fashion and design",
+          "Social media and new technology",
+          "Holidays, festivals and tourism"
+        ]
+      },
+      {
+        "name": "A2",
+        "topics": [
+          "Education and employment",
+          "Career planning and aspirations",
+          "Immigration and emigration",
+          "Sustainability and environmental issues"
+        ]
+      }
+    ],
+    "specCoverage": 0.28
+  },
+  {
+    "subject": "Spanish",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Context 1: Identity, Lifestyle and Culture",
+        "topics": [
+          "Students' lives, families, homes and interests",
+          "Social media and new technology",
+          "Free time, leisure and daily routine",
+          "Culture, customs, festivals and celebrations"
+        ]
+      },
+      {
+        "name": "Context 2: Local, National, International and Global Areas of Interest",
+        "topics": [
+          "My local area and the wider environment",
+          "Community involvement",
+          "Social and global issues",
+          "Travel and tourism"
+        ]
+      },
+      {
+        "name": "Context 3: School Life, Studies and the World of Work",
+        "topics": [
+          "My studies and school life",
+          "Extra-curricular activities",
+          "Part-time jobs and money management",
+          "Future plans and career"
+        ]
+      }
+    ],
+    "specCoverage": 0.28
+  },
+  {
+    "subject": "Sports Science And The Active Leisure Industry",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "AS 1",
+        "topics": [
+          "Components of Fitness",
+          "Training Methods and Principles",
+          "Fitness Testing and Assessment",
+          "Planning Fitness Programmes and Exercise Sessions",
+          "Safety and Risk Assessment in Fitness",
+          "First Aid and Common Injuries",
+          "Fitness Components - Additional Details",
+          "Energy Systems Application",
+          "Fitness Assessment Methods and Sport-Specific Tests"
+        ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "The Active Leisure Industry",
+          "Lifestyle and Health",
+          "Substances, Health and Wellbeing",
+          "Nutrition for Health and Exercise",
+          "Barriers to Participation in Sport and Physical Activity",
+          "Health of the Nation and International Comparisons",
+          "Aging and Physical Capability",
+          "Mental Health Benefits of Physical Activity",
+          "Components of Physical and Mental Health",
+          "Nutrition for Different Activities and Goals"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "Respiratory System",
+          "Cardiovascular System",
+          "Skeletal System",
+          "Muscular System",
+          "Effects of Exercise on Body Systems",
+          "Skill Acquisition",
+          "Learning and Performance",
+          "Learning Plateaus and Performance Development",
+          "Ethics in Sports Performance",
+          "Altitude Training - Extended",
+          "Cardiovascular Training Adaptations",
+          "Muscle Fiber Type and Training Response",
+          "Skill Learning and Motor Programs",
+          "Respiratory Adaptations to Training",
+          "Joint Movements and Sporting Applications",
+          "Training Periodisation and Macrocycle Planning",
+          "Performance Enhancement through Science"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Leisure Industry Components and Structure",
+          "Event Planning and Management",
+          "Teamwork and Leadership in Event Management"
+        ]
+      }
+    ],
+    "specCoverage": 0.71
+  },
+  {
+    "subject": "Statistics",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Statistical Enquiry Cycle",
+        "topics": [
+          "The Statistical Problem-Solving Process"
+        ]
+      },
+      {
+        "name": "Data Collection",
+        "topics": [
+          "Sampling Methods",
+          "Data Collection Methods & Quality"
+        ]
+      },
+      {
+        "name": "Data Preparation",
+        "topics": [
+          "Data Quality, Outliers & Missing Data"
+        ]
+      },
+      {
+        "name": "Data Handling",
+        "topics": [
+          "Types of Data"
+        ]
+      },
+      {
+        "name": "Data Presentation",
+        "topics": [
+          "Tabulating & Grouping Data",
+          "Statistical Diagrams & Graphs"
+        ]
+      },
+      {
+        "name": "Statistical Analysis",
+        "topics": [
+          "Measures of Central Tendency (Averages)",
+          "Measures of Spread",
+          "Estimating Quartiles & Percentiles",
+          "Correlation & Regression",
+          "Interpreting Relationships & Trends",
+          "Identifying & Avoiding Misrepresentation"
+        ]
+      },
+      {
+        "name": "Time Series & Index Numbers",
+        "topics": [
+          "Time Series Analysis & Moving Averages",
+          "Index Numbers"
+        ]
+      },
+      {
+        "name": "Probability",
+        "topics": [
+          "Probability Basics",
+          "Probability Diagrams & Calculations",
+          "Risk & Expected Value",
+          "Estimation & Population Sampling"
+        ]
+      },
+      {
+        "name": "Distributions",
+        "topics": [
+          "The Normal Distribution",
+          "The Binomial Distribution"
+        ]
+      },
+      {
+        "name": "Conclusions & Applications",
+        "topics": [
+          "Drawing Conclusions & Improving Investigations"
+        ]
+      },
+      {
+        "name": "Applications",
+        "topics": [
+          "Statistics in Real Life"
+        ]
+      }
+    ],
+    "specCoverage": 0.92
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "units": [
+      {
+        "name": "Design and Materials",
+        "topics": [
+          "Material Selection",
+          "Wood",
+          "Metal",
+          "Plastics",
+          "Modern Composites and Emerging Technologies",
+          "Methods of Processing Materials",
+          "Product Analysis and Improvement",
+          "Design Process and Communication",
+          "Design and Manufacture",
+          "Quality and Safety",
+          "Manufacturing Production and Quality Systems",
+          "Influences on Product Design"
+        ]
+      },
+      {
+        "name": "Electronic and Microelectronic Control Systems",
+        "topics": [
+          "Systems and Control",
+          "Electronic Components and Circuits",
+          "Input Devices and Sensors",
+          "Output Devices",
+          "Electronic Systems and Logic",
+          "Calculations and Formulas"
+        ]
+      }
+    ],
+    "specCoverage": 0.56
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "units": [
+      {
+        "name": "Unit 1: Technology and Design Core Content",
+        "topics": [
+          "Design and communication",
+          "Materials and their properties",
+          "Tools and processes",
+          "Appropriate methods of joining",
+          "Production methods",
+          "Moulds, jigs and fixtures",
+          "Finishing techniques",
+          "Smart materials",
+          "Health and safety",
+          "CAD and CAM",
+          "Electronic control systems - Construction and input-process-output",
+          "Units and electrical measurements",
+          "Electrical components",
+          "Electronic conductors, insulators and semiconductors",
+          "Resistors and colour coding",
+          "Switches in circuits",
+          "Potential dividers",
+          "LEDs and current-limiting resistors",
+          "Thyristors and NPN transistors",
+          "Mechanical control systems - Construction and motion",
+          "Mechanical components",
+          "Levers and mechanical advantage",
+          "Power transmission - Gears and gear ratios",
+          "Cams and followers",
+          "Pneumatic systems - Cylinders and valves",
+          "Pneumatic logic and control",
+          "Computer control systems and flowcharts",
+          "Resistors in series and parallel",
+          "Design process and analysis",
+          "Material selection and applications",
+          "Tools and techniques - Practical skills",
+          "Accuracy, tolerance and quality",
+          "Assembly and manufacturing processes",
+          "Manufacturing safety and hazards"
+        ]
+      }
+    ],
+    "specCoverage": 0.55
+  }
+]

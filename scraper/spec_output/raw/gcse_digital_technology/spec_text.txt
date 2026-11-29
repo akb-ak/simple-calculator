@@ -1,0 +1,2996 @@
+CCEA GCSE Specification in
+Digital Technology
+
+Updated:  17 September 2019
+
+For first teaching from September 2017 
+For first assessment in Summer 2018 
+For first award in Summer 2019 Subject 
+Code: 2650 and 2610
+
+GCSE
+---page---
+
+---page---
+Contents 
+1 
+1.1 
+1.2 
+1.3 
+1.4 
+
+Introduction 
+Aims 
+Key features 
+Prior attainment 
+Classification codes and subject combinations  
+
+2 
+
+Specification at a Glance 
+
+3 
+3.1 
+3.2 
+3.3 
+3.4 
+3.5 
+
+4 
+4.1 
+4.2 
+4.3 
+4.4 
+4.5 
+
+Subject Content 
+Unit 1: Digital Technology 
+Unit 2: Digital Authoring Concepts 
+Unit 3: Digital Authoring Practice  
+Unit 4: Digital Development Concepts  
+Unit 5: Digital Development Practice  
+
+Scheme of Assessment 
+Assessment opportunities 
+Assessment objectives 
+Assessment objective weightings 
+Quality of written communication  
+Reporting and grading 
+
+5 
+
+Grade Descriptions 
+
+Guidance on Controlled Assessment 
+Controlled assessment review 
+Skills assessed by controlled assessment 
+Level of control 
+Task setting  
+Task taking   
+Task marking   
+Internal standardisation 
+
+6 
+6.1 
+6.2 
+6.3 
+6.4 
+6.5 
+6.6 
+6.7 
+6.8  Moderation 
+6.9 
+
+Drafting/Redrafting 
+
+7 
+7.1 
+7.2 
+
+Curriculum Objectives  
+Cross-Curricular Skills at Key Stage 4 
+Thinking Skills and Personal Capabilities at Key Stage 4 
+
+3 
+4 
+4 
+4 
+5 
+
+6 
+
+8 
+8 
+15 
+19 
+21 
+24 
+
+27 
+27 
+27 
+27 
+28 
+28 
+
+29 
+
+31 
+31 
+31 
+31 
+31 
+32 
+32 
+33 
+33 
+33 
+
+34 
+34 
+35 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+8 
+8.1 
+8.2 
+8.3 
+8.4 
+
+Links and Support 
+Support  
+Examination entries 
+Equality and inclusion  
+Contact details 
+
+Appendix  
+Glossary of Terms for Controlled Assessment Regulations 
+
+37 
+37 
+37 
+37 
+38 
+
+39 
+
+Subject Code 
+QAN  
+
+2650 & 2610 
+603/1122/8 
+
+A CCEA Publication © 2017 
+
+This specification is available online at www.ccea.org.uk 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Introduction 
+
+1 
+This specification sets out the content and assessment details for our GCSE course in 
+Digital Technology. We have designed this specification to meet the requirements of: 
+
+•  Northern Ireland GCSE Design Principles;  
+•  Northern Ireland GCE and GCSE Qualifications Criteria; and 
+•  Subject Criteria and Requirements for Digital Technology. 
+
+First teaching is from September 2017. We will make the first award based on this 
+specification in Summer 2019. 
+
+This specification is a unitised course. The guided learning hours, as for all our GCSEs, 
+are 120 hours. 
+
+The specification supports the aim of the Northern Ireland Curriculum to empower 
+young people to achieve their potential and to make informed and responsible 
+decisions throughout their lives, as well as its objectives: 
+
+• 
+• 
+• 
+
+to develop the young person as an individual; 
+to develop the young person as a contributor to society; and 
+to develop the young person as a contributor to the economy and 
+environment. 
+
+If there are any major changes to this specification, we will notify centres in writing. 
+The online version of the specification will always be the most up to date; to view 
+and download this please go to www.ccea.org.uk 
+
+Updated:  17 September 2019 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+1.1  Aims 
+This specification aims to encourage students to: 
+
+•  become independent and discerning users of digital technology; 
+•  acquire and apply knowledge and understanding of digital technology in a 
+
+range of contexts; 
+
+•  acquire creative and technical digital technology skills and apply these in a 
+
+range of contexts; 
+
+•  develop and evaluate digital technology based solutions to solve problems; 
+•  develop their understanding of current and emerging technologies and the 
+
+social and commercial impact of these technologies; 
+
+•  develop their understanding of the legal, social, economic, ethical and 
+
+• 
+
+environmental impact of digital technology; 
+recognise potential risks when using digital technology and develop safe, 
+secure and responsible practice; and 
+
+•  develop the skills needed to work collaboratively. 
+
+1.2  Key features 
+The following are important features of this specification. 
+
+• 
+
+It offers opportunities to build on the skills and capabilities developed 
+through the delivery of the Northern Ireland Curriculum at Key Stage 3.  
+
+•  This qualification is available as:  
+–  GCSE Digital Technology (Multimedia), a digital authoring qualification focusing 
+
+on multimedia; and 
+
+–  GCSE Digital Technology (Programming), a digital development qualification 
+
+focusing on programming. 
+•  All students study Unit 1: Digital Technology. They then choose either the 
+
+multimedia route or the programming route and study the relevant two units 
+for their chosen route. 
+
+•  Students cannot combine units from each route; they can only be entered for 
+
+Units 1, 2 and 3 or Units 1, 4 and 5.    
+
+•  The content relates directly to current software development trends and the 
+
+study of digital technology based systems.  
+
+•  The content is well balanced between knowledge and application.  
+•  The specification develops practical skills using a range of generic software or 
+
+in an object-oriented environment.  
+It provides a sound basis for further study in both GCE Digital Technology and  
+
+• 
+GCE Software Systems Development. 
+
+1.3  Prior attainment 
+Students do not need to have reached a particular level of attainment before 
+beginning to study this specification.  
+
+Updated:  17 September 2019 
+
+4 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+1.4  Classification codes and subject combinations 
+Every specification has a national classification code that indicates its subject area. 
+The classification code for this qualification is 2650 and 2610. 
+
+Please note that if a student takes two qualifications with the same classification 
+code, schools, colleges and universities that they apply to may take the view that 
+they have achieved only one of the two GCSEs. The same may occur with any two 
+GCSE qualifications that have a significant overlap in content, even if the 
+classification codes are different. Because of this, students who have any doubts 
+about their subject combinations should check with the schools, colleges and 
+universities that they would like to attend before beginning their studies. 
+
+Updated:  17 September 2019 
+
+5 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+2  Specification at a Glance 
+The tables and diagram that follow summarise the structure of this GCSE course. 
+Unit 1: Digital Technology is compulsory for all students. Students also follow either 
+Route A: Multimedia (Units 2 and 3) or Route B: Programming (Units 4 and 5).  
+
+The qualification they achieve is either: 
+
+• 
+• 
+
+ GCSE Digital Technology (Multimedia); or 
+ GCSE Digital Technology (Programming). 
+
+Route A: Multimedia 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Compulsory 
+core unit 
+
+Unit 1:  
+Digital Technology 
+
+External written 
+examination 
+
+30% 
+
+Summer from 
+2018 
+
+1 hour 
+
+External written 
+examination 
+
+40% 
+
+Summer from 
+2019 
+
+1 hour 30 mins 
+
+Controlled 
+assessment 
+
+30% 
+
+Summer from 
+2019 
+
+Multimedia 
+units  
+
+Unit 2:  
+Digital Authoring 
+Concepts  
+
+Unit 3:  
+Digital Authoring 
+Practice  
+
+OR 
+
+Route B: Programming 
+
+Content 
+
+Assessment 
+
+Weightings 
+
+Availability 
+
+Compulsory 
+core unit 
+
+Unit 1:  
+Digital Technology 
+
+External written 
+examination 
+
+30% 
+
+Summer from 
+2018 
+
+1 hour 
+
+Programming 
+units 
+
+Unit 4:  
+Digital Development 
+Concepts 
+
+External written 
+examination 
+
+40% 
+
+Summer from 
+2019 
+
+1 hour 30 mins 
+
+Unit 5:  
+Digital Development 
+Practice 
+
+Controlled 
+assessment 
+
+30% 
+
+Summer from 
+2019 
+
+Students must take at least 40 percent of the assessment (based on unit weightings) 
+at the end of the course as terminal assessment. 
+
+Updated:  17 September 2019 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Unit 1 
+(Compulsory Core) 
+Digital Technology 
+
+Multimedia Route 
+
+Programming Route 
+
+Unit 2 
+Digital Authoring 
+Concepts 
+
+Unit 3 
+Digital Authoring 
+Practice 
+
+OR 
+
+Unit 4 
+Digital Development 
+Concepts 
+
+Unit 5 
+Digital Development 
+Practice 
+
+GCSE Digital Technology 
+(Multimedia) 
+
+GCSE Digital Technology 
+(Programming) 
+
+Updated:  17 September 2019 
+
+7 
+
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+3  Subject Content 
+Students must study Unit 1. They also study either Units 2 and 3 or Units 4 and 5. 
+The content of each unit and the respective learning outcomes appear below.   
+
+3.1  Unit 1: Digital Technology 
+In this unit, students explore a range of digital technologies available for data 
+storage, manipulation, presentation and transfer. They also evaluate the importance 
+of data security and data legislation.  
+
+Content 
+
+Learning Outcomes 
+
+Digital data 
+
+Students should be able to: 
+
+Representing 
+data 
+
+•  describe the difference between information and data; 
+
+•  describe how data is stored in the following units:  
+–  bit;  
+–  nibble;  
+–  byte;  
+–  kilobyte;  
+–  megabyte;  
+–  gigabyte; and  
+–  terabyte; 
+
+• 
+
+identify the following data types: numeric (integer and 
+real), date/time, character and string; 
+
+Representing 
+images 
+
+•  demonstrate understanding of how pixels are used in 
+
+image representation;  
+
+•  demonstrate understanding of how image resolution 
+
+affects file size; 
+
+•  describe how vector-based graphics and bitmap 
+
+graphics are stored; 
+
+•  describe the difference between vector-based and 
+
+bitmap graphics; and 
+
+•  demonstrate understanding of how buffering and 
+
+streaming are used to support the transfer of moving 
+image files. 
+
+Updated:  17 September 2019 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Representing 
+sound 
+
+Data 
+portability 
+
+Students should be able to: 
+
+•  describe factors that affect sound quality when 
+
+recording sound, including sample rate, bit depth and 
+bit rate;  
+
+•  explain the need for analogue-to-digital conversion in 
+
+sound recording; 
+
+•  demonstrate understanding of data portability and the 
+following file formats that support it: jpeg, tiff, png, 
+pict, gif, txt, csv, rtf, mp3, mp4, midi, mpeg, avi, pdf, 
+wav and wma; 
+
+•  demonstrate understanding of the need for data 
+
+compression; 
+
+Software 
+
+•  describe the functions of system software, referring to 
+
+allocating the following: 
+
+–  memory; 
+–  storage; and 
+–  processing time; 
+
+•  describe the following modes of processing: real-time,  
+
+batch and multi-user;  
+
+•  describe the following tasks carried out by the utility 
+applications: disk defragmenting, task scheduling, 
+backup and restoring data; 
+
+•  describe the role of antivirus software and the 
+
+importance of regular updates; 
+
+Database 
+applications 
+
+•  demonstrate understanding of and explain basic 
+
+database concepts such as table, record, field, key 
+field, query, form, report, macro, relationship and 
+importing data; 
+
+• 
+
+identify and use appropriate data types when creating 
+a database structure; and 
+
+•  demonstrate understanding of the need for data 
+
+validation. 
+
+Updated:  17 September 2019 
+
+9 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Database 
+applications 
+(cont.) 
+
+Students should be able to: 
+
+•  describe the following types of validation checks: 
+
+presence, length, type, format and range;  
+
+•  extract data from a database structure using simple 
+query structures and using the following logical 
+operators: <, >, =, <=, >=, AND, OR and BETWEEN; 
+
+•  demonstrate understanding of big data, referring to 
+
+volume, velocity and variety; 
+
+•  demonstrate understanding of the need for data 
+
+analytics to interpret big data; 
+
+Spreadsheet 
+applications 
+
+•  describe the following basic structures of spreadsheet 
+
+software: cells, rows and columns; 
+
+•  describe and use the following features of spreadsheet 
+
+software: 
+–  data types; 
+–  templates, headers and footers, conditional formatting, 
+
+validation, and importing data; 
+
+–  entering text, numbers and formulae; 
+–  formatting cells, rows and columns; 
+–  creating and replicating formulae; 
+–  creating a simple template for others to use; and 
+–  using simple functions, relative and absolute cell 
+
+referencing, IF statements and VLOOKUPs; 
+
+•  use a spreadsheet for data modelling; 
+
+•  create, label and format charts;  
+
+•  select areas of a spreadsheet for printing; and  
+
+•  create simple macros. 
+
+Updated:  17 September 2019 
+
+10 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Computer 
+hardware 
+
+Students should be able to: 
+
+•  explain the purpose of the central processing unit 
+
+(CPU);  
+
+•  describe the role of the following components of the 
+CPU: the arithmetic logic unit (ALU), control unit and 
+immediate-access store;  
+
+•  describe the role the following play in the fetch-
+
+execute cycle: program counter, memory address 
+register (MAR), memory data register (MDR), 
+instruction address register (IAR) and ALU; 
+
+•  describe the impact of clock speed, cache size, and 
+
+number of cores on CPU performance; 
+
+•  describe the characteristics, typical uses, and 
+
+advantages and disadvantages of the following input, 
+output and storage devices:  
+
+–  microphone;  
+–  mouse; 
+–  graphics digitiser;  
+–  touch screens; 
+–  speakers; 
+–  printers (laser and 3D);  
+–  hard disc drive (HDD); 
+–  high definition (HD) storage media; and  
+–  solid state drive (SSD); 
+
+•  explain the purpose of random access memory (RAM), 
+
+read only memory (ROM) and cache; 
+
+Updated:  17 September 2019 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Network 
+technologies 
+
+•  describe the main features of a local area network 
+
+(LAN) and a wide area network (WAN); 
+
+•  describe the difference between the World Wide Web, 
+
+the Internet of Things and intranets; and 
+
+•  describe and evaluate the effectiveness of the 
+
+following network communications technologies: Wi-
+Fi, Bluetooth, optical fibre, and mobile communication 
+technology  
+
+(4G and 5G). 
+
+Network 
+technologies 
+(cont.) 
+
+Students should be able to: 
+
+•  describe the function of the following network 
+
+resources: network interface card, network cables, 
+switch and router; 
+
+•  describe the following network topologies: Bus, Star 
+
+and Ring; 
+
+•  describe the advantages and disadvantages of using a 
+
+network in an organisation; 
+
+Updated:  17 September 2019 
+
+12 
+
+ 
+ 
+ 
+ 
+  
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Cyberspace, 
+network security 
+and data transfer 
+
+•  define the term cybercrime and give examples of 
+
+threats to cybersecurity, including:  
+
+–  hacking;  
+–  pornography;  
+–  cyber stalking;  
+–  data theft;  
+–  denial of service;  
+–  digital forgery;  
+–  cyber defamation;  
+–  spamming; and 
+–  phishing; 
+
+•  define the term malware and describe the following 
+forms of malware: virus, Trojan horse, worm, key 
+logger and spyware; 
+
+•  explain how networks and data can be protected using 
+encryption, passwords, levels of access, backup and 
+firewalls;  
+
+•  describe the role of a protocol in data transfer; and 
+
+•  describe the purpose of the following protocols: File 
+Transfer Protocol (FTP), HyperText Transfer Protocol 
+(HTTP) and HyperText Transfer Protocol Secure 
+(HTTPS). 
+
+Updated:  17 September 2019 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+ Learning Outcomes 
+
+Cloud technology 
+Implementation 
+and application, 
+security, and 
+impact on local 
+systems 
+
+Students should be able to: 
+
+•  define the term cloud computing; 
+
+•  describe the advantages and disadvantages of cloud 
+
+computing for an organisation;  
+
+•  describe the impact of cloud computing on gaming, 
+
+file storage and sharing (including collaborative tools); 
+
+Ethical, legal and 
+environmental 
+impact of digital 
+technology on 
+wider society 
+Legislation 
+
+•  demonstrate knowledge and understanding of: 
+–  the Consumer Contracts (Information, Cancellation and 
+
+Additional Charges) Regulations 2013; 
+
+–  the Copyright, Designs and Patents Act 1988; 
+–  the Data Protection Act 1998; and 
+–  the Computer Misuse Act 1990; 
+
+• 
+
+identify typical breaches of the Copyright, Designs and 
+Patents Act 1988, including software piracy and 
+software licensing infringements; 
+
+•  demonstrate and apply knowledge and understanding 
+
+of: 
+
+–  the eight principles of the Data Protection Act 1998; and 
+–  the rights of the data subject and the responsibilities of 
+the data controller and Information Commissioner in 
+ensuring the Data Protection Act 1998 is enforced; 
+
+•  describe the terms hacker, virus and spyware and how 
+these relate to the Computer Misuse Act 1990; and 
+
+•  describe the ethical impact of technology on society, 
+
+referring to the following: 
+
+–  internet misuse;  
+–  access to personal information;  
+–  social media misuse;  
+–  the implications of global positioning system (GPS) and 
+
+tracking; and  
+
+–  concerns about the security of personal data. 
+
+Moral and 
+ethical 
+considerations 
+
+Updated:  17 September 2019 
+
+14 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+ Learning Outcomes 
+
+Changes in 
+employment 
+opportunities, 
+skills 
+requirements 
+and work 
+practices 
+
+Students should be able to: 
+
+•  describe the impact of digital technology on 
+
+employment, including: 
+
+–  increased job opportunities in the digital technology and 
+
+computing sector; 
+–  job displacement; 
+–  changes in work patterns; and 
+–  the need for upskilling;  
+
+Health and 
+safety 
+
+•  demonstrate understanding of digital technology 
+
+related health and safety issues, including repetitive 
+strain injury (RSI), back strain and eye strain; 
+
+• 
+
+identify the measures that both the employee and 
+employer should take to promote good health and 
+safety practice in the workplace; 
+
+Digital 
+applications 
+
+•  describe the main features of gaming applications, 
+
+simulations and mobile phone applications and how 
+they can be used to support the following: 
+
+–  education and training; 
+–  social interactions; and 
+–  work practices; and  
+
+•  evaluate the impact of the following digital 
+
+applications on our everyday lives: online banking, 
+online training and  
+
+e-commerce. 
+
+Updated:  17 September 2019 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+3.2  Unit 2: Digital Authoring Concepts  
+In this unit, students develop understanding of the concepts involved in the 
+development of digital systems. 
+
+Content 
+
+Learning Outcomes 
+
+Designing 
+solutions 
+
+Students should be able to: 
+
+•  describe an end user’s role when developing a 
+
+prototype for a digital system; 
+
+•  demonstrate knowledge and understanding of the 
+purpose of the following elements of multimedia 
+design documentation: 
+
+–  target audience and user requirements; 
+–  navigation structure design; 
+–  storyboard; 
+–  image sources; 
+–  movie timeline; and 
+–  descriptions of any scripted elements of the solution and 
+
+the source of the script; 
+
+•  demonstrate knowledge and understanding of the 
+
+purpose of the following elements of database design 
+documentation: 
+
+–  data dictionary; 
+–  form and report wireframes; 
+–  navigational structure diagram; and 
+–  entity-relationship diagram (ERD); 
+
+•  describe and evaluate the following interfaces for 
+
+operating digitally developed packages: 
+
+–  graphical user interface (GUI); 
+–  natural language interface; 
+–  motion tracking interface; and 
+–  touchscreen; 
+
+•  describe issues associated with accessible design when 
+
+developing a digital application; and 
+
+•  describe issues associated with developing digital 
+packages that are compatible across a variety of 
+platforms. 
+
+Digital 
+development 
+considerations 
+
+Updated:  17 September 2019 
+
+16 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Digital 
+development 
+considerations 
+(cont.) 
+
+Students should be able to: 
+
+•  describe how each of the following improves  
+cross-platform compatibility: plugins, portable 
+document formats (PDFs) and optimised file formats; 
+
+Multimedia 
+applications 
+
+• 
+
+identify and evaluate key multimedia and interactive 
+features used in: 
+
+–  websites supporting e-commerce;  
+–  social media; and 
+–  gaming; 
+
+Multimedia 
+authoring 
+
+•  define the term multimedia authoring; 
+
+•  demonstrate understanding of the following features 
+
+and their role in multimedia authoring: 
+
+–  hypertext; 
+–  video; 
+–  animation; 
+–  sound; and 
+–  scripting; 
+
+•  use scripting to implement sequencing, selection, 
+repetition, and event programming in multimedia 
+authoring software; and 
+
+•  demonstrate understanding of how HyperText Mark-
+up Language (HTML) tags are used to manage the 
+following elements in website creation:  
+
+–  titles; and 
+–  page body, including the following:  
+
+colours and fonts;  
+headers;  
+lines of text;  
+paragraphs;  
+images;  
+sound;  
+video;  
+tables;  
+links; and 
+lists. 
+
+Updated:  17 September 2019 
+
+17 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Multimedia 
+authoring (cont.) 
+
+Students should be able to: 
+
+• 
+
+interpret logic behind a short extract of HTML code; 
+
+•  demonstrate understanding of how folders can assist 
+
+in asset management; 
+
+•  create and use the following media types: video, 
+
+animation and sound;  
+
+• 
+
+integrate different types of optimised media into a 
+multimedia solution, including animation, video, 
+sound, images and text; 
+
+•  describe the impact of non-optimised resources on 
+
+multimedia package performance; 
+
+Database 
+development 
+
+•  develop a database solution to a given problem by 
+
+applying appropriate relationships, such as one-to-one 
+and  
+
+one-to-many, within the database structure;  
+
+•  create complex queries that: 
+–  use two or more criteria;  
+–  incorporate calculations, selecting and sorting; and 
+–  use SELECT, FROM and WHERE structured query 
+
+language (SQL) statements; 
+
+•  create complex reports using features such as 
+grouping, sorting, headers and footers, and 
+calculations;  
+
+•  use mail merging to select and sequence recipients; 
+
+•  create macros to automate tasks in a database 
+
+solution; 
+
+•  describe how relational databases reduce data 
+
+redundancy and increase data integrity; 
+
+Updated:  17 September 2019 
+
+18 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Significance of 
+testing and 
+developing 
+appropriate test 
+plans 
+
+Significance of 
+testing and 
+developing of 
+appropriate test 
+plans (cont.) 
+
+•  explain the role of testing in the development process, 
+
+including an iterative approach; and 
+
+•  describe the features of an effective test plan. 
+
+Students should be able to: 
+
+•  explain the following approaches to testing:  
+–  white box;  
+–  black box;  
+–  system;   
+–  alpha;  
+–  beta; and 
+–  A/B; 
+
+•  describe how to test the following in a multimedia 
+
+package: navigation, multimedia asset operation, load 
+times and script testing; and 
+
+Evaluation of 
+digitally authored 
+systems against a 
+set of user 
+requirements 
+
+•  explain how to use an evaluation to ensure that a 
+
+solution: 
+
+–  meets the original design specification; 
+–  is a full and complete solution;  
+–  is an efficient solution; and 
+–  operates on an appropriate platform. 
+
+Updated:  17 September 2019 
+
+19 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+3.3  Unit 3: Digital Authoring Practice  
+In this unit, students design, develop and test digital multimedia systems.  
+
+Content 
+
+Learning Outcomes 
+
+Designing 
+solutions using 
+appropriate tools 
+
+Building a 
+solution 
+
+Students should be able to: 
+
+•  specify the user requirements and target audience to 
+
+design a solution to a given problem; 
+
+•  use storyboards and prototyping to design a solution 
+to a given problem using suitable input, output, 
+processing, data and navigation design;  
+
+• 
+
+refine and evaluate the design solution;  
+
+•  use suitable testing methods, for example A/B testing, 
+
+to ensure the design solution meets user 
+requirements, after considering end user feedback; 
+and 
+
+•  use the following features of a multimedia authoring 
+package to support the creation of an interactive 
+solution from a design document: 
+
+–  templates; 
+–  hypertext that supports internal and external 
+
+navigational links; 
+
+–  optimised media types, which should include: 
+
+an original video; 
+an original animation; and 
+appropriate sound;  
+
+–  scripted elements that enhance the interactivity of the 
+
+package; and 
+
+–  a range of accessibility elements. 
+
+Updated:  17 September 2019 
+
+20 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Building a 
+solution (cont.) 
+
+Testing a solution 
+
+Students should be able to: 
+
+•  use the following features of a database application to 
+support the implementation of a solution from a 
+design document: 
+
+–  relationships; 
+–  simple and complex queries; 
+–  menus and macros; 
+–  validation; 
+–  lookup lists; 
+–  input masks; 
+–  forms and subforms; and 
+–  reports (incorporating grouping, sorting, calculations, 
+
+and headers and footers); 
+
+•  create a test plan that: 
+–  is presented in tabular format; 
+–  tests all navigational elements, all interactive elements 
+and the load time of any assets used in the solution; 
+
+–  tests the accessibility elements of the application; 
+–  uses appropriate test data; 
+–  shows expected output; 
+–  identifies errors and performance issues; 
+–  reflects the general robustness of the system; and 
+–  measures the extent to which the solution meets the 
+
+user requirements; 
+
+• 
+
+test the solution using the test plan and document the 
+observed outcomes from each test; and 
+
+Evaluating a 
+solution 
+
+•  evaluate the solution, referring to the following: 
+–  user requirements; 
+–  performance and robustness during testing; 
+–  refinements required following testing; and  
+–  possible improvements to the solution. 
+
+Updated:  17 September 2019 
+
+21 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+3.4  Unit 4: Digital Development Concepts 
+In this unit, students analyse trends in software development and the concepts 
+involved in designing and building digital systems using coded solutions. 
+
+Content 
+
+Learning Outcomes 
+
+Contemporary 
+trends in 
+software 
+development 
+
+Students should be able to: 
+
+•  describe the following programming paradigms: 
+–  procedural programming; and 
+–  object-oriented programming; 
+
+•  explain the significance of the following aspects of  
+
+software development environments: 
+
+–  editing features; and 
+–  high-level code translation and execution; 
+
+Digital data 
+
+•  describe how a number is converted to a binary 
+
+pattern for storage in a computer; 
+
+•  demonstrate understanding of the following units of 
+
+data: 
+
+–  bit; 
+–  nibble; 
+–  byte; 
+–  kilobyte; 
+–  megabyte; 
+–  gigbyte; and 
+–  terabyte; 
+
+•  demonstrate understanding of the following types of 
+
+character representation:  
+
+–  ASCII (7-bit and 8-bit); and 
+–  Unicode; 
+
+•  demonstrate understanding of and use number 
+
+representation and convert between denary, binary 
+and hexadecimal; 
+
+•  perform the addition of two bytes and explain the 
+
+meaning of overflow; and 
+
+•  describe and use appropriately the following data 
+
+types: numeric (integer and real), date/time, character 
+and string. 
+
+Updated:  17 September 2019 
+
+22 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Updated:  17 September 2019 
+
+23 
+
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Digital data 
+(cont.) 
+
+Digital design 
+principles 
+
+Programming 
+constructs 
+
+Students should be able to: 
+
+•  demonstrate understanding of and use Boolean 
+operators (AND, OR and NOT) and truth tables; 
+
+•  explain in simple terms the underlying concepts of 
+
+computational thinking – abstraction and 
+decomposition;  
+
+•  design solutions using algorithms, flow diagrams and 
+
+pseudo-code; 
+
+•  create and evaluate algorithms, including those for 
+
+basic sorting and searching; 
+
+• 
+
+• 
+
+refine a solution to a problem during design; 
+
+identify data requirements for a solution and develop 
+an appropriate user interface;  
+
+•  use a dry run to test a solution; and 
+
+•  demonstrate understanding of and use the 
+functionality of the following constructs in a 
+programming language: 
+
+–  variables, constants, and Boolean and arithmetic 
+
+operators; 
+
+–  input, output and assignment statements; 
+–  one-dimensional array structures; 
+–  simple sorting techniques such as the bubble sort and 
+
+the insertion sort; 
+
+–  simple searching techniques such as linear and binary 
+
+searching; 
+
+–  string manipulation functions, including splitting, 
+concatenating, character searching and substring 
+searching; 
+
+–  controlling the flow of a program through sequence, 
+
+selection and iteration; 
+
+–  building reusable code that utilises user-defined 
+
+functions or methods; and 
+
+–  basic file handling. 
+
+Updated:  17 September 2019 
+
+24 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Simple error 
+handling 
+techniques 
+
+Students should be able to: 
+
+•  demonstrate understanding of and use the following: 
+–  data validation, including presence, length, type and 
+
+format checks; 
+
+–  detection and correction techniques for syntax, 
+
+execution and logic errors; and 
+–  simple error trapping techniques; 
+
+Developing test 
+plans and testing 
+a solution 
+
+•  explain the following iterative approaches to testing: 
+–  white box; 
+–  black box; and 
+–  system, unit and integration testing; 
+
+•  create and use a test plan that identifies test 
+
+procedures for use during and after development to 
+check a system against success criteria; 
+
+•  devise and use the following types of test data: valid, 
+
+invalid and extreme; and 
+
+•  explain how evaluation is used to ensure that a 
+
+solution: 
+
+–  meets the original design criteria; 
+–  is a full and complete solution; 
+–  is an efficient solution; and 
+–  is a robust solution. 
+
+Evaluation of 
+digitally authored 
+systems against a 
+set of user 
+requirements 
+
+Updated:  17 September 2019 
+
+25 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+3.5  Unit 5: Digital Development Practice 
+In this unit, students design, develop and test coded solutions when creating digital 
+systems. Students must use one of the following languages in their completed 
+solution: Python, Java or C#. 
+
+Content 
+
+Learning Outcomes 
+
+Designing 
+solutions using 
+appropriate tools 
+
+Students should be able to: 
+
+•  use algorithms to design a fully decomposed solution 
+
+to a given problem; 
+
+•  specify the data requirements for a proposed solution; 
+
+• 
+
+include suitable input, output and navigation design to 
+enable a user to use the system successfully; 
+
+•  use validation and error trapping proposals in the 
+design to improve the potential robustness of the 
+system; 
+
+•  use dry runs to evaluate a solution to ensure that it 
+
+will meet its original design criteria; 
+
+• 
+
+refine the design solution based on issues identified 
+during the design process; and 
+
+•  use the following features of an integrated 
+
+development environment (IDE) to support the 
+creation of a solution from a structured design: 
+
+–  code editor; 
+–  simple debugging tools; 
+–  compiler; 
+–  error diagnostics; 
+–  run-time environment; and 
+–  graphical user interface (GUI) where appropriate. 
+
+Building a 
+solution 
+
+Updated:  17 September 2019 
+
+26 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Building a 
+solution (cont.) 
+
+Students should be able to: 
+
+•  use the following features of a programming language 
+
+to build a solution from a structured design: 
+
+–  data types: 
+numeric; 
+character; 
+string; 
+Boolean; and 
+date/time;  
+–  control structures: 
+
+conditional execution if; 
+conditional execution with alternative if else; and 
+looping: for, while and repeat;  
+
+–  functions: 
+
+user-defined functions; 
+in-built functions; and 
+mathematical functions; 
+
+–  data structures: 
+
+arrays; and 
+writing to text files; 
+
+–  string handling (using simple string handling functions);  
+–  basic arithmetic: 
+
+addition, subtraction, multiplication and division; 
+powers; and 
+modulo arithmetic; and 
+
+–  logical and relational operators (and complex 
+
+combinations of these): 
+
+equal to or not equal to;  
+<, >, <= and >=; and 
+logical AND, OR and NOT;  
+
+•  create a test plan that: 
+–  is presented in tabular format; 
+–  incorporates black box and white box testing; 
+–  uses appropriate test data; 
+–  shows expected output; 
+–  identifies run-time and logic errors; 
+–  reflects the general robustness of the system; and 
+–  measures the extent to which the solution meets the 
+
+user requirements; and 
+
+•  test the solution using the test plan and document the 
+
+observed outcomes from each test. 
+
+Testing a solution 
+
+Updated:  17 September 2019 
+
+27 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Evaluating a 
+system 
+
+Students should be able to: 
+
+•  evaluate the solution, referring to the following: 
+–  user requirements; 
+–  performance and robustness during testing; and 
+–  refinements required following testing; and 
+
+•  make recommendations for improving the system. 
+
+Updated:  17 September 2019 
+
+28 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+4  Scheme of Assessment 
+
+4.1  Assessment opportunities 
+For the availability of examinations and controlled assessment, see Section 2. 
+
+This is a unitised specification; candidates must complete at least 40 percent of the 
+overall assessment requirements at the end of the course, in the examination series 
+in which they request a final subject grade. This is the terminal rule. 
+
+Candidates may resit individual assessment units once before cash-in. The better of 
+the two results will count towards their final GCSE grade unless a unit is required to 
+meet the 40 percent terminal rule. If it is, the more recent mark will count (whether 
+or not it is the better result). Results for individual assessment units remain available 
+to count towards a GCSE qualification until we withdraw the specification. 
+
+4.2  Assessment objectives 
+There are three assessment objectives for this specification. Candidates must: 
+
+AO1   demonstrate knowledge and understanding of the concepts, characteristics, 
+
+AO2 
+
+components and functions of digital technology;  
+apply knowledge and understanding of digital technology to investigate and 
+analyse problems and propose solutions; and             
+
+AO3  design, develop and evaluate solutions to solve problems, making reasoned 
+
+judgements and presenting conclusions.               
+
+4.3  Assessment objective weightings 
+The table below sets out the assessment objective weightings for each assessment 
+component and the overall GCSE qualification. 
+
+Assessment 
+Objective 
+
+AO1 
+
+AO2 
+
+AO3 
+
+Total 
+Weighting 
+
+Unit Weighting (%) 
+
+External Assessment 
+
+Controlled 
+Assessment 
+
+Unit 1 
+
+Unit 2 or Unit 4  Unit 3 or Unit 5 
+
+Overall 
+Weighting 
+(%) 
+
+10 
+
+13 
+
+7 
+
+30 
+
+12 
+
+19 
+
+9 
+
+40 
+
+8 
+
+14 
+
+8 
+
+30 
+
+30 
+
+46 
+
+24 
+
+100 
+
+A tolerance of +/-3% is applicable to the weightings above. 
+
+Updated:  17 September 2019 
+
+29 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+4.4  Quality of written communication 
+In GCSE Digital Technology, candidates must demonstrate their quality of written 
+communication. They need to: 
+
+•  ensure that text is legible and that spelling, punctuation and grammar are 
+
+accurate so that meaning is clear; 
+
+•  select and use a form and style of writing that suit their purpose and complex 
+
+subject matter; and  
+
+•  organise information clearly and coherently, using specialist vocabulary 
+
+where appropriate.  
+
+Quality of written communication is assessed in responses to questions and tasks 
+that require extended writing.  
+
+4.5  Reporting and grading 
+We report the results of individual assessment units on a uniform mark scale that 
+reflects the assessment weighting of each unit. We determine the grades awarded 
+by aggregating the uniform marks that candidates obtain in individual assessment 
+units. 
+
+We award GCSE qualifications on a grade scale from A* to G, with A* being the 
+highest. The nine grades available are as follows: 
+
+Grade  A* 
+
+A 
+
+B 
+
+C* 
+
+C 
+
+D 
+
+E 
+
+F 
+
+G 
+
+If candidates fail to attain a grade G or above, we report their result as unclassified (U). 
+
+Updated:  17 September 2019 
+
+30 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+5  Grade Descriptions 
+Grade descriptions are provided to give a general indication of the standards of 
+achievement likely to have been shown by candidates awarded particular grades. 
+The descriptions must be interpreted in relation to the content in the specification; 
+they are not designed to define that content. The grade awarded depends in practice 
+upon the extent to which the candidate has met the assessment objectives 
+overall. Shortcomings in some aspects of candidates’ performance in the assessment 
+may be balanced by better performances in others. 
+
+Grade 
+
+Description 
+
+A  
+
+Candidates recall, select and communicate a thorough knowledge 
+and understanding of the function, application, merits and 
+implications of a broad range of computer hardware and software 
+and other related technologies. 
+
+They apply knowledge, understanding and skills to a variety of 
+situations, selecting and using a range of digital technology tools 
+efficiently, including high-level programming languages, to solve 
+problems and produce effective digital technology based 
+solutions.  
+
+They manipulate and process data efficiently and effectively.  
+They model situations, sequence instructions, and interpret 
+information effectively, and explore and develop ideas creatively. 
+
+They work systematically and understand and adopt safe, secure 
+and responsible practices. 
+
+They analyse problems systematically, identifying needs and 
+opportunities. 
+
+They review their work iteratively and make improvements where 
+appropriate. 
+
+They use digital technology to communicate effectively, 
+demonstrating a clear sense of purpose and audience. 
+
+Updated:  17 September 2019 
+
+31 
+
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Grade 
+
+Description 
+
+C  
+
+Candidates recall, select and communicate a good knowledge and 
+understanding of the function, application, merits and 
+implications of a broad range of computer hardware and software 
+and other related technologies. 
+
+They apply knowledge, understanding and skills in a range of 
+situations, selecting and using a range of digital technology tools, 
+including high-level programming languages, to solve problems 
+and produce digital technology based solutions.  
+
+They select information and process data. They model situations, 
+sequence instructions, select and use information, and explore 
+ideas. 
+
+They work using safe, secure and responsible practices. 
+
+They analyse problems, identifying needs and opportunities. 
+
+They review their work and make improvements where 
+appropriate. 
+
+They use digital technology to communicate, demonstrating a 
+clear sense of purpose and audience. 
+
+F 
+
+Candidates recall, select and communicate a basic knowledge and 
+understanding of the function and application of a broad range of 
+computer hardware and software and other related technologies. 
+
+They apply limited knowledge, understanding and skills using a 
+range of digital technology tools, including high-level 
+programming languages, to solve problems and produce basic 
+digital technology based solutions.  
+
+They select information and process data. They use simple model 
+situations to select and use information. 
+
+They demonstrate some awareness of the need for safe, secure 
+and reasonable practices. 
+
+They respond to needs using digital technology. 
+
+They sometimes review their work and make some modifications. 
+
+They use digital technology to communicate, demonstrating a 
+limited sense of purpose and audience. 
+
+Updated:  17 September 2019 
+
+32 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+6  Guidance on Controlled Assessment 
+
+6.1  Controlled assessment review 
+We will replace our controlled assessment task every year to ensure that it continues 
+to set an appropriate challenge and remains valid, reliable and stimulating.  
+The controlled assessment task is worth 60 marks and will take a maximum of  
+36 hours to complete. 
+
+6.2  Skills assessed by controlled assessment 
+Teachers must assess the following skills through controlled assessment: 
+
+investigating and analysing problems; 
+
+• 
+•  designing effective solutions; 
+•  developing solutions; 
+• 
+•  evaluating solutions. 
+
+testing and implementing solutions; and 
+
+There may also be external assessment of elements of all these skills. 
+
+6.3  Level of control 
+Rules for controlled assessment in GCSE Digital Technology are defined for the three 
+stages of the assessment: 
+
+• 
+• 
+• 
+
+task setting; 
+task taking; and  
+task marking. 
+
+6.4  Task setting   
+The level of control for task setting is high. This means that we set the task. 
+
+We will provide centres with details of a scenario-based controlled assessment task, 
+along with guidance on how to complete and submit it. We will also provide 
+information on the availability of and access to resources.  
+
+Teachers must ensure that the completed task conforms to the specification 
+requirements. We will publish a new scenario-based task for Unit 3 and Unit 5 in 
+June each year. 
+
+Updated:  17 September 2019 
+
+33 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+6.5  Task taking  
+The level of control for task taking is medium. 
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+Teachers must be aware of any third party copyright or 
+intellectual property issues in candidates’ work. 
+They must sign a declaration to certify that, to the best of 
+their knowledge, all the work that candidates have submitted 
+for assessment is their own. 
+
+Feedback 
+
+Teachers must guide and supervise candidates by: 
+
+•  monitoring their progress; 
+•  preventing plagiarism; 
+•  complying with health and safety requirements; 
+•  providing advice and guidance if there are any 
+
+problems;  
+
+•  ensuring that the work aligns with the specification 
+
+requirements; and  
+
+•  ensuring that the work can be marked using the 
+
+marking criteria. 
+
+Time Limit 
+
+Candidates should be assigned 36 hours to complete the task. 
+The task is worth 60 marks. 
+
+Collaboration 
+
+Candidates can work in pairs or groups, but it is essential that 
+the teacher can identify individual contributions. They could 
+do this by, for example, beta testing the candidates’ solutions 
+or providing feedback on their original storyboards. 
+
+Resources 
+
+Candidates must reference appropriately all the materials 
+they use in their work, including any online resources. 
+
+6.6  Task marking  
+The level of control for task marking is medium. This means that teachers mark the 
+task and we moderate the results.  
+
+Teachers mark the controlled assessment task using assessment criteria that we 
+provide. They should use professional judgement to select and apply the criteria in 
+each successive mark band appropriately and fairly to candidates’ work. They should 
+follow a ‘best fit’ approach when selecting a candidate’s mark, making allowance for 
+balancing strengths and weaknesses in each response. 
+
+Updated:  17 September 2019 
+
+34 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Teachers must ensure that the work they mark is the candidate’s own. For  
+up-to-date advice on plagiarism, or any kind of candidate malpractice, see Suspected 
+Malpractice in Examinations and Assessments: Policies and Procedures on the Joint 
+Council for Qualifications website at www.jcq.org.uk 
+
+Internal standardisation 
+
+6.7 
+Centres with more than one teaching group must carry out internal standardisation 
+of controlled assessment tasks before submitting their marks to us. This is to ensure, 
+as far as possible, that each teacher has applied the assessment criteria consistently 
+when marking assessments. Centres may need to adjust an individual teacher’s 
+marking: 
+
+• 
+• 
+
+to bring assessments into line with those of other teachers in the centre; and  
+to match the standards established at the agreement trial.  
+
+If marks do change, centres must amend the total/final mark on their Candidate 
+Record Sheet. 
+
+6.8  Moderation  
+Centres must submit their marks and samples to us by May in any year. We may 
+adjust centres’ marking to bring the assessment of the candidates’ work into line 
+with our agreed standards. 
+
+We issue full instructions each year on: 
+
+•  our moderation procedures; 
+•  which samples we require; and 
+• 
+
+the deadlines for submitting marks and samples to us. 
+
+Teachers and centre staff may contact us at any stage if they require advice, 
+assistance or support relating to any aspect of controlled assessment. 
+
+6.9  Drafting/Redrafting 
+Teachers must not correct candidates’ work in detail and return it to them to write 
+up a fair copy. Responsibility for drafting a piece of work towards completion lies 
+entirely with the candidate. Once a candidate has submitted the controlled 
+assessment and it has been awarded a mark, that mark is final. The candidate may 
+not carry out further work.  
+
+See Appendix for a glossary of controlled assessment terms. For more details, see 
+the Joint Council for Qualifications document Instructions for Conducting Controlled 
+Assessments, available at www.jcq.org.uk 
+
+Updated:  17 September 2019 
+
+35 
+
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+7  Curriculum Objectives 
+This specification builds on the learning experiences from Key Stage 3 as required for 
+the statutory Northern Ireland Curriculum. It also offers opportunities for students to 
+contribute to the aim and objectives of the Curriculum at Key Stage 4, and to 
+continue to develop the Cross-Curricular Skills and the Thinking Skills and Personal 
+Capabilities. The extent of the development of these skills and capabilities will be 
+dependent on the teaching and learning methodology used. 
+
+7.1  Cross-Curricular Skills at Key Stage 4 
+
+Communication 
+
+Students should be able to: 
+
+•  communicate meaning, feelings and viewpoints in a logical and coherent 
+manner, for example discussing the ethical impact of software piracy such 
+as purchasing a pirated video game; 
+
+•  make oral and written summaries, reports and presentations, taking 
+
+account of audience and purpose, for example creating a database report 
+showing monthly sales figures grouped by product; and 
+interpret, analyse and present information in oral, written and ICT formats,  
+for example creating a website to advertise an organisation’s products. 
+
+• 
+
+Using Mathematics 
+
+Students should be able to: 
+
+•  use mathematical language and notation with confidence, for example 
+using mathematical and logical operators within a programme method; 
+•  use mental computation to calculate, estimate and make predictions in a 
+range of simulated and real-life contexts, for example evaluating the 
+storage capacity of a range of storage devices; 
+
+•  select and apply mathematical concepts and problem-solving strategies in a 
+range of simulated and real-life contexts, for example using what-if analysis 
+in a spreadsheet; 
+interpret and analyse a wide range of mathematical data, for example 
+inputting data into a spreadsheet containing formulae and absolute cell 
+referencing to interpret the effect; and 
+
+• 
+
+•  present mathematical data in a variety of formats which take account of 
+audience and purpose, for example using a variety of graphical formats, 
+such as pie charts and scatter graphs, in a spreadsheet to present results 
+of a subject test. 
+
+Updated:  17 September 2019 
+
+36 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Using ICT 
+
+Students should be able to make effective use of information and communications 
+technology in a wide range of contexts to access, manage, select and present 
+information, including mathematical information, for example interrogating a 
+database by using complex queries to find a sorted list of all customers from a 
+particular area who bought a product in the second half of the year. 
+
+7.2  Thinking Skills and Personal Capabilities at Key Stage 4 
+
+Self-Management 
+
+Students should be able to: 
+
+•  plan work, for example creating a storyboard solution to a website design 
+
+brief; 
+
+•  set personal learning goals and targets to meet deadlines, for example 
+
+learning the skills for each subsection of the controlled assessment task and 
+allocating adequate time to complete each task within the overall time 
+frame;  
+
+•  monitor, review and evaluate their progress and improve their learning, 
+
+for example refining and evaluating the design solution, following feedback 
+from the end user and/or teacher; and 
+
+•  effectively manage their time, for example ensuring they manage their time 
+
+effectively within the controlled assessment time limit. 
+
+Working with Others 
+
+Students should be able to: 
+
+• 
+
+• 
+
+learn with and from others through co-operation, for example beta testing 
+each other’s solutions; and 
+listen actively to others and influence group thinking and decision-making, 
+taking account of others’ opinions, for example holding a group discussion 
+on ethical considerations relating to social media. 
+
+Updated:  17 September 2019 
+
+37 
+
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Problem Solving 
+
+Students should be able to: 
+
+• 
+
+identify and analyse relationships and patterns, for example recognising 
+repetition of coding structures; 
+
+•  propose justified explanations, for example justifying a chosen approach to 
+
+• 
+
+a software solution; 
+reason, form opinions and justify their views, for example evaluating 
+whether or not a solution has met user requirements; 
+
+•  analyse critically and assess evidence to understand how information or 
+
+evidence can be used to serve different purposes or agendas, for example 
+explaining the principles of the Data Protection Act 1998 and their effect on 
+individuals and organisations; 
+
+•  analyse and evaluate multiple perspectives, for example using feedback 
+
+from beta testing to evaluate a solution; 
+
+•  weigh up options and justify decisions, for example analysing test results 
+
+and considering alternative solutions; and 
+
+•  apply and evaluate a range of approaches to solve problems in familiar and 
+novel contexts, for example suggesting improvements to a developed 
+solution. 
+
+Although not referred to separately as a statutory requirement at Key Stage 4 in the 
+Northern Ireland Curriculum, Managing Information and Being Creative may also 
+remain relevant to learning. 
+
+Updated:  17 September 2019 
+
+38 
+
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+8  Links and Support 
+
+8.1  Support 
+The following resources are available to support this specification: 
+
+•  our Digital Technology microsite at www.ccea.org.uk and 
+•  specimen assessment materials. 
+
+We also intend to provide: 
+
+•  past papers;  
+•  mark schemes; 
+• 
+fact files; 
+•  Chief Examiner’s reports; 
+•  Principal Moderator’s reports; 
+•  guidance on progression from Key Stage 3; 
+•  planning frameworks;  
+•  centre support visits;  
+•  support days for teachers;  
+•  agreement trials;  
+•  controlled assessment guidance for teachers;  
+•  controlled assessment guidance for candidates;  
+•  a resource list; and 
+•  exemplification of examination performance. 
+
+8.2  Examination entries 
+Entry codes for this subject and details on how to make entries are available on our 
+Qualifications Administration Handbook microsite, which you can access at 
+www.ccea.org.uk 
+
+Alternatively, you can telephone our Examination Entries, Results and Certification 
+team using the contact details provided. 
+
+8.3  Equality and inclusion 
+We have considered the requirements of equality legislation in developing this 
+specification and designed it to be as free as possible from ethnic, gender, religious, 
+political and other forms of bias. 
+
+GCSE qualifications often require the assessment of a broad range of competences. 
+This is because they are general qualifications that prepare students for a wide range 
+of occupations and higher level courses. 
+
+During the development process, an external equality panel reviewed the 
+specification to identify any potential barriers to equality and inclusion. Where 
+appropriate, we have considered measures to support access and mitigate barriers. 
+
+Updated:  17 September 2019 
+
+39 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+We can make reasonable adjustments for students with disabilities to reduce 
+barriers to accessing assessments. For this reason, very few students will have a 
+complete barrier to any part of the assessment. 
+
+It is important to note that where access arrangements are permitted, they must not 
+be used in any way that undermines the integrity of the assessment. You can find 
+information on reasonable adjustments in the Joint Council for Qualifications 
+document Access Arrangements and Reasonable Adjustments, available at 
+www.jcq.org.uk 
+
+8.4  Contact details 
+If you have any queries about this specification, please contact the relevant CCEA 
+staff member or department: 
+
+•  Specification Support Officer: Nuala Tierney  
+
+(email: ntierney@ccea.org.uk) 
+
+•  Education Manager: Andrew Douglas 
+
+(email: adouglas@ccea.org.uk) 
+
+•  For a full list of contacts within CCEA visit our website at 
+
+www.ccea.org.uk/examiner-centre-support/examinations-support/key-contacts   
+
+Updated:  17 September 2019 
+
+40 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Appendix  
+
+Glossary of Terms for Controlled Assessment Regulations 
+
+Term 
+
+Definition 
+
+Component  
+
+Controlled assessment 
+
+External assessment 
+
+Formal supervision  
+(High level of control) 
+
+A discrete, assessable element within a controlled 
+assessment/qualification that is not itself formally 
+reported and for which the awarding organisation 
+records the marks 
+
+May contain one or more tasks 
+
+A form of internal assessment where the control 
+levels are set for each stage of the assessment 
+process: task setting, task taking, and task marking 
+
+A form of independent assessment in which 
+question papers, assignments and tasks are set by 
+the awarding organisation, taken under specified 
+conditions (including detailed supervision and 
+duration) and marked by the awarding 
+organisation 
+
+The candidate must be in direct sight of the 
+supervisor at all times. Use of resources and 
+interaction with other candidates is tightly 
+prescribed. 
+
+Informal supervision  
+(Medium level of control) 
+
+Questions/Tasks are outlined, the use of resources 
+is not tightly prescribed and assessable outcomes 
+may be informed by group work.   
+
+Supervision is confined to: 
+
+•  ensuring that the contributions of 
+individual candidates are recorded 
+accurately; and  
+
+•  ensuring that plagiarism does not take 
+
+place.  
+
+The supervisor may provide limited guidance to 
+candidates. 
+
+Requirements are clearly specified, but some work 
+may be completed without direct supervision and 
+will not contribute directly to assessable 
+outcomes. 
+
+Limited supervision  
+(Limited level of control) 
+
+Updated:  17 September 2019 
+
+41 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+CCEA GCSE Digital Technology from September 2017 
+
+Term 
+
+Definition 
+
+Mark scheme 
+
+A scheme detailing how credit is to be awarded in 
+relation to a particular unit, component or task 
+
+Normally characterises acceptable answers or 
+levels of response to questions/tasks or parts of 
+questions/tasks and identifies the amount of 
+credit each attracts 
+
+May also include information about unacceptable 
+answers 
+
+A discrete element of external or controlled 
+assessment that may include examinations, 
+assignments, practical activities and projects 
+
+Task  
+
+Task marking   
+
+Specifies the way in which credit is awarded for 
+candidates’ outcomes 
+
+Involves the use of mark schemes and/or marking 
+criteria produced by the awarding organisation 
+
+Task setting 
+
+The specification of the assessment requirements 
+
+Task taking 
+
+Unit 
+
+Tasks may be set by awarding organisations 
+and/or teachers, as defined by subject-specific 
+regulations. Teacher-set tasks must be developed 
+in line with awarding organisation specified 
+requirements. 
+
+The conditions for candidate support and 
+supervision, and the authentication of candidates’ 
+work 
+
+Task taking may involve different parameters from 
+those used in traditional written examinations. For 
+example, candidates may be allowed supervised 
+access to sources such as the internet. 
+
+The smallest part of a qualification that is formally 
+reported  
+
+May comprise separately assessed components 
+
+Updated:  17 September 2019 
+
+42 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+© CCEA 2016
+
+
+---page---

@@ -1,0 +1,3489 @@
+CCEA GCSE Specification in
+Motor Vehicle and
+Road User Studies
+
+For first teaching from September 2017
+For first assessment in Summer 2019
+For first award in Summer 2019
+Subject Code: 3070
+
+GCSE
+---page---
+
+---page---
+Contents 
+1 
+1.1 
+1.2 
+1.3 
+1.4 
+
+Introduction 
+Aims 
+Key features 
+Prior attainment 
+Classification codes and subject combinations 
+
+2 
+
+Specification at a Glance 
+
+3 
+3.1 
+3.2 
+3.3 
+
+4 
+4.1 
+4.2 
+4.3 
+4.4 
+4.5 
+
+Subject Content 
+Unit 1: Motor Vehicle and Road User Theory 
+Unit 2: Investigative Study 
+Unit 3: Practical Riding Activity  
+
+Scheme of Assessment 
+Assessment opportunities 
+Assessment objectives 
+Assessment objective weightings 
+Quality of written communication  
+Reporting and grading 
+
+5 
+
+Grade Descriptions 
+
+Guidance on Controlled Assessment 
+Controlled assessment review 
+Skills assessed by controlled assessment 
+Level of control 
+Task setting  
+Task taking 
+Task marking 
+Internal standardisation 
+
+6 
+6.1 
+6.2 
+6.3 
+6.4 
+6.5 
+6.6 
+6.7 
+6.8  Moderation 
+6.9 
+
+Drafting/Redrafting 
+
+7 
+7.1 
+7.2 
+
+8 
+8.1 
+8.2 
+8.3 
+8.4 
+
+Curriculum Objectives  
+Cross-Curricular Skills at Key Stage 4 
+Thinking Skills and Personal Capabilities at Key Stage 4 
+
+Links and Support 
+Support  
+Examination entries 
+Equality and inclusion  
+Contact details 
+
+3 
+4 
+4 
+4 
+5 
+
+6 
+
+7 
+7 
+27 
+28 
+
+31 
+31 
+31 
+31 
+32 
+32 
+
+33 
+
+35 
+35 
+35 
+35 
+35 
+36 
+41 
+41 
+41 
+42 
+
+43 
+43 
+44 
+
+45 
+45 
+45 
+45 
+46 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+Appendix 1 
+Glossary of Terms for Controlled Assessment Regulations  
+
+Appendix 2 
+Motoring Laws 
+
+47 
+
+49 
+
+Subject Code 
+QAN 
+
+3070 
+603/0736/5 
+
+A CCEA Publication © 2016 
+
+This specification is available online at www.ccea.org.uk
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Introduction 
+
+1 
+This specification sets out the content and assessment details for our GCSE course in 
+Motor Vehicle and Road User Studies. We have designed this specification to meet 
+the requirements of: 
+
+•  Northern Ireland GCSE Design Principles; and 
+•  Northern Ireland GCE and GCSE Qualifications Criteria. 
+
+First teaching is from September 2017. We will make the first award based on this 
+specification in Summer 2019. 
+
+This specification is a unitised course. The guided learning hours, as for all our GCSEs, 
+are 120 hours. 
+
+The specification supports the aim of the Northern Ireland Curriculum to empower 
+young people to achieve their potential and to make informed and responsible 
+decisions throughout their lives, as well as its objectives: 
+
+•  to develop the young person as an individual; 
+•  to develop the young person as a contributor to society; and 
+•  to develop the young person as a contributor to the economy and environment. 
+
+If there are any major changes to this specification, we will notify centres in writing. 
+The online version of the specification will always be the most up to date; to view 
+and download this please go to www.ccea.org.uk 
+
+3 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+1.1  Aims 
+This specification aims to encourage students to: 
+
+•  develop interest in and appreciation of the motor vehicle; 
+•  develop understanding of the legal liabilities of being a road user; 
+•  develop knowledge and understanding of the responsibilities of vehicle 
+
+ownership; 
+
+•  develop a positive and understanding attitude to the use of the road and to other 
+
+road users; 
+
+•  develop awareness of the interaction between the road user, the environment 
+
+and the vehicle; 
+
+•  develop respect for the safety of road users; 
+•  learn to act decisively and positively at the scene of a road traffic collision; 
+•  acquire the knowledge and skills needed for the use of a powered vehicle; 
+•  develop understanding of the mathematical, scientific and technological principles 
+
+of motor vehicles; 
+
+•  develop knowledge and understanding of routine vehicle maintenance; and 
+•  acquire a range of practical and communication skills appropriate to the subject. 
+
+1.2  Key features 
+The following are important features of this specification. 
+
+•  It offers opportunities to build on the skills and capabilities developed through the 
+
+delivery of the Northern Ireland Curriculum at Key Stage 3. 
+
+•  It includes a practical riding activity, which uses a moped (under 50 cc) supplied by 
+
+the centre. 
+
+•  It includes an investigative study of a real-life traffic situation. 
+•  It is supported by the Department for Infrastructure (Northern Ireland). 
+•  It prepares students for careers in areas such as motor vehicle maintenance and 
+
+repair, insurance, driving instruction, and technology and design. 
+
+•  It supports progression to further study, higher education, vocational training and 
+
+employment. 
+
+1.3  Prior attainment 
+Students do not need to have reached a particular level of attainment before 
+beginning to study this specification. 
+
+4 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+1.4  Classification codes and subject combinations 
+Every specification has a national classification code that indicates its subject area. 
+The classification code for this qualification is 3070. 
+
+Please note that if a student takes two qualifications with the same classification 
+code, schools, colleges and universities that they apply to may take the view that 
+they have achieved only one of the two GCSEs. The same may occur with any two 
+GCSE qualifications that have a significant overlap in content, even if the 
+classification codes are different. Because of this, students who have any doubts 
+about their subject combinations should check with the schools, colleges and 
+universities that they would like to attend before beginning their studies. 
+
+5 
+
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+2  Specification at a Glance 
+The table below summarises the structure of this GCSE course. 
+
+Content 
+
+Assessment 
+
+Weighting 
+
+Availability 
+
+Unit 1: 
+Motor 
+Vehicle and 
+Road User 
+Theory 
+
+Unit 2: 
+Investigative 
+Study 
+
+Unit 3: 
+Practical 
+Riding 
+Activity 
+
+External written examination 
+
+50% 
+
+Summer from 
+2019 
+
+1 hour 45 mins 
+
+Students answer questions on the 
+following areas: 
+
+•  Vehicle Control and Road User 
+
+Behaviour; 
+
+•  Legal Requirements; 
+•  Road Transport and Its Effects on 
+
+Society; 
+
+•  Motoring Mathematics; 
+•  Collision Procedures; and 
+•  Motor Vehicle Technology. 
+
+Controlled assessment 
+
+Students collect data on a moving 
+traffic situation. They may do this in 
+groups. 
+
+Students write the investigative 
+study. They must do this individually. 
+
+Teachers mark the task, and we 
+moderate the results. 
+
+Controlled assessment 
+
+Students carry out a moped riding 
+activity to demonstrate skills of 
+vehicle control and roadcraft. 
+
+Teachers mark the task, and we 
+moderate the results. 
+
+25% 
+
+Summer from 
+2019 
+
+25% 
+
+Summer from 
+2019 
+
+Students must take at least 40 percent of the assessment (based on unit weightings) 
+at the end of the course as terminal assessment. 
+
+6 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+3  Subject Content 
+We have divided this course into three units. The content of each unit and the 
+respective learning outcomes appear below. 
+
+3.1  Unit 1: Motor Vehicle and Road User Theory 
+This unit is divided into six sections: 
+
+•  Vehicle Control and Road User Behaviour; 
+•  Legal Requirements; 
+•  Road Transport and Its Effects on Society; 
+•  Motoring Mathematics; 
+•  Collision Procedures; and 
+•  Motor Vehicle Technology. 
+
+Vehicle Control and Road User Behaviour 
+This section explores the driver’s and the pedestrian’s safe use of the road and 
+demonstrates how this is a combination of many factors. Teachers should spend 
+approximately 50 percent of the allocated teaching time for the unit on this section. 
+
+Content 
+
+Learning Outcomes 
+
+The Highway 
+Code 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of: 
+
+−  the need for laws, rules and disciplined behaviour; 
+−  the role of the Highway Code as a book of rules and 
+
+advice; 
+
+−  actual road user behaviour, comparing it with what the 
+
+code recommends; 
+
+−  road markings and reflective road studs; 
+−  road signs (shape and colour, to give orders, warnings 
+
+and information); 
+
+−  the significance of the colour of signs, markings and 
+
+signals; 
+
+−  how to give and use appropriate signals; 
+−  signals (primary and secondary light signals and signals 
+
+given by authorised persons, drivers and others); 
+
+−  road traffic collisions (the main risks and causes, and how 
+
+the government, law enforcement agencies, motor 
+vehicle manufacturers and individuals minimise risks); 
+
+−  the Cycling Proficiency Scheme; and 
+−  the need for rules covering all classes of road use and 
+
+road user.  
+
+7 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Driving and riding 
+under adverse 
+conditions 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of: 
+
+−  protective clothing and the need to be conspicuous; and 
+−  the distinctive properties of reflective and fluorescent 
+
+materials; 
+
+•  demonstrate knowledge and understanding of: 
+−  materials with a combination of qualities; 
+−  suggested protective aids for all categories of road user; 
+−  problems associated with heavy rain for both pedestrian 
+and vehicle user (wet clothing, hoods, umbrellas, slippery 
+roads and footpaths, and misted windows); 
+
+−  the need for longer stopping distances and drying out 
+
+brakes; and 
+
+−  the use of headlights; 
+
+Aquaplaning 
+
+•  demonstrate understanding of how to avoid aquaplaning 
+
+and the risks of:  
+−  heavy rain; 
+−  standing water; 
+−  worn tyres; and 
+–  excessive speed; 
+
+Driving at night 
+
+•  demonstrate knowledge of: 
+
+−  lighting up time; 
+−  the checking of all lights, front and rear; 
+−  the need for focus and alignment of main and dipped 
+
+beams; 
+
+−  the procedure when following or meeting other vehicles 
+
+after dark; 
+
+−  headlight flashing; and 
+−  parking at night; and 
+
+Fog 
+
+•  demonstrate understanding of: 
+
+−  the effect of fog on seeing and hearing; 
+−  fog as a major cause of motorway collisions; 
+−  changes in fog density; 
+−  recommended precautions; and 
+−  correct use of front and rear fog lamps. 
+
+8 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Snow 
+
+Students should be able to: 
+
+•  demonstrate understanding of: 
+
+−  the loss of visibility caused by snow; 
+−  the need for increased spacing between vehicles to allow 
+
+for longer stopping distances; 
+
+−  the particular difficulty caused by hills; 
+−  the danger of vehicles going out of control; and 
+−  the need to keep windows and wheel arches clear; 
+
+Ice 
+
+•  demonstrate understanding of: 
+
+−  braking distances; 
+−  black ice; 
+−  de-icing equipment; and 
+−  motorcyclists’ problems;  
+
+Strong winds 
+
+•  demonstrate understanding of: 
+
+−  the terms crosswind and headwind; 
+−  the particular problems on motorways and exposed 
+
+roads (high sided vehicles and winds funnelled through 
+gaps); 
+
+−  the special problems for motorcycles, high sided vehicles 
+
+and roof racks; and 
+
+−  dangers when overtaking;  
+
+Low sun 
+
+•  demonstrate understanding of: 
+
+Physical and 
+mental fitness of 
+the driver 
+
+−  glare from the sun; and 
+−  deep shadows; and 
+
+•  demonstrate understanding of: 
+
+−  how the influence of alcohol and/or drugs can impair 
+
+driving skills by having an adverse effect on balance and 
+the decision-making process; 
+
+−  how prescribed drugs may have an adverse effect on 
+driving (specific names of drugs are not required); 
+−  the interaction of prescribed drugs and alcohol; and 
+−  blood alcohol concentration (BAC), legal limits and the 
+
+penalties on conviction. 
+
+9 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Age 
+
+Students should be able to: 
+
+•  demonstrate knowledge of: 
+
+−  how ageing affects driving; 
+−  the effects of old age on the senses; and 
+−  slower reactions; 
+
+•  demonstrate understanding of and empathy with older 
+
+road users, child pedestrians and cyclists; 
+
+Disability 
+
+•  demonstrate understanding of: 
+
+−  special considerations required for disabled drivers and 
+pedestrians, people with guide dogs or wheelchairs and 
+alterations vehicles may need; and 
+
+−  the many forms of disability, some requiring more special 
+
+consideration than others;  
+
+Fatigue 
+
+•  demonstrate understanding of fatigue and associated 
+
+Emotional state 
+
+factors: 
+−  long journeys by day and night; 
+−  the monotony of motorway driving; 
+−  route planning, regular stops and refreshment; and 
+−  good ventilation; and 
+
+•  demonstrate understanding of the effects of the following 
+emotional states, which may contribute to accidents: 
+−  frustration; 
+−  anger; 
+−  aggression; and 
+−  emotional disturbance. 
+
+10 
+
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Vision 
+
+Students should be able to: 
+
+•  demonstrate understanding of: 
+
+−  eye testing, tunnel vision and peripheral vision; 
+−  tinted lenses or visors; and 
+−  headlight glare; 
+
+•  demonstrate understanding that: 
+
+−  good eyesight is a basic requirement for the driving test; 
+−  there is a loss of visual efficiency with time; and 
+−  there are other eyesight problems, such as colour 
+
+blindness; 
+
+•  demonstrate understanding of the need for care with: 
+
+−  tinted glass; 
+−  visors; 
+−  lenses; and 
+−  prescribed glasses;  
+
+Causes and 
+prevention of 
+road traffic 
+collisions 
+
+•  analyse statistics and understand the main causes of road 
+
+traffic collisions and risk areas; 
+
+•  demonstrate understanding of traffic conditions related to: 
+
+−  time of day; 
+−  type of road; and 
+−  type of vehicle; and 
+
+•  demonstrate understanding of: 
+
+−  internal distractions (passengers and in-car technology); 
+−  external distractions;  
+−  types of manoeuvre;  
+−  types of junction; 
+−  age of driver or casualty; and 
+−  weather conditions. 
+
+11 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Methods to 
+reduce road 
+traffic collisions 
+
+Students should be able to: 
+
+•  evaluate the effects of: 
+
+−  the various efforts being made to reduce road traffic 
+
+collisions (education, training and publicity); 
+
+−  the introduction and enforcement of relevant laws; 
+−  engineering-related efforts (the design of safer roads); and 
+−  the introduction of vehicle safety features (primary and 
+
+secondary safety). 
+
+12 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Legal Requirements 
+This section covers the important legal requirements for driving and owning  
+a vehicle. Teachers should spend approximately 10 percent of the allocated teaching 
+time for the unit on this section.
+
+Content 
+
+Learning Outcomes 
+
+Motor insurance 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of: 
+
+−  the need for insurance and the legal requirement for the 
+
+road user to have motor insurance; 
+
+−  how to insure a car; 
+−  the basic working principles used by insurance 
+companies to meet their legal obligations; and 
+
+−  the different types of insurance cover available (third 
+party; third party, fire and theft; and comprehensive); 
+
+•  analyse and evaluate the following factors that affect the 
+
+cost of insurance: 
+−  make of vehicle; 
+−  performance; 
+−  engine capacity; 
+−  vehicle security; 
+−  the age of the vehicle; 
+−  the age and/or experience of the driver; 
+−  driving record; 
+−  area of residence; 
+−  type of use; and 
+−  type of cover; and 
+
+•  demonstrate understanding of what the insured person 
+
+should do following a collision. 
+
+13 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Terminology used 
+by insurance 
+companies 
+
+Students should be able to: 
+
+•  demonstrate understanding of the terms: 
+
+−  broker; 
+−  agent; 
+−  proposer; 
+−  proposal form; 
+−  utmost good faith; 
+−  declined risk; 
+−  policy; 
+−  premium; 
+−  certificate; 
+−  cover note; 
+−  policy holder; 
+−  excess; 
+−  indemnity; 
+−  personal liability; 
+−  renewal notice; 
+−  no claims discount; and 
+−  protected bonus; and 
+
+Documentation 
+
+•  demonstrate knowledge and understanding of the 
+
+following documentation and requirements associated with 
+driving and owning a vehicle: 
+−  provisional driving licence; 
+−  minimum age requirements for different types of 
+
+vehicle; 
+
+−  the driving test; 
+−  obtaining a full licence; 
+−  R (restricted) plates; 
+−  vehicle excise duty (VED); 
+−  Vehicle Registration Certificate/V5C (NI) (tax book); 
+−  Statutory Off Road Notification (SORN); 
+−  insurance certificate; 
+−  insurance policy; 
+−  insurance cover note; 
+−  Vehicle Test Certificate (MOT); 
+−  passenger carrying vehicle (PCV) and large goods vehicle 
+
+(LGV) driving licences; and 
+
+−  seat belt exemptions (when they are required and how 
+
+they are obtained). 
+
+14 
+
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+The vehicle 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of: 
+−  tyres (legal requirements and tyre sizes); 
+−  seat belts (types of seat belt, compulsory wearing, 
+
+exemptions and rear seat belts); 
+
+−  child restraints; 
+−  harnesses; 
+−  anchorages; and 
+−  air bags;  
+
+Helmets 
+
+•  demonstrate knowledge and understanding of helmets, 
+
+considering: 
+−  styles (jet style/open face and full face);  
+−  the requirements of the British Standards Institution 
+
+(BSI); and 
+
+−  materials used in their manufacture; and 
+
+Other 
+
+•  demonstrate knowledge and understanding of the need for 
+
+efficient: 
+−  wipers; 
+−  washers; 
+−  horn; 
+−  lighting; 
+−  steering; and 
+−  brakes. 
+
+15 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Road Transport and Its Effects on Society 
+This section explores the background to modern road traffic systems and traffic law. 
+Teachers should spend approximately five percent of allocated teaching time for the 
+unit on this section. 
+
+Content 
+
+Learning Outcomes 
+
+Development of 
+the modern road 
+system and traffic 
+management 
+
+Development of 
+the internal 
+combustion 
+engine 
+
+Development of 
+motor transport: 
+from horseless 
+carriages to 
+hybrid vehicles 
+
+Motoring laws 
+(See Appendix 2 
+for further 
+details) 
+
+Students should be able to: 
+
+•  demonstrate understanding of: 
+
+−  the language associated with motorway use; 
+−  the differences between motorways and all other roads; 
+−  the development of modern roads (motorways, 
+
+autostrada and autobahns); and 
+
+−  the need to manage traffic in an urban environment and 
+one way streets (parking restrictions, pedestrianisation 
+and traffic calming);  
+
+•  demonstrate knowledge of when the first internal 
+
+combustion engines were built and their application to 
+motor transport; 
+
+•  demonstrate knowledge of: 
+
+−  local transport before the introduction of motor cars; 
+−  the introduction of large numbers of mass-produced 
+vehicles and their production on assembly lines; 
+
+−  the development of the motor car in the twentieth and 
+
+early twenty-first centuries; 
+
+−  the health and safety aspects of hybrid vehicles; and 
+−  the link between road traffic collision prevention and 
+
+motor vehicle technology; and 
+
+•  demonstrate knowledge and understanding of the historical 
+
+background to present day motoring laws: 
+−  the Locomotive Act (The Red Flag Act) 1865; 
+−  the Motor Car Act 1903; 
+−  the Road Traffic Act (Northern Ireland) 1955; 
+−  the Road Traffic Act 1967; 
+−  the Road Traffic (Northern Ireland) Order 1981;  
+−  the Road Traffic (Seat Belts) (Northern Ireland) Order 1982; 
+−  the Road Traffic (Amendment) (Northern Ireland) Order 1991; 
+−  the Road Traffic Offenders (Northern Ireland) Order 1996; 
+−  the Road Traffic (Northern Ireland) Order 2007; and 
+−  changes to motoring laws since 2014. 
+
+16 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Social and 
+environmental 
+effects of 
+pollution 
+
+Students should be able to: 
+
+•  demonstrate understanding of the dangers of exposure to: 
+
+−  carbon monoxide; 
+−  oxides of nitrogen; 
+−  sulphur dioxide; 
+−  lead; 
+−  carbon dioxide; 
+−  hydrocarbons; and 
+−  the build-up of gases in the atmosphere; 
+
+•  demonstrate understanding of the effects of noise 
+
+pollution on individuals and communities, including: 
+−  damage to hearing; and 
+−  annoyance to those living near busy roads; 
+
+•  analyse and evaluate the effectiveness of efforts to reduce 
+
+motor vehicle pollution through: 
+−  legislative and other means; 
+−  unleaded fuel; and 
+−  improved technology (including stop/start technology 
+
+and hybrid and electric cars); 
+
+•  demonstrate knowledge and understanding of the conflicts 
+
+between road planning and land use; 
+
+•  demonstrate knowledge and understanding of the effects 
+of the motor industry on alternative transport systems; 
+
+•  demonstrate knowledge and understanding of why petrol 
+
+stations no longer offer four-star petrol; 
+
+•  demonstrate knowledge and understanding of why sound 
+
+insulation is so important; and 
+
+•  demonstrate knowledge and understanding of why 
+
+protection of the environment matters. 
+
+17 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Motoring Mathematics 
+This section explores the financial implications of owning and driving a motor 
+vehicle. Simple calculations may be set on each of the sub-sections in the following 
+table. Teachers should spend approximately 10 percent of the allocated teaching 
+time for the unit on this section. 
+
+Content 
+
+Learning Outcomes 
+
+Buying a vehicle 
+
+Students should be able to: 
+
+•  demonstrate understanding of the variety of ways of 
+
+purchasing a vehicle and evaluate the pros and cons of each 
+method, considering: 
+−  warranties; 
+−  straight sale; 
+−  trade in; 
+−  new or second hand; 
+−  buying from a garage or privately; 
+−  advantages and disadvantages of ready cash; 
+−  the use of credit facilities; 
+−  bank loans; 
+−  monthly repayments; 
+−  annual percentage rate (APR); 
+−  finance companies; and 
+−  leasing;  
+
+Standing costs 
+
+•  demonstrate understanding of various standing costs of 
+
+motoring and evaluate the comparative costs of different 
+modes of transport, considering: 
+−  driving licence; 
+−  road tax; 
+−  insurance; 
+−  depreciation; and 
+−  vehicle test (MOT test); and 
+
+Running costs 
+
+•  demonstrate understanding of various running costs of 
+
+motoring and evaluate the comparative costs of different 
+modes of transport, considering: 
+−  payment methods (monthly accounts and credit cards); 
+−  inducements; 
+−  oil and petrol purchase; 
+−  servicing and repairs; 
+−  garage versus DIY; and 
+−  replacements (tyres, brakes, wiper blades, bulbs and 
+
+exhausts). 
+
+18 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Additional costs 
+
+Students should be able to: 
+
+•  evaluate the comparative costs of various modes of 
+
+transport, considering: 
+−  interest on capital investment; 
+−  garaging; 
+−  car parking; and 
+−  any specialist clothing or equipment;  
+
+Other 
+
+•  evaluate the methods used to reduce motoring costs; and 
+
+•  demonstrate knowledge and understanding of: 
+
+−  fuel consumption; 
+−  stopping distances; 
+−  miles per gallon or litres per kilometre; 
+−  average speeds; 
+−  travel graphs; and 
+−  relevant calculations. 
+
+19 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Collision Procedures 
+This section deals with the procedures recommended in the event of a road traffic 
+collision. Teachers should spend approximately five percent of the allocated teaching 
+time for the unit on this section. 
+
+Content 
+
+Learning Outcomes 
+
+Precautions 
+
+Students should be able to: 
+
+•  demonstrate understanding of the need for additional 
+
+equipment in a vehicle: 
+−  first aid kit; 
+−  fire extinguisher; 
+−  torch; 
+−  reflective or fluorescent jacket; and 
+−  warning triangle;  
+
+Involvement in  
+a road traffic 
+collision 
+
+•  demonstrate understanding of a driver’s legal 
+
+responsibilities if involved in a road traffic collision and of 
+the information a witness must provide when reporting  
+an accident;  
+
+Post-collision 
+procedure 
+
+•  demonstrate understanding of the need to carry out 
+
+activities in a specific sequence: 
+−  protecting the scene; 
+−  summoning emergency services; and 
+−  ensuring that the vehicles are safe; and 
+
+•  demonstrate understanding of the principles of first aid and 
+
+how to treat injuries, including: 
+−  the order of priorities – breathing, bleeding and 
+
+consciousness (BBC); 
+
+−  wounds (incised, lacerated, punctured or contused); 
+−  shock and its symptoms;  
+−  unconsciousness;  
+−  using the recovery position; and  
+−  cardiopulmonary resuscitation (CPR). 
+
+20 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Motor Vehicle Technology 
+This section explores a motorist’s responsibility for maintenance and care of  
+a vehicle. Students gain basic knowledge of vehicle systems and safety precautions. 
+They learn to recognise component parts of vehicle systems and understand and 
+know the checks and safety precautions they need for safe road use. Teachers 
+should spend approximately 20 percent of the allocated teaching time for the unit 
+on this section. 
+
+Content 
+
+Learning Outcomes 
+
+Principal 
+components of 
+passenger cars 
+and motorcycles 
+
+Power units 
+
+Students should be able to: 
+•  demonstrate knowledge and understanding of the 
+
+following components: 
+−  chassis/frame; 
+−  body shell; 
+−  power units; 
+−  transmission; 
+−  suspension; 
+−  steering; 
+−  brakes and electrical equipment; and 
+−  engine management systems; 
+
+•  demonstrate understanding of the operating principles of 
+
+reciprocating internal combustion engines: 
+−  conversion of linear motion to rotary motion; 
+−  the spark-ignition (SI) four-stroke cycle; 
+−  the SI two-stroke cycle; and 
+−  the compression ignition four-stroke cycle (diesel); and 
+
+•  demonstrate knowledge and understanding of the main 
+parts common to most reciprocating engines and their 
+purpose: 
+−  piston; 
+−  piston rings; 
+−  piston pin/gudgeon pin; 
+−  connecting rod; 
+−  crankpin; 
+−  crank and crankshaft; 
+−  camshaft; 
+−  flywheel; 
+−  cylinder head; 
+−  inlet and exhaust valves; 
+−  valve springs; 
+−  cylinder; and 
+−  cylinder block.  
+
+21 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Engine 
+lubrication 
+system 
+
+Students should be able to: 
+
+•  demonstrate understanding of the two main purposes of oil 
+
+in an engine lubrication system: 
+−  to reduce friction; and 
+−  to reduce wear; 
+
+•  demonstrate understanding that the engine lubrication 
+
+system also contributes to engine cooling; 
+
+•  demonstrate understanding of viscosity: 
+
+−  Society of Automotive Engineers (SAE) rating; and 
+−  oil additives; 
+
+•  demonstrate knowledge of basic maintenance checks: 
+−  check oil level weekly or before long journeys; and 
+−  check the security of the oil filler cap and dipstick; 
+
+•  demonstrate understanding of the purpose of the: 
+
+−  oil pump; 
+−  oil filter; 
+−  strainer; and 
+−  sump;  
+
+Fuel system 
+
+•  demonstrate understanding of the purpose of the: 
+
+−  fuel tank; 
+−  fuel pump; 
+−  fuel filter; 
+−  connecting fuel lines; 
+−  inlet manifold; 
+−  air filter; and 
+−  fuel injection; and 
+
+•  demonstrate understanding of the need for basic 
+maintenance checks and safety precautions: 
+−  checking air filter; 
+−  checking for leaks; and 
+−  avoiding naked lights. 
+
+22 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Exhaust system 
+
+Students should be able to: 
+
+•  demonstrate understanding of the purposes of the 
+
+following in discharging waste gases and reducing noise 
+levels: 
+−  exhaust manifold; 
+−  pipe; 
+−  silencer box(es); 
+−  tailpipe; 
+−  catalytic converter; and 
+−  diesel particulate filter; 
+
+•  demonstrate understanding of the basic maintenance 
+
+checks and safety precautions: 
+−  checking the exhaust system for gas leakage and 
+
+corrosion; and 
+
+−  checking the exhaust system mountings for security and 
+
+correct fitment; 
+
+Electrical system 
+
+•  demonstrate understanding of the following components 
+
+and their purpose: 
+−  the main charging system components (battery and 
+
+alternator); 
+
+−  the main ignition system components (ignition switch, 
+
+coil, high tension leads and spark plugs); and 
+
+−  the main starting system components (starting motor 
+
+and solenoid); and 
+
+•  demonstrate understanding of the basic maintenance 
+
+checks and safety precautions regarding: 
+−  electrical connections; 
+−  battery terminals; 
+−  the security of the battery; 
+−  the battery electrolyte level (where applicable); and 
+−  the drive belt. 
+
+23 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Cooling system 
+
+Students should be able to: 
+
+•  demonstrate understanding of the purpose of air and water 
+cooling systems and of the main parts of a pump-assisted 
+pressurised liquid cooling system: 
+−  water jacket; 
+−  thermostat; 
+−  top hose; 
+−  radiator; 
+−  radiator cap; 
+−  radiator tubes and fins; 
+−  expansion/header tank; 
+−  bottom hose; 
+−  water pump; 
+−  water pump pulley; 
+−  radiator fan (mechanically and electrically driven); and 
+−  antifreeze; 
+
+•  demonstrate understanding of basic maintenance checks 
+
+and safety precautions for: 
+−  water pump belt drive; 
+−  water hoses; 
+−  radiator coolant level; and 
+−  antifreeze strength; and 
+
+Transmission 
+system 
+
+•  demonstrate understanding of: 
+
+−  the purpose and principles of a dry friction clutch, 
+pressure plate and splined gearbox primary shaft; 
+
+−  the purpose and general principles of a manual gearbox; 
+−  the purpose of the chain, belt, drive shaft, propeller shaft 
+
+and universal joints in the transmission system; 
+−  the purpose of the differential (please note that 
+
+mechanical details are not required); 
+−  the reasons for transmission lubrication;  
+−  simple gear ratio calculations; and 
+−  the characteristics of the transmission system. 
+
+24 
+
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Braking system 
+
+Students should be able to: 
+
+•  demonstrate understanding of: 
+
+−  the basic principles of a braking system; 
+−  the need for an independent hydraulic footbrake and 
+
+mechanical handbrake; 
+
+−  anti-lock braking system (ABS); and 
+−  drum and disc brakes and their different characteristics; 
+
+•  demonstrate understanding of the main parts of a typical 
+
+brake layout and their purpose: 
+−  brake pedal; 
+−  brake master cylinder; 
+−  servo; 
+−  brake pipes; 
+−  drum-type brakes; 
+−  brake shoe; 
+−  brake drum; 
+−  slave/wheel cylinder; 
+−  disc calliper; 
+−  disc pad; and 
+−  handbrake; 
+
+Steering and 
+suspension 
+systems 
+
+•  demonstrate understanding of basic maintenance checks 
+
+and safety precautions of the: 
+−  footbrake; 
+−  handbrake; and 
+−  level of fluid in the reservoir; and 
+
+•  demonstrate understanding of: 
+
+−  the purpose and basic principles of the rack and pinion 
+
+steering system; 
+
+−  the purpose and basic principles of power steering; 
+−  the purpose and basic principles of coil spring, leaf spring 
+
+and torsion bar suspension systems; 
+
+−  the purpose of the MacPherson strut; and 
+−  the purpose of the damper. 
+
+25 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Tyres 
+
+Students should be able to: 
+
+•  demonstrate understanding of basic maintenance checks 
+
+and safety precautions with regard to: 
+−  tyres for signs of abnormal wear; 
+−  wheels and tyres for signs of damage; 
+−  dampers for efficiency by bounce test; 
+−  tightness of wheel nuts; 
+−  tyre pressures in accordance with manufacturers’ 
+
+recommendations; 
+
+−  wheel balance and alignment; and 
+−  methods to reduce tyre wear. 
+
+26 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+3.2  Unit 2: Investigative Study 
+This unit gives students the opportunity to research and write a report on a moving 
+traffic situation, chosen from the areas of study that we provide. They may work in 
+groups as they carry out their research. When they write up their reports, they must 
+work individually. 
+
+Content 
+
+Learning Outcomes 
+
+a) Specify the aim 
+
+Students should be able to: 
+
+•  provide a background context and indicate what they 
+
+intend to find out; 
+
+b) Specify 
+
+•  outline the procedures used to carry out the investigation; 
+
+methods of 
+enquiry 
+
+c) Communicate 
+
+•  detail their findings in graphical, numerical, visual and 
+
+findings 
+
+written forms, as appropriate; and 
+
+d) Interpret 
+findings 
+
+•  analyse their findings and draw conclusions in line with the 
+
+stated aim. 
+
+27 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+3.3  Unit 3: Practical Riding Activity 
+This unit gives students the opportunity to use a moped (under 50 cc) to 
+demonstrate practical skills of vehicle control and roadcraft. The centre is 
+responsible for supplying the moped. 
+
+Content 
+
+Learning Outcomes 
+
+The daily check 
+
+Students should be able to: 
+
+•  demonstrate knowledge and understanding of the 
+
+following daily checks: 
+−  fuel; 
+−  brakes (action of brake levers and cables for wear and 
+
+tear); 
+
+−  tyres (pressure and condition of front and rear); 
+−  lights and horn; 
+−  steering; and 
+−  suspension;  
+
+•  demonstrate understanding by: 
+
+−  adopting the appropriate position (rider and machine); 
+−  placing both hands on the handlebars; 
+−  applying the appropriate brake; 
+−  activating the engine; 
+−  closing the throttle; and 
+−  applying the rear brake; and 
+
+Starting the 
+machine 
+
+Moving away 
+from the kerb 
+
+•  demonstrate understanding by: 
+
+−  checking the stand is clear of the ground while sitting on 
+
+the machine with left foot on the ground; 
+
+−  looking behind; 
+−  signalling (with right arm); and 
+−  performing a lifesaver observation over the right 
+
+shoulder. 
+
+28 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Right turn at a 
+stop sign 
+
+Students should be able to: 
+
+•  perform the following actions: 
+
+−  rear observation; 
+−  right arm signal; 
+−  lifesaver observation over right shoulder; 
+−  move to the centre of the road; 
+−  stop at the stop line; 
+−  left foot down; 
+−  look right, left and right again; 
+−  rear observation; 
+−  right arm signal; 
+−  lifesaver observation over right shoulder; and 
+−  complete the turn without cutting the corner;  
+
+Continuous left 
+turn 
+
+•  perform the following actions: 
+
+−  rear observation; 
+−  left arm signal; 
+−  lifesaver observation over left shoulder; and 
+−  complete the turn without swinging out;  
+
+Passing a 
+stationary vehicle 
+
+•  perform the following actions: 
+
+−  rear observation; 
+−  right arm signal; 
+−  lifesaver observation over right shoulder; 
+−  move out to pass obstruction; 
+−  adopt the correct road position;  
+−  lifesaver observation over left shoulder; and  
+–  return to normal position without cutting in; and 
+
+Stopping and 
+dismounting 
+
+•  perform the following actions: 
+
+−  rear observation; 
+−  correct slowing signal, using the right arm signal as 
+
+detailed in the Highway Code; 
+
+−  pull alongside kerb; 
+−  stop engine; 
+−  dismount on the left of the vehicle; and 
+−  place machine on stand. 
+
+29 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+Skills 
+
+Students should be able to:  
+
+•  perform manoeuvres around cones; 
+
+Figure of eight 
+
+•  perform a figure of eight manoeuvre in a controlled and 
+
+confident manner; 
+
+Controlled 
+braking 
+
+•  brake safely while travelling at around 15 mph, within  
+
+a stopping distance of five metres, and without the wheels 
+locking or the machine deviating from a straight course; 
+and 
+
+Safety 
+
+•  demonstrate an awareness of safety requirements and 
+
+an ability to control the machine. 
+
+30 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+4  Scheme of Assessment 
+
+4.1  Assessment opportunities 
+For the availability of examinations and controlled assessment, see Section 2. 
+
+This is a unitised specification; candidates must complete at least 40 percent of the 
+overall assessment requirements at the end of the course, in the examination series 
+in which they request a final subject grade. This is the terminal rule. 
+
+Candidates may resit individual assessment units once before cash-in. The better of 
+the two results will count towards their final GCSE grade unless a unit is required to 
+meet the 40 percent terminal rule. If it is, the more recent mark will count (whether 
+or not it is the better result). Results for individual assessment units remain available 
+to count towards a GCSE qualification until we withdraw the specification. 
+
+4.2  Assessment objectives 
+There are four assessment objectives for this specification. Candidates must: 
+
+AO1  demonstrate knowledge and understanding in relation to motor vehicle and 
+
+AO2 
+
+road user studies; 
+analyse, evaluate and draw logical conclusions from motor vehicle and road 
+user information;  
+collect, select and use road traffic information from a variety of sources; and 
+
+AO3 
+AO4  demonstrate skills of vehicle (moped) control and roadcraft. 
+
+4.3  Assessment objective weightings 
+The table below sets out the assessment objective weightings for each assessment 
+component and the overall GCSE qualification. 
+
+Assessment 
+Objective 
+
+Unit Weighting (%) 
+
+External 
+Assessment 
+
+Controlled 
+Assessment 
+
+Overall 
+Weighting (%) 
+
+Unit 1 
+
+Unit 2 
+
+Unit 3 
+
+AO1 
+
+AO2 
+
+AO3 
+
+AO4 
+
+Total  
+Weighting 
+
+40 
+
+10 
+
+50 
+
+45 
+
+20 
+
+10 
+
+25 
+
+100 
+
+25 
+
+25 
+
+5 
+
+10 
+
+10 
+
+25 
+
+31 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+4.4  Quality of written communication 
+In GCSE Motor Vehicle and Road User Studies, candidates must demonstrate their 
+quality of written communication. They need to: 
+
+•  ensure that text is legible and that spelling, punctuation and grammar are 
+
+accurate so that meaning is clear; 
+
+•  select and use a form and style of writing that suit their purpose and subject 
+
+matter; and 
+
+•  organise information clearly and coherently, using specialist vocabulary where 
+
+appropriate. 
+
+Quality of written communication is assessed in responses to questions and tasks 
+that require extended writing. 
+
+4.5  Reporting and grading 
+We report the results of individual assessment units on a uniform mark scale that 
+reflects the assessment weighting of each unit. We determine the grades awarded 
+by aggregating the uniform marks that candidates obtain in individual assessment 
+units. 
+
+We award GCSE qualifications on a grade scale from A* to G, with A* being the 
+highest. The nine grades available are as follows: 
+
+Grade  A* 
+
+A 
+
+B 
+
+C* 
+
+C 
+
+D 
+
+E 
+
+F 
+
+G 
+
+If candidates fail to attain a grade G or above, we report their result as unclassified (U). 
+
+32 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+5  Grade Descriptions 
+Grade descriptions are provided to give a general indication of the standards of 
+achievement likely to have been shown by candidates awarded particular grades. 
+The descriptions must be interpreted in relation to the content in the specification; 
+they are not designed to define that content. The grade awarded depends in practice 
+upon the extent to which the candidate has met the assessment objectives overall. 
+Shortcomings in some aspects of candidates’ performance in the assessment may be 
+balanced by better performances in others. 
+
+Grade 
+
+Description 
+
+A  
+
+C 
+
+Candidates confidently use accurate knowledge and 
+understanding drawn from across the whole range of the 
+specification. They are flexible and accurate in their use of a wide 
+range of terms, numerical methods and theories appropriate to 
+the specification, and they communicate accurately and 
+effectively in writing. 
+
+They demonstrate high levels of skill in analysing and discussing 
+data in a variety of forms, as well as in interpreting, evaluating 
+and drawing conclusions from such data. They demonstrate high 
+levels of skill when selecting and applying appropriate methods, 
+techniques and procedures. 
+
+They demonstrate a high degree of skill in riding a moped to a 
+high standard of safety. 
+
+Candidates use knowledge from several parts of the specification. 
+They show some skill in using a range of terms, numerical 
+methods and theories appropriate to the specification and 
+communicate with some skill and effectiveness in writing. 
+
+They demonstrate some skill in analysing and discussing data in a 
+variety of forms, as well as in interpreting, evaluating and drawing 
+conclusions from data. They demonstrate some skill when 
+selecting and applying appropriate methods, techniques and 
+procedures. 
+
+They demonstrate some skill in riding a moped to a high standard 
+of safety. 
+
+33 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Grade 
+
+Description 
+
+F 
+
+Candidates demonstrate limited knowledge from the 
+specification. They have familiarity with vocabulary central to the 
+course and some ability to perform simple calculations. They 
+communicate with uneven accuracy. 
+
+They show some ability to use data to solve simple problems and 
+select and apply commonly used methods, techniques and 
+procedures. 
+
+They demonstrate some ability in riding a moped to a basic 
+standard of safety. 
+
+34 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+6  Guidance on Controlled Assessment 
+
+6.1  Controlled assessment review 
+Candidates must complete two controlled assessment tasks. These are: 
+
+•  Investigative Study (Unit 2); and 
+•  Practical Riding Activity (Unit 3). 
+
+We will replace the investigative study task every two years to ensure that it 
+continues to set an appropriate challenge and remains valid, reliable and stimulating. 
+The practical riding activity remains unchanged for the lifetime of the specification. 
+
+6.2  Skills assessed by controlled assessment 
+Teachers must assess the following skills through controlled assessment. The skills 
+are those set out in assessment objectives AO1, AO2, AO3 and AO4, which require 
+candidates to: 
+
+AO1  demonstrate knowledge and understanding in relation to motor vehicle and 
+
+AO2 
+
+road user studies; 
+analyse, evaluate and draw logical conclusions from motor vehicle and road 
+user information;  
+collect, select and use road traffic information from a variety of sources; and 
+
+AO3 
+AO4  demonstrate skills of vehicle (moped) control and roadcraft. 
+
+6.3  Level of control 
+Rules for controlled assessment in GCSE Motor Vehicle and Road User Studies are 
+defined for the three stages of the assessment: 
+
+•  task setting; 
+•  task taking; and 
+•  task marking. 
+
+6.4  Task setting 
+The level of control for task setting is high. This means that we set the tasks. 
+
+In September of the first year of the course, we issue four tasks for the investigative 
+study. Candidates choose one of these tasks. We issue the practical riding activity in 
+September of the first year of the course. 
+
+Centres have the opportunity to contextualise the controlled assessment tasks to 
+suit their specific circumstances. This includes the availability of and access to 
+resources. 
+
+We will provide centres with details of controlled assessment tasks and guidance on 
+how to complete and submit them. 
+
+35 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+6.5  Task taking 
+
+Investigative study 
+
+a) Specify the aim 
+The level of control for this part of the task is high. 
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+•  Candidates must complete this work under formal 
+
+supervision. 
+
+Feedback 
+
+•  Teachers must guide and supervise candidates to ensure: 
+−  work is completed in accordance with the specification 
+
+requirements; and 
+
+−  work can be assessed in accordance with our marking 
+
+procedures and marking criteria. 
+
+•  Candidates should reach their own conclusions. 
+•  Teachers must not advise candidates in the writing of this 
+
+section. 
+
+Time Limit 
+
+•  2 hours 
+
+Collaboration 
+
+•  While writing up this section, candidates must work under 
+
+the formal supervision of the teacher.  
+
+•  Candidates must not communicate with each other during 
+
+this phase. 
+
+Resources 
+
+•  Candidates are not permitted to introduce pre-prepared 
+
+materials into this phase of the assessment. 
+
+•  The teacher must collect all materials at the end of the 
+
+session and return them to the candidates at the beginning 
+of the next session, ensuring that they bring no new 
+materials into the classroom once this phase has started. 
+•  Candidates must not have access to the internet while they 
+
+are writing up this phase. 
+
+•  Their work may be handwritten or word-processed.  
+
+36 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+b) Specify methods of enquiry 
+The level of control for this part of the task is limited. 
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+•  Candidates carry out all work under limited supervision.  
+•  They may work in groups to collect the data. 
+•  They can use the internet to carry out research. 
+•  Teachers must be able to authenticate the work. 
+•  Teachers must ensure that candidates acknowledge and 
+
+reference any sources that they use. 
+
+Feedback 
+
+•  Teachers can provide guidance on: 
+
+−  data collection techniques; 
+−  data presentation techniques; 
+−  analysis and interpretation skills; and 
+−  health and safety issues. 
+
+•  Teachers must guide and supervise candidates to ensure: 
+−  work is completed in accordance with the specification 
+
+requirements; and 
+
+−  work can be assessed in accordance with our procedures 
+
+and marking criteria. 
+
+Time Limit  
+
+•  8 hours  
+
+Collaboration 
+
+•  The work of individual candidates may be informed by 
+
+Resources 
+
+working with others, but each candidate must provide an 
+individual response.  
+
+•  Where work is undertaken within a group, candidates must 
+
+indicate their individual contribution. 
+
+•  Candidates should have access to relevant primary and 
+secondary sources and may make use of any further 
+resources available in the centre, including the internet, to 
+inform their research.  
+
+•  They must keep a detailed record of all the primary and 
+
+secondary sources they use. 
+
+37 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+c) Communicate findings 
+The level of control for this part of the task is high. 
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+•  Candidates carry out all work under formal supervision.  
+
+Feedback 
+
+•  Teachers must guide and supervise the candidates in 
+
+relation to the following: 
+−  ensuring work is completed in accordance with the 
+
+specification requirements; and 
+
+−  ensuring work can be assessed in accordance with our 
+
+procedures and marking criteria. 
+
+•  Candidates should reach their own conclusions. 
+•  Teachers must not advise candidates in the writing of this 
+
+task. 
+
+Time Limit  
+
+•  8 hours  
+
+Collaboration 
+
+•  While writing up this section, candidates must work under 
+
+the formal supervision of the teacher. 
+
+•  Candidates must not communicate with each other during 
+
+this phase. 
+
+Resources 
+
+•  Candidates are not permitted to introduce pre-prepared 
+
+materials into this phase of the assessment. 
+
+•  The teacher must collect all materials at the end of the 
+
+session and return them to the candidates at the beginning 
+of the next session, ensuring that they bring no new 
+materials into the classroom once this phase has started. 
+•  Candidates must not have access to the internet while they 
+
+are writing up this phase. 
+
+•  Their work may be handwritten or word-processed. 
+
+38 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+d) Interpret findings 
+The level of control for this part of the task is high. 
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+•  Candidates carry out all work under formal supervision.  
+
+Feedback 
+
+•  Teachers must guide and supervise the candidates in 
+
+relation to the following: 
+−  ensuring work is completed in accordance with the 
+
+specification requirements; and 
+
+−  ensuring work can be assessed in accordance with our 
+
+procedures and marking criteria. 
+
+•  Candidates should reach their own conclusions. 
+•  Teachers must not advise candidates in the writing of this 
+
+task. 
+
+Time Limit  
+
+•  12 hours  
+
+Collaboration 
+
+•  While writing up this section, candidates must work under 
+
+the formal supervision of the teacher. 
+
+•  Candidates must not communicate with each other during 
+
+this phase. 
+
+Resources 
+
+•  Candidates are not permitted to introduce pre-prepared 
+
+materials into this phase of the assessment. 
+
+•  The teacher must collect all materials at the end of the 
+
+session and return them to the candidates at the beginning 
+of the next session, ensuring that they bring no new 
+materials into the classroom once this phase has started. 
+•  Candidates must not have access to the internet while they 
+
+are writing up this phase. 
+
+•  Their work may be handwritten or prepared using ICT. 
+
+39 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Practical Riding Activity 
+The level of control is high for the whole task. 
+
+Areas of Control 
+
+Detail of Control 
+
+Authenticity 
+
+•  Candidates carry out the task under formal teacher 
+
+supervision. 
+
+Feedback 
+
+•  Teachers may offer feedback to the candidates during the 
+preparation stage of the practical riding activity. However, 
+during the formal assessment teachers must not help the 
+candidates in any way. 
+
+Time Limit 
+
+•  Preparation time – 30 hours 
+•  Task taking – 20 minutes 
+
+Collaboration 
+
+•  Candidates must not collaborate during this task. 
+
+Resources 
+
+•  Candidates’ access to resources is determined by those 
+
+available to the centre. 
+
+•  Centres should limit candidates’ access to those needed for 
+
+the task. 
+
+40 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+6.6  Task marking 
+The level of control for task marking is medium. Teachers mark the controlled 
+assessment tasks using assessment criteria that we provide. They should use 
+professional judgement to select and apply the criteria in each successive mark band 
+appropriately and fairly to candidates’ work. They should follow a ‘best fit’ approach 
+when selecting a candidate’s mark, making allowance for balancing strengths and 
+weaknesses in each response. 
+
+Teachers must ensure that the work they mark is the candidate’s own.  
+For up-to-date advice on plagiarism, or any kind of candidate malpractice, see 
+Suspected Malpractice in Examinations and Assessments: Policies and Procedures on 
+the Joint Council for Qualifications website at www.jcq.org.uk 
+
+Internal standardisation 
+
+6.7 
+Centres with more than one teaching group must carry out internal standardisation 
+of controlled assessment tasks before submitting their marks to us. This is to ensure, 
+as far as possible, that each teacher has applied the assessment criteria consistently 
+when marking assessments. Centres may need to adjust an individual teacher’s 
+marking: 
+
+•  to bring assessments into line with those of other teachers in the centre; and 
+•  to match the standards established at the agreement trial. 
+
+If marks do change, centres must amend the total/final mark on their Candidate 
+Record Sheet. 
+
+6.8  Moderation 
+Centres must submit their marks and samples to us by May in any year. We may 
+adjust centres’ marking to bring the assessment of the candidates’ work into line 
+with our agreed standards. 
+
+We issue full instructions each year on: 
+
+•  our moderation procedures; 
+•  which samples we require; and 
+•  the deadlines for submitting marks and samples to us. 
+
+Teachers and centre staff may contact us at any stage if they require advice, 
+assistance or support relating to any aspect of controlled assessment.  
+
+41 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+6.9  Drafting/Redrafting 
+Teachers must not correct candidates’ work in detail and return it to them to write 
+up a fair copy. Responsibility for drafting a piece of work towards completion lies 
+entirely with the candidate. Once a candidate has submitted the controlled 
+assessment and it has been awarded a mark, that mark is final. The candidate may 
+not carry out further work. 
+
+See Appendix 1 for a glossary of controlled assessment terms. For more details,  
+see the Joint Council for Qualifications document Instructions for Conducting 
+Controlled Assessments, available at www.jcq.org.uk 
+
+42 
+
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+7  Curriculum Objectives 
+This specification builds on the learning experiences from Key Stage 3 as required for 
+the statutory Northern Ireland Curriculum. It also offers opportunities for students to 
+contribute to the aim and objectives of the Curriculum at Key Stage 4, and to 
+continue to develop the Cross-Curricular Skills and the Thinking Skills and Personal 
+Capabilities. The extent of the development of these skills and capabilities will be 
+dependent on the teaching and learning methodology used. 
+
+7.1  Cross-Curricular Skills at Key Stage 4 
+
+Communication 
+
+Students should be able to: 
+
+•  communicate meaning and viewpoints in a logical and coherent manner,  
+
+for example when answering examination questions; 
+
+•  make oral and written summaries, reports and presentations, taking account of 
+audience and purpose, for example when preparing for the investigative study; 
+
+•  participate in discussions, debates and interviews, for example when carrying 
+
+out questionnaires outside the classroom; and 
+
+•  interpret, analyse and present information in oral, written and ICT formats,  
+
+for example the analysis of research. 
+
+Using Mathematics 
+
+Students should be able to: 
+
+•  use mathematical language and notation with confidence, for example when 
+
+carrying out calculations on insurance; 
+
+•  select and apply mathematical concepts and problem-solving strategies in  
+
+a range of simulated and real-life contexts, for example when measuring the 
+speed of vehicles and calculating fuel consumption; 
+
+•  interpret and analyse a wide range of mathematical data, for example 
+
+understanding stopping distances and analysing road traffic collision statistics; 
+
+•  assess probability and risk in a range of simulated and real-life contexts,  
+for example calculating insurance premiums and extent of cover; and 
+
+•  present mathematical data in a variety of formats that take account of audience 
+
+and purpose, for example in the investigative study. 
+
+Using ICT 
+
+Students should be able to make effective use of information and communications 
+technology in a wide range of contexts to access, manage, select and present 
+information, including mathematical information, for example carrying out 
+secondary research online and in the collation and graphical presentation of data. 
+
+43 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+7.2  Thinking Skills and Personal Capabilities at  
+
+Key Stage 4 
+
+Self-Management 
+
+Students should be able to: 
+
+•  plan work, for example when carrying out data collection for the investigative 
+
+study; 
+
+•  set personal learning goals and targets to meet deadlines, for example when 
+
+revising for examinations; 
+
+•  monitor, review and evaluate their progress and improve their learning,  
+
+for example when carrying out the practical riding activity; and 
+
+•  effectively manage their time, for example when completing their controlled 
+
+assessment tasks. 
+
+Working with Others 
+
+Students should be able to: 
+
+•  learn with and from others through co-operation, for example when carrying 
+
+out group discussions; 
+
+•  participate in effective teams and accept responsibility for achieving collective 
+goals, for example when carrying out research in groups for their investigative 
+study; and 
+
+•  listen actively to others and influence group thinking and decision making, 
+taking account of others’ opinions, for example when learning about the 
+principles of first aid. 
+
+Problem Solving 
+
+Students should be able to: 
+
+•  identify and analyse relationships and patterns, for example interpret road 
+
+traffic collision statistics related to weather; 
+
+•  propose justified explanations, for example using findings from research to 
+
+justify a recommendation; 
+
+•  reason, form opinions and justify their views, for example when learning about 
+
+the methods to reduce traffic collisions; 
+
+•  analyse and evaluate multiple perspectives, for example understanding the 
+
+importance of road traffic legislation to protect road users; 
+
+•  weigh up options and justify decisions, for example using statistical information 
+
+to make and justify a decision or suggestion; and 
+
+•  apply and evaluate a range of approaches to solve problems in familiar and 
+novel contexts, for example when carrying out their investigative study. 
+
+Although not referred to separately as a statutory requirement at Key Stage 4 in the 
+Northern Ireland Curriculum, Managing Information and Being Creative may also 
+remain relevant to learning. 
+
+44 
+
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+8  Links and Support 
+
+8.1  Support 
+The following resources are available to support this specification: 
+
+•  our GCSE Motor Vehicle and Road User Studies microsite at www.ccea.org.uk and 
+•  specimen assessment materials. 
+
+We also intend to provide: 
+
+•  past papers; 
+•  mark schemes; 
+•  Chief Examiner’s reports; 
+•  Principal Moderator’s reports; 
+•  guidance on progression from Key Stage 3; 
+•  planning frameworks; 
+•  centre support visits; 
+•  support days for teachers; 
+•  agreement trials; 
+•  controlled assessment guidance for teachers; 
+•  controlled assessment guidance for candidates; 
+•  a resource list; and 
+•  exemplification of examination performance. 
+
+8.2  Examination entries 
+Entry codes for this subject and details on how to make entries are available on our 
+Qualifications Administration Handbook microsite, which you can access at 
+www.ccea.org.uk 
+
+Alternatively, you can telephone our Examination Entries, Results and Certification 
+team using the contact details provided. 
+
+8.3  Equality and inclusion 
+We have considered the requirements of equality legislation in developing this 
+specification and designed it to be as free as possible from ethnic, gender, religious, 
+political and other forms of bias. 
+
+GCSE qualifications often require the assessment of a broad range of competences. 
+This is because they are general qualifications that prepare students for a wide range 
+of occupations and higher level courses. 
+
+During the development process, an external equality panel reviewed the 
+specification to identify any potential barriers to equality and inclusion. Where 
+appropriate, we have considered measures to support access and mitigate barriers. 
+
+45 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+We can make reasonable adjustments for students with disabilities to reduce 
+barriers to accessing assessments. For this reason, very few students will have  
+a complete barrier to any part of the assessment, although students with a visual 
+impairment and/or physical disability may be restricted in elements of the Practical 
+Riding Activity. 
+
+It is important to note that where access arrangements are permitted, they must not 
+be used in any way that undermines the integrity of the assessment. You can find 
+information on reasonable adjustments in the Joint Council for Qualifications 
+document Access Arrangements and Reasonable Adjustments, available at 
+www.jcq.org.uk 
+
+8.4  Contact details 
+If you have any queries about this specification, please contact the relevant CCEA 
+staff member or department: 
+
+•  Specification Support Officer: Arlene Ashfield 
+
+(email: aashfield@ccea.org.uk) 
+
+•  Education Manager: Anne Hughes 
+(email: ahughes@ccea.org.uk) 
+
+•  For a full list of contacts within CCEA visit our website at 
+
+www.ccea.org.uk/examiner-centre-support/examinations-support/key-contacts   
+
+46 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Appendix 1 
+Glossary of Terms for Controlled Assessment Regulations 
+
+Term 
+
+Definition 
+
+Component 
+
+Controlled assessment 
+
+External assessment 
+
+Formal supervision 
+(High level of control) 
+
+A discrete, assessable element within a controlled 
+assessment/qualification that is not itself formally 
+reported and for which the awarding organisation 
+records the marks 
+
+May contain one or more tasks 
+
+A form of internal assessment where the control 
+levels are set for each stage of the assessment 
+process: task setting, task taking, and task marking 
+
+A form of independent assessment in which 
+question papers, assignments and tasks are set by 
+the awarding organisation, taken under specified 
+conditions (including detailed supervision and 
+duration) and marked by the awarding 
+organisation 
+
+The candidate must be in direct sight of the 
+supervisor at all times. Use of resources and 
+interaction with other candidates is tightly 
+prescribed. 
+
+Informal supervision 
+(Medium level of control) 
+
+Questions/Tasks are outlined, the use of resources 
+is not tightly prescribed and assessable outcomes 
+may be informed by group work. 
+
+Limited supervision 
+(Limited level of control) 
+
+Supervision is confined to: 
+
+•  ensuring that the contributions of individual 
+candidates are recorded accurately; and 
+•  ensuring that plagiarism does not take place. 
+
+The supervisor may provide limited guidance to 
+candidates. 
+
+Requirements are clearly specified, but some work 
+may be completed without direct supervision and 
+will not contribute directly to assessable 
+outcomes. 
+
+47 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Term 
+
+Definition 
+
+Mark scheme 
+
+A scheme detailing how credit is to be awarded in 
+relation to a particular unit, component or task 
+
+Normally characterises acceptable answers or 
+levels of response to questions/tasks or parts of 
+questions/tasks and identifies the amount of 
+credit each attracts 
+
+May also include information about unacceptable 
+answers 
+
+A discrete element of external or controlled 
+assessment that may include examinations, 
+assignments, practical activities and projects 
+
+Specifies the way in which credit is awarded for 
+candidates’ outcomes 
+
+Involves the use of mark schemes and/or marking 
+criteria produced by the awarding organisation 
+
+Task 
+
+Task marking 
+
+Task setting 
+
+The specification of the assessment requirements 
+
+Task taking 
+
+Unit 
+
+Tasks may be set by awarding organisations 
+and/or teachers. Teacher-set tasks must be 
+developed in line with awarding organisation 
+specified requirements. 
+
+The conditions for candidate support and 
+supervision, and the authentication of candidates’ 
+work 
+
+Task taking may involve different parameters from 
+those used in traditional written examinations. For 
+example, candidates may be allowed supervised 
+access to sources such as the internet. 
+
+The smallest part of a qualification that is formally 
+reported 
+
+May comprise separately assessed components 
+
+48 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Appendix 2 
+Motoring Laws 
+
+Content 
+
+Learning Outcomes 
+
+The Locomotive Act 
+(The Red Flag Act) 
+1865 
+
+The Motor Car Act 
+1903 
+
+Students should be able to: 
+
+•  demonstrate understanding that this act: 
+
+−  required three persons to drive or conduct every 
+
+locomotive powered by steam or any other power 
+(except animal power); 
+
+−  required at least one person to walk at least 60 yards 
+
+in front and carry a red flag to warn riders and 
+drivers of horses; 
+
+−  set a speed limit of 4 mph on roads and 2 mph 
+
+through a city, town or village; 
+
+−  represents an early example of road traffic 
+
+legislation; and 
+
+−  represents an early example of the effects that road 
+
+transport was to have on society and on the 
+environment; and 
+
+•  demonstrate understanding that this act: 
+
+−  adopted the term motor car; 
+−  introduced the requirement to register a motor car 
+
+with a county or borough council; 
+
+−  introduced registration (number) plates; 
+−  introduced the licensing of drivers by county or 
+
+borough councils; 
+−  set a licence fee; 
+−  set the qualifying age for a motor car licence at 17; 
+−  set the age for a motorcycle licence at 14; and 
+−  introduced suspension, disqualification and 
+
+endorsement of licences. 
+
+49 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+The Road Traffic Act 
+(Northern Ireland) 
+1955 
+
+The Road Traffic Act  
+1967 
+
+The Road Traffic 
+(Northern Ireland) 
+Order 1981 
+
+Students should be able to: 
+
+•  demonstrate understanding that this act brought 
+
+legislation to Northern Ireland to bring it into line with 
+Great Britain (where the Road Traffic Act was passed in 
+1930) and introduced: 
+−  provisional licences, driving tests and regulations 
+
+regarding physical fitness; 
+
+−  speed limits; 
+−  age qualifications (17 for car drivers and 16 for 
+
+motorcyclists); 
+
+−  compulsory third party insurance; 
+−  driving offences (dangerous and careless driving, 
+driving under the influence of drink and/or drugs, 
+and driving while uninsured); 
+−  disqualification from driving; 
+−  offences by pedestrians, cyclists and motorcyclists; 
+
+and  
+
+−  the Highway Code; 
+
+•  demonstrate understanding that in Great Britain this 
+
+act introduced: 
+−  the offence of driving, or being in charge of  
+
+a vehicle, with a BAC above a prescribed limit; 
+
+−  the requirement, if requested, to give a specimen of 
+
+breath by means of a breathalyser; and 
+
+−  the further requirement, if requested, to provide  
+
+a specimen of blood or urine should the breath test 
+prove positive; and 
+
+•  demonstrate understanding that this order repealed 
+
+and updated previous laws, including: 
+−  driver licensing; 
+−  driving offences; 
+−  drink driving (including obligatory disqualification); 
+−  lighting and speed of vehicles; 
+−  inspection of vehicles (MOT test); 
+−  compulsory insurance; 
+−  the Highway Code; 
+−  seat belts; and 
+−  approved driving instructors. 
+
+50 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+The Road Traffic 
+(Seat Belts)  
+(Northern Ireland)  
+Order 1982 
+
+The Road Traffic  
+(Amendment) 
+(Northern Ireland) 
+Order 1991 
+
+Road Traffic 
+Offenders 
+(Northern Ireland) 
+Order 1996 
+
+Students should be able to: 
+
+•  demonstrate understanding that this order provided 
+regulations that required adults to wear seat belts in 
+the front and rear seats and required children to wear 
+seat belts in the front seats, and that later: 
+−  additional regulations relating to front seats were 
+
+introduced on 31 January 1983; 
+
+−  regulations for seat belt use by children in rear seats 
+
+were introduced on 1 September 1989; and 
+
+−  additional regulations for seat belt use by adults in 
+
+rear seats were introduced on 1 July 1991; 
+
+•  demonstrate understanding that this order introduced: 
+−  new legislation relating to offences arising out of 
+
+driving, or being in charge of, a motor vehicle while 
+under the influence of alcohol or drugs; and 
+
+−  penalties for being convicted, including 
+
+disqualification from driving for at least 12 months 
+and having to resit the driving test; and 
+
+•  demonstrate understanding that: 
+
+−  the penalty points system was introduced in 1996; 
+−  an endorsement is a record of an offence that is 
+
+recorded on a person’s driving licence; 
+
+−  road traffic offences are separated into those that 
+involve obligatory endorsement and those that are 
+non-endorsable; 
+
+−  endorsable offences carry a given number of penalty 
+points, which are recorded on a person’s driving 
+licence; 
+
+−  non-endorsable offences are for minor traffic 
+
+offences and carry fines, but no penalty points; 
+−  on accumulating 12 penalty points or more within  
+a three year period, a driver is disqualified from 
+driving for six months; and 
+
+−  the period of disqualification can be increased to 
+
+between one and two years, depending on previous 
+disqualifications in the preceding three years. 
+
+51 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+---page---
+ CCEA GCSE Motor Vehicle and Road User Studies from September 2017 
+
+Content 
+
+Learning Outcomes 
+
+The Road Traffic 
+(Northern Ireland) 
+Order 2007 
+
+Students should be able to: 
+
+•  demonstrate understanding of the following: 
+
+−  the on-the-spot fixed penalty deposit scheme; 
+−  that offenders receive penalty points for not wearing 
+
+seat belts; 
+
+−  that offenders receive penalty points for using  
+
+a hand-held mobile phone while driving; 
+
+−  that courts have the power to use retraining courses 
+
+for those convicted of drink driving offences; 
+−  that the new system of endorsement allows EU 
+
+drivers to use the fixed penalty system, rather than 
+having to appear in court; 
+
+−  that fixed penalties may be issued to a driver without 
+a UK licence (to prevent a foreign driver leaving the 
+country and escaping penalties); 
+
+−  that the police have powers to seize and dispose of 
+
+vehicles driven without insurance; 
+
+−  that the vehicle test certificate (MOT) disc must be 
+
+displayed on the windscreen; 
+
+−  that an approved test assistant is available to help an 
+applicant during the driving test if that applicant has 
+hearing difficulties, difficulties understanding or 
+difficulties responding to instructions; and 
+−  that a language translator is an example of  
+
+an approved test assistant; and 
+
+Changes to Motoring  
+Laws since 2014 
+
+•  demonstrate understanding of the following: 
+
+−  from 1 October 2014 drivers are no longer required 
+to display a tax disc (vehicle excise licence); and 
+−  the requirement to display an MOT disc in Northern 
+
+Ireland ended on 6 April 2015. 
+
+52 
+
+ 
+ 
+ 
+ 
+
+---page---
+© CCEA 2016
+
+
+---page---
