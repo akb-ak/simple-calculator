@@ -71,11 +71,11 @@ are listed at the end.
 ## 2. Audit: what the app does today
 
 ### Content
-- **Flashcard library:** 1,625 decks, almost all 5–6 cards. They were generated from
-  topic *names* by `scraper/generate_curriculum.py`, which saw only the first 20,000
-  characters of each spec, lost later topics to token limits, and dropped maths
-  entirely on LaTeX parsing errors. A-level Maths ended up with 12 cards and no Pure.
-  **Fixed in code (dc7d8fc) but not yet re-run.**
+- **Flashcard library:** the C1 regeneration described below is done, not open —
+  the deck-writer routine has written decks for all 65 of 65 subject/levels, reading
+  each spec's actual text rather than topic names (`scraper/spec_output/qa_decks_report.md`:
+  1,742 decks, ~20,800 cards, 6–96 decks per subject). What's still thin or missing is
+  tracked per subject on the board (`todo`), not library-wide as this line used to say.
 - **Past papers:** the Pi scrapes them into the library (the Admin list is now past
   16,000 items), but since a8bfba3 the app delivers **decks only**
   (`DataContext.jsx`, `item.kind !== 'deck'`). Students see only papers they import

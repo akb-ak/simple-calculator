@@ -60,7 +60,7 @@ Card types: 398/20646 (1.9%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | GCSE | Home Economics: Food and Nutrition | 17/17 | 238 | 73% |
 | 🟢 | GCSE | Hospitality | 25/25 | 298 | 98% |
 | 🟡 | GCSE | Irish | 12/12 | 144 | 32% |
-| 🟢 | GCSE | Leisure Travel And Tourism | 38/38 | 481 | n/a |
+| 🟢 | GCSE | Leisure Travel And Tourism | 38/38 | 481 | 94% |
 | 🟡 | GCSE | Mathematics | 26/29 | 291 | 89% |
 | 🟢 | GCSE | Motor Vehicle And Road User Studies | 21/21 | 256 | 87% |
 | 🟡 | GCSE | Moving Image Arts | 12/12 | 150 | 45% |

@@ -16,7 +16,7 @@ import { startEguideScrape, subscribeEguideJobs, subscribeEguideDecks,
          clearEguideJobs } from '../lib/scrapeApi.js';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import { useData } from '../contexts/DataContext.jsx';
-import { EmptyState } from '../components/common.jsx';
+import { EmptyState, ConfirmDialog } from '../components/common.jsx';
 import { extractPdfText } from '../lib/pdfExtract.js';
 import { CCEA_SUBJECTS, LEVELS, TIERS, DA_SCIENCES, isDoubleAward } from '../data/cceaSubjects.js';
 import { isAdmin, publishLibraryItem, getLibraryItems, deleteLibraryItem, adminDeleteUserData } from '../lib/library.js';
@@ -29,7 +29,7 @@ import UsageAnalytics from '../components/UsageAnalytics.jsx';
 import { FONT_MONO } from '../theme.js';
 import { filterLibraryItems, LIBRARY_LIST_LIMIT } from '../lib/libraryFilter.js';
 
-function publishError(e) {
+function friendlyError(e) {
   const code = e?.code || '';
   if (code === 'permission-denied') {
     return 'Permission denied. Deploy the library rules: firebase deploy --only firestore:rules --project studyapp-a5474 (and sign in as the admin account).';
@@ -139,7 +139,7 @@ function AdminDeleteUserSection() {
       setResult({ type: 'success', text: `All data deleted for ${profileLabel(selected)}.` });
       setSelected(null); setConfirm('');
     } catch (e) {
-      setResult({ type: 'error', text: e.message });
+      setResult({ type: 'error', text: friendlyError(e) });
     } finally { setBusy(false); }
   };
 
@@ -265,7 +265,7 @@ function EguideScrapeSection() {
       setDecks([]);
       setMsg({ type: 'success', text: 'eGuide job queued, the Pi will pick it up within seconds. Close this page whenever and come back later.' });
     } catch (e) {
-      setMsg({ type: 'error', text: e.message });
+      setMsg({ type: 'error', text: friendlyError(e) });
     } finally { setBusy(false); }
   };
 
@@ -462,6 +462,8 @@ export default function Admin() {
   const reloadItems = () => getLibraryItems().then(setItems).catch(() => {});
   useEffect(() => { reloadItems(); }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const [nuking, setNuking] = useState(false);
+  const [confirmNukeUser, setConfirmNukeUser] = useState(false);
+  const [confirmDeleteAllItems, setConfirmDeleteAllItems] = useState(false);
   // Collapsed and searchable: with 16,000+ items the list pushed everything
   // below it off a scrollable page (Trello #215).
   const [libOpen, setLibOpen] = useState(false);
@@ -490,13 +492,12 @@ export default function Admin() {
   }
 
   const handleNukeUserData = async () => {
-    if (!window.confirm('Delete ALL imported questions and flashcards from your account? This cannot be undone.')) return;
     setNuking(true);
     try {
       await nukeAllContent();
-      alert('Done, all questions and flashcards deleted.');
+      setMsg({ type: 'success', text: 'Done, all questions and flashcards deleted.' });
     } catch (e) {
-      alert('Error: ' + e.message);
+      setMsg({ type: 'error', text: friendlyError(e) });
     } finally {
       setNuking(false);
     }
@@ -519,7 +520,7 @@ export default function Admin() {
       setSpecText(text);
       setMsg({ type: 'success', where: 'deck', text: `Read ${(text.length / 1000).toFixed(0)}k characters. Generate & publish below.` });
     } catch (e) {
-      setMsg({ type: 'error', where: 'deck', text: e.message });
+      setMsg({ type: 'error', where: 'deck', text: friendlyError(e) });
     } finally { setBusy(false); setStatus(null); }
   };
 
@@ -569,7 +570,7 @@ export default function Admin() {
       setSpecText(null); setSpecFile(null);
       reloadItems();
     } catch (e) {
-      setMsg({ type: 'error', where: 'deck', text: publishError(e) });
+      setMsg({ type: 'error', where: 'deck', text: friendlyError(e) });
     } finally { setBusy(false); setStatus(null); }
   };
 
@@ -593,11 +594,18 @@ export default function Admin() {
           <Typography variant="caption" color="error">Danger zone, clears all imported questions &amp; flashcards from your account</Typography>
           <Button size="small" color="error" variant="contained" disabled={nuking}
             startIcon={nuking ? <CircularProgress size={14} color="inherit" /> : <DeleteOutlineIcon />}
-            onClick={handleNukeUserData}>
+            onClick={() => setConfirmNukeUser(true)}>
             {nuking ? 'Deleting…' : 'Clear all user data'}
           </Button>
         </Stack>
       </Box>
+      <ConfirmDialog open={confirmNukeUser} title="Delete all your imported content?"
+        body="All imported questions and flashcards on your account are deleted. This cannot be undone."
+        onConfirm={handleNukeUserData} onClose={() => setConfirmNukeUser(false)} />
+
+      {msg && !msg.where && (
+        <Alert severity={msg.type} sx={{ mt: 1.5 }} onClose={() => setMsg(null)}>{msg.text}</Alert>
+      )}
 
       {status && (
         <Box sx={{ mt: 2 }}>
@@ -675,21 +683,23 @@ export default function Admin() {
               <Button size="small" color="error" variant="outlined"
                 startIcon={nuking ? <CircularProgress size={14} color="inherit" /> : <DeleteOutlineIcon />}
                 disabled={nuking}
-                onClick={async () => {
-                  if (!window.confirm(`Delete all ${items.length} published items from the library? This removes them for all users. (Your own imported content is unaffected.)`)) return;
-                  setNuking(true);
-                  try {
-                    await Promise.all(items.map((it) => deleteLibraryItem(it.id)));
-                    setItems([]);
-                  } catch (e) {
-                    alert('Error deleting items: ' + e.message);
-                    reloadItems();
-                  } finally { setNuking(false); }
-                }}>
+                onClick={() => setConfirmDeleteAllItems(true)}>
                 Delete all
               </Button>
             )}
           </Stack>
+          <ConfirmDialog open={confirmDeleteAllItems} title={`Delete all ${items.length} published items?`}
+            body="This removes them for all users. Your own imported content is unaffected."
+            onConfirm={async () => {
+              setNuking(true);
+              try {
+                await Promise.all(items.map((it) => deleteLibraryItem(it.id)));
+                setItems([]);
+              } catch (e) {
+                setMsg({ type: 'error', text: friendlyError(e) });
+                reloadItems();
+              } finally { setNuking(false); }
+            }} onClose={() => setConfirmDeleteAllItems(false)} />
           <Collapse in={libOpen} unmountOnExit>
           <TextField size="small" fullWidth autoFocus value={libQuery} onChange={(e) => setLibQuery(e.target.value)}
             placeholder="Search by title, subject, level, unit, year, paper or deck" sx={{ mb: 1.5 }} />
