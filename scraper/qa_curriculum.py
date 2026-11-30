@@ -77,8 +77,23 @@ def topic_names(unit: dict) -> list[str]:
 
 def spec_text_for(out_root: Path, level: str, subject: str) -> str | None:
     safe = re.sub(r'[^\w]', '_', subject.lower()).strip('_')
-    p = out_root / 'raw' / f'{level.lower().replace("-", "")[:5]}_{safe}' / 'spec_text.txt'
-    return p.read_text(encoding='utf-8') if p.exists() else None
+    prefix = level.lower().replace("-", "")[:5]
+    p = out_root / 'raw' / f'{prefix}_{safe}' / 'spec_text.txt'
+    if p.exists():
+        return p.read_text(encoding='utf-8')
+    # Fall back to a run-collapsed match: some raw folders were scraped under
+    # an older, punctuated form of the subject name (e.g. "Leisure, Travel and
+    # Tourism"), which gives a double underscore on disk that the subject
+    # name stored on the entry (punctuation already cleaned up) no longer has.
+    target = re.sub(r'_+', '_', f'{prefix}_{safe}')
+    raw_dir = out_root / 'raw'
+    if raw_dir.is_dir():
+        for child in raw_dir.iterdir():
+            if re.sub(r'_+', '_', child.name) == target:
+                alt = child / 'spec_text.txt'
+                if alt.exists():
+                    return alt.read_text(encoding='utf-8')
+    return None
 
 
 def assess(entry: dict, out_root: Path) -> dict:
