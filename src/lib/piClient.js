@@ -27,6 +27,28 @@ async function authHeaders() {
   };
 }
 
+/**
+ * A Pi API error, tagged so callers can tell "never arrived" from "arrived and
+ * was refused" — the same `e.status = 0` convention ai.js already uses.
+ *
+ * `retryable` is the question writeOutbox.js needs answered: is this worth
+ * sending again later? Status 0 means nothing reached the Pi at all (it is
+ * off, the Cloudflare tunnel is down, the device is offline, or the request
+ * timed out), and 5xx means it arrived and the far end failed — both of which
+ * succeed on their own once the Pi is back. A 4xx is the request itself being
+ * wrong, so queuing it would retry forever; 408 and 429 are the exceptions,
+ * since those are explicitly "try again".
+ *
+ * Message formats are unchanged: reviewLogClient.js matches on `→ 404`.
+ */
+function piError(message, status, cause) {
+  const e = new Error(message);
+  e.status = status;
+  e.retryable = status === 0 || status >= 500 || status === 408 || status === 429;
+  if (cause) e.cause = cause;
+  return e;
+}
+
 async function req(method, path, body) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 15000);
@@ -39,14 +61,19 @@ async function req(method, path, body) {
       signal: controller.signal,
     });
   } catch (e) {
-    if (e.name === 'AbortError') throw new Error(`Pi API ${method} ${path} → timed out after 15s`);
-    throw e;
+    if (e.name === 'AbortError') {
+      throw piError(`Pi API ${method} ${path} → timed out after 15s`, 0, e);
+    }
+    // A rejected fetch is "Failed to fetch" in Chrome and "Load failed" in
+    // Safari — both were landing in the crash log raw, saying nothing about
+    // the Pi being unreachable. Wrap it so the report names the cause.
+    throw piError(`Pi API ${method} ${path} → unreachable: ${e.message}`, 0, e);
   } finally {
     clearTimeout(timeout);
   }
   if (!res.ok) {
     const text = await res.text().catch(() => '');
-    throw new Error(`Pi API ${method} ${path} → ${res.status}: ${text}`);
+    throw piError(`Pi API ${method} ${path} → ${res.status}: ${text}`, res.status);
   }
   return res.json();
 }

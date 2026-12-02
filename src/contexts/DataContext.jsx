@@ -9,6 +9,7 @@ import { setSfxEnabled } from '../lib/sfx.js';
 import { analyticsAllowed } from '../lib/analytics.js';
 import { startAnalytics, stopAnalytics } from '../lib/analyticsClient.js';
 import { startErrorReporting, stopErrorReporting } from '../lib/errorReporter.js';
+import { sendOrQueue, startOutboxFlushing } from '../lib/writeOutbox.js';
 import { computeWeeklyXp, computeWeeklyCards, computeXp, levelInfo, weekStartDate } from '../lib/xp.js';
 import {
   upsertProfile, deleteAccountSocial, watchEncouragements, RECENT_STUDY_DAYS_WINDOW,
@@ -236,7 +237,11 @@ export function DataProvider({ children }) {
   const saveSettings = useCallback(async (patch) => {
     const merged = { ...settings, ...patch };
     setSettings(merged); // optimistic, keeps theme sync snappy
-    await piPut('/settings', merged);
+    // Already optimistic, but the send still threw while the Pi was down
+    // ("PUT /settings → timed out after 15s" in the crash log) and the change
+    // never reached the Pi at all. Queue it instead; settings are a whole
+    // object, so a later save simply supersedes an earlier queued one.
+    await sendOrQueue('PUT', '/settings', merged);
   }, [settings]);
 
   // ---------- Theme sync (account-wide) ----------
@@ -586,9 +591,19 @@ export function DataProvider({ children }) {
     return { count: created.length };
   }, [flashcards]);
 
+  /**
+   * Apply locally first, then send. The order matters: this used to await the
+   * Pi before touching state, so while the Pi was down (2 December) a reviewed
+   * card's new FSRS schedule was applied nowhere at all and the student's work
+   * was gone. gradeCard() doesn't await this, so the rejection also surfaced
+   * as an unhandled crash rather than anything actionable.
+   *
+   * sendOrQueue never throws: a write that can't go now is kept on disk and
+   * retried when the Pi answers again (writeOutbox.js).
+   */
   const updateFlashcard = useCallback(async (id, patch) => {
-    await piPut(`/flashcards/${id}`, patch);
     setFlashcards((prev) => prev.map((f) => f.id === id ? { ...f, ...patch } : f));
+    await sendOrQueue('PUT', `/flashcards/${id}`, patch);
   }, []);
 
   // Raw delete, no ownership check. Only for maintenance that legitimately
@@ -604,6 +619,12 @@ export function DataProvider({ children }) {
   useEffect(() => {
     if (user) startErrorReporting(); else stopErrorReporting();
   }, [user]);
+
+  // Anything queued while the Pi was unreachable goes out once there's a
+  // signed-in user again (the Pi authenticates every write, so it can only be
+  // sent as somebody). Retries on reconnect, on returning to the tab, and
+  // every five minutes — see writeOutbox.js.
+  useEffect(() => { if (user) startOutboxFlushing(); }, [user]);
 
   // Anonymous usage analytics: only past the login screen, only once the
   // student's own settings have loaded, and never if they've opted out or

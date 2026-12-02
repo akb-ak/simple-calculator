@@ -139,9 +139,19 @@ def _jaccard(a: set, b: set) -> float:
 # Structure" — was wrongly flagged as being about the course's structure,
 # not the subject's. Real admin titles say "unit structure" or "course
 # structure" as an adjacent phrase; this only matches that.
+# `authenticity` on its own used to be in this list, for the "declaration of
+# authenticity" a teacher signs. It is also an ordinary word in the subjects
+# that teach performance: it failed Drama GCSE's "Authenticity and Emotional
+# Truth in Performance", which is Stanislavski — emotional recall, indicating
+# versus genuinely experiencing an emotion — and not about exam rules at all.
+# Dropping it costs nothing, because both admin decks whose titles contain it
+# ("Assessment Conditions and Authenticity", "Task Setting, Authenticity and
+# Guidance") are already caught by `internal assessment`, `assessment
+# conditions` and `controlled assessment`. Checked against the whole library:
+# Drama was the only deck the word decided on its own.
 ADMIN_TITLE = re.compile(
     r'assessment objective|controlled assessment|internal assessment'
-    r'|externally set assignment|qualification structure|authenticity'
+    r'|externally set assignment|qualification structure'
     r'|synoptic assessment|components?,\s*marks|marks,?\s*grading'
     r'|\bgrading\b|\b(?:units?|course)\s+structure\b'
     r'|assessment (?:requirements|conditions)',
@@ -272,9 +282,95 @@ CONTINUES = re.compile(r'^(?![A-Z0-9])(?!CCEA\b)[a-z(−-].{2,}$')
 BLANK_BULLET = re.compile(r'^  \S')
 
 
+# END_OF_CONTENT above drops whole non-content *sections*. Performance and
+# production subjects need something finer, because their task rubric is
+# interleaved with real content *inside* Subject Content: a unit called
+# "Performance" or "Creative Production" spends most of its bullets telling the
+# candidate what to make and how it is marked, not what to know.
+#
+# A-level Music scored 23% — the lowest in the library — on 13/13 decks that
+# QA passed, with accurate, specific cards using real spec vocabulary. Of its
+# 73 statements, 56 were uncovered and almost every one was a task: "create a
+# performance with technical control and accuracy to a minimum Grade 4
+# standard", "write a coherent and reflective commentary on their composition",
+# "details of recordings they have listened to and how these influenced their
+# final performance". A-level Moving Image Arts (46%) is the same story, down
+# to mark allocations in the bullet: "a short narrative film sequence (3-4
+# minutes if live action...). (AO2 a: 60 marks)".
+#
+# No flashcard can cover those, and none should — you cannot revise "perform to
+# Grade 4 standard" off a card. Leaving them in the denominator made coverage
+# read as a content gap, which is exactly the signal `deck_queue.py next` and
+# the deck-writer routine use to decide a subject needs rewriting. The risk of
+# this filter is the opposite one — hiding a real gap by discarding a genuine
+# content line — so it keys on rubric markers that content statements do not
+# carry (mark allocations, submission sizes, grade standards) and on the
+# candidate's own work ("their composition", "the music they perform"), never
+# on subject nouns like "storyboard" that a real content statement would use.
+TASK_STATEMENT = re.compile(
+    r'\bAO\d'                                   # "(AO2 a: 20 marks)"
+    r'|\b\d+\s*marks?\b'
+    r'|\b\d[\d\s,–-]*words\b'              # "1800-2600 words"
+    r'|\bA4\s+pages\b'
+    r'|\bminimum\s+Grade\s+\d'
+    r'|^\s*stage\s+\d\s*:'                      # "Stage 3: Planning, Design..."
+    r'|\btheir\s+(?:\w+\s+){0,2}'
+    r'(?:performance|programme|composition|arrangement|brief|commentary'
+    r'|recording|preparation|intentions?|judgements?|final\s+piece'
+    # The film-making equivalents, for Moving Image Arts. Deliberately only
+    # ever after "their": a bare "storyboard" or "animation" is a legitimate
+    # content noun those subjects teach and must stay in the denominator.
+    r'|film|sequence|script|storyboard|animation|notebook|portfolio|outcome)\b'
+    r'|\bthey\s+(?:\w+\s+){0,2}'
+    r'(?:perform|performed|performing|listened|use|used|chose|chosen)\b',
+    re.I)
+
+
+# Coverage cannot mean anything for a modern-language subject. The spec text
+# is in English and a correct card is largely in the target language, so
+# word-overlap measures translation, not content: rewriting A-level Spanish to
+# actually test Spanish (Trello #443) moved it from 10% to 55% target-language
+# content and *dropped* its coverage from 29% to 12%. Scoring it at all invites
+# the next routine to "fix" the rewrite by putting the English back, which is
+# the very thing #443 exists to undo. Reported as n/a instead, so the decks
+# passing QA is the only signal, and a subject here can still go green.
+LANGUAGE_SUBJECTS = {
+    'french', 'german', 'spanish', 'irish', 'gaeilge',
+}
+
+
+def is_language_subject(subject: str) -> bool:
+    return subject.strip().lower() in LANGUAGE_SUBJECTS
+
+
+def is_task_statement(statement: str) -> bool:
+    """True for a rubric line — what the candidate must produce and how it is
+    marked — rather than subject content a card could carry."""
+    return bool(TASK_STATEMENT.search(statement))
+
+
+def split_spec_statements(spec_text: str) -> tuple[list[str], list[str]]:
+    """(content statements, task statements) — see TASK_STATEMENT."""
+    everything = _all_statements(spec_text)
+    content = [s for s in everything if not is_task_statement(s)]
+    tasks = [s for s in everything if is_task_statement(s)]
+    # A unit that is *entirely* a task brief would otherwise contribute no
+    # statements at all and score the subject on whatever is left, which can
+    # swing a small spec wildly. Only trust the split while it leaves a
+    # substantial body of content behind, exactly as END_OF_CONTENT does.
+    if len(content) < 5 and everything:
+        return everything, []
+    return content, tasks
+
+
 def spec_statements(spec_text: str) -> list[str]:
-    """Content statements from the spec: the numbered or bulleted lines of the
-    Subject Content section with enough words to be a real statement."""
+    """The spec's content statements, with the task rubric filtered out."""
+    return split_spec_statements(spec_text)[0]
+
+
+def _all_statements(spec_text: str) -> list[str]:
+    """Every statement in the Subject Content section: the numbered or bulleted
+    lines with enough words to be a real statement, content or task alike."""
     hits = [m.start() for m in re.finditer(r'subject\s+content', spec_text, re.I)]
     start = next((h for h in hits if h > 3000), hits[0] if hits else 0)
 
@@ -440,10 +536,20 @@ def main():
         total += len(ds)
         cards = [c for d in passed for c in d['cards']]
         spec = spec_text_for(out_root, level, subject)
-        cov = coverage(spec_statements(spec), [d['cards'] for d in passed]) if spec else None
+        language = is_language_subject(subject)
+        content, tasks = split_spec_statements(spec) if spec and not language else ([], [])
+        cov = coverage(content, [d['cards'] for d in passed]) if spec and not language else None
         ok = len(passed) == len(ds) and (cov is None or cov >= COVERAGE_GOOD)
+        # Say when a score is computed over fewer statements than the spec has,
+        # so a low number can be read as "this is what was left after the task
+        # rubric came out" rather than silently.
+        cov_cell = 'n/a' if cov is None else f'{cov:.0%}'
+        if language:
+            cov_cell = 'n/a <sub>(language subject)</sub>'
+        elif tasks:
+            cov_cell += f' <sub>({len(tasks)} task lines excl.)</sub>'
         lines.append(f"| {'🟢' if ok else '🟡' if passed else '🔴'} | {level} | {subject} | "
-                     f"{len(passed)}/{len(ds)} | {len(cards)} | {'n/a' if cov is None else f'{cov:.0%}'} |")
+                     f"{len(passed)}/{len(ds)} | {len(cards)} | {cov_cell} |")
         failures += [(level, subject, d['topic'], d.get('qaIssues') or ['not yet checked'])
                      for d in ds if d.get('qa') != 'pass']
 

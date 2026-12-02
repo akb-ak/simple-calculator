@@ -47,7 +47,7 @@ import json
 import sys
 from pathlib import Path
 
-from qa_decks import coverage, is_admin_deck, spec_statements
+from qa_decks import coverage, is_admin_deck, is_language_subject, spec_statements
 from qa_curriculum import spec_text_for
 
 
@@ -96,6 +96,15 @@ def attach_coverage(entries: list[dict], decks: list[dict], spec_root: Path) -> 
 
     for e in entries:
         key = (e['subject'], e['level'])
+        # Modern languages are left unscored for the same reason qa_decks.py
+        # reports them as n/a: the spec is in English and a correct card is in
+        # the target language, so the score measures translation overlap. It
+        # also reaches students — this value is what the subject page's "you
+        # have cards for X% of the CCEA spec" line reads — so a rewritten
+        # Spanish deck set would advertise itself as 12% covered.
+        if is_language_subject(e['subject']):
+            e.pop('specCoverage', None)
+            continue
         spec_text = spec_text_for(spec_root, e['level'], e['subject'])
         if not spec_text:
             continue

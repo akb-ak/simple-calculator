@@ -63,11 +63,17 @@ SUBJECTS = {
         {'name': 'Government and Politics',                'slug': 'gcse-government-and-politics-2017'},
         {'name': 'Health and Social Care',                 'slug': 'gcse-health-and-social-care-2017'},
         {'name': 'History',                                'slug': 'gcse-history-2017'},
-        {'name': 'Home Economics: Child Development',      'slug': 'gcse-child-development-2017'},
+        # CCEA is inconsistent about the "home-economics" prefix: Food and
+        # Nutrition really is served at gcse-food-and-nutrition-2017, but
+        # Child Development 404s without it. Both verified against the live
+        # subject pages — this slug was wrong, which is why the subject has
+        # no spec_output/raw folder while every other mapped subject does.
+        {'name': 'Home Economics: Child Development',      'slug': 'gcse-home-economics-child-development-2017'},
         {'name': 'Home Economics: Food and Nutrition',     'slug': 'gcse-food-and-nutrition-2017'},
         {'name': 'Hospitality',                            'slug': 'gcse-hospitality-2017'},
         {'name': 'Irish',                                  'slug': 'gcse-irish-2017'},
-        {'name': 'Learning for Life and Work',             'slug': 'gcse-learning-for-life-and-work-2017'},
+        # CCEA's URL drops the "for": gcse-learning-life-and-work-2017.
+        {'name': 'Learning for Life and Work',             'slug': 'gcse-learning-life-and-work-2017'},
         {'name': 'Leisure, Travel and Tourism',            'slug': 'gcse-leisure-travel-and-tourism-2017'},
         {'name': 'Mathematics',                            'slug': 'gcse-mathematics-2017'},
         {'name': 'Motor Vehicle and Road User Studies',    'slug': 'gcse-motor-vehicle-and-road-user-studies-2017'},
