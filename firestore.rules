@@ -386,6 +386,27 @@ service cloud.firestore {
       allow delete: if false; // no delete flow yet — an empty/abandoned group is inert, not harmful
     }
 
+    // A school licence for one class (lib/entitlements.js). The group IS the
+    // class, so the licence hangs off its id.
+    //
+    // Written by nobody here. The Stripe webhook writes it from the Pi with
+    // the admin SDK, which bypasses these rules entirely — a client allowed
+    // to write this document could licence itself for nothing, so no amount
+    // of field validation would make a client write safe. Admins keep write
+    // access to grant a licence by hand, matching config/{doc} above.
+    //
+    // Readable by the members of the class it covers, and nobody else: the
+    // same test groups/{id} already applies to itself, reached through a
+    // get() because the member list lives on the group rather than here. It
+    // carries no student data — status, seats and a renewal date — but it
+    // does say which school pays for what, so it is not world-readable.
+    match /licences/{groupId} {
+      allow read: if request.auth != null
+        && exists(/databases/$(database)/documents/groups/$(groupId))
+        && request.auth.uid in get(/databases/$(database)/documents/groups/$(groupId)).data.memberUids;
+      allow write: if isAdmin();
+    }
+
     // Central content library (past papers / mark schemes / specs).
     // Any signed-in user can browse + load; only admins can publish or delete.
     match /library/{id} {
