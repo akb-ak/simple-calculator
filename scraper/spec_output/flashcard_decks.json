@@ -104951,5 +104951,447 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "555 Timer, Time Constants and Capacitors",
+    "cards": [
+      {
+        "front": "What two outputs can a 555 timer integrated circuit provide?",
+        "back": "Astable (a continuously repeating on/off pulse) and monostable (a single pulse of a set length, triggered once)."
+      },
+      {
+        "front": "State the formula for the frequency, f, of a 555 timer astable circuit, in terms of R1, R2 and C.",
+        "back": "\\(f = \\frac{1.44}{(R_1 + 2R_2) \\times C}\\)"
+      },
+      {
+        "front": "A 555 astable circuit has \\(R_1 = 10\\text{k}\\Omega\\), \\(R_2 = 20\\text{k}\\Omega\\) and \\(C = 10\\mu F\\). Calculate the output frequency.",
+        "back": "approx. 2.88 Hz",
+        "type": "worked",
+        "steps": [
+          "Use \\(f = \\frac{1.44}{(R_1 + 2R_2) \\times C}\\).",
+          "\\(R_1 + 2R_2 = 10\\text{k}\\Omega + 2(20\\text{k}\\Omega) = 50\\text{k}\\Omega\\).",
+          "\\(f = \\frac{1.44}{50000 \\times 0.00001} = \\frac{1.44}{0.5}\\).",
+          "\\(f \\approx 2.88\\text{ Hz}\\)."
+        ]
+      },
+      {
+        "front": "State the formula for the time, T, of a 555 timer monostable circuit, in terms of C and R.",
+        "back": "\\(T = 1.1 \\times C \\times R\\)"
+      },
+      {
+        "front": "A 555 monostable circuit has \\(C = 100\\mu F\\) and \\(R = 10\\text{k}\\Omega\\). Calculate the pulse time, T.",
+        "back": "1.1 seconds",
+        "type": "worked",
+        "steps": [
+          "Use \\(T = 1.1 \\times C \\times R\\).",
+          "\\(T = 1.1 \\times 0.0001 \\times 10000\\).",
+          "\\(T = 1.1\\text{ seconds}\\)."
+        ]
+      },
+      {
+        "front": "State the formula for the time constant, T, of a resistor-capacitor (RC) circuit.",
+        "back": "\\(T = R \\times C\\)",
+        "explanation": "This same R×C relationship underlies both the astable and monostable 555 timer formulas."
+      },
+      {
+        "front": "Why does the time constant \\(T = R \\times C\\) matter when selecting components for a timer circuit?",
+        "back": "It shows how quickly a capacitor charges or discharges through a resistor — a larger resistor or capacitor value means a longer delay, so the pair must be chosen to give the timing a circuit needs."
+      },
+      {
+        "front": "How do you tell a polarised capacitor from a non-polarised one by its circuit symbol?",
+        "back": "A polarised capacitor's symbol has one curved plate and a + sign marking the positive terminal; a non-polarised capacitor's symbol has two straight, equal plates with no polarity marking."
+      },
+      {
+        "front": "Name the four units used to measure capacitance, from largest to smallest in this spec.",
+        "back": "Farads, microfarads, nanofarads and picofarads."
+      },
+      {
+        "front": "Why must you check whether a capacitor is polarised before fitting it into a circuit?",
+        "back": "Connecting a polarised capacitor the wrong way round can damage it or cause it to fail, so its + terminal must match the circuit's polarity; a non-polarised capacitor can go in either way.",
+        "type": "exam"
+      },
+      {
+        "front": "A 555 timer circuit's output pulse is too short for a design. Besides choosing a different timer IC, what could a designer change to lengthen it?",
+        "back": "Increase the resistor and/or capacitor value, since both the astable frequency and monostable time formulas depend directly on R and C."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Binary, Flowcharts and PICs",
+    "cards": [
+      {
+        "front": "In a digital signal, what voltage level does 1 represent, and what does 0 represent?",
+        "back": "1 represents a 'high' voltage level; 0 represents a 'low' voltage level."
+      },
+      {
+        "front": "Convert the decimal number 13 into 8-bit binary.",
+        "back": "00001101",
+        "type": "worked",
+        "steps": [
+          "Find the largest power of 2 that fits: 8 (2^3) fits into 13, leaving 5.",
+          "4 (2^2) fits into 5, leaving 1.",
+          "1 (2^0) fits into 1, leaving 0.",
+          "So 13 = 8 + 4 + 1, giving binary 00001101 (bits for 128,64,32,16,8,4,2,1: 0,0,0,0,1,1,0,1)."
+        ]
+      },
+      {
+        "front": "What is the largest decimal number that can be represented in 8-bit binary, and what is its binary value?",
+        "back": "255, which is 11111111.",
+        "explanation": "This is why the spec limits decimal-to-binary conversion to the range 0 to 255 — it's exactly what 8 bits can hold."
+      },
+      {
+        "front": "In a control flowchart, what does the 'compare' symbol do, as distinct from a simple decision?",
+        "back": "It checks whether one value matches, exceeds or is less than another, directing the program down a different path depending on the result."
+      },
+      {
+        "front": "What is a 'macro' in a flowchart, and what does 'do macro' mean?",
+        "back": "A macro is a named, reusable block of flowchart steps; 'do macro' is the instruction that runs that block from elsewhere in the flowchart, avoiding repeating the same steps."
+      },
+      {
+        "front": "What is the difference between an 'increment' and a 'decrement' step in a flowchart?",
+        "back": "An increment adds a fixed amount, usually one, to a counter; a decrement subtracts a fixed amount from it."
+      },
+      {
+        "front": "What does an 'expression' box do in a control flowchart?",
+        "back": "It carries out a calculation on a value, such as adding, subtracting or comparing numbers, and stores or outputs the result."
+      },
+      {
+        "front": "What is a PIC (programmable interface controller), and how is it identified in a circuit diagram?",
+        "back": "A small programmable microcontroller chip used in control systems; it is identified in a circuit diagram by its own dedicated circuit symbol, distinct from an ordinary integrated circuit."
+      },
+      {
+        "front": "Why does a PIC's output sometimes need amplification before it can drive a device such as a motor?",
+        "back": "A PIC's output pins can only supply a very small current and voltage; a device such as a motor needs more power than that, so a driving/amplifying circuit sits between the PIC and the device.",
+        "type": "exam"
+      },
+      {
+        "front": "Give two examples of where robots are used in society, and one reason robots are used to assist humans.",
+        "back": "Examples: car-assembly lines and warehouse picking/packing (any two reasonable examples). Reason: robots can repeat a task precisely and continuously, including in conditions unsafe or unsuitable for people."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Output Devices, Protection Diodes and ICs",
+    "cards": [
+      {
+        "front": "List the output devices named in the spec that a circuit might use.",
+        "back": "Motors, solenoids, bulbs, buzzers, relays and LEDs."
+      },
+      {
+        "front": "Why is a diode connected in reverse bias, in parallel with an inductive load such as a relay coil, solenoid or motor?",
+        "back": "It protects the rest of the circuit from the voltage spike the inductive load generates when it switches off, by giving that surge a safe path to flow around instead of damaging other components.",
+        "explanation": "This is often called a flyback or protection diode."
+      },
+      {
+        "front": "What is a relay used for when switching a secondary circuit, such as one containing a motor or solenoid?",
+        "back": "It lets a small, low-power signal (the primary circuit) safely switch a separate, higher-power circuit (the secondary circuit) on or off, without the two circuits being directly connected."
+      },
+      {
+        "front": "What is a dual-in-line (DIL) integrated circuit, and how do you identify 'pin one'?",
+        "back": "An IC package with two parallel rows of connecting pins; pin one is identified by a small notch or dot marked on the chip's casing, and pins are numbered anticlockwise from it."
+      },
+      {
+        "front": "Why would a reverse-biased diode fail to protect a circuit if it were fitted the wrong way round?",
+        "back": "Fitted the wrong way, it would conduct normally during operation instead of only during the switch-off voltage spike, short-circuiting the device it was meant to protect.",
+        "type": "exam"
+      },
+      {
+        "front": "A buzzer in a circuit is switched by a low-power control signal that can't supply enough current to drive it directly. Which component from this topic would solve this?",
+        "back": "A relay",
+        "type": "mcq",
+        "options": [
+          "A protection diode",
+          "A relay",
+          "A DIL integrated circuit",
+          "A capacitor"
+        ]
+      },
+      {
+        "front": "A protection diode across an inductive load gives the voltage spike produced when the load switches off a safe ___, protecting the switching component.",
+        "back": "path",
+        "type": "cloze"
+      },
+      {
+        "front": "Why might a solenoid need the same reverse-biased diode protection as a relay coil or motor?",
+        "back": "A solenoid is also an inductive load (it's a coil), so it produces the same damaging voltage spike when switched off and needs the same protection."
+      },
+      {
+        "front": "Name two output devices from the spec list that give a visual or audible signal rather than movement or force.",
+        "back": "Bulbs and LEDs (visual), and buzzers (audible) — any two of these three."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Analogue Input Devices and Signal Graphs",
+    "cards": [
+      {
+        "front": "What is a light dependent resistor (LDR), and how does its resistance behave?",
+        "back": "A component whose resistance falls as the light level on it increases, used to sense brightness.",
+        "explanation": "More light means more charge carriers freed in the LDR's material, so current flows more easily and resistance drops."
+      },
+      {
+        "front": "What is a thermistor (negative temperature coefficient type), and how does its resistance behave?",
+        "back": "A component whose resistance falls as its temperature rises, used to sense temperature."
+      },
+      {
+        "front": "What is the key difference between an analogue signal and a digital signal, shown on a voltage/time graph?",
+        "back": "An analogue signal varies smoothly and continuously between values on the graph; a digital signal switches sharply between just two levels, high and low."
+      },
+      {
+        "front": "On a voltage/time graph, how would you tell a digital signal from an analogue one at a glance?",
+        "back": "A digital signal looks like a square-edged step pattern between two fixed levels; an analogue signal looks like a smooth, continuously varying curve."
+      },
+      {
+        "front": "In a potential divider circuit using an LDR, what happens to the output voltage as the light level falls?",
+        "back": "The LDR's resistance rises as light falls, which changes the voltage split across the divider, changing the output voltage — the exact direction depends on which position in the divider the LDR occupies."
+      },
+      {
+        "front": "Why are LDRs and thermistors described as 'analogue' input devices?",
+        "back": "Their resistance changes smoothly and continuously over a range as light or temperature changes, rather than switching sharply between just two states like a digital input.",
+        "type": "exam"
+      },
+      {
+        "front": "A ___ senses temperature by its resistance falling as temperature rises.",
+        "back": "thermistor",
+        "type": "cloze"
+      },
+      {
+        "front": "Give one real product that could use an LDR as its input sensor, and explain what it would control.",
+        "back": "A streetlight: the LDR senses falling light level at dusk and the circuit uses this to switch the light on automatically."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Markets, Life Cycle and Product Safety",
+    "cards": [
+      {
+        "front": "List the five stages of a product's life cycle.",
+        "back": "Inception, introduction, growth, maturity and decline.",
+        "explanation": "Pricing, promotion and production decisions typically change at each stage as sales rise and then fall."
+      },
+      {
+        "front": "Give two market research data sources a designer could analyse to inform a new or improved product.",
+        "back": "Any two of: interviews, surveys, questionnaires, or the internet."
+      },
+      {
+        "front": "Distinguish 'market pull' from 'technology push' as reasons a new or improved product appears.",
+        "back": "Market pull is driven by growth in consumer demand for something; technology push is driven by an advance in technology that stimulates a new product."
+      },
+      {
+        "front": "Give two ways globalisation affects design and manufacture.",
+        "back": "Any two of: variations in labour costs, availability of raw materials, moral issues in outsourcing production, transportation costs, or environmental costs."
+      },
+      {
+        "front": "Name three terms associated with risk assessment in product design.",
+        "back": "Potential hazards, personal safety and prevention."
+      },
+      {
+        "front": "Name the three independent testing/labelling standards in the spec, and what each one marks.",
+        "back": "British Standards Institution (BSI) and its Kitemark (UK standard), the European CE mark (EU standard), and the international ISO standard."
+      },
+      {
+        "front": "Why does independent product testing and labelling, such as the Kitemark or CE mark, matter to a consumer?",
+        "back": "It gives an independent guarantee that the product has met a recognised safety or quality standard, without the consumer having to test it themselves.",
+        "type": "exam"
+      },
+      {
+        "front": "Give one environmental benefit of designing a product to be recyclable.",
+        "back": "Materials from the product can be recovered and reused rather than sent to landfill, reducing the demand for new raw materials and the waste produced."
+      },
+      {
+        "front": "A product's sales are falling after years of steady, high sales. Which stage of the product life cycle is it in?",
+        "back": "Decline",
+        "type": "mcq",
+        "options": [
+          "Introduction",
+          "Growth",
+          "Maturity",
+          "Decline"
+        ]
+      },
+      {
+        "front": "The CE mark shows a product meets ___ standards, while the Kitemark shows it meets British Standards Institution standards.",
+        "back": "European",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Ergonomics, Anthropometrics and Design Influences",
+    "cards": [
+      {
+        "front": "What does 'ergonomics' mean in product design?",
+        "back": "The study of how people physically interact with products, used to design products that fit the way people move and reach comfortably.",
+        "explanation": "Ergonomics focuses on comfort and usability, while anthropometrics (the related topic) supplies the body-size data that makes that possible."
+      },
+      {
+        "front": "What is 'anthropometric data', and how is it used in design?",
+        "back": "Measurements of human body size and proportion across a population, used to size and position parts of a product so it fits the range of people who will use it."
+      },
+      {
+        "front": "Explain the difference between 'form follows function' and 'function follows form'.",
+        "back": "Form follows function: the product's shape is decided mainly by what it needs to do. Function follows form: the product's appearance is decided first, and its function is fitted around that look.",
+        "type": "exam"
+      },
+      {
+        "front": "Name the four visual features of product design listed in the spec.",
+        "back": "Line, shape and form; texture; colour; and proportion."
+      },
+      {
+        "front": "Name the three designers named in the spec whose work students must be able to analyse.",
+        "back": "Edward Barber and Jay Osgerby, Philippe Starck, and Bethan Gray."
+      },
+      {
+        "front": "A kettle is designed with a shape dictated almost entirely by the need to pour water safely and heat efficiently. Which design approach does this show?",
+        "back": "Form follows function",
+        "type": "mcq",
+        "options": [
+          "Form follows function",
+          "Function follows form",
+          "Market pull",
+          "Anthropometric design"
+        ]
+      },
+      {
+        "front": "Why might two products that do the exact same job look very different, if one designer favours form-follows-function and another favours function-follows-form?",
+        "back": "The form-follows-function product's shape is driven by what makes it work best; the function-follows-form product's shape is chosen first for its appearance, with the working parts fitted in afterwards."
+      },
+      {
+        "front": "Give an example of how ignoring anthropometric data could make a product fail for some users.",
+        "back": "For example, a chair designed only to adult-average body measurements could be uncomfortable or unsafe for a child or a very tall or short adult."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Manufacturing Costs and Standard Components",
+    "cards": [
+      {
+        "front": "What is the difference between a standardised component and a bought-in component?",
+        "back": "A standardised component is made to a common, recognised size and spec used across many products (e.g. a standard screw); a bought-in component is simply purchased ready-made from another supplier rather than manufactured in-house.",
+        "explanation": "A component can be both at once — a standard screw is usually also bought in rather than made on site."
+      },
+      {
+        "front": "What is sub-contracting in manufacturing?",
+        "back": "Paying another company to carry out part of the production process, rather than doing it in-house."
+      },
+      {
+        "front": "Give one advantage and one disadvantage of using standardised components in a product.",
+        "back": "Advantage: they're cheaper and faster to source since they're mass-produced for many uses. Disadvantage: they limit design freedom, since the product must fit around an existing standard size."
+      },
+      {
+        "front": "What are 'direct costs' in manufacturing, as defined in the spec?",
+        "back": "Labour costs and materials costs."
+      },
+      {
+        "front": "How are overhead costs calculated when given as a set percentage of labour costs?",
+        "back": "Multiply the labour cost by that percentage, expressed as a decimal, to find the overhead cost."
+      },
+      {
+        "front": "A product's labour cost is £40 and overheads are set at 25% of labour cost. Calculate the total manufacturing cost if materials cost £15.",
+        "back": "£65",
+        "type": "worked",
+        "steps": [
+          "Calculate overhead cost: 25% of £40 = £10.",
+          "Calculate direct costs: labour (£40) + materials (£15) = £55.",
+          "Total manufacturing cost = direct costs + overhead costs = £55 + £10 = £65."
+        ]
+      },
+      {
+        "front": "What is the formula for total manufacturing cost, in terms of direct costs and overhead costs?",
+        "back": "Total manufacturing cost = direct costs + overhead costs."
+      },
+      {
+        "front": "Why might a company choose a just-in-time manufacturing approach?",
+        "back": "It reduces the cost of storing stock by having materials and components arrive only when they're needed in production, rather than being held in a warehouse in advance."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Shape Memory Alloys, Composites and Forming Processes",
+    "cards": [
+      {
+        "front": "What is a shape memory alloy, and name the example used in this spec.",
+        "back": "A metal alloy that returns to a pre-set shape when heated; the spec names nitinol as the example.",
+        "explanation": "This is a 'smart' material because it reacts to a stimulus (heat) by changing, rather than just being a fixed, passive material."
+      },
+      {
+        "front": "What is polymorph, and what useful property does it have?",
+        "back": "A thermoplastic that becomes soft and mouldable by hand in hot water, then sets hard as it cools, letting it be reshaped repeatedly without special tools."
+      },
+      {
+        "front": "What is glass reinforced plastic (GRP), and why is it used instead of plain plastic?",
+        "back": "A composite of glass fibres embedded in a plastic resin, giving it much greater strength and stiffness than the plastic alone while staying lightweight."
+      },
+      {
+        "front": "What is 'reforming' as a category of manufacturing process, and name two examples from the spec.",
+        "back": "Permanently changing a material's shape, usually using heat and/or pressure; examples are injection moulding, die casting and extrusion."
+      },
+      {
+        "front": "What is 'deforming' as a category of manufacturing process, and give an example.",
+        "back": "Temporarily softening a material to reshape it without fully melting it, for example by blow moulding or vacuum forming."
+      },
+      {
+        "front": "Briefly describe how injection moulding shapes a plastic product.",
+        "back": "Molten plastic is forced under pressure into a mould, where it cools and sets to the mould's shape, then the finished part is ejected."
+      },
+      {
+        "front": "Briefly describe extrusion as a manufacturing process.",
+        "back": "Material is forced continuously through a shaped opening (a die), producing a long length of product with a constant cross-section, such as pipe or guttering."
+      },
+      {
+        "front": "A manufacturer needs a lightweight but strong panel for a boat hull. Which composite from this topic would suit this, and why?",
+        "back": "Glass reinforced plastic (GRP), because combining glass fibres with resin gives high strength and stiffness at low weight, which plain plastic alone cannot match.",
+        "type": "exam"
+      },
+      {
+        "front": "A ___ alloy, such as nitinol, returns to a pre-set shape when heated.",
+        "back": "shape memory",
+        "type": "cloze"
+      },
+      {
+        "front": "Why is die casting suited to producing large numbers of identical metal parts, such as toy car bodies?",
+        "back": "Molten metal is forced into a reusable metal mould under pressure, producing accurate, repeatable parts quickly once the mould (die) itself is made."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]

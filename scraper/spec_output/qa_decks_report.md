@@ -2,7 +2,7 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 669/20727 (3.2%) are cloze/mcq/exam/worked rather than basic. Explanations: 1116/20727 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 687/20801 (3.3%) are cloze/mcq/exam/worked rather than basic. Explanations: 1124/20801 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Card types: 669/20727 (3.2%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | GCSE | Religious Studies | 31/31 | 379 | 82% |
 | 🟢 | GCSE | Spanish | 12/12 | 147 | n/a <sub>(language subject)</sub> |
 | 🟢 | GCSE | Statistics | 23/23 | 281 | 92% |
-| 🟡 | GCSE | Technology And Design | 34/34 | 375 | 55% <sub>(1 task lines excl.)</sub> |
+| 🟡 | GCSE | Technology And Design | 42/42 | 449 | 66% <sub>(1 task lines excl.)</sub> |
 
 ## Decks held back
 

@@ -3542,10 +3542,18 @@
           "Tools and techniques - Practical skills",
           "Accuracy, tolerance and quality",
           "Assembly and manufacturing processes",
-          "Manufacturing safety and hazards"
+          "Manufacturing safety and hazards",
+          "555 Timer, Time Constants and Capacitors",
+          "Binary, Flowcharts and PICs",
+          "Output Devices, Protection Diodes and ICs",
+          "Analogue Input Devices and Signal Graphs",
+          "Markets, Life Cycle and Product Safety",
+          "Ergonomics, Anthropometrics and Design Influences",
+          "Manufacturing Costs and Standard Components",
+          "Shape Memory Alloys, Composites and Forming Processes"
         ]
       }
     ],
-    "specCoverage": 0.55
+    "specCoverage": 0.66
   }
 ]
