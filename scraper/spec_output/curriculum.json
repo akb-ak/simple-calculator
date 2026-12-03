@@ -270,9 +270,24 @@
           "Practical Skills: Estimating Biological Populations",
           "Practical Skills: Enzyme Kinetics and Rate Measurement"
         ]
+      },
+      {
+        "name": "AS 1",
+        "topics": [
+          "Water, Inorganic Ions and Carbohydrates",
+          "Lipids and Protein Structure",
+          "Nucleic Acids, DNA Replication and Biochemical Tests",
+          "Enzymes: Structure, Action and Applications",
+          "Viruses: Structure and Replication",
+          "Cell Ultrastructure and Membranes",
+          "Microscopy and Cell Study Techniques",
+          "Membrane Transport and Water Potential",
+          "The Cell Cycle, Mitosis and Meiosis",
+          "Tissues and Organs: Ileum and Leaf"
+        ]
       }
     ],
-    "specCoverage": 0.56
+    "specCoverage": 0.71
   },
   {
     "subject": "Biology",
@@ -340,7 +355,7 @@
         ]
       }
     ],
-    "specCoverage": 0.78
+    "specCoverage": 0.85
   },
   {
     "subject": "Business And Communication Systems",
@@ -3477,7 +3492,11 @@
           "Design and Manufacture",
           "Quality and Safety",
           "Manufacturing Production and Quality Systems",
-          "Influences on Product Design"
+          "Influences on Product Design",
+          "Product Life Cycle and Markets",
+          "The Four Ps (Marketing Mix)",
+          "Quality Control and Design for Use",
+          "Intellectual Property Rights"
         ]
       },
       {
@@ -3488,11 +3507,15 @@
           "Input Devices and Sensors",
           "Output Devices",
           "Electronic Systems and Logic",
-          "Calculations and Formulas"
+          "Calculations and Formulas",
+          "Voltage Divider, Bridge and Op-Amp Calculations",
+          "PIC Programmable Control",
+          "Output Devices and Driving Circuitry",
+          "Electronic Systems: Logic, Counters and Converters"
         ]
       }
     ],
-    "specCoverage": 0.56
+    "specCoverage": 0.65
   },
   {
     "subject": "Technology And Design",
@@ -3534,10 +3557,18 @@
           "Tools and techniques - Practical skills",
           "Accuracy, tolerance and quality",
           "Assembly and manufacturing processes",
-          "Manufacturing safety and hazards"
+          "Manufacturing safety and hazards",
+          "555 Timer, Time Constants and Capacitors",
+          "Binary, Flowcharts and PICs",
+          "Output Devices, Protection Diodes and ICs",
+          "Analogue Input Devices and Signal Graphs",
+          "Markets, Life Cycle and Product Safety",
+          "Ergonomics, Anthropometrics and Design Influences",
+          "Manufacturing Costs and Standard Components",
+          "Shape Memory Alloys, Composites and Forming Processes"
         ]
       }
     ],
-    "specCoverage": 0.55
+    "specCoverage": 0.66
   }
 ]

@@ -2,12 +2,12 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explanations: 1106/20644 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 708/20925 (3.4%) are cloze/mcq/exam/worked rather than basic. Explanations: 1135/20925 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
 | 🟡 | A-level | Art And Design | 16/19 | 192 | 82% <sub>(7 task lines excl.)</sub> |
-| 🟡 | A-level | Biology | 47/47 | 537 | 56% <sub>(3 task lines excl.)</sub> |
+| 🟢 | A-level | Biology | 57/57 | 661 | 71% <sub>(3 task lines excl.)</sub> |
 | 🟢 | A-level | Business Studies | 57/57 | 656 | 89% |
 | 🟡 | A-level | Chemistry | 42/42 | 543 | 69% |
 | 🟢 | A-level | Digital Technology | 19/19 | 202 | 92% <sub>(1 task lines excl.)</sub> |
@@ -34,7 +34,7 @@ Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | A-level | Software Systems Development | 30/30 | 383 | 95% <sub>(1 task lines excl.)</sub> |
 | 🟢 | A-level | Spanish | 11/11 | 132 | n/a <sub>(language subject)</sub> |
 | 🟢 | A-level | Sports Science And The Active Leisure Industry | 39/39 | 448 | 74% <sub>(4 task lines excl.)</sub> |
-| 🟡 | A-level | Technology And Design | 18/18 | 223 | 56% |
+| 🟡 | A-level | Technology And Design | 26/26 | 306 | 65% |
 | 🟢 | GCSE | Agriculture And Land Use | 15/15 | 176 | 78% <sub>(1 task lines excl.)</sub> |
 | 🟡 | GCSE | Art And Design | 7/11 | 68 | 91% <sub>(4 task lines excl.)</sub> |
 | 🟢 | GCSE | Biology | 51/51 | 611 | 85% |
@@ -60,7 +60,7 @@ Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | GCSE | Home Economics: Food and Nutrition | 17/17 | 238 | 75% <sub>(2 task lines excl.)</sub> |
 | 🟢 | GCSE | Hospitality | 25/25 | 298 | 98% |
 | 🟢 | GCSE | Irish | 12/12 | 144 | n/a <sub>(language subject)</sub> |
-| 🟢 | GCSE | Leisure Travel And Tourism | 38/38 | 481 | n/a |
+| 🟢 | GCSE | Leisure Travel And Tourism | 38/38 | 481 | 94% |
 | 🟢 | GCSE | Mathematics | 29/29 | 315 | 90% |
 | 🟢 | GCSE | Motor Vehicle And Road User Studies | 21/21 | 256 | 87% |
 | 🟡 | GCSE | Moving Image Arts | 12/12 | 150 | 47% <sub>(12 task lines excl.)</sub> |
@@ -70,7 +70,7 @@ Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | GCSE | Religious Studies | 31/31 | 379 | 82% |
 | 🟢 | GCSE | Spanish | 12/12 | 147 | n/a <sub>(language subject)</sub> |
 | 🟢 | GCSE | Statistics | 23/23 | 281 | 92% |
-| 🟡 | GCSE | Technology And Design | 34/34 | 375 | 55% <sub>(1 task lines excl.)</sub> |
+| 🟡 | GCSE | Technology And Design | 42/42 | 449 | 66% <sub>(1 task lines excl.)</sub> |
 
 ## Decks held back
 

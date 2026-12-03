@@ -1,9 +1,10 @@
 # RevizeNAI
 
 > Free, adaptive spaced-repetition revision app for CCEA GCSE and A-level students
-> in Northern Ireland. Schedules daily revision of subject topics (not flashcard
-> drilling), and lets students practise real CCEA exam questions with instant,
-> deterministic auto-marking against the official mark scheme.
+> in Northern Ireland. Schedules daily revision from a library of CCEA-specification
+> flashcards, and lets students import their own CCEA past-paper questions for
+> instant marking, with written answers marked by an AI examiner and objective
+> answers checked deterministically against the mark scheme.
 
 RevizeNAI is built specifically around the CCEA specification (the exam board used
 in Northern Ireland), not the English exam boards (AQA/Edexcel/OCR) that most
@@ -17,12 +18,17 @@ Core features:
   topics are pushed to the top.
 - **Subjects** — add CCEA GCSE/A-level subjects (with Foundation/Higher tier where
   applicable), set exam dates, and list topics with difficulty and time estimates.
-- **Practice** — real CCEA past-paper exam questions, auto-marked against the
-  official mark scheme (no AI in the marking), with the mark scheme shown and an
-  option to override the mark.
+- **Flashcards** — a spec-written library of flashcards covering CCEA GCSE and
+  A-level subjects, scheduled per card with spaced repetition rather than a
+  simple box system.
+- **Practice** — CCEA past-paper questions you import yourself (copyright means
+  RevizeNAI doesn't ship past papers pre-loaded); objective answers are checked
+  deterministically against the mark scheme, written answers are marked by an
+  AI examiner, with the mark scheme shown and an option to override the mark.
 - **Import** — upload a CCEA question paper PDF and mark scheme PDF and the app
-  builds a practice question bank itself, entirely in the browser (nothing is
-  uploaded to a server).
+  parses them into a practice question bank entirely in the browser; nothing
+  leaves your device at this step (a later written answer you submit for AI
+  marking is sent to an AI provider — see the privacy notice).
 - **Calendar & Stats** — a workload heat-map, exam-day flags, streaks, accuracy,
   and time-on-task tracking.
 

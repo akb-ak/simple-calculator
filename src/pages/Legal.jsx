@@ -102,6 +102,12 @@ export function Privacy() {
           marks are never part of it.
         </Li>
         <Li>
+          <strong>Decks you choose to share.</strong> If you share one of your own flashcard decks
+          with friends, the friends you share it with can see that deck's cards (not your marks,
+          answers or notes). They can report it, and three reports hide it until an admin reviews
+          it. You can remove a share at any time.
+        </Li>
+        <Li>
           <strong>Crash reports.</strong> When something breaks, we record the error, the kind of
           page it happened on, your browser and screen size. Record identifiers are stripped, so a
           crash on a topic page is reported as <code>/topic/:id</code>, never the topic itself.

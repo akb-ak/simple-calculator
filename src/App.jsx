@@ -33,6 +33,7 @@ const Timetable = lazyPage(() => import('./pages/Timetable.jsx'));
 const Practice = lazyPage(() => import('./pages/Practice.jsx'));
 const Friends = lazyPage(() => import('./pages/Friends.jsx'));
 const Groups = lazyPage(() => import('./pages/Groups.jsx'));
+const SharedDecks = lazyPage(() => import('./pages/SharedDecks.jsx'));
 const NoteEditor = lazyPage(() => import('./pages/NoteEditor.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
 const MockStudio = lazyPage(() => import('./pages/MockStudio.jsx'));
@@ -175,6 +176,7 @@ export default function App() {
         <Route path="/boss-round" element={<BossRound />} />
         <Route path="/friends" element={<Friends />} />
         <Route path="/groups" element={<Groups />} />
+        <Route path="/shared-decks" element={<SharedDecks />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/privacy" element={<LegalPrivacy />} />
         <Route path="/terms" element={<LegalTerms />} />

@@ -1174,6 +1174,172 @@ async def resolve_card_report(req: Request, _admin: str = Depends(admin_from)):
     return {'ok': True}
 
 
+# ── Shared decks (plan So5) ────────────────────────────────────────────────────
+# A student shares one of their own (self-authored) flashcard topics with
+# their friends. Deck content and the recipient list are both snapshotted at
+# share time — see the shared_decks table comment in db.py for why. Reporting
+# re-uses C4's "N reports hides it" pattern in its own table, since
+# card_reports is keyed to admin-published library content.
+SHARED_DECK_MAX_CARDS = 60
+SHARED_DECK_MAX_RECIPIENTS = 500
+SHARED_DECK_REPORT_REASONS = {'wrong', 'inappropriate', 'spam', 'other'}
+SHARED_DECK_HIDE_AT = CARD_REPORT_HIDE_AT
+
+
+def _shared_deck_row(row) -> dict:
+    d = dict(row)
+    out = {
+        'id': d['id'],
+        'ownerUid': d['owner_uid'],
+        'ownerName': d.get('owner_name') or '',
+        'subject': d['subject'],
+        'level': d.get('level') or '',
+        'topic': d['topic'],
+        'cards': json.loads(d.get('cards') or '[]'),
+        'hidden': bool(d.get('hidden')),
+        'createdAt': d['created_at'],
+    }
+    if 'recipient_count' in d:
+        out['recipientCount'] = d['recipient_count']
+    return out
+
+
+@app.post('/api/v1/shared-decks', status_code=201)
+async def create_shared_deck(req: Request, uid: str = Depends(uid_from)):
+    body = await req.json()
+    _require_dict(body)
+    subject = str(body.get('subject') or '').strip()[:200]
+    topic = str(body.get('topic') or '').strip()[:200]
+    if not subject or not topic:
+        raise HTTPException(400, 'subject and topic are required')
+    cards = _require_list_of_dicts(body, 'cards')
+    if not cards:
+        raise HTTPException(400, 'cards must be a non-empty list')
+    cards = cards[:SHARED_DECK_MAX_CARDS]
+    friend_uids = body.get('friendUids', [])
+    if not isinstance(friend_uids, list) or not all(isinstance(u, str) for u in friend_uids):
+        raise HTTPException(400, 'friendUids must be a list of strings')
+    # De-dup and drop the owner themselves, in case a stale friend list ever
+    # included their own uid — sharing with yourself is meaningless.
+    recipients = {u for u in friend_uids if u and u != uid}
+    if not recipients:
+        raise HTTPException(400, 'No friends to share with')
+    recipients = list(recipients)[:SHARED_DECK_MAX_RECIPIENTS]
+
+    id_ = new_id()
+    now = now_iso()
+    with get_db() as db:
+        db.execute(
+            'INSERT INTO shared_decks (id,owner_uid,owner_name,subject,level,topic,cards,hidden,created_at)'
+            ' VALUES (?,?,?,?,?,?,?,0,?)',
+            (id_, uid, str(body.get('ownerName') or '')[:60], subject,
+             str(body.get('level') or '')[:40], topic, json.dumps(cards), now))
+        db.executemany(
+            'INSERT OR IGNORE INTO shared_deck_recipients (shared_deck_id, uid) VALUES (?,?)',
+            [(id_, r) for r in recipients])
+    return {'id': id_, 'recipientCount': len(recipients)}
+
+
+@app.get('/api/v1/shared-decks')
+def list_shared_decks(uid: str = Depends(uid_from)):
+    """Decks shared with the signed-in student by a friend, not their own."""
+    with get_db() as db:
+        rows = db.execute(
+            'SELECT sd.* FROM shared_decks sd'
+            ' JOIN shared_deck_recipients r ON r.shared_deck_id = sd.id'
+            ' WHERE r.uid=? AND sd.hidden=0 AND sd.owner_uid!=?'
+            ' ORDER BY sd.created_at DESC LIMIT 200',
+            (uid, uid)).fetchall()
+    return [_shared_deck_row(r) for r in rows]
+
+
+@app.get('/api/v1/shared-decks/mine')
+def list_my_shared_decks(uid: str = Depends(uid_from)):
+    """Decks the signed-in student has shared, so they can review or unshare them."""
+    with get_db() as db:
+        rows = db.execute(
+            'SELECT sd.*, (SELECT COUNT(*) FROM shared_deck_recipients rc WHERE rc.shared_deck_id = sd.id) AS recipient_count'
+            ' FROM shared_decks sd WHERE sd.owner_uid=? ORDER BY sd.created_at DESC',
+            (uid,)).fetchall()
+    return [_shared_deck_row(r) for r in rows]
+
+
+@app.delete('/api/v1/shared-decks/{id_}')
+def delete_shared_deck(id_: str, uid: str = Depends(uid_from)):
+    with get_db() as db:
+        row = db.execute('SELECT owner_uid FROM shared_decks WHERE id=?', (id_,)).fetchone()
+        if not row:
+            return {'ok': True}
+        if row['owner_uid'] != uid:
+            raise HTTPException(403, 'Only the student who shared this deck can remove it')
+        db.execute('DELETE FROM shared_decks WHERE id=?', (id_,))
+        db.execute('DELETE FROM shared_deck_recipients WHERE shared_deck_id=?', (id_,))
+        db.execute('DELETE FROM shared_deck_reports WHERE shared_deck_id=?', (id_,))
+    return {'ok': True}
+
+
+@app.post('/api/v1/shared-decks/{id_}/report', status_code=201)
+async def report_shared_deck(id_: str, req: Request, uid: str = Depends(uid_from)):
+    body = await req.json()
+    reason = str(_require_dict(body).get('reason') or 'other')
+    if reason not in SHARED_DECK_REPORT_REASONS:
+        reason = 'other'
+    with get_db() as db:
+        # Only a recipient (or the owner) can report it — same visibility
+        # check as viewing it, so this can't be used to probe for deck ids.
+        visible = db.execute(
+            'SELECT 1 FROM shared_decks sd LEFT JOIN shared_deck_recipients r'
+            ' ON r.shared_deck_id = sd.id AND r.uid=?'
+            ' WHERE sd.id=? AND (r.uid IS NOT NULL OR sd.owner_uid=?)',
+            (uid, id_, uid)).fetchone()
+        if not visible:
+            raise HTTPException(404, 'Shared deck not found')
+        db.execute(
+            'INSERT INTO shared_deck_reports (id,shared_deck_id,uid,reason,status,created_at)'
+            " VALUES (?,?,?,?,'open',?)"
+            ' ON CONFLICT(shared_deck_id, uid) DO UPDATE SET'
+            "   reason=excluded.reason, status='open', created_at=excluded.created_at",
+            (new_id(), id_, uid, reason, now_iso()))
+        open_reports = db.execute(
+            "SELECT COUNT(DISTINCT uid) AS n FROM shared_deck_reports WHERE shared_deck_id=? AND status='open'",
+            (id_,)).fetchone()['n']
+        if open_reports >= SHARED_DECK_HIDE_AT:
+            db.execute('UPDATE shared_decks SET hidden=1 WHERE id=?', (id_,))
+    return {'ok': True}
+
+
+@app.get('/api/v1/admin/shared-deck-reports')
+def list_shared_deck_reports(_admin: str = Depends(admin_from)):
+    with get_db() as db:
+        rows = db.execute(
+            'SELECT sd.id AS shared_deck_id, sd.owner_name, sd.subject, sd.topic, sd.hidden,'
+            "       COUNT(DISTINCT CASE WHEN r.status='open' THEN r.uid END) AS open_reports,"
+            "       GROUP_CONCAT(DISTINCT r.reason) AS reasons, MAX(r.created_at) AS last_at"
+            '  FROM shared_deck_reports r JOIN shared_decks sd ON sd.id = r.shared_deck_id'
+            ' GROUP BY r.shared_deck_id'
+            " HAVING SUM(r.status='open') > 0"
+            ' ORDER BY open_reports DESC, last_at DESC LIMIT 300').fetchall()
+    return [dict(r) for r in rows]
+
+
+@app.post('/api/v1/admin/shared-deck-reports/resolve')
+async def resolve_shared_deck_report(req: Request, _admin: str = Depends(admin_from)):
+    body = await req.json()
+    action = body.get('action')
+    if action not in ('dismiss', 'confirm'):
+        raise HTTPException(400, "action must be 'dismiss' or 'confirm'")
+    shared_deck_id = str(body.get('sharedDeckId') or '')
+    with get_db() as db:
+        db.execute(
+            "UPDATE shared_deck_reports SET status=? WHERE shared_deck_id=? AND status='open'",
+            ('dismissed' if action == 'dismiss' else 'confirmed', shared_deck_id))
+        # Dismissing every open report un-hides the deck; confirming leaves it
+        # hidden (it was already hidden to reach an admin's queue).
+        if action == 'dismiss':
+            db.execute('UPDATE shared_decks SET hidden=0 WHERE id=?', (shared_deck_id,))
+    return {'ok': True}
+
+
 # ── Usage analytics (anonymous) ───────────────────────────────────────────────
 # Page views, clicks and page-to-page moves, keyed by a random per-visit code.
 # The caller must be signed in (so the endpoint can't be spammed), but the uid
