@@ -104453,5 +104453,503 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Electronic and Microelectronic Control Systems",
+    "topic": "Voltage Divider, Bridge and Op-Amp Calculations",
+    "cards": [
+      {
+        "front": "What does a bridge circuit with a strain gauge measure, and why is a bridge configuration used rather than a single resistor?",
+        "back": "It measures the tiny resistance change in a strain gauge as it deforms; the bridge converts that small change into a measurable voltage difference between its two halves.",
+        "explanation": "A strain gauge's resistance changes by only a fraction of a percent, far too small to read directly — the bridge amplifies the imbalance instead."
+      },
+      {
+        "front": "State the gain formula for an inverting op-amp circuit, in terms of feedback resistor \\(R_f\\) and input resistor \\(R_{in}\\).",
+        "back": "\\(\\text{Gain} = -\\frac{R_f}{R_{in}}\\)",
+        "explanation": "The minus sign shows the output is inverted relative to the input."
+      },
+      {
+        "front": "An inverting op-amp has \\(R_{in} = 2\\text{k}\\Omega\\) and \\(R_f = 20\\text{k}\\Omega\\). Calculate the voltage gain.",
+        "back": "-10",
+        "type": "worked",
+        "steps": [
+          "Use \\(\\text{Gain} = -\\frac{R_f}{R_{in}}\\).",
+          "Substitute: \\(\\text{Gain} = -\\frac{20\\text{k}\\Omega}{2\\text{k}\\Omega}\\).",
+          "\\(\\text{Gain} = -10\\)."
+        ]
+      },
+      {
+        "front": "State the gain formula for a non-inverting op-amp circuit, in terms of feedback resistor \\(R_f\\) and input resistor \\(R_{in}\\).",
+        "back": "\\(\\text{Gain} = 1 + \\frac{R_f}{R_{in}}\\)"
+      },
+      {
+        "front": "What does a differential op-amp amplifier output, compared with a single-input amplifier?",
+        "back": "The amplified difference between its two input voltages, rather than the amplification of one signal measured against ground."
+      },
+      {
+        "front": "In a Zener diode voltage regulator, the series resistor's value is calculated from the ___ across it and the current flowing through it.",
+        "back": "voltage drop",
+        "type": "cloze"
+      },
+      {
+        "front": "A Zener diode regulator has a supply of 15V, a Zener voltage of 9V, and needs a Zener current of 20mA. Calculate the series resistor needed.",
+        "back": "300\\(\\Omega\\)",
+        "type": "worked",
+        "steps": [
+          "The resistor carries the voltage not dropped across the Zener diode: \\(V_R = V_{supply} - V_{zener} = 15 - 9 = 6\\text{V}\\).",
+          "Apply Ohm's law: \\(R = \\frac{V_R}{I} = \\frac{6}{0.02}\\).",
+          "\\(R = 300\\Omega\\)."
+        ]
+      },
+      {
+        "front": "Explain why a series resistor is always required alongside a Zener diode in a voltage regulator circuit.",
+        "back": "Without a resistor, the Zener diode would draw unlimited current once conducting and destroy itself; the resistor limits the current to a safe level while the diode holds the output voltage constant.",
+        "type": "exam"
+      },
+      {
+        "front": "A technician needs to measure the tiny resistance change in a strain gauge bonded to a bending beam. Which calculation-based circuit from the spec is used for this?",
+        "back": "A bridge circuit for strain gauge measurement."
+      },
+      {
+        "front": "Why can't a strain gauge's resistance change usually be read with a simple ohmmeter during normal operation?",
+        "back": "The change is far too small (a tiny fraction of the gauge's total resistance) to measure directly with useful accuracy, so a bridge circuit is needed to turn it into a clear voltage signal.",
+        "explanation": "This is why the spec pairs strain gauges specifically with bridge-circuit calculations rather than a basic resistance reading."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Electronic and Microelectronic Control Systems",
+    "topic": "PIC Programmable Control",
+    "cards": [
+      {
+        "front": "List the elements a PIC control-system flow chart uses to represent its logic.",
+        "back": "Input–output, loops, time delays, increment, flow control, subroutines and interrupts."
+      },
+      {
+        "front": "What is a subroutine in a PIC program, and why is it useful?",
+        "back": "A separate, named block of code that performs one job and can be called repeatedly from the main program, avoiding rewriting the same steps each time."
+      },
+      {
+        "front": "What is an interrupt in a PIC-controlled system?",
+        "back": "A signal that pauses the main program to run a short priority routine immediately, then returns to where the program left off.",
+        "explanation": "Interrupts let a PIC react instantly to urgent events without having to constantly check for them in the main loop."
+      },
+      {
+        "front": "A PIC needs to read a switch (digital) and a light sensor (analogue) at the same time. What type of I/O does it need?",
+        "back": "Mixed digital and analogue I/O",
+        "type": "mcq",
+        "options": [
+          "Digital I/O only",
+          "Analogue I/O only",
+          "Mixed digital and analogue I/O",
+          "Serial I/O only"
+        ]
+      },
+      {
+        "front": "Give one advantage and one disadvantage of a PIC-based control system compared with a hardwired logic system.",
+        "back": "Advantage: its behaviour can be changed by reprogramming rather than rewiring. Disadvantage: it needs a working program and can fail if that software has a fault."
+      },
+      {
+        "front": "What does 'interfacing with electronic systems employing a PIC' mean in practice?",
+        "back": "Connecting the PIC's input and output pins to real sensors and devices, often through driver circuits, so it can read from and control them."
+      },
+      {
+        "front": "Evaluate whether a PIC or a hardwired logic circuit is the better choice for a security system that may need new features added later.",
+        "back": "A PIC is better here: its behaviour is set in software, so new features (extra sensors, changed timing) can be added by reprogramming rather than rebuilding the circuit, at the cost of needing a working, tested program.",
+        "type": "exam"
+      },
+      {
+        "front": "What is a 'time delay' doing in a PIC flow chart?",
+        "back": "It makes the program pause for a set period before continuing, for example to hold an output on for a fixed time."
+      },
+      {
+        "front": "An ___ step in a PIC flow chart adds one to a counter each time a loop runs, for example to count how many times a sensor has triggered.",
+        "back": "increment",
+        "type": "cloze"
+      },
+      {
+        "front": "A PIC-controlled conveyor must stop for 2 seconds whenever a sensor detects a box, then resume. Outline the flow-chart logic.",
+        "back": "Loop: check sensor; if triggered, stop motor, delay 2s, restart motor; otherwise keep looping.",
+        "type": "worked",
+        "steps": [
+          "Start the main loop, continuously checking the sensor input.",
+          "If the sensor is not triggered, keep the motor running and repeat the loop.",
+          "If the sensor is triggered, stop the motor.",
+          "Hold for a 2-second time delay.",
+          "Restart the motor and return to the start of the loop."
+        ]
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Electronic and Microelectronic Control Systems",
+    "topic": "Output Devices and Driving Circuitry",
+    "cards": [
+      {
+        "front": "What does 'common cathode' mean for a seven-segment display, and how does it differ from 'common anode'?",
+        "back": "All segments share one cathode connection to 0V and each segment lights when its anode is driven high; a common anode display shares one anode to the supply and lights segments by pulling their cathode low."
+      },
+      {
+        "front": "What is an LED bar array typically used to show?",
+        "back": "A row of LEDs lit in sequence to show a level or quantity, such as a volume or signal-strength meter."
+      },
+      {
+        "front": "What does a decoder do when driving an LCD or LED display from a microcontroller?",
+        "back": "Converts a binary input code into the correct pattern of segment or pixel signals needed to display the matching digit or character."
+      },
+      {
+        "front": "What is a multiplexed display, and why is multiplexing used?",
+        "back": "Several digits or segments share the same driving lines and are switched on in rapid turn so only one appears lit at a time; it uses far fewer output pins than driving every digit separately."
+      },
+      {
+        "front": "What pattern does a dot matrix display use to form characters or images?",
+        "back": "A grid of individually controllable dots, lit in a pattern to form letters, numbers or simple graphics."
+      },
+      {
+        "front": "Give one characteristic of a DC motor that makes it suitable for a continuous-rotation task such as driving a fan.",
+        "back": "It spins continuously once powered, with its speed roughly proportional to the voltage applied."
+      },
+      {
+        "front": "What distinguishes a stepper motor from a DC motor, and what kind of application suits it better?",
+        "back": "A stepper motor turns in small, precise, fixed steps rather than spinning freely, which suits applications needing accurate positioning, such as a 3D printer head."
+      },
+      {
+        "front": "A designer must choose between a DC motor and a stepper motor to position a robotic arm to an exact angle repeatedly. Justify the better choice.",
+        "back": "A stepper motor is better: it moves in known, fixed steps so the controller can track position without extra sensors, giving repeatable precise positioning that a DC motor's continuous, speed-controlled rotation cannot guarantee.",
+        "type": "exam"
+      },
+      {
+        "front": "Why does an output device like a motor or display usually need suitable driving circuitry rather than connecting directly to a PIC's output pin?",
+        "back": "A PIC's output pin can only supply a small current and voltage; driving circuitry, such as a transistor or driver chip, boosts this to what the device actually needs without damaging the PIC.",
+        "explanation": "This is the same principle as a transistor driving a relay or motor from a logic-level signal."
+      },
+      {
+        "front": "Which display type shares output lines between several digits, switching each on in turn too fast for the eye to see?",
+        "back": "Multiplexed display",
+        "type": "mcq",
+        "options": [
+          "Dot matrix display",
+          "Multiplexed display",
+          "LED bar array",
+          "Liquid crystal display"
+        ]
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Electronic and Microelectronic Control Systems",
+    "topic": "Electronic Systems: Logic, Counters and Converters",
+    "cards": [
+      {
+        "front": "What is a Karnaugh map used for in logic-system design?",
+        "back": "A grid method for simplifying a truth table, up to three variables in this specification, into the simplest possible logic expression, reducing the number of gates needed."
+      },
+      {
+        "front": "A truth table gives output 1 only when inputs A=1 and B=1 (otherwise 0). Use a Karnaugh map approach to find the simplified logic expression.",
+        "back": "Output = A AND B",
+        "type": "worked",
+        "steps": [
+          "List every input combination and its output: only A=1, B=1 gives output 1.",
+          "Place each output in its Karnaugh map cell, A across the top and B down the side.",
+          "Only one cell holds a 1, with no adjacent 1-cell to group it with, so no further simplification is possible.",
+          "The simplified expression is the single minterm: Output = A AND B."
+        ]
+      },
+      {
+        "front": "What is the difference between a binary counter and a BCD counter?",
+        "back": "A binary counter counts in pure binary across its full range; a BCD counter counts in binary-coded decimal, resetting to 0 after 9 so each decade displays as one decimal digit."
+      },
+      {
+        "front": "What does 'negative edge triggering' mean for a counter's clock and reset inputs?",
+        "back": "The counter only responds, counting or resetting, at the instant a signal falls from high to low, not while it is steady or rising."
+      },
+      {
+        "front": "How can a binary counter be used as a frequency divider?",
+        "back": "Each output bit of the counter toggles at half the frequency of the bit before it, so taking an output further down the counter chain gives a lower, divided-down frequency from the original clock.",
+        "explanation": "Each stage halves the frequency again, so bit 2 gives clock/2, bit 3 gives clock/4, and so on."
+      },
+      {
+        "front": "What does an analogue-to-digital converter (ADC) do?",
+        "back": "Converts a continuously varying analogue voltage, such as from a sensor, into a digital value a microcontroller can process."
+      },
+      {
+        "front": "What does a digital-to-analogue converter (DAC) do? Give an example of where one is used.",
+        "back": "Converts a digital value back into a continuously varying analogue voltage, for example to drive an analogue output such as a loudspeaker or a motor's speed control."
+      },
+      {
+        "front": "A Zener diode voltage regulator's series resistor needs recalculating if the supply voltage changes. What two quantities does that resistor's value depend on?",
+        "back": "The voltage dropped across the resistor, which is the supply voltage minus the Zener voltage, and the current that must flow through the Zener diode."
+      },
+      {
+        "front": "Explain why a system might use up/down counters with negative edge triggering rather than simple up-only counters.",
+        "back": "Up/down counters can both increase and decrease a count, for example tracking a position that can reverse, and triggering only on the falling edge avoids false counts from noise or a signal that briefly glitches high.",
+        "type": "exam"
+      },
+      {
+        "front": "A Karnaugh map can simplify a truth table of up to ___ variables in this specification.",
+        "back": "three",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Design and Materials",
+    "topic": "Product Life Cycle and Markets",
+    "cards": [
+      {
+        "front": "List the five stages of the product life cycle.",
+        "back": "Inception, introduction, growth, maturity and decline."
+      },
+      {
+        "front": "How does the product life cycle of a fad differ from that of a basic, staple product?",
+        "back": "A fad has a short, sharp life cycle with fast growth followed by rapid decline; a basic product has a long, steady maturity stage lasting years."
+      },
+      {
+        "front": "Give three reasons a product might be redesigned.",
+        "back": "Any three of: fixing problems identified with the existing product, offering alternatives for different markets, relaunching an ageing product, or following product testing."
+      },
+      {
+        "front": "What is quick response manufacturing (QRM) intended to reduce?",
+        "back": "The total lead time between a customer placing an order and the product being delivered."
+      },
+      {
+        "front": "What is Kanban, and what does it control in manufacturing?",
+        "back": "A visual signalling system, traditionally using cards, that controls the flow and timing of materials and components through production, triggering replenishment only when it's needed."
+      },
+      {
+        "front": "What makes a flexible manufacturing system (FMS) 'flexible'?",
+        "back": "It can be reprogrammed or reconfigured quickly to produce different products or variants on the same equipment, without a lengthy changeover."
+      },
+      {
+        "front": "Why might a manufacturer use quick change injection moulding techniques?",
+        "back": "To swap moulds quickly between production runs, cutting the downtime when switching between different product variants."
+      },
+      {
+        "front": "What is the difference between 'market pull' and 'technology push' as drivers of a new product?",
+        "back": "Market pull starts from an identified customer need the market is asking for; technology push starts from a new technology the company wants to find a use for."
+      },
+      {
+        "front": "Distinguish a radical product from an incremental product.",
+        "back": "A radical product is a genuinely new idea with no direct predecessor; an incremental product is a small improvement on an existing design."
+      },
+      {
+        "front": "Name the four market-strategy concepts in the spec (market penetration, market development, product development, diversification) and state what each means.",
+        "back": "Market penetration: sell more of an existing product in an existing market. Market development: sell an existing product in a new market. Product development: sell a new product in an existing market. Diversification: sell a new product in a new market.",
+        "explanation": "This is the Ansoff matrix, applied to product-design strategy."
+      },
+      {
+        "front": "A company sells a new model of an existing smartphone to its existing customer base. Which market strategy is this, and why?",
+        "back": "Product development: a new product (the new model) is sold into an existing market (its existing customers).",
+        "type": "exam"
+      },
+      {
+        "front": "Give two examples of market research used to understand customer needs and demands before designing a product.",
+        "back": "Any two of: surveys or questionnaires, focus groups, customer interviews, or analysing existing sales data."
+      },
+      {
+        "front": "CAD and CAM, used together with CNC machinery, let a designer move directly from a digital model to ___ without manually re-drawing or re-tooling.",
+        "back": "manufacture",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Design and Materials",
+    "topic": "The Four Ps (Marketing Mix)",
+    "cards": [
+      {
+        "front": "Name the four Ps of the marketing mix.",
+        "back": "Product, Price, Place and Promotion."
+      },
+      {
+        "front": "Name the five types of consumer who emerge across a product's life cycle, in the order they typically adopt it.",
+        "back": "Fashion innovators, opinion leaders, masses, late adopters and laggards."
+      },
+      {
+        "front": "What is the 'elasticity of demand' a business considers when setting Price?",
+        "back": "How much the quantity customers buy changes when the price changes — an elastic product sees demand change a lot for a small price change, an inelastic one barely changes."
+      },
+      {
+        "front": "Compare cost-plus pricing and perceived-value pricing.",
+        "back": "Cost-plus pricing adds a fixed profit margin on top of production cost; perceived-value pricing instead charges what customers believe the product is worth, which can be higher or lower than cost-plus."
+      },
+      {
+        "front": "What is contribution pricing?",
+        "back": "Pricing set to cover variable costs and contribute towards fixed costs and profit, even if it doesn't cover the full cost per unit, often used to keep sales volume up."
+      },
+      {
+        "front": "Why might pricing strategy change across the stages of a product's life cycle?",
+        "back": "A new product may launch at a high price to recover development costs from early adopters, then lower as it matures and competition increases."
+      },
+      {
+        "front": "Distinguish 'geographical placing' from 'physical placing' under the Place element of the marketing mix.",
+        "back": "Geographical placing is choosing which international or regional markets to sell into, considering trading differences and barriers; physical placing is getting the actual product to the right place at the right time.",
+        "explanation": "Geographical placing is a strategic market choice; physical placing is the logistics of getting there."
+      },
+      {
+        "front": "List three methods of Promotion a company could use alongside advertising.",
+        "back": "Any three of: sales promotion, publicity, personal selling, exhibitions and trade fairs."
+      },
+      {
+        "front": "Explain how ICT could be used to implement each of the four Ps for a new product launch.",
+        "back": "Product: online prototyping and customer feedback tools. Price: e-commerce platforms that test and adjust pricing dynamically. Place: online stores and logistics-tracking software reaching wider markets. Promotion: social media and targeted online advertising.",
+        "type": "exam"
+      },
+      {
+        "front": "A company drops its price temporarily to clear old stock before a new model launches. Which pricing concept is this closest to?",
+        "back": "Pricing strategy tied to the product life cycle",
+        "type": "mcq",
+        "options": [
+          "Cost-plus pricing",
+          "Perceived-value pricing",
+          "Pricing strategy tied to the product life cycle",
+          "Contribution pricing"
+        ]
+      },
+      {
+        "front": "What are 'fashion innovators' and 'laggards' in the five consumer types, and how do they differ?",
+        "back": "Fashion innovators are the first to adopt a new product, driven by novelty; laggards are the last, often only switching once a product is thoroughly established."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Design and Materials",
+    "topic": "Quality Control and Design for Use",
+    "cards": [
+      {
+        "front": "Give two examples of equipment used in quality control and assurance during manufacture.",
+        "back": "Any two of: measuring devices such as callipers or gauges, jigs, templates and fixtures."
+      },
+      {
+        "front": "What is the difference between quality control and quality assurance?",
+        "back": "Quality control checks finished products or parts against a standard to catch defects; quality assurance builds processes throughout manufacture designed to prevent defects happening in the first place.",
+        "explanation": "Control catches defects after the fact; assurance is about preventing them occurring at all."
+      },
+      {
+        "front": "What is a jig used for in manufacture and quality control?",
+        "back": "A device that holds and guides a workpiece and a tool together, ensuring each part is made or checked in exactly the same position every time."
+      },
+      {
+        "front": "How can ICT be used in quality control and assurance?",
+        "back": "For example, automated measuring or vision systems and statistical process-control software that track measurements and flag parts outside tolerance automatically."
+      },
+      {
+        "front": "What does 'design for maintenance and repair' mean for a product?",
+        "back": "Designing so that worn or faulty parts can be accessed, replaced or fixed easily, extending the product's useful life rather than it being discarded."
+      },
+      {
+        "front": "What does 'design to be inclusive for all society' mean?",
+        "back": "Designing a product so people of different ages, abilities and backgrounds can all use it, rather than excluding some users."
+      },
+      {
+        "front": "Explain why designing a product for easy maintenance and repair also supports sustainability.",
+        "back": "A product that can be repaired rather than replaced stays in use longer, reducing the materials, energy and waste involved in manufacturing a new one.",
+        "type": "exam"
+      },
+      {
+        "front": "A device that holds and guides both a workpiece and a cutting tool, ensuring every part is made identically, is called a ___.",
+        "back": "jig",
+        "type": "cloze"
+      },
+      {
+        "front": "Give an example of an inclusive design feature on an everyday product.",
+        "back": "For example, a lever door handle, which is easier than a round knob for someone with limited hand strength, or a kettle with a water-level window visible from standing or seated height."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "A-level",
+    "unit": "Design and Materials",
+    "topic": "Intellectual Property Rights",
+    "cards": [
+      {
+        "front": "What is a registered design, and what does it protect?",
+        "back": "A formal registration protecting the visual appearance of a product, such as its shape, pattern or ornamentation, from being copied."
+      },
+      {
+        "front": "What is a design right, and how does it differ from a registered design?",
+        "back": "An automatic, unregistered protection for the shape or configuration of an original design, lasting a shorter time and offering weaker protection than a registered design."
+      },
+      {
+        "front": "What does a patent protect, and what must an inventor show to get one?",
+        "back": "It protects a new invention's function or process; the inventor must show the idea is new, inventive and not obvious, and apply to register it."
+      },
+      {
+        "front": "What is a trademark, and what does it protect?",
+        "back": "A registrable sign, such as a brand name, logo or slogan, that protects how a company's products are identified and distinguished from competitors'.",
+        "explanation": "A trademark protects brand identity, not the product's shape or function — that's what registered designs and patents are for."
+      },
+      {
+        "front": "What does copyright protect, and does a creator have to register it?",
+        "back": "It protects original creative work, such as text, images, designs or software, automatically from the moment it is created, with no registration needed."
+      },
+      {
+        "front": "A company invents a genuinely new charging mechanism for its product. Which IP right protects the invention's function?",
+        "back": "Patent",
+        "type": "mcq",
+        "options": [
+          "Trademark",
+          "Copyright",
+          "Patent",
+          "Registered design"
+        ]
+      },
+      {
+        "front": "A company wants to stop competitors copying the distinctive shape of its product casing. Which IP right is most relevant?",
+        "back": "Registered design",
+        "type": "mcq",
+        "options": [
+          "Patent",
+          "Registered design",
+          "Copyright",
+          "Trademark"
+        ]
+      },
+      {
+        "front": "A start-up has designed a kettle with an original shape, a new heating mechanism, and a memorable brand logo. Identify which IP right protects each element.",
+        "back": "The original shape is protected by a registered design (or design right); the new heating mechanism by a patent; the brand logo by a trademark.",
+        "type": "exam"
+      },
+      {
+        "front": "___ protects a creative work automatically from the moment it is made, with no application or registration needed.",
+        "back": "Copyright",
+        "type": "cloze"
+      },
+      {
+        "front": "Why might a designer rely on an unregistered design right rather than go through the cost and process of registering a design?",
+        "back": "It is automatic and free, which suits a design with a short commercial life where registration's cost and time wouldn't be worthwhile."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]

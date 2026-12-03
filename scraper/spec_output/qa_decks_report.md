@@ -2,7 +2,7 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explanations: 1106/20644 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 669/20727 (3.2%) are cloze/mcq/exam/worked rather than basic. Explanations: 1116/20727 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | A-level | Software Systems Development | 30/30 | 383 | 95% <sub>(1 task lines excl.)</sub> |
 | 🟢 | A-level | Spanish | 11/11 | 132 | n/a <sub>(language subject)</sub> |
 | 🟢 | A-level | Sports Science And The Active Leisure Industry | 39/39 | 448 | 74% <sub>(4 task lines excl.)</sub> |
-| 🟡 | A-level | Technology And Design | 18/18 | 223 | 56% |
+| 🟡 | A-level | Technology And Design | 26/26 | 306 | 65% |
 | 🟢 | GCSE | Agriculture And Land Use | 15/15 | 176 | 78% <sub>(1 task lines excl.)</sub> |
 | 🟡 | GCSE | Art And Design | 7/11 | 68 | 91% <sub>(4 task lines excl.)</sub> |
 | 🟢 | GCSE | Biology | 51/51 | 611 | 85% |
@@ -60,7 +60,7 @@ Card types: 646/20644 (3.1%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | GCSE | Home Economics: Food and Nutrition | 17/17 | 238 | 75% <sub>(2 task lines excl.)</sub> |
 | 🟢 | GCSE | Hospitality | 25/25 | 298 | 98% |
 | 🟢 | GCSE | Irish | 12/12 | 144 | n/a <sub>(language subject)</sub> |
-| 🟢 | GCSE | Leisure Travel And Tourism | 38/38 | 481 | n/a |
+| 🟢 | GCSE | Leisure Travel And Tourism | 38/38 | 481 | 94% |
 | 🟢 | GCSE | Mathematics | 29/29 | 315 | 90% |
 | 🟢 | GCSE | Motor Vehicle And Road User Studies | 21/21 | 256 | 87% |
 | 🟡 | GCSE | Moving Image Arts | 12/12 | 150 | 47% <sub>(12 task lines excl.)</sub> |
