@@ -22,7 +22,9 @@ import EditIcon from '@mui/icons-material/Edit';
 import UploadFileIcon from '@mui/icons-material/UploadFile';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
+import IosShareIcon from '@mui/icons-material/IosShare';
 import dayjs from 'dayjs';
+import ShareDeckDialog from '../components/ShareDeckDialog.jsx';
 import { useData } from '../contexts/DataContext.jsx';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import { daysBetween, fmtNice } from '../lib/dates.js';
@@ -344,7 +346,7 @@ export default function SubjectHub() {
             <EmptyState icon="🃏" title="No flashcards yet"
               subtitle="Turn your own notes into cards, upload a PDF or image, or they'll appear automatically when published for this subject." />
           ) : (
-            <CardsByUnit cards={cards} colour={colour} onDelete={deleteFlashcard} onUpdate={updateFlashcard} />
+            <CardsByUnit cards={cards} colour={colour} onDelete={deleteFlashcard} onUpdate={updateFlashcard} subject={subject} />
           )}
           <NotesToCardsDialog open={genOpen} onClose={() => setGenOpen(false)} subject={subject} />
           <UploadToCardsDialog open={uploadOpen} onClose={() => setUploadOpen(false)} subject={subject} />
@@ -426,11 +428,12 @@ function EditCardDialog({ card, onSave, onClose }) {
 }
 
 // Flashcards grouped by unit → topic, expandable to list individual cards with delete/edit.
-function CardsByUnit({ cards, colour, onDelete, onUpdate }) {
+function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
   const [expanded, setExpanded] = useState(new Set());
   const [pendingDelete, setPendingDelete] = useState(null); // card id awaiting confirm
   const [pendingDeckDelete, setPendingDeckDelete] = useState(null); // unit name awaiting deck delete
   const [editCard, setEditCard] = useState(null); // card object being edited
+  const [sharingUnit, setSharingUnit] = useState(null); // unit object awaiting the share dialog
 
   const units = useMemo(() => {
     const m = new Map();
@@ -491,12 +494,20 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate }) {
                       onClick={() => setPendingDeckDelete(null)}>Cancel</Button>
                   </Stack>
                 ) : (
-                  <IconButton size="small"
-                    sx={{ opacity: 0.35, '&:hover': { opacity: 1, color: 'error.main' } }}
-                    title="Delete whole deck" aria-label="Delete whole deck"
-                    onClick={(e) => { e.stopPropagation(); setPendingDeckDelete(u.unit); }}>
-                    <DeleteSweepIcon fontSize="small" />
-                  </IconButton>
+                  <>
+                    <IconButton size="small"
+                      sx={{ opacity: 0.35, '&:hover': { opacity: 1, color: 'primary.main' } }}
+                      title="Share with friends" aria-label="Share with friends"
+                      onClick={(e) => { e.stopPropagation(); setSharingUnit(u); }}>
+                      <IosShareIcon fontSize="small" />
+                    </IconButton>
+                    <IconButton size="small"
+                      sx={{ opacity: 0.35, '&:hover': { opacity: 1, color: 'error.main' } }}
+                      title="Delete whole deck" aria-label="Delete whole deck"
+                      onClick={(e) => { e.stopPropagation(); setPendingDeckDelete(u.unit); }}>
+                      <DeleteSweepIcon fontSize="small" />
+                    </IconButton>
+                  </>
                 )
               )}
               {expanded.has(u.unit) ? <ExpandLessIcon fontSize="small" sx={{ color: 'text.secondary' }} /> : <ExpandMoreIcon fontSize="small" sx={{ color: 'text.secondary' }} />}
@@ -569,6 +580,8 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate }) {
       {editCard && (
         <EditCardDialog card={editCard} onClose={() => setEditCard(null)} onSave={saveEdit} />
       )}
+      <ShareDeckDialog open={!!sharingUnit} onClose={() => setSharingUnit(null)}
+        subject={subject} unit={sharingUnit} />
     </>
   );
 }

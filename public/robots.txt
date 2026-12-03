@@ -25,5 +25,6 @@ Disallow: /friends
 Disallow: /you
 Disallow: /settings
 Disallow: /library
+Disallow: /shared-decks
 
 Sitemap: https://revizenai.co.uk/sitemap.xml

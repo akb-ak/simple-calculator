@@ -9,6 +9,7 @@ import ScienceIcon from '@mui/icons-material/Science';
 import AutoGraphIcon from '@mui/icons-material/AutoGraph';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import GroupsIcon from '@mui/icons-material/Groups';
+import IosShareIcon from '@mui/icons-material/IosShare';
 import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
 import FeedbackIcon from '@mui/icons-material/Feedback';
 import MilitaryTechIcon from '@mui/icons-material/MilitaryTech';
@@ -113,6 +114,7 @@ export default function More() {
             app's most differentiated feature and doesn't belong two taps deep. */}
         <LinkTile icon={<Diversity3Icon />} label="Crew" colour="#FF6B9D" onClick={() => nav('/friends')} />
         <LinkTile icon={<GroupsIcon />} label="Groups" colour="#5CC8FF" onClick={() => nav('/groups')} />
+        <LinkTile icon={<IosShareIcon />} label="Shared decks" colour="#4DF2A6" onClick={() => nav('/shared-decks')} />
         <LinkTile icon={<InsightsIcon />} label="Stats" colour="#48E5F2" onClick={() => nav('/progress')} />
         <LinkTile icon={<CalendarMonthIcon />} label="Planner" colour="#4DF2A6" onClick={() => nav('/calendar')} />
         <LinkTile icon={<ScienceIcon />} label="Mock exam" colour="#B98CFF" onClick={() => nav('/mock')} />

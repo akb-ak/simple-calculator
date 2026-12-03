@@ -296,6 +296,52 @@ def init_db():
                 checked_at      REAL NOT NULL DEFAULT 0,
                 created_at      TEXT NOT NULL
             );
+
+            -- A student's own flashcards, shared with friends (plan So5).
+            -- Deck content is copied at share time, not a live link to the
+            -- owner's own flashcards, so editing or deleting the originals
+            -- afterwards doesn't change what was shared. Recipients are
+            -- likewise captured at share time, from the owner's friend list
+            -- at that moment, rather than looked up live here — this Pi only
+            -- verifies Firebase auth tokens and deliberately never reads
+            -- Firestore for anything else (see the module docstring).
+            -- Un-friending someone after sharing doesn't retroactively
+            -- revoke their access; the owner can instead delete the share.
+            CREATE TABLE IF NOT EXISTS shared_decks (
+                id          TEXT PRIMARY KEY,
+                owner_uid   TEXT NOT NULL,
+                owner_name  TEXT,
+                subject     TEXT NOT NULL,
+                level       TEXT,
+                topic       TEXT NOT NULL,
+                cards       TEXT NOT NULL DEFAULT '[]',
+                hidden      INTEGER NOT NULL DEFAULT 0,
+                created_at  TEXT NOT NULL
+            );
+            CREATE INDEX IF NOT EXISTS idx_shdeck_owner ON shared_decks(owner_uid);
+
+            CREATE TABLE IF NOT EXISTS shared_deck_recipients (
+                shared_deck_id  TEXT NOT NULL,
+                uid             TEXT NOT NULL,
+                PRIMARY KEY (shared_deck_id, uid)
+            );
+            CREATE INDEX IF NOT EXISTS idx_shrecip_uid ON shared_deck_recipients(uid);
+
+            -- Reports against a shared deck (reuses C4's "report, N reports
+            -- hides it" pattern as its own table rather than folding into
+            -- card_reports: that table's library_item_id is NOT NULL and
+            -- keyed to admin-published library content, a different thing
+            -- from a student's own shared deck).
+            CREATE TABLE IF NOT EXISTS shared_deck_reports (
+                id              TEXT PRIMARY KEY,
+                shared_deck_id  TEXT NOT NULL,
+                uid             TEXT NOT NULL,
+                reason          TEXT,
+                status          TEXT NOT NULL DEFAULT 'open',
+                created_at      TEXT NOT NULL
+            );
+            CREATE UNIQUE INDEX IF NOT EXISTS idx_shreport_once
+                ON shared_deck_reports(shared_deck_id, uid);
         """)
         # Confidence rating on a flashcard answer (plan L3), added after
         # review_log already shipped — CREATE TABLE IF NOT EXISTS above
