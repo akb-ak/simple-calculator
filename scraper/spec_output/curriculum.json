@@ -270,9 +270,24 @@
           "Practical Skills: Estimating Biological Populations",
           "Practical Skills: Enzyme Kinetics and Rate Measurement"
         ]
+      },
+      {
+        "name": "AS 1",
+        "topics": [
+          "Water, Inorganic Ions and Carbohydrates",
+          "Lipids and Protein Structure",
+          "Nucleic Acids, DNA Replication and Biochemical Tests",
+          "Enzymes: Structure, Action and Applications",
+          "Viruses: Structure and Replication",
+          "Cell Ultrastructure and Membranes",
+          "Microscopy and Cell Study Techniques",
+          "Membrane Transport and Water Potential",
+          "The Cell Cycle, Mitosis and Meiosis",
+          "Tissues and Organs: Ileum and Leaf"
+        ]
       }
     ],
-    "specCoverage": 0.56
+    "specCoverage": 0.71
   },
   {
     "subject": "Biology",
@@ -340,7 +355,7 @@
         ]
       }
     ],
-    "specCoverage": 0.78
+    "specCoverage": 0.85
   },
   {
     "subject": "Business And Communication Systems",

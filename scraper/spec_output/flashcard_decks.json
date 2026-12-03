@@ -105393,5 +105393,667 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Water, Inorganic Ions and Carbohydrates",
+    "cards": [
+      {
+        "front": "Why is water described as a good solvent for biological molecules?",
+        "back": "Its molecules are polar, with a slightly negative oxygen and slightly positive hydrogens, so water molecules can surround and separate charged or polar solutes.",
+        "explanation": "This polarity is also why water forms hydrogen bonds with itself and with other polar molecules."
+      },
+      {
+        "front": "Name three inorganic ions covered in the spec and one biologically important compound each is a component of.",
+        "back": "Any three of: calcium (calcium pectate), magnesium (chlorophyll), iron (haemoglobin), phosphate (ATP, nucleic acids, phospholipids), potassium, nitrate, hydrogencarbonate."
+      },
+      {
+        "front": "Give one role of inorganic ions in osmotic or buffering systems in cells.",
+        "back": "They help maintain the solute concentration (and so the water potential) of cells and body fluids, and contribute to resisting changes in pH."
+      },
+      {
+        "front": "What reaction joins two monosaccharides into a disaccharide, and what reaction breaks a disaccharide back down?",
+        "back": "Condensation reaction joins them, releasing water; hydrolysis breaks the bond, using a water molecule."
+      },
+      {
+        "front": "What bond joins monosaccharides together in di- and polysaccharides?",
+        "back": "The glycosidic bond"
+      },
+      {
+        "front": "Name the two disaccharides named in the spec and the monosaccharides each is made from.",
+        "back": "Maltose (two α-glucose units) and sucrose (glucose and fructose)."
+      },
+      {
+        "front": "Cellulose is a structural polymer of ___, while starch and glycogen are storage polymers of ___.",
+        "back": "β-glucose; α-glucose",
+        "type": "cloze"
+      },
+      {
+        "front": "Explain why cellulose is suited to a structural role while starch is suited to a storage role, given both are polymers of glucose.",
+        "back": "Cellulose is built from β-glucose, giving long, straight chains that cross-link into strong fibres; starch is built from α-glucose, giving coiled or branched chains that pack compactly for storage.",
+        "type": "exam"
+      },
+      {
+        "front": "Which pentose sugars are components of nucleic acids, and which pentose is a component of ATP?",
+        "back": "Ribose and deoxyribose are components of nucleic acids (RNA and DNA respectively); ribose is also the pentose in ATP."
+      },
+      {
+        "front": "Give the molecular formula of glucose, and name the two isomers of glucose named in the spec.",
+        "back": "\\(C_6H_{12}O_6\\); α-glucose and β-glucose."
+      },
+      {
+        "front": "Why can't a human digest cellulose for energy, despite it being made entirely of glucose?",
+        "back": "Humans lack the enzyme needed to hydrolyse the β-glycosidic bonds between β-glucose units, so cellulose passes through undigested as dietary fibre.",
+        "type": "exam"
+      },
+      {
+        "front": "What role does phosphate play in ATP, nucleic acids and phospholipids?",
+        "back": "It is a structural component of each: part of the ATP molecule itself, part of every nucleotide in DNA/RNA, and the 'head' group of a phospholipid."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Lipids and Protein Structure",
+    "cards": [
+      {
+        "front": "What reaction forms a triglyceride from glycerol and fatty acids, and what does hydrolysis of a triglyceride release?",
+        "back": "A condensation reaction forms the triglyceride, releasing water; hydrolysis releases the glycerol and three fatty acids back, using water."
+      },
+      {
+        "front": "What is the structural difference between a saturated and an unsaturated fatty acid?",
+        "back": "A saturated fatty acid's carbon chain has only single bonds between carbons; an unsaturated fatty acid has one or more C=C double bonds."
+      },
+      {
+        "front": "How does a phospholipid's structure differ from a triglyceride's, and why does this matter for membranes?",
+        "back": "A phospholipid has a phosphate head group in place of one fatty acid; this gives it a hydrophilic head and hydrophobic tails, letting phospholipids form the bilayer that makes up cell membranes."
+      },
+      {
+        "front": "Draw the general structure of an amino acid in words: what three groups are attached to the central carbon, besides a hydrogen?",
+        "back": "An amino group (\\(-NH_2\\)), a carboxyl group (\\(-COOH\\)), and a variable side chain (R group)."
+      },
+      {
+        "front": "What bond joins amino acids together in a polypeptide's primary structure?",
+        "back": "The peptide bond",
+        "explanation": "Formed by a condensation reaction between the amino group of one amino acid and the carboxyl group of the next."
+      },
+      {
+        "front": "What type of bond stabilises a protein's secondary structure (α-helix or β-pleated sheet)?",
+        "back": "Hydrogen bonds",
+        "type": "mcq",
+        "options": [
+          "Peptide bonds",
+          "Hydrogen bonds",
+          "Disulfide bonds",
+          "Ionic bonds"
+        ]
+      },
+      {
+        "front": "Name the four types of bond/interaction that fold a polypeptide into its tertiary structure.",
+        "back": "Hydrogen bonds, ionic bonds, disulfide bonds and hydrophobic interactions."
+      },
+      {
+        "front": "What distinguishes a protein's quaternary structure from its tertiary structure?",
+        "back": "Quaternary structure exists only in proteins made of more than one polypeptide chain, describing how those separate chains fit together; tertiary structure is the 3D folding of a single chain."
+      },
+      {
+        "front": "Compare the overall shape and typical function of fibrous and globular proteins, using collagen and an enzyme as examples.",
+        "back": "Fibrous proteins like collagen form long, strong strands suited to structural roles; globular proteins like enzymes fold into compact, roughly spherical shapes suited to specific chemical roles.",
+        "type": "exam"
+      },
+      {
+        "front": "What is a conjugated protein, and name the two examples given in the spec.",
+        "back": "A protein bound to a non-protein prosthetic group; the spec names glycoprotein (bound to a carbohydrate group) and haemoglobin (bound to a haem group)."
+      },
+      {
+        "front": "What is a prion, and what causes it to be disease-causing?",
+        "back": "A prion is a misfolded, disease-causing protein; its secondary structure has changed to a form rich in β-sheets, which is what makes it harmful."
+      },
+      {
+        "front": "Name two prion diseases given in the spec and how prion infection can occur.",
+        "back": "Bovine Spongiform Encephalopathy (BSE) in animals and Creutzfeldt–Jakob Disease (CJD) in humans; infection can occur through eating prion-rich food.",
+        "explanation": "Both are neurodegenerative disorders, along with scrapie in sheep."
+      },
+      {
+        "front": "A mutation changes one amino acid in a long way from an enzyme's active site. Explain why this could still stop the enzyme working.",
+        "back": "Even a distant amino acid change can disrupt the hydrogen, ionic, disulfide or hydrophobic interactions holding the tertiary structure together, changing the overall 3D shape and so the shape of the active site itself.",
+        "type": "exam"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Nucleic Acids, DNA Replication and Biochemical Tests",
+    "cards": [
+      {
+        "front": "What three components make up a single nucleotide?",
+        "back": "A pentose sugar, a nitrogenous base and an inorganic phosphate group.",
+        "explanation": "Nucleotides are the repeating units joined by condensation reactions to build up a nucleic acid chain."
+      },
+      {
+        "front": "Describe the overall helical structure of DNA.",
+        "back": "Two antiparallel polynucleotide chains wound into a double helix, held together by specific base pairing between the two strands."
+      },
+      {
+        "front": "Give two structural differences between DNA and RNA.",
+        "back": "Any two of: DNA is double-stranded, RNA is usually single-stranded; DNA's sugar is deoxyribose, RNA's is ribose; DNA uses thymine, RNA uses uracil in its place."
+      },
+      {
+        "front": "Why is DNA replication described as 'semi-conservative'?",
+        "back": "Each new DNA molecule is made of one original (conserved) strand and one newly synthesised strand, rather than being entirely new or entirely old."
+      },
+      {
+        "front": "Outline the steps of DNA replication, naming the key enzymes involved.",
+        "back": "DNA helicase opens the double helix; DNA polymerase then synthesises a new complementary strand alongside each original strand, forming two identical double helices.",
+        "type": "worked",
+        "steps": [
+          "DNA helicase unwinds and separates the two strands of the double helix.",
+          "Each separated strand acts as a template.",
+          "DNA polymerase builds a new complementary strand against each template strand, following the base-pairing rules.",
+          "The result is two DNA molecules, each with one original strand and one new strand (semi-conservative replication)."
+        ]
+      },
+      {
+        "front": "What did the Meselson–Stahl experiment demonstrate about DNA replication?",
+        "back": "Using heavy nitrogen (\\(^{15}N\\)) to label DNA and tracking its density over generations, it provided direct evidence that replication is semi-conservative rather than conservative or dispersive."
+      },
+      {
+        "front": "Which biochemical test would you use to detect a non-reducing sugar such as sucrose, and what colour change confirms a positive result?",
+        "back": "The sugar must first be hydrolysed (boiled with dilute acid, then neutralised), then tested with Benedict's reagent, which turns from blue to a brick-red precipitate if a reducing sugar is now present."
+      },
+      {
+        "front": "What result does a positive iodine test give, and what does it test for?",
+        "back": "It tests for starch; the iodine solution turns from browny-orange to blue-black if starch is present."
+      },
+      {
+        "front": "What colour change indicates a positive Biuret test, and what does it test for?",
+        "back": "It tests for protein (specifically the peptide bond); the solution turns from blue to purple/lilac if protein is present."
+      },
+      {
+        "front": "In paper chromatography used to identify amino acids, what is an Rf value and how is it calculated?",
+        "back": "The retardation factor, Rf, is the distance a spot travels divided by the distance the solvent front travels, measured from the same starting point.",
+        "type": "worked",
+        "steps": [
+          "Measure the distance travelled by the amino acid spot from the origin (baseline).",
+          "Measure the distance travelled by the solvent front from the same origin.",
+          "Divide the spot's distance by the solvent front's distance: \\(R_f = \\frac{\\text{distance moved by spot}}{\\text{distance moved by solvent front}}\\)."
+        ]
+      },
+      {
+        "front": "Why is a unique Rf value useful for identifying an unknown amino acid in a mixture?",
+        "back": "A given amino acid travels a consistent, characteristic distance relative to the solvent front under fixed conditions, so its Rf value can be compared against known reference values to identify it.",
+        "type": "exam"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Enzymes: Structure, Action and Applications",
+    "cards": [
+      {
+        "front": "What is the active site of an enzyme, and what does enzyme specificity mean?",
+        "back": "The active site is the region of the enzyme with a shape complementary to its substrate; specificity means an enzyme's active site shape only fits one substrate (or a small group of similar ones).",
+        "explanation": "Specificity comes from the enzyme's tertiary structure, so anything that changes that shape can change or destroy specificity."
+      },
+      {
+        "front": "What is the difference between a cofactor and a coenzyme?",
+        "back": "A cofactor is any non-protein substance (often a metal ion) needed for an enzyme to function; a coenzyme is specifically an organic cofactor, often derived from a vitamin."
+      },
+      {
+        "front": "How does an enzyme speed up a reaction, in terms of activation energy?",
+        "back": "It lowers the activation energy needed for the reaction, by forming an enzyme-substrate complex that stabilises the transition state."
+      },
+      {
+        "front": "Compare the lock-and-key hypothesis and the induced-fit hypothesis of enzyme action.",
+        "back": "Lock-and-key assumes the active site's shape is already a perfect, rigid fit for the substrate; induced-fit proposes the active site changes shape slightly as the substrate binds, moulding around it for a closer fit.",
+        "type": "exam"
+      },
+      {
+        "front": "Describe how increasing temperature affects enzyme activity, up to and then past its optimum.",
+        "back": "Activity rises as temperature increases (more frequent, higher-energy collisions), up to an optimum; beyond that, rising temperature denatures the enzyme's tertiary structure, and activity falls rapidly."
+      },
+      {
+        "front": "What is the difference between competitive and non-competitive enzyme inhibition?",
+        "back": "A competitive inhibitor has a shape similar to the substrate and binds directly to the active site, so its effect can be reduced by increasing substrate concentration; a non-competitive inhibitor binds elsewhere on the enzyme, changing the active site's shape, and increasing substrate concentration does not reduce its effect."
+      },
+      {
+        "front": "Give an example from the spec of an enzyme used as a biomarker of disease, and explain how.",
+        "back": "Elastase released by white blood cells during respiratory infection hydrolyses elastin in the lung, reducing lung function; detecting elastase in a sample such as sputum can indicate this disease process."
+      },
+      {
+        "front": "What is an active site-directed inhibitor, and why is this useful as a therapeutic drug?",
+        "back": "A drug molecule that binds to the active site of an enzyme involved in a disease process, blocking its action; it is useful because it can specifically switch off that one harmful enzyme activity."
+      },
+      {
+        "front": "What does 'immobilising' an enzyme mean, and give one method named in the spec.",
+        "back": "Physically or chemically securing enzymes onto or inside an insoluble support material, such as fibres, gels or plastic beads, so they stay in place rather than mixing freely with the reaction mixture."
+      },
+      {
+        "front": "Give two benefits of immobilising an enzyme, and one drawback.",
+        "back": "Benefits: increased enzyme stability, and enabling continuous flow processes with enzyme-free products. Drawback: reduced activity, because some active sites become inaccessible once immobilised."
+      },
+      {
+        "front": "How does a diagnostic reagent strip, such as a glucose monitoring strip, use enzymes?",
+        "back": "It uses an immobilised enzyme (or inhibitor) as a biosensor: the enzyme reacts specifically with the target substance, producing a detectable signal such as a colour change."
+      },
+      {
+        "front": "In a practical investigating the effect of temperature on enzyme activity, name two variables that must be controlled.",
+        "back": "Any two of: substrate concentration, enzyme concentration, pH, or reaction volume."
+      },
+      {
+        "front": "How could a colorimeter be used to follow the course of a starch–amylase catalysed reaction?",
+        "back": "By sampling the reaction mixture at intervals, adding iodine solution, and measuring the absorbance (colour intensity) of the blue-black starch-iodine complex, which falls as the amylase breaks down the starch over time."
+      },
+      {
+        "front": "Enzymes lower the ___ needed for a reaction to occur, by forming an enzyme-substrate complex.",
+        "back": "activation energy",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Viruses: Structure and Replication",
+    "cards": [
+      {
+        "front": "Describe the basic structure of a bacteriophage.",
+        "back": "DNA bounded by a protein coat.",
+        "explanation": "This simple structure is why a phage can only reproduce by hijacking a host bacterium's machinery, rather than dividing on its own."
+      },
+      {
+        "front": "Describe the structure of HIV, including why it is called a retrovirus.",
+        "back": "RNA bounded by a protein coat and a lipid bilayer containing glycoprotein; it is a retrovirus because it contains reverse transcriptase, an enzyme that uses its RNA to synthesise viral DNA."
+      },
+      {
+        "front": "What does reverse transcriptase do in HIV's life cycle?",
+        "back": "It synthesises viral DNA using the virus's RNA as a template, the reverse of the usual DNA-to-RNA direction."
+      },
+      {
+        "front": "How does a phage replicate, and what happens to the host bacterium as a result?",
+        "back": "It invades a bacterium and replicates inside it, destroying the bacterial cell in the process."
+      },
+      {
+        "front": "Which type of cell does HIV invade, and what is the consequence for the immune system?",
+        "back": "HIV invades helper T-cells (a type of lymphocyte), weakening the immune system as these cells are destroyed."
+      },
+      {
+        "front": "Give one structural feature HIV has that a bacteriophage lacks.",
+        "back": "A lipid bilayer envelope containing glycoprotein."
+      },
+      {
+        "front": "Why can a virus not be classified as a prokaryotic or eukaryotic cell?",
+        "back": "It has no cellular structure of its own (no cytoplasm, ribosomes or independent metabolism) and can only replicate by invading and hijacking a host cell.",
+        "type": "exam"
+      },
+      {
+        "front": "A ___ virus uses an enzyme called reverse transcriptase to make DNA from its RNA genome.",
+        "back": "retrovirus",
+        "type": "cloze"
+      },
+      {
+        "front": "Both phages and HIV are bounded by a protein coat. What key structural feature of HIV is a phage missing?",
+        "back": "A lipid bilayer envelope",
+        "type": "mcq",
+        "options": [
+          "A protein coat",
+          "DNA",
+          "A lipid bilayer envelope",
+          "Ribosomes"
+        ]
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Cell Ultrastructure and Membranes",
+    "cards": [
+      {
+        "front": "List three features a prokaryotic cell possesses, and three it lacks, compared with a eukaryotic cell.",
+        "back": "Possesses: naked circular DNA, small ribosomes, a cell wall (also possibly plasmids). Lacks: a nucleus, mitochondria and endoplasmic reticulum.",
+        "explanation": "Bacteria are prokaryotes, which is why antibiotics can target their ribosomes or cell walls without harming our (eukaryotic) cells."
+      },
+      {
+        "front": "What does the 'fluid mosaic model' describe?",
+        "back": "The structure of a cell membrane as a phospholipid bilayer with proteins (intrinsic and extrinsic) embedded within and across it, able to move laterally within the fluid layer."
+      },
+      {
+        "front": "Name four functions of membrane proteins/glycoproteins listed in the spec.",
+        "back": "Any four of: acting as carriers, forming hydrophilic channels, acting as enzymes, acting as receptors, acting as antigens, or providing recognition features."
+      },
+      {
+        "front": "Cholesterol sits within the phospholipid bilayer of an animal cell's membrane, where it contributes to membrane ___.",
+        "back": "stability",
+        "type": "cloze"
+      },
+      {
+        "front": "What are the three main parts of a mitochondrion, and the function associated with each?",
+        "back": "The envelope (a double membrane controlling entry/exit), the cristae (folded inner membrane providing surface area for aerobic respiration enzymes), and the matrix (fluid interior containing enzymes and DNA)."
+      },
+      {
+        "front": "Name the four structural components of a chloroplast listed in the spec, besides its envelope.",
+        "back": "Lamellae, thylakoids, grana, stroma (also lipid droplets and starch grains)."
+      },
+      {
+        "front": "What is the key structural difference between rough and smooth endoplasmic reticulum?",
+        "back": "Rough endoplasmic reticulum has ribosomes attached to its surface; smooth endoplasmic reticulum does not."
+      },
+      {
+        "front": "What is the function of the Golgi apparatus?",
+        "back": "It processes, packages and modifies proteins and lipids received from the endoplasmic reticulum, often into vesicles for transport or secretion."
+      },
+      {
+        "front": "What role do microtubules (centrioles and the spindle) play in a cell?",
+        "back": "They form part of the cytoskeleton, enabling the movement of structures within the cell, including the separation of chromosomes during cell division."
+      },
+      {
+        "front": "Where is the nucleolus located, and what is it the site of?",
+        "back": "Within the nucleus; it is the location of the DNA that codes for ribosomal RNA."
+      },
+      {
+        "front": "How does a plant cell's structure differ from an animal cell's?",
+        "back": "A plant cell has an extracellular cellulose cell wall, chloroplasts, and a large permanent vacuole bounded by a tonoplast membrane, which an animal cell lacks; an animal cell instead possesses centrioles."
+      },
+      {
+        "front": "What is a fungal cell's cell wall made of, and how does this differ from a plant cell wall?",
+        "back": "Fungal cell walls are made of chitin, whereas plant cell walls are made of cellulose."
+      },
+      {
+        "front": "What is plasmodesmata, and what is its function?",
+        "back": "Cytoplasmic connections that pass through gaps in adjacent plant cell walls, acting as cell-to-cell junctions that allow substances to move directly between neighbouring plant cells."
+      },
+      {
+        "front": "What is the 'middle lamella' between neighbouring plant cell walls made of, and what does it do?",
+        "back": "Calcium pectate, a sticky material that adheres neighbouring cell walls together."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Microscopy and Cell Study Techniques",
+    "cards": [
+      {
+        "front": "What is the difference between magnification and resolution in microscopy?",
+        "back": "Magnification is how many times larger an image appears than the real object; resolution is the ability to distinguish two points that are close together as separate, rather than one blurred point.",
+        "explanation": "A highly magnified image with poor resolution just shows a bigger blur, not more detail."
+      },
+      {
+        "front": "Why does an electron microscope allow much higher resolution than a light microscope?",
+        "back": "It uses a beam of electrons, which has a much shorter wavelength than visible light, allowing finer detail to be resolved."
+      },
+      {
+        "front": "What is the difference between a transmission electron microscope (TEM) and a scanning electron microscope (SEM)?",
+        "back": "A TEM passes electrons through a thin specimen to produce a detailed 2D internal image; an SEM scans electrons across a specimen's surface to produce a 3D-looking surface image."
+      },
+      {
+        "front": "What is the purpose of homogenisation and centrifugation of cells in a practical investigation?",
+        "back": "Homogenisation breaks cells open to release their contents; centrifugation then separates the organelles by size and density, allowing them to be studied or extracted individually."
+      },
+      {
+        "front": "Give one reason a tissue sample might be stained, such as with iodine or methylene blue, before viewing under a microscope.",
+        "back": "Staining increases the contrast between different cell structures, making them easier to see and identify under the microscope."
+      },
+      {
+        "front": "State the formula linking magnification, image size and actual (real) size.",
+        "back": "\\(\\text{Magnification} = \\frac{\\text{image size}}{\\text{actual size}}\\)"
+      },
+      {
+        "front": "A cell structure measures 50mm in a photomicrograph. The scale bar shows 10mm represents 2μm in real life. Calculate the real size of the structure.",
+        "back": "10μm",
+        "type": "worked",
+        "steps": [
+          "Find the magnification from the scale bar: 10mm represents 2μm, so magnification = 10mm ÷ 2μm = 10000μm ÷ 2μm = 5000×.",
+          "Rearrange the magnification formula to find actual size: \\(\\text{actual size} = \\frac{\\text{image size}}{\\text{magnification}}\\).",
+          "Convert the image size to the same units: 50mm = 50000μm.",
+          "Actual size = 50000μm ÷ 5000 = 10μm."
+        ]
+      },
+      {
+        "front": "What is a graticule and a stage micrometer used together for?",
+        "back": "Measuring the actual length of a cell or structure under the microscope: the stage micrometer (a scale slide of known length) is used to calibrate the eyepiece graticule's scale divisions at a given magnification."
+      },
+      {
+        "front": "Why is it important to calculate the true (actual) size of a structure from a micrograph, rather than just measuring the image?",
+        "back": "The image has been magnified by a known factor, so measuring the image alone would overstate the structure's real size; dividing by the magnification gives its true dimensions.",
+        "type": "exam"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Membrane Transport and Water Potential",
+    "cards": [
+      {
+        "front": "What is the difference between simple diffusion and facilitated diffusion?",
+        "back": "Simple diffusion is the movement of particles directly through the phospholipid bilayer, down a concentration gradient, with no protein involved; facilitated diffusion also moves down a concentration gradient but requires membrane proteins (channels or carriers) to let specific particles through."
+      },
+      {
+        "front": "What distinguishes active transport from facilitated diffusion?",
+        "back": "Active transport uses membrane carrier proteins and requires energy (usually from ATP) to move substances against their concentration gradient; facilitated diffusion needs no energy and only moves substances down their gradient."
+      },
+      {
+        "front": "What is the difference between endocytosis and exocytosis?",
+        "back": "Endocytosis is the cell taking in material by folding its membrane around it to form a vesicle inside the cell; exocytosis is the reverse, a vesicle fusing with the membrane to release its contents outside the cell."
+      },
+      {
+        "front": "What is the difference between phagocytosis and pinocytosis, as types of endocytosis?",
+        "back": "Phagocytosis engulfs solid material; pinocytosis engulfs liquid/dissolved material."
+      },
+      {
+        "front": "What happens to an animal cell placed in a very dilute (hypotonic) solution, and what is this called?",
+        "back": "Water moves into the cell by osmosis, causing it to swell and potentially burst; this is called lysis."
+      },
+      {
+        "front": "What is crenation, and when does it occur in an animal cell?",
+        "back": "The shrinking and shrivelling of an animal cell's surface, occurring when the cell is placed in a concentrated (hypertonic) solution and loses water by osmosis."
+      },
+      {
+        "front": "Describe what happens to a plant cell placed in a concentrated solution, using the terms turgor, incipient plasmolysis and plasmolysis.",
+        "back": "A fully turgid cell (maximum water content, pressing against its cell wall) loses water as the solution outside becomes more concentrated; at incipient plasmolysis the cell membrane just begins to pull away from the wall; with further water loss, plasmolysis occurs, where the membrane clearly separates from the wall."
+      },
+      {
+        "front": "State the equation relating a cell's water potential to its solute potential and pressure potential.",
+        "back": "\\(\\psi_{cell} = \\psi_s + \\psi_p\\)",
+        "explanation": "ψs (solute potential) is always negative or zero; ψp (pressure potential) is usually positive in a turgid plant cell, pushing back against the cell wall."
+      },
+      {
+        "front": "A plant cell has a solute potential of -800 kPa and a pressure potential of +300 kPa. Calculate its water potential.",
+        "back": "-500 kPa",
+        "type": "worked",
+        "steps": [
+          "Use \\(\\psi_{cell} = \\psi_s + \\psi_p\\).",
+          "\\(\\psi_{cell} = -800 + 300\\).",
+          "\\(\\psi_{cell} = -500\\text{ kPa}\\)."
+        ]
+      },
+      {
+        "front": "At 50% plasmolysis, what is the average pressure potential of the cells, and why?",
+        "back": "Zero, because at that point the cell membrane has just pulled away from the cell wall, so the wall is no longer exerting any inward pressure on the cell contents."
+      },
+      {
+        "front": "In the potato (weighing) method for measuring average water potential of plant tissue, what is actually measured and plotted?",
+        "back": "The percentage change in mass of tissue samples after immersion in a range of solute-potential solutions, plotted against the solute potential of the immersing solution; the water potential of the solution at which there is no change in mass equals the tissue's water potential."
+      },
+      {
+        "front": "Why does movement of fat-soluble substances and water through a membrane not need a channel protein?",
+        "back": "They can pass directly through the phospholipid bilayer itself; water is small enough and fat-soluble substances are compatible with the bilayer's hydrophobic interior."
+      },
+      {
+        "front": "Why must water-soluble substances use protein channels to cross a membrane?",
+        "back": "The membrane's phospholipid bilayer has a hydrophobic interior that repels water-soluble (polar or charged) substances, so they need a hydrophilic protein channel to pass through.",
+        "type": "exam"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "The Cell Cycle, Mitosis and Meiosis",
+    "cards": [
+      {
+        "front": "Name the three stages of interphase, in order.",
+        "back": "G1, S and G2.",
+        "explanation": "Despite its name, interphase is when a cell spends most of its time and is metabolically very active, not 'resting' between divisions."
+      },
+      {
+        "front": "What happens to DNA during the S phase of interphase?",
+        "back": "It is replicated (copied)."
+      },
+      {
+        "front": "Why are the G1 and G2 gap phases more than just 'time delays'?",
+        "back": "They give the cell time to monitor its internal and external environment and check conditions are ready before committing to the S phase (G1) and M phase (G2)."
+      },
+      {
+        "front": "What is the G0 state, and when might a cell enter it?",
+        "back": "A resting state outside the active cell cycle; a cell can enter G0 from G1, for example under unfavourable conditions, and may remain there for days, weeks or years."
+      },
+      {
+        "front": "How is cancer linked to the cell cycle's control points?",
+        "back": "Loss of control at the checkpoints that normally regulate progress through the cell cycle allows cells to divide uncontrollably, which is a basis of cancer."
+      },
+      {
+        "front": "Name the four stages of mitosis in order, and what mitosis's significance is.",
+        "back": "Prophase, metaphase, anaphase and telophase; mitosis maintains genetic constancy, producing two genetically identical daughter cells."
+      },
+      {
+        "front": "What happens to the chromosomes during anaphase of mitosis?",
+        "back": "The sister chromatids separate and are pulled to opposite poles of the cell by the spindle."
+      },
+      {
+        "front": "Give an example of a mitotic poison and explain how it works as an anticancer drug.",
+        "back": "Vincristine inhibits microtubule formation, preventing the spindle from forming properly and so stopping mitosis in rapidly dividing cancer cells."
+      },
+      {
+        "front": "What is an antimetabolite, and give the example named in the spec?",
+        "back": "A drug that acts as an S-phase inhibitor, preventing DNA synthesis; the spec names 5'Fluorouracil."
+      },
+      {
+        "front": "What is the difference between a haploid and a diploid cell?",
+        "back": "A haploid cell has one set of non-homologous chromosomes; a diploid cell has two sets of homologous chromosomes (one set from each parent)."
+      },
+      {
+        "front": "What is meiosis's biological significance?",
+        "back": "It produces haploid cells (gametes) and generates genetic variation among offspring."
+      },
+      {
+        "front": "Name the four main stages of meiosis I, and state what unique event occurs during prophase I that creates genetic variation.",
+        "back": "Prophase I, metaphase I, anaphase I and telophase I; during prophase I, chiasma formation (crossing-over) between homologous chromosomes recombines genes, a source of genetic variation."
+      },
+      {
+        "front": "Besides crossing-over, what second process during meiosis creates genetic variation, and when does it occur?",
+        "back": "Independent assortment: the random alignment of homologous chromosome pairs on the spindle during metaphase I, which determines which chromosome of each pair ends up in which daughter cell.",
+        "type": "exam"
+      },
+      {
+        "front": "How many sets of chromosomes does a human somatic cell have, and what is this shown by?",
+        "back": "Two sets (diploid), shown by a human karyotype displaying the chromosomes in homologous pairs."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 1",
+    "topic": "Tissues and Organs: Ileum and Leaf",
+    "cards": [
+      {
+        "front": "What is the difference between a tissue and an organ?",
+        "back": "A tissue is an amalgamation of cells that all perform the same function; an organ is a body part composed of several different tissues grouped together to perform an overall function.",
+        "explanation": "This is why an organ like the ileum needs several different tissue types working together, each contributing a different job to the organ's overall function."
+      },
+      {
+        "front": "List the tissue layers of the ileum, from the inside (lumen) outward.",
+        "back": "Mucosa, muscularis mucosa, submucosa, muscularis externa and serosa."
+      },
+      {
+        "front": "How do villi and microvilli each increase the ileum's capacity for absorption?",
+        "back": "Villi are finger-like projections of the mucosa that increase its surface area; microvilli are smaller projections on the columnar epithelial cells covering each villus, increasing surface area further still."
+      },
+      {
+        "front": "What is the function of goblet cells in the ileum's mucosa?",
+        "back": "They secrete mucus."
+      },
+      {
+        "front": "What are the crypts of Lieberkühn, and what is the function of their Paneth cells?",
+        "back": "Pits between the villi in the ileum's mucosa; Paneth cells there have an antimicrobial function, protecting the actively dividing stem cells at the base of the crypts."
+      },
+      {
+        "front": "Where are the products of digestion absorbed into after crossing the ileum's epithelium — and which products go where?",
+        "back": "Amino acids and monosaccharides are absorbed into blood capillaries; fats are absorbed into lacteals (lymphatic vessels)."
+      },
+      {
+        "front": "Why does the ileum's absorptive epithelium contain numerous mitochondria?",
+        "back": "Absorption relies partly on active transport, which requires ATP, so the cells need a high density of mitochondria to supply that energy.",
+        "type": "exam"
+      },
+      {
+        "front": "What is the role of the muscularis mucosa in the ileum?",
+        "back": "It moves the villi, improving their contact with the products of digestion."
+      },
+      {
+        "front": "What is the role of the muscularis externa, and what movement does it produce to move food along the gut?",
+        "back": "It produces pendular movements and local constrictions that churn food, and peristalsis, which moves food along the gut."
+      },
+      {
+        "front": "List the tissue layers of a mesophytic leaf, from the upper surface downward.",
+        "back": "Upper epidermis, palisade mesophyll, spongy mesophyll (with xylem and phloem running through as veins), and lower epidermis, with stomata mostly in the lower epidermis."
+      },
+      {
+        "front": "Why is the palisade mesophyll positioned at the top of the leaf, and how is it adapted for photosynthesis?",
+        "back": "It is closest to the light; its cells are packed tightly together with chloroplasts distributed to maximise light absorption."
+      },
+      {
+        "front": "How is the spongy mesophyll's structure adapted to its function?",
+        "back": "Its cells are loosely arranged, creating air spaces that facilitate the diffusion of carbon dioxide and oxygen to and from the palisade cells."
+      },
+      {
+        "front": "What is the role of xylem and phloem within a leaf's vascular bundles (veins)?",
+        "back": "Xylem supplies the leaf with water and inorganic ions; phloem translocates sugars produced by photosynthesis away from the leaf."
+      },
+      {
+        "front": "Why do both the upper and lower epidermis of a leaf have a waxy cuticle?",
+        "back": "To reduce water loss from the leaf's surface by evaporation."
+      },
+      {
+        "front": "What is the role of stomata and their surrounding guard cells, and why do they close at night?",
+        "back": "Stomata allow gas exchange for photosynthesis and respiration; their guard cells control their opening, and they close at night to reduce transpirational water loss when photosynthesis (and so the need for CO2) has stopped."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]

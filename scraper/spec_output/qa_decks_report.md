@@ -2,12 +2,12 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 687/20801 (3.3%) are cloze/mcq/exam/worked rather than basic. Explanations: 1124/20801 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 708/20925 (3.4%) are cloze/mcq/exam/worked rather than basic. Explanations: 1135/20925 (5.4%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
 | 🟡 | A-level | Art And Design | 16/19 | 192 | 82% <sub>(7 task lines excl.)</sub> |
-| 🟡 | A-level | Biology | 47/47 | 537 | 56% <sub>(3 task lines excl.)</sub> |
+| 🟢 | A-level | Biology | 57/57 | 661 | 71% <sub>(3 task lines excl.)</sub> |
 | 🟢 | A-level | Business Studies | 57/57 | 656 | 89% |
 | 🟡 | A-level | Chemistry | 42/42 | 543 | 69% |
 | 🟢 | A-level | Digital Technology | 19/19 | 202 | 92% <sub>(1 task lines excl.)</sub> |
