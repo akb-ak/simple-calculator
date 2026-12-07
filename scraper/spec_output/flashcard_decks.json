@@ -106308,5 +106308,590 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Surface Area to Volume Ratio and Exchange Surfaces",
+    "cards": [
+      {
+        "front": "Why does surface area affect the rate of exchange of materials with the environment?",
+        "back": "Surface area is the total number of cells in direct contact with the surrounding environment, so a larger surface area allows more exchange to happen at once."
+      },
+      {
+        "front": "Why does an organism's volume influence its demand for metabolites?",
+        "back": "Volume is the total three-dimensional space occupied by metabolically active tissue, and the more metabolically active tissue there is, the more oxygen and nutrients it needs supplied."
+      },
+      {
+        "front": "As an organism's size increases, how does its surface area to volume ratio change, and why?",
+        "back": "Surface area increases less than volume does as size increases, because volume grows with the cube of linear size while surface area only grows with the square, so many cells end up not in direct contact with the surrounding environment."
+      },
+      {
+        "front": "Which has the larger surface area to volume ratio: a large animal or a small animal?",
+        "back": "A small animal, because its volume is proportionally smaller relative to its surface area than a large animal's."
+      },
+      {
+        "front": "Name four features that help an exchange surface carry out efficient diffusion.",
+        "back": "A large surface area, a thin separating surface (short diffusion path), steep concentration gradients, and (in many cases) a good blood or air supply to maintain those gradients."
+      },
+      {
+        "front": "Name a method used to increase an exchange surface's surface area, and give one example.",
+        "back": "Folding or projections of the surface, for example microvilli on the ileum's epithelium, alveoli in the lungs, or root hairs."
+      },
+      {
+        "front": "Give four examples of exchange surfaces named in the spec.",
+        "back": "Leaf mesophyll, root hairs, capillaries (and alveoli, red blood cells)."
+      },
+      {
+        "front": "Why does a red blood cell count as an exchange surface?",
+        "back": "Its biconcave shape gives it a large surface area relative to its volume and a thin membrane, both of which speed up the diffusion of oxygen into and out of it."
+      },
+      {
+        "front": "Define mass transport, and explain why larger organisms need it.",
+        "back": "Mass transport is the bulk movement of substances through a system (not by diffusion alone). Larger organisms need it because diffusion alone is too slow to supply all their cells once the diffusion path from the exchange surface becomes too long.",
+        "explanation": "This is the direct consequence of surface area to volume ratio falling as size increases: diffusion can only work over very short distances."
+      },
+      {
+        "front": "Give three examples of mass transport systems named in the spec.",
+        "back": "Water transport in xylem, translocation in phloem, and circulation and ventilation in a mammal."
+      },
+      {
+        "front": "A ___ separating surface and a short diffusion path both speed up exchange at a membrane.",
+        "back": "thin",
+        "type": "cloze"
+      },
+      {
+        "front": "Which of these is NOT a feature that improves an exchange surface's efficiency?",
+        "back": "A thick separating surface",
+        "type": "mcq",
+        "options": [
+          "A large surface area",
+          "A thin separating surface",
+          "A thick separating surface",
+          "A steep concentration gradient"
+        ]
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Gas Exchange in Plants and Mammals",
+    "cards": [
+      {
+        "front": "State Fick's law in terms of the factors affecting the rate of gas exchange.",
+        "back": "Rate of diffusion is proportional to (surface area \\(\\times\\) concentration difference) divided by the length of the diffusion path."
+      },
+      {
+        "front": "How does the mesophyll of a leaf provide a large, moist surface for gas exchange?",
+        "back": "Its cells have thin, moist cell walls exposed to a large internal air space system, giving a large surface area in contact with the air inside the leaf."
+      },
+      {
+        "front": "Explain the net gas exchange of a leaf at midday compared with at night.",
+        "back": "At midday, photosynthesis exceeds respiration, so there is net CO2 uptake and net O2 release. At night, with no photosynthesis, only respiration occurs, so there is net O2 uptake and net CO2 release.",
+        "explanation": "The point at which photosynthesis and respiration exactly balance, so there is no net gas exchange, is called the compensation point."
+      },
+      {
+        "front": "What is the compensation point in a plant?",
+        "back": "The light intensity at which the rate of photosynthesis exactly equals the rate of respiration, so there is no net exchange of O2 or CO2 with the atmosphere."
+      },
+      {
+        "front": "How do open stomata during the day help gas exchange in a leaf?",
+        "back": "They create air spaces connected to the spongy mesophyll, shortening the diffusion path and facilitating CO2 uptake for photosynthesis."
+      },
+      {
+        "front": "List the parts of the respiratory tree in a mammal, from the trachea to the exchange surface.",
+        "back": "Trachea, bronchi, bronchioles, alveolar ducts, alveoli."
+      },
+      {
+        "front": "Describe the mechanism of inspiration in a mammal.",
+        "back": "The diaphragm contracts and flattens, the external intercostal muscles contract to raise the ribcage; both increase thoracic volume, lowering pressure inside the lungs below atmospheric pressure, so air flows in."
+      },
+      {
+        "front": "Name four effects of smoking on the mammalian gas exchange system.",
+        "back": "Cilia damage (so mucus is not cleared), bronchitis, emphysema, and lung cancer."
+      },
+      {
+        "front": "Explain why alveoli provide an efficient gas exchange surface.",
+        "back": "They have a large surface area, a thin wall (simple squamous epithelium next to a capillary's simple squamous endothelium), a moist surface, a surfactant layer reducing surface tension, and a rich capillary blood supply maintaining diffusion gradients.",
+        "type": "exam",
+        "explanation": "An exam answer should name several of these features together, since a one-word answer rarely gets full marks on a 'describe the features' question."
+      },
+      {
+        "front": "What is the role of surfactant in the alveoli?",
+        "back": "It reduces the surface tension of the moisture layer lining the alveoli, stopping them from collapsing and sticking together."
+      },
+      {
+        "front": "In the respirometer method, what does the apparatus measure when KOH is present versus absent?",
+        "back": "With KOH present (which absorbs CO2), the apparatus measures O2 consumption alone. With no KOH present, it measures the net difference between CO2 production and O2 consumption, from which CO2 production can be calculated.",
+        "type": "worked",
+        "steps": [
+          "With KOH: CO2 produced is absorbed, so any volume change measured is due to O2 consumption only.",
+          "Without KOH: the volume change measured is (O2 consumed) minus (CO2 produced), since CO2 is not absorbed.",
+          "Subtract the two readings to isolate CO2 production: CO2 produced = O2 consumed - (net change without KOH)."
+        ]
+      },
+      {
+        "front": "A respirometer measures O2 consumption directly only when ___ is present to absorb the CO2 produced.",
+        "back": "KOH",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Plant Transport and Transpiration",
+    "cards": [
+      {
+        "front": "Name the plant tissues involved in water and ion transport.",
+        "back": "Epidermis, endodermis, xylem (protoxylem and metaxylem) vessels, and phloem tissue (sieve-tube elements and companion cells)."
+      },
+      {
+        "front": "How does water move into a root hair cell, and how do mineral ions move in?",
+        "back": "Water moves in by osmosis, down a water potential gradient; mineral ions move in by active transport, against their concentration gradient, using ATP."
+      },
+      {
+        "front": "Compare the apoplast and symplast pathways for water movement through a plant.",
+        "back": "The apoplast pathway moves water through the cellulose cell walls and spaces between cells; the symplast pathway moves water through the cytoplasm of connected cells (protoplasts), via channels called plasmodesmata."
+      },
+      {
+        "front": "What role does the endodermis play in water transport into the stele?",
+        "back": "Its Casparian strip blocks the apoplast pathway, forcing water to cross into the symplast pathway before it can enter the stele - allowing the plant to control which substances reach the xylem.",
+        "explanation": "This is why the endodermis is sometimes described as a checkpoint: it is the one layer where every apoplast-pathway water molecule must switch into a cell."
+      },
+      {
+        "front": "What is the main route of transpiration from a leaf, and what is the minor alternative route?",
+        "back": "The main route is through the stomata; a minor alternative route is through the waxy cuticle."
+      },
+      {
+        "front": "Name two internal and two external factors affecting the rate of transpiration.",
+        "back": "Internal: leaf surface area, stomatal density, cuticle thickness. External: light intensity (affects stomatal aperture), air currents, temperature, humidity, soil water availability."
+      },
+      {
+        "front": "Explain the cohesion-tension theory of water movement up the xylem.",
+        "back": "Transpiration from leaf cells creates a negative pressure (tension) in the leaf xylem. Water molecules are cohesive (hydrogen-bonded to each other) and adhesive (attracted to the xylem walls), so this tension pulls a continuous column of water up the xylem as the transpiration stream.",
+        "type": "exam",
+        "explanation": "A full exam answer links tension at the top (from transpiration) to cohesion pulling the whole water column, since a question will often ask you to explain the mechanism, not just name it."
+      },
+      {
+        "front": "What is the root pressure hypothesis?",
+        "back": "The idea that active transport of ions into the root xylem lowers its water potential, drawing water in by osmosis and generating a positive pressure that can push water a short way up the stem - a secondary mechanism alongside cohesion-tension."
+      },
+      {
+        "front": "What two features show that translocation of organic solutes through phloem requires energy, not simple diffusion?",
+        "back": "It involves energy expenditure (active loading of sucrose into the phloem) and two-way flow (solutes can move up or down the plant depending on where sources and sinks are), neither of which diffusion alone could explain."
+      },
+      {
+        "front": "List three structural adaptations of xerophytes (plants adapted to dry conditions).",
+        "back": "Any three of: reduced surface area, leaf curvature, cuticular thickening, hairs, sunken stomata, succulent tissue, deep roots, spines."
+      },
+      {
+        "front": "What two hydrophytic adaptations help a water plant exchange gases?",
+        "back": "Stomata mainly on the upper surface of the leaf (since the lower surface is in water), and a prominent air space system called aerenchyma for internal gas transport and buoyancy."
+      },
+      {
+        "front": "A xerophyte with sunken ___ traps a layer of still, humid air next to the leaf surface, reducing water loss.",
+        "back": "stomata",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "The Circulatory System and Blood",
+    "cards": [
+      {
+        "front": "What is meant by 'double circulation' in a mammal?",
+        "back": "Blood passes through the heart twice on each complete circuit of the body: once to the lungs (pulmonary circulation) and once to the rest of the body (systemic circulation)."
+      },
+      {
+        "front": "Compare the histological structure of arteries and veins.",
+        "back": "Both have squamous endothelium, smooth muscle and elastic/fibrous tissue, but arteries have more elastic fibres and smooth muscle to withstand and regulate high pressure, while veins have more fibrous tissue and valves, with a larger lumen, since they carry blood at low pressure back to the heart."
+      },
+      {
+        "front": "Why do arteries contain numerous elastic fibres?",
+        "back": "They allow the artery wall to stretch (distend) as a pulse of blood passes, then recoil, which smooths out the pulsing flow from the heart into a steadier flow."
+      },
+      {
+        "front": "What do atherosclerosis and atheroma refer to?",
+        "back": "Atheroma is fatty plaque building up within an artery wall; atherosclerosis is the hardening and narrowing of the artery that results, raising the risk of blockage."
+      },
+      {
+        "front": "Why are capillary walls only one cell thick (squamous endothelium)?",
+        "back": "A thin wall keeps the diffusion path for exchange with surrounding tissue as short as possible."
+      },
+      {
+        "front": "Name the main structures of the mammalian heart listed in the spec.",
+        "back": "Atria, ventricles, septa, AV-valves (tricuspid and bicuspid), chordae tendinae, and papillary muscles."
+      },
+      {
+        "front": "Name the three phases of the cardiac cycle in order.",
+        "back": "Diastole, atrial systole, ventricular systole."
+      },
+      {
+        "front": "Describe the path of the wave of excitation through the heart.",
+        "back": "SA-node \\(\\rightarrow\\) AV-node \\(\\rightarrow\\) bundle of His \\(\\rightarrow\\) Purkinje fibres.",
+        "explanation": "This is why the heartbeat is described as myogenic: the SA-node itself generates the electrical signal, rather than needing a nerve impulse to start it."
+      },
+      {
+        "front": "What does 'myogenic stimulation' of the heart mean?",
+        "back": "The heart generates its own rhythmic electrical signal (starting at the SA-node) rather than needing continuous stimulation from the nervous system."
+      },
+      {
+        "front": "What does an ECG (electrocardiogram) represent?",
+        "back": "A trace of the electrical excitation wave as it spreads through the heart muscle during each cardiac cycle."
+      },
+      {
+        "front": "Which imaging technique investigates blood vessels for diagnosing coronary heart disease, aneurysm and atherosclerosis?",
+        "back": "Angiography (angiograph)."
+      },
+      {
+        "front": "Describe the adaptations of a red blood cell for oxygen transport.",
+        "back": "A biconcave disc shape giving a large surface area to volume ratio, no nucleus to make more room for haemoglobin, and packed with haemoglobin to bind oxygen."
+      },
+      {
+        "front": "Name the two types of white blood cell called lymphocytes and their roles.",
+        "back": "B-cells, involved in antibody production, and T-cells, involved in cell-mediated immunity."
+      },
+      {
+        "front": "What does blood plasma transport, besides blood cells?",
+        "back": "Products of digestion, ions, carbon dioxide, urea, heat, and clotting proteins such as prothrombin and fibrinogen."
+      },
+      {
+        "front": "What is tissue fluid, and what is its role?",
+        "back": "The liquid medium that bathes all cells within tissues, formed from plasma that leaks out of capillaries; it allows the exchange of metabolites between blood and cells."
+      },
+      {
+        "front": "Outline the mechanism of blood clotting.",
+        "back": "Platelets release thromboplastins (thrombokinase) at a wound site, which convert prothrombin to thrombin (requiring clotting factors, calcium ions and vitamin K); thrombin then converts soluble fibrinogen into insoluble fibrin, which forms the clot mesh.",
+        "type": "exam",
+        "explanation": "A mark scheme for this question typically credits each named factor in the chain (platelets, thromboplastin, prothrombin, thrombin, fibrinogen, fibrin) separately, so naming all of them in order matters."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Haemoglobin and Oxygen Transport",
+    "cards": [
+      {
+        "front": "Describe the structure of haemoglobin in relation to oxygen transport.",
+        "back": "Haemoglobin is a conjugated protein with four haem prosthetic groups, each containing an Fe2+ ion; each haem group can bind one molecule of oxygen, so one haemoglobin molecule carries up to four O2 molecules."
+      },
+      {
+        "front": "What is meant by the 'partial pressure of oxygen' (pO2)?",
+        "back": "The contribution oxygen makes to the total pressure of a gas mixture - effectively a measure of oxygen concentration, which determines how readily haemoglobin loads or unloads oxygen."
+      },
+      {
+        "front": "Explain how haemoglobin loads and unloads oxygen as it moves around the body.",
+        "back": "At a high pO2 (such as in the lungs), haemoglobin loads oxygen; at a low pO2 (such as in respiring tissue), it unloads oxygen.",
+        "explanation": "Binding the first oxygen molecule makes it easier for haemoglobin to bind the next, which is why the oxygen dissociation curve is S-shaped (sigmoidal) rather than a straight line."
+      },
+      {
+        "front": "What does the haemoglobin oxygen dissociation curve show?",
+        "back": "The percentage saturation of haemoglobin with oxygen at different partial pressures of oxygen - an S-shaped curve because binding one oxygen molecule makes binding further molecules easier."
+      },
+      {
+        "front": "Explain the Bohr effect and its physiological advantage.",
+        "back": "An increase in pCO2 or temperature, or a decrease in pH, shifts the oxygen dissociation curve to the right, making haemoglobin release oxygen more readily. This means more oxygen is delivered to tissues that are respiring faster (so have raised CO2 and temperature), exactly where it's needed most.",
+        "type": "exam"
+      },
+      {
+        "front": "A shift of the oxygen dissociation curve to the ___ means haemoglobin releases oxygen more readily at a given pO2.",
+        "back": "right",
+        "type": "cloze"
+      },
+      {
+        "front": "How does myoglobin's affinity for oxygen compare with haemoglobin's, and why does this matter?",
+        "back": "Myoglobin has a higher affinity for oxygen than haemoglobin, so its oxygen dissociation curve sits to the left of haemoglobin's. This lets myoglobin, found in red muscle, hold onto oxygen until the pO2 in the tissue is very low, acting as an oxygen store that delays the onset of anaerobic respiration."
+      },
+      {
+        "front": "How does haemoglobin differ between high-altitude and low-altitude dwellers?",
+        "back": "High-altitude dwellers' haemoglobin saturates with oxygen at a lower pO2 than that of low-altitude dwellers, an adaptation to the lower pO2 of air found at altitude."
+      },
+      {
+        "front": "Why do athletes sometimes train at high altitude?",
+        "back": "The lower pO2 at altitude stimulates increased red blood cell production, which can improve oxygen-carrying capacity when they return to compete at lower altitude."
+      },
+      {
+        "front": "Which of these shifts the oxygen dissociation curve to the right?",
+        "back": "A fall in blood pH",
+        "type": "mcq",
+        "options": [
+          "A fall in blood pH",
+          "A fall in temperature",
+          "A fall in pCO2",
+          "A rise in blood pH"
+        ]
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Adaptation and Ecological Factors",
+    "cards": [
+      {
+        "front": "Name the three ways an organism can adapt to meet an environmental challenge.",
+        "back": "Behavioural, physiological and morphological adaptation."
+      },
+      {
+        "front": "Give an example of a behavioural adaptation and a physiological adaptation.",
+        "back": "Behavioural: migration to avoid cold winters. Physiological: producing antifreeze proteins to avoid freezing.",
+        "explanation": "A morphological (structural) adaptation would be a physical body feature, like a xerophyte's thick cuticle - the three categories are usually asked for together."
+      },
+      {
+        "front": "Name three climatic factors that influence the distribution of organisms.",
+        "back": "Temperature range, availability of water, and light (intensity, quality or day length)."
+      },
+      {
+        "front": "What are edaphic factors, and give two examples.",
+        "back": "Edaphic factors relate to the soil: examples include pH value, availability of macronutrients and micronutrients, and aeration of the soil."
+      },
+      {
+        "front": "Name three biotic factors that can limit a population.",
+        "back": "Competitors, predators, and the accumulation of waste products."
+      },
+      {
+        "front": "Define 'ecological niche'.",
+        "back": "The role an organism plays within its habitat, including its interactions with other organisms and with the physical environment."
+      },
+      {
+        "front": "Compare line transects and belt transects as sampling methods.",
+        "back": "A line transect records organisms touching a single line across a habitat; a belt transect uses two parallel lines (or a line with a width) to sample a strip of the habitat, giving more detail on species within that strip."
+      },
+      {
+        "front": "Name four sampling devices used to investigate the distribution and abundance of organisms.",
+        "back": "Any four of: quadrats, pin frames, pitfall traps, sweep nets, pooters."
+      },
+      {
+        "front": "What is the difference between percentage cover and frequency when sampling plants with a quadrat?",
+        "back": "Percentage cover estimates how much of the quadrat area a species occupies; frequency records the proportion of sub-sections (or quadrats) in which the species is present at all, regardless of how much space it takes up."
+      },
+      {
+        "front": "Why is random sampling important when investigating species distribution?",
+        "back": "It avoids the investigator's own bias in choosing sampling points, so the sample is representative of the whole habitat."
+      },
+      {
+        "front": "A ___ records which species are present along a single line across a habitat, while a belt version samples a wider strip.",
+        "back": "line transect",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Biodiversity and Taxonomy",
+    "cards": [
+      {
+        "front": "Name the three levels of biodiversity.",
+        "back": "Genetic diversity (diversity of genes within a species), species diversity (diversity among species in an ecosystem), and ecosystem diversity (variety of ecosystems in the biosphere)."
+      },
+      {
+        "front": "State Simpson's index formula and what N and n represent.",
+        "back": "Simpson's index uses N, the total number (or percentage cover) of organisms of all species, and n, the number (or percentage cover) of organisms of one particular species, combined to give a measure of species diversity.",
+        "type": "worked",
+        "steps": [
+          "Record n for every species present and sum them to get N.",
+          "For each species, calculate n/N.",
+          "Square each n/N value and sum the squares.",
+          "Simpson's index = 1 minus that sum (a value closer to 1 means higher diversity)."
+        ]
+      },
+      {
+        "front": "For plant species, what is usually measured in a quadrat to calculate Simpson's index, and why?",
+        "back": "Percentage cover (or frequency), because counting every individual plant is usually impractical."
+      },
+      {
+        "front": "What is the binomial system of nomenclature?",
+        "back": "The scientific naming of organisms using two parts: the genus name and the species name, for example Homo sapiens."
+      },
+      {
+        "front": "Define 'species'.",
+        "back": "A group of individuals of common ancestry that closely resemble each other and are normally capable of interbreeding to produce fertile offspring."
+      },
+      {
+        "front": "List the taxonomic groups from genus up to kingdom, in order.",
+        "back": "Genus, family, order, class, phylum, kingdom."
+      },
+      {
+        "front": "What four kinds of evidence does phylogenetic taxonomy use to establish relationships between organisms?",
+        "back": "Morphology and anatomy, cell structure (prokaryote or eukaryote), and biochemistry (comparing DNA, RNA and amino acid sequences)."
+      },
+      {
+        "front": "What does a high degree of similarity in DNA base sequence between two organisms suggest?",
+        "back": "That the two organisms are closely related, since closely related organisms show strong agreement in DNA, RNA and protein molecular structure, while distantly related organisms show more dissimilarity.",
+        "explanation": "This is why molecular evidence can reclassify organisms that look very different (or very similar) on the outside - shared ancestry shows up in the molecules even when morphology is misleading."
+      },
+      {
+        "front": "Name the five kingdoms in the five-kingdom classification system.",
+        "back": "Prokaryotae, protoctista, fungi, plantae, animalia."
+      },
+      {
+        "front": "How does the domain system of classification differ from the five-kingdom system?",
+        "back": "It groups all organisms into three domains - bacteria, archaea and eukarya - with archaea recognised as a separate domain distinct from bacteria, above the kingdom level."
+      },
+      {
+        "front": "Describe the key features of prokaryotae.",
+        "back": "Single-celled organisms lacking a membrane-bound nucleus, such as rod-shaped bacteria, which reproduce by division."
+      },
+      {
+        "front": "What distinguishes protoctista as a kingdom?",
+        "back": "Eukaryotic organisms that are unicellular or show only limited differentiation; some are heterotrophs (such as Paramecium) and others are autotrophs (such as Pleurococcus)."
+      },
+      {
+        "front": "How do fungi obtain their nutrition?",
+        "back": "As lysotrophs (decomposers), feeding by extracellular digestion - secreting enzymes onto food and absorbing the digested products - using hyphae with chitinous cell walls."
+      },
+      {
+        "front": "Name two features that define the plant kingdom (plantae).",
+        "back": "Autotrophic nutrition using chlorophyll in chloroplasts, and cellulose cell walls."
+      },
+      {
+        "front": "What two features define the animal kingdom (animalia)?",
+        "back": "Heterotrophic nutrition and capability for locomotion."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "Human Impact on Biodiversity",
+    "cards": [
+      {
+        "front": "Give three agricultural practices that can promote biodiversity.",
+        "back": "Any three of: polyculture (rather than monoculture), crop rotation, hedgerow conservation, predator strips at field margins, integrated pest management/biological control instead of pesticides."
+      },
+      {
+        "front": "Why do intensive agricultural practices raise food production but harm biodiversity?",
+        "back": "They maximise yield from fewer crop or livestock varieties over large areas, which reduces the variety of habitats and food sources available for other species, even though it brings economic benefits."
+      },
+      {
+        "front": "How does organic pollution by slurry and silage effluent affect a waterway?",
+        "back": "It adds organic matter that decomposer bacteria break down, using up dissolved oxygen as they respire, which can suffocate fish and invertebrates."
+      },
+      {
+        "front": "What is eutrophication, and what commonly causes it?",
+        "back": "Eutrophication is mineral enrichment of water (especially with nitrates and phosphates), commonly caused by fertiliser run-off from farmland, which triggers excessive algal growth."
+      },
+      {
+        "front": "Explain how eutrophication leads to a drop in biological oxygen demand (BOD) survival for fish.",
+        "back": "Excess nutrients cause an algal bloom; when the algae die, decomposers break them down and use up dissolved oxygen in the process, raising the water's biological oxygen demand and depleting oxygen that fish and other aquatic life need.",
+        "type": "exam",
+        "explanation": "This chain (nutrients to algae to decomposer respiration to falling oxygen) is the standard mark-scheme sequence examiners look for, not just the word 'eutrophication' alone."
+      },
+      {
+        "front": "Name a strategy that reduces the incidence of aquatic pollution from agriculture.",
+        "back": "Buffer strips alongside waterways, careful timing and quantity of fertiliser or slurry application, and proper storage and treatment of slurry before disposal."
+      },
+      {
+        "front": "What is a Biodiversity Action Plan?",
+        "back": "A plan drawn up for a local area (such as a district council area in Northern Ireland) that identifies important habitats and species and sets out actions to conserve them."
+      },
+      {
+        "front": "Name two types of statutory conservation designation mentioned in the spec.",
+        "back": "Areas of Special Scientific Interest (ASSI) and Special Areas of Conservation."
+      },
+      {
+        "front": "Give two consequences of global warming and climate change for biodiversity.",
+        "back": "Local extinctions and shifts in species' ecological ranges, which can threaten both individual species and whole-ecosystem biodiversity."
+      },
+      {
+        "front": "A build-up of nutrients in a waterway, usually from fertiliser run-off, is called ___.",
+        "back": "eutrophication",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Biology",
+    "level": "A-level",
+    "unit": "AS 3",
+    "topic": "AS Biology Practical Skills",
+    "cards": [
+      {
+        "front": "Describe the technique for preparing and staining a root tip squash to observe mitosis.",
+        "back": "Macerate (soften) the root tip in acid, stain it with a dye such as acetic orcein that binds to chromosomes, then squash it under a coverslip to spread a single layer of cells thinly enough to view individual chromosomes under a microscope."
+      },
+      {
+        "front": "Why must a root tip squash spread the cells into a single layer?",
+        "back": "So that individual cells and their chromosomes don't overlap, making the stages of mitosis clearly visible and identifiable under the microscope."
+      },
+      {
+        "front": "Why would you dissect a mammalian heart as part of a practical investigation?",
+        "back": "To identify, in a real specimen, structures such as the heart chambers, AV valves, semilunar valves, chordae tendinae, papillary muscles, the interventricular septum, and the major vessels (vena cavae, pulmonary artery, aorta)."
+      },
+      {
+        "front": "What is a serial dilution, and why is it used in a practical investigation?",
+        "back": "A series of solutions each diluted by the same factor from the previous one (such as a doubling dilution series), used to produce a known range of concentrations for an experiment, for example testing enzyme activity at different substrate concentrations."
+      },
+      {
+        "front": "When investigating the effect of enzyme concentration on reaction rate, name two variables that should be controlled.",
+        "back": "Any two of: temperature, pH, substrate concentration, volume/concentration of solutions used."
+      },
+      {
+        "front": "Why would you examine stained blood films under a microscope as a practical skill?",
+        "back": "To identify and distinguish different blood cell types - red blood cells, polymorphs, monocytes, lymphocytes and platelets - by their size, shape and staining appearance."
+      },
+      {
+        "front": "What qualitative reagent tests should you be able to carry out to identify biological molecules?",
+        "back": "Iodine test (starch), Benedict's test (reducing sugars, and the boiled-with-HCl version for non-reducing sugars), Biuret test (protein), and the emulsion test (lipids)."
+      },
+      {
+        "front": "Why do practical write-ups record both qualitative observations (such as colour change) and quantitative measurements (such as time taken) for the same reagent test?",
+        "back": "The colour change confirms which biological molecule is present, while the time taken or intensity of colour can be used to compare concentrations between samples - the two together give a fuller picture than either alone."
+      },
+      {
+        "front": "Besides counting plants in quadrats, name another practical skill used to investigate the distribution of organisms in the field.",
+        "back": "Measuring biotic or abiotic factors (such as light intensity, soil pH, or the presence of competitors) alongside the sampling, to see what might be influencing the distribution found."
+      },
+      {
+        "front": "To observe mitosis in a root tip, you macerate it in acid, stain it, then ___ it to spread the cells into a single layer.",
+        "back": "squash",
+        "type": "cloze",
+        "explanation": "Squashing under a coverslip is what actually makes individual chromosomes visible - without it the cells overlap and nothing can be distinguished under the microscope."
+      },
+      {
+        "front": "A student dissects a mammalian heart to identify its internal structures. Which pair of structures are they LEAST likely to confuse with each other?",
+        "back": "The aorta and the vena cavae",
+        "type": "mcq",
+        "options": [
+          "The aorta and the vena cavae",
+          "The tricuspid and bicuspid valves",
+          "The left and right AV valves",
+          "Chordae tendinae and papillary muscles"
+        ],
+        "explanation": "The aorta carries oxygenated blood out of the left ventricle at high pressure with a thick, muscular wall, while the vena cavae are thin-walled veins returning blood to the right atrium - very different in both position and texture, unlike the more similar-looking valve structures."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]

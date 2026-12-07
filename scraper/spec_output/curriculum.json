@@ -285,9 +285,28 @@
           "The Cell Cycle, Mitosis and Meiosis",
           "Tissues and Organs: Ileum and Leaf"
         ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Surface Area to Volume Ratio and Exchange Surfaces",
+          "Gas Exchange in Plants and Mammals",
+          "Plant Transport and Transpiration",
+          "The Circulatory System and Blood",
+          "Haemoglobin and Oxygen Transport",
+          "Adaptation and Ecological Factors",
+          "Biodiversity and Taxonomy",
+          "Human Impact on Biodiversity"
+        ]
+      },
+      {
+        "name": "AS 3",
+        "topics": [
+          "AS Biology Practical Skills"
+        ]
       }
     ],
-    "specCoverage": 0.71
+    "specCoverage": 0.85
   },
   {
     "subject": "Biology",
