@@ -96851,8 +96851,13 @@
         "back": "To display information visually. LCDs use minimal power and are used in digital watches, calculators, and electronic devices."
       },
       {
-        "front": "Name the modern high-performance plastics (PEEK, PPSU) and explain their key advantage.",
-        "back": "High-temperature plastics with excellent chemical and mechanical properties. Used in aerospace, medical, and high-stress applications where conventional plastics would fail."
+        "front": "What is polyether ether ketone (PEEK) and why is it chosen for demanding applications?",
+        "back": "A high-performance thermoplastic with outstanding heat resistance and strength. Used in aerospace, medical implants, and high-stress engineering parts where ordinary plastics would fail.",
+        "explanation": "PEEK keeps its properties well above the melting point of most other thermoplastics, which is why it survives sterilisation and high-temperature environments."
+      },
+      {
+        "front": "What is polyphenylsulfone (PPSU) and where is it used?",
+        "back": "A tough, heat- and chemical-resistant thermoplastic used in medical and food-service equipment that needs repeated sterilising, such as reusable water bottles and surgical instrument housings."
       },
       {
         "front": "What is graphene and what potential applications does it have in product design?",
