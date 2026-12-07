@@ -106060,5 +106060,253 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Ohm's Law and Circuit Symbols",
+    "cards": [
+      {
+        "front": "State Ohm's law as a formula.",
+        "back": "V = I \\(\\times\\) R, where V is voltage in volts, I is current in amps, and R is resistance in ohms."
+      },
+      {
+        "front": "Calculate the voltage across a component with a current of 2A and resistance of 6\\(\\Omega\\).",
+        "back": "V = I \\(\\times\\) R = 2 \\(\\times\\) 6 = 12V.",
+        "type": "worked",
+        "steps": [
+          "Write the formula: V = I \\(\\times\\) R",
+          "Substitute the values: V = 2 \\(\\times\\) 6",
+          "Calculate: V = 12V"
+        ]
+      },
+      {
+        "front": "What does the ac supply circuit symbol look like?",
+        "back": "A circle containing a sine wave (\\(\\sim\\))."
+      },
+      {
+        "front": "How is a voltmeter shown in a circuit diagram, and how is it connected?",
+        "back": "A circle containing a V, connected in parallel across the component being measured."
+      },
+      {
+        "front": "How is an ammeter shown in a circuit diagram, and how is it connected?",
+        "back": "A circle containing an A, connected in series in the circuit so all the current flows through it."
+      },
+      {
+        "front": "A ___ is the component symbol drawn as a circle with a V inside it, connected in parallel to measure potential difference.",
+        "back": "voltmeter",
+        "type": "cloze"
+      },
+      {
+        "front": "Name three components you should be able to identify by both their circuit symbol and physical appearance.",
+        "back": "Any three of: batteries, resistors, variable resistors, LDRs, thermistors, diodes, thyristors, NPN transistors, buzzers, LEDs, bulbs, motors, potentiometers."
+      },
+      {
+        "front": "Explain the meaning of the term resistance.",
+        "back": "Resistance is the opposition a component offers to the flow of electric current, measured in ohms (\\(\\Omega\\)).",
+        "explanation": "The greater the resistance, the smaller the current for a given voltage, which is exactly what Ohm's law describes."
+      },
+      {
+        "front": "Why must an ammeter be connected in series rather than parallel?",
+        "back": "In series, all the circuit current is forced through the ammeter so it reads the true current; in parallel it would only read part of the current and could draw excessive current through itself.",
+        "explanation": "A voltmeter does the opposite: it needs a high resistance and goes in parallel so it draws negligible current and doesn't disturb the circuit it is measuring."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": [
+      "removed 1 (mcq card's options don't include the correct answer (back))"
+    ]
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Preferred Resistor Values and Capacitors",
+    "cards": [
+      {
+        "front": "What are the E12 and E24 series used for?",
+        "back": "They are standardised sets of 'preferred values' that resistors are manufactured in - E12 has 12 values per decade, E24 has 24 - so a calculated resistance is rounded to the nearest value actually available to buy."
+      },
+      {
+        "front": "Why can't you always buy a resistor of the exact calculated value?",
+        "back": "Resistors are only manufactured in the preferred values of the E12 or E24 series, so you choose the nearest available preferred value instead."
+      },
+      {
+        "front": "How do you connect a digital multimeter to measure voltage in a circuit?",
+        "back": "In parallel across the component, with the meter set to the voltage (V) range."
+      },
+      {
+        "front": "How do you connect a digital multimeter to measure current in a circuit?",
+        "back": "In series in the circuit, with the meter set to the current (A) range, so all the current flows through the meter."
+      },
+      {
+        "front": "Name the four units used to measure capacitance, from largest to smallest.",
+        "back": "Farads, microfarads, nanofarads, picofarads."
+      },
+      {
+        "front": "What is the difference between a polarised and non-polarised capacitor?",
+        "back": "A polarised capacitor must be connected the correct way round (positive to positive) or it can be damaged; a non-polarised capacitor can be connected either way round.",
+        "explanation": "Electrolytic capacitors are usually polarised and are marked with a polarity symbol to show which leg is which."
+      },
+      {
+        "front": "What should you consider when selecting a capacitor for a circuit?",
+        "back": "Its capacitance value, its working voltage, and whether it needs to be polarised or non-polarised for the application."
+      },
+      {
+        "front": "What is a printed circuit board (PCB) used for?",
+        "back": "It holds and connects electronic components permanently, using copper tracks and pads instead of wires, which is faster and more reliable to manufacture in quantity."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Gear Types, Bell Crank Levers and Linkages",
+    "cards": [
+      {
+        "front": "Name four types of gear used in mechanical systems.",
+        "back": "Spur, bevel, worm and wormwheel, and rack and pinion."
+      },
+      {
+        "front": "What does a bevel gear do that a spur gear cannot?",
+        "back": "A bevel gear transmits motion between shafts at an angle (typically 90°), while a spur gear only transmits motion between parallel shafts."
+      },
+      {
+        "front": "What is special about a worm and wormwheel gear pair?",
+        "back": "The worm (a screw-like gear) drives the wormwheel and gives a very large speed reduction in a compact space, and the arrangement normally only turns one way (the wormwheel cannot drive the worm)."
+      },
+      {
+        "front": "What motion does a rack and pinion gear convert?",
+        "back": "It converts rotary motion (the pinion gear turning) into linear motion (the rack sliding), or vice versa."
+      },
+      {
+        "front": "A bell crank lever changes the ___ of a force without changing its size.",
+        "back": "direction",
+        "type": "cloze",
+        "explanation": "A bell crank pivots about a fixed point shaped like an L or a V, so a pull in one direction becomes a push or pull in another direction - useful for bicycle brakes, for example."
+      },
+      {
+        "front": "What is a parallel linkage used for in mechanical products?",
+        "back": "It keeps a moving part (such as a window wiper arm) pointing in the same orientation throughout its movement, by using two pivoted arms of equal length moving together."
+      },
+      {
+        "front": "How do screw threads transmit motion?",
+        "back": "Turning the screw (rotary motion) moves a nut or follower along its length (linear motion), converting one type of motion into the other - used in car jacks and vices."
+      },
+      {
+        "front": "Explain how to calculate moments of forces.",
+        "back": "Moment = force \\(\\times\\) perpendicular distance from the pivot. A lever balances when the moments on each side of the pivot are equal."
+      },
+      {
+        "front": "Calculate the moment produced by a 20N force applied 0.5m from a pivot.",
+        "back": "Moment = 20 \\(\\times\\) 0.5 = 10 Nm.",
+        "type": "worked",
+        "steps": [
+          "Write the formula: moment = force \\(\\times\\) distance",
+          "Substitute the values: moment = 20 \\(\\times\\) 0.5",
+          "Calculate: moment = 10 Nm"
+        ]
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "Double-Acting Cylinders, 5/2 Valves and Time Delays",
+    "cards": [
+      {
+        "front": "What is a double-acting cylinder (DAC) and how does it differ from a single-acting cylinder (SAC)?",
+        "back": "A DAC uses air pressure to move its piston in both directions (instroke and outstroke); an SAC only uses air pressure for one direction and relies on a spring to return."
+      },
+      {
+        "front": "How many double-acting cylinders can be used in a system under this spec?",
+        "back": "A maximum of two per system."
+      },
+      {
+        "front": "What does a 5/2 valve do, compared to a 3/2 valve?",
+        "back": "A 5/2 valve has 5 ports and 2 positions and can direct air to either side of a double-acting cylinder; a 3/2 valve has only 3 ports and 2 positions, suited to a single-acting cylinder."
+      },
+      {
+        "front": "Name five ways a 3/2 or 5/2 valve can be actuated.",
+        "back": "Lever, push button, roller trip, plunger, and pilot (air signal)."
+      },
+      {
+        "front": "What is the difference between a unidirectional and a bidirectional flow control valve?",
+        "back": "A unidirectional (one-way restrictor) valve only restricts air flow in one direction; a bidirectional (two-way restrictor) valve restricts flow in both directions."
+      },
+      {
+        "front": "How is a time delay created in a pneumatic circuit?",
+        "back": "Using a reservoir and a flow regulator together: air fills the reservoir through the restricted flow regulator, delaying when enough pressure builds up to trigger the next stage."
+      },
+      {
+        "front": "What is meant by 'positional feedback' in a pneumatic circuit?",
+        "back": "A signal (often from a limit valve) that confirms a cylinder has reached the end of its stroke, which is used to trigger the next step in an automatic sequence."
+      },
+      {
+        "front": "A pneumatic circuit uses positional feedback to activate a pilot-operated ___ valve, controlling two double-acting cylinders with speed control.",
+        "back": "5/2",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Technology And Design",
+    "level": "GCSE",
+    "unit": "Unit 1: Technology and Design Core Content",
+    "topic": "PIC Flowchart Symbols and Amplification",
+    "cards": [
+      {
+        "front": "Name the flowchart symbols used in this spec's PIC flowcharts, beyond start/stop, input, output and decision.",
+        "back": "Count, compare, macro, do macro, end, increments, decrements, and expression."
+      },
+      {
+        "front": "What does a 'macro' symbol represent in a PIC flowchart?",
+        "back": "A pre-written, reusable block of flowchart steps that can be called from elsewhere in the program, avoiding repeating the same steps."
+      },
+      {
+        "front": "What is the difference between 'macro' and 'do macro' in a flowchart?",
+        "back": "'Macro' defines the reusable block of steps; 'do macro' is the instruction elsewhere in the flowchart that calls (runs) that block."
+      },
+      {
+        "front": "Why might a PIC-controlled output device need amplification?",
+        "back": "A PIC's output pins can only supply a small current, too weak to directly drive many output devices (such as motors or large lamps), so a transistor or similar amplifying component is needed to control the larger current they need.",
+        "explanation": "Without amplification, trying to drive a high-current device straight from a PIC pin can damage the microcontroller."
+      },
+      {
+        "front": "How do you identify a PIC in a circuit diagram?",
+        "back": "By its circuit symbol - a rectangular chip outline with labelled input and output pins."
+      },
+      {
+        "front": "What type of flowcharts does this specification require - and what limits them?",
+        "back": "Only generic flowcharts, using only the flowchart symbols that appear in the spec's Appendix 3."
+      },
+      {
+        "front": "Convert the decimal number 13 into binary.",
+        "back": "1101.",
+        "type": "worked",
+        "steps": [
+          "Find the largest power of 2 that fits: 8 fits into 13, remainder 5",
+          "4 fits into 5, remainder 1",
+          "2 does not fit into 1",
+          "1 fits into 1, remainder 0",
+          "Read off the powers used (8,4,2,1) as 1s and 0s: 1101"
+        ]
+      },
+      {
+        "front": "What do the 'count', 'increments' and 'decrements' symbols do in a PIC flowchart?",
+        "back": "'Count' tracks how many times something has happened; 'increments' and 'decrements' respectively add 1 to or subtract 1 from a counter or variable each time they run."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]

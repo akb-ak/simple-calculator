@@ -3565,10 +3565,15 @@
           "Markets, Life Cycle and Product Safety",
           "Ergonomics, Anthropometrics and Design Influences",
           "Manufacturing Costs and Standard Components",
-          "Shape Memory Alloys, Composites and Forming Processes"
+          "Shape Memory Alloys, Composites and Forming Processes",
+          "Ohm's Law and Circuit Symbols",
+          "Preferred Resistor Values and Capacitors",
+          "Gear Types, Bell Crank Levers and Linkages",
+          "Double-Acting Cylinders, 5/2 Valves and Time Delays",
+          "PIC Flowchart Symbols and Amplification"
         ]
       }
     ],
-    "specCoverage": 0.66
+    "specCoverage": 0.74
   }
 ]
