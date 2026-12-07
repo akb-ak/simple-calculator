@@ -107445,5 +107445,458 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 4: Digital Development Concepts",
+    "topic": "Programming Paradigms and Development Environments",
+    "cards": [
+      {
+        "front": "What is procedural programming?",
+        "back": "A programming paradigm where a program is written as a sequence of step-by-step instructions, organised into procedures or subroutines that are called in order."
+      },
+      {
+        "front": "What is object-oriented programming?",
+        "back": "A programming paradigm where a program is organised around 'objects' that bundle together data and the functions (methods) that act on that data, rather than a simple sequence of instructions."
+      },
+      {
+        "front": "Compare procedural and object-oriented programming.",
+        "back": "Procedural programming focuses on a sequence of steps acting on data passed between them; object-oriented programming bundles data and the methods that work on it together into objects, which can make large programs easier to organise and reuse.",
+        "type": "exam"
+      },
+      {
+        "front": "What editing features does a software development environment typically provide?",
+        "back": "Features such as syntax highlighting, auto-indentation, and code completion, which help a programmer write code accurately and more quickly."
+      },
+      {
+        "front": "Why is high-level code translation and execution significant in a development environment?",
+        "back": "It lets a programmer write in a high-level language that is easier for humans to read and write, while the environment translates (compiles or interprets) it into instructions the computer can actually execute.",
+        "explanation": "Without this translation step, a programmer would have to write directly in machine code, which is far harder to write and debug."
+      },
+      {
+        "front": "A development environment's ___ feature highlights keywords and syntax in colour to help a programmer spot mistakes.",
+        "back": "syntax highlighting",
+        "type": "cloze"
+      },
+      {
+        "front": "Which of these best describes object-oriented programming?",
+        "back": "Data and the functions that act on it are bundled together into objects",
+        "type": "mcq",
+        "options": [
+          "Data and the functions that act on it are bundled together into objects",
+          "The program is written purely as a sequence of steps with no reusable structure",
+          "Only one function can exist in the whole program",
+          "Data must always be stored in a single array"
+        ]
+      },
+      {
+        "front": "Why might a large software project favour object-oriented programming over purely procedural programming?",
+        "back": "Bundling related data and behaviour into objects makes it easier to reuse and maintain code as a project grows large, since each object's internal details are kept separate from the rest of the program.",
+        "explanation": "This is why many modern large-scale applications are built using object-oriented languages, even though small, simple programs are often just as easy to write procedurally."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 4: Digital Development Concepts",
+    "topic": "Binary, Units of Data and Character Representation",
+    "cards": [
+      {
+        "front": "Describe how a number is converted to a binary pattern for storage in a computer.",
+        "back": "The number is expressed in base 2, as a combination of powers of 2 (128, 64, 32, 16, 8, 4, 2, 1), with each power present shown as a 1 and each absent shown as a 0."
+      },
+      {
+        "front": "List the units of data from smallest to largest: bit, nibble, byte, kilobyte, megabyte, gigabyte, terabyte.",
+        "back": "Bit (1 binary digit), nibble (4 bits), byte (8 bits), kilobyte, megabyte, gigabyte, terabyte - each roughly 1000 (or 1024) times the one before."
+      },
+      {
+        "front": "What is the difference between 7-bit and 8-bit ASCII?",
+        "back": "7-bit ASCII can represent 128 different characters; 8-bit ASCII (extended ASCII) can represent 256 characters, using the extra bit for additional symbols."
+      },
+      {
+        "front": "Why was Unicode developed, and how does it differ from ASCII?",
+        "back": "Unicode was developed to represent far more characters than ASCII can, including characters from many of the world's writing systems and symbols, using more bits per character than standard ASCII."
+      },
+      {
+        "front": "Convert the denary number 13 to binary.",
+        "back": "1101",
+        "type": "worked",
+        "steps": [
+          "8 fits into 13, remainder 5: write 1",
+          "4 fits into 5, remainder 1: write 1",
+          "2 does not fit into 1: write 0",
+          "1 fits into 1, remainder 0: write 1",
+          "Read the digits in order: 1101"
+        ]
+      },
+      {
+        "front": "Convert the binary number 1010 to hexadecimal.",
+        "back": "A",
+        "type": "worked",
+        "steps": [
+          "1010 in binary equals 10 in denary (8+0+2+0)",
+          "Hexadecimal digits above 9 use letters: A=10, B=11, C=12...",
+          "10 in denary is A in hexadecimal"
+        ]
+      },
+      {
+        "front": "Add the two bytes 11111111 and 00000001 and explain what happens.",
+        "back": "11111111 + 00000001 = 100000000, but a byte can only hold 8 bits, so the extra 1 is lost - this is called overflow, and the stored result wraps around to 00000000.",
+        "type": "worked",
+        "steps": [
+          "Add the bits from right to left, carrying as in normal addition",
+          "The result needs 9 bits, but a byte only has 8",
+          "The 9th bit is discarded (overflow), leaving 00000000"
+        ],
+        "explanation": "Overflow happens whenever a calculation's true result needs more bits than the data type has available to store it."
+      },
+      {
+        "front": "Why is hexadecimal often used by programmers instead of binary?",
+        "back": "A hexadecimal digit represents exactly 4 binary bits, so hexadecimal gives a much shorter, more human-readable way to write binary values such as colour codes or memory addresses."
+      },
+      {
+        "front": "Name the four data types described in this unit, along with what each stores.",
+        "back": "Numeric (integer and real numbers), date/time (dates and times), character (a single character), and string (a sequence of characters)."
+      },
+      {
+        "front": "What is the difference between an integer and a real (floating-point) numeric data type?",
+        "back": "An integer stores whole numbers only; a real number can store numbers with a decimal fraction part."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 4: Digital Development Concepts",
+    "topic": "Boolean Logic and Computational Thinking",
+    "cards": [
+      {
+        "front": "Complete the truth table rule for the AND operator.",
+        "back": "AND is only true when both inputs are true - any false input makes the result false."
+      },
+      {
+        "front": "Complete the truth table rule for the OR operator.",
+        "back": "OR is true when at least one input is true - it is only false when both inputs are false."
+      },
+      {
+        "front": "What does the NOT operator do?",
+        "back": "It reverses a single input's value: NOT true gives false, and NOT false gives true."
+      },
+      {
+        "front": "Evaluate: true AND (false OR true).",
+        "back": "True - (false OR true) evaluates to true first, then true AND true gives true.",
+        "type": "worked",
+        "steps": [
+          "Work out the bracket first: false OR true = true",
+          "Now evaluate: true AND true",
+          "AND is only true when both sides are true, so the result is true"
+        ]
+      },
+      {
+        "front": "What is abstraction, as a concept in computational thinking?",
+        "back": "Removing unnecessary detail from a problem so you can focus only on the information that matters for solving it."
+      },
+      {
+        "front": "What is decomposition, as a concept in computational thinking?",
+        "back": "Breaking a large, complex problem down into smaller, more manageable sub-problems that are each easier to solve."
+      },
+      {
+        "front": "Why are abstraction and decomposition both useful before writing an algorithm?",
+        "back": "Abstraction strips away irrelevant detail so the real problem is clear, and decomposition breaks that problem into smaller parts, making it realistic to design a working algorithm rather than being overwhelmed by the whole problem at once.",
+        "explanation": "Both are 'computational thinking' skills examined on their own, separate from actually writing the code that follows."
+      },
+      {
+        "front": "What is pseudo-code?",
+        "back": "A way of writing an algorithm using structured, code-like English rather than a specific programming language's exact syntax, making the logic easy to read and check before coding it for real."
+      },
+      {
+        "front": "What is a flow diagram used for in programming?",
+        "back": "To represent an algorithm visually, using standard symbols for steps, decisions and the flow of control, so the logic of a solution can be checked before it is coded."
+      },
+      {
+        "front": "A ___ allows a program to make a decision and follow one of two different paths depending on a condition.",
+        "back": "conditional (selection) statement",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 4: Digital Development Concepts",
+    "topic": "Sorting, Searching and Programming Constructs",
+    "cards": [
+      {
+        "front": "Describe how the bubble sort algorithm works.",
+        "back": "It repeatedly steps through a list, comparing each pair of adjacent items and swapping them if they are in the wrong order, until a full pass is made with no swaps needed."
+      },
+      {
+        "front": "Describe how the insertion sort algorithm works.",
+        "back": "It builds a sorted list one item at a time, taking each new item from the unsorted part and inserting it into its correct position among the already-sorted items."
+      },
+      {
+        "front": "Describe how linear search works, and when is it useful?",
+        "back": "It checks each item in a list one by one, in order, until it finds the target or reaches the end. It works on any list, sorted or not, but can be slow for large lists."
+      },
+      {
+        "front": "Describe how binary search works, and what must be true of the data first.",
+        "back": "It repeatedly checks the middle item of a sorted list, discarding the half that cannot contain the target, until the target is found. The list must already be sorted for binary search to work."
+      },
+      {
+        "front": "Why is binary search usually faster than linear search on a large list?",
+        "back": "Binary search eliminates half of the remaining items at each step, so it needs far fewer comparisons than linear search's one-by-one check, especially as the list gets bigger.",
+        "type": "exam"
+      },
+      {
+        "front": "What is the difference between sequence, selection and iteration when controlling the flow of a program?",
+        "back": "Sequence runs instructions one after another in order; selection chooses between different paths using a condition (such as if); iteration repeats a block of instructions (a loop) while or until a condition holds."
+      },
+      {
+        "front": "What is the purpose of a one-dimensional array in a program?",
+        "back": "To store multiple related values of the same type under a single variable name, accessed by a numeric index, rather than needing a separate variable for each value."
+      },
+      {
+        "front": "Name three string manipulation functions mentioned in this unit.",
+        "back": "Splitting, concatenating, character searching, and substring searching (any three)."
+      },
+      {
+        "front": "What does 'concatenating' two strings mean?",
+        "back": "Joining them together end to end to form a single, longer string."
+      },
+      {
+        "front": "Why would a programmer write a user-defined function instead of repeating the same code several times?",
+        "back": "A function makes code reusable and easier to maintain - the logic is written once and called wherever it is needed, so a bug only has to be fixed in one place."
+      },
+      {
+        "front": "What does 'basic file handling' let a program do?",
+        "back": "Open, read from, write to, and close files, so data can be stored permanently and retrieved again after the program has finished running.",
+        "explanation": "Without file handling, every value a program used would be lost the moment it stopped running, since ordinary variables only exist in memory while the program is active."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 4: Digital Development Concepts",
+    "topic": "Error Handling and Testing Approaches",
+    "cards": [
+      {
+        "front": "Name four types of data validation check.",
+        "back": "Presence check (is data missing?), length check (is it the right number of characters?), type check (is it the right kind of data, e.g. a number?), and format check (does it match a required pattern, e.g. a date format?)."
+      },
+      {
+        "front": "What is the difference between a syntax error, an execution (run-time) error, and a logic error?",
+        "back": "A syntax error breaks the rules of the programming language and stops the code running at all; a run-time error happens while the program is running (such as dividing by zero); a logic error lets the program run, but it produces the wrong result."
+      },
+      {
+        "front": "What is a simple error trapping technique?",
+        "back": "Code that anticipates a possible error (such as invalid input) and handles it gracefully - for example, displaying a message and asking the user to re-enter data, rather than the whole program crashing."
+      },
+      {
+        "front": "What is the difference between white box testing and black box testing?",
+        "back": "White box testing is done with knowledge of the code's internal structure, checking that specific logic paths work correctly; black box testing checks only the inputs and outputs, with no knowledge of how the code works internally.",
+        "explanation": "A good test plan usually uses both: black box testing checks the solution behaves correctly from a user's point of view, while white box testing checks the logic actually used to get there."
+      },
+      {
+        "front": "What is the difference between unit testing, integration testing and system testing?",
+        "back": "Unit testing checks one small piece of code (such as a single function) in isolation; integration testing checks that different units work correctly together; system testing checks the whole system as a complete solution."
+      },
+      {
+        "front": "What should a test plan identify?",
+        "back": "The test procedures to be used during and after development, so the system can be checked against its success criteria."
+      },
+      {
+        "front": "Name the three types of test data used when testing a solution, and give an example of each.",
+        "back": "Valid data (data that should be accepted, e.g. an age of 25), invalid data (data that should be rejected, e.g. the word 'twenty' typed into an age field), and extreme data (data at the very edge of what's acceptable, e.g. an age of 0 or 120)."
+      },
+      {
+        "front": "A test using the number 0 for an age field, right at the boundary of what counts as valid, is an example of ___ test data.",
+        "back": "extreme",
+        "type": "cloze"
+      },
+      {
+        "front": "List four criteria a solution is evaluated against.",
+        "back": "Whether it meets the original design criteria, is a full and complete solution, is an efficient solution, and is a robust solution."
+      },
+      {
+        "front": "What makes a solution 'robust'?",
+        "back": "It continues to work correctly and doesn't crash even when given unexpected or invalid input, rather than failing as soon as something unusual happens."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 5: Digital Development Practice",
+    "topic": "Designing a Solution and Using an IDE",
+    "cards": [
+      {
+        "front": "Why do you use algorithms to design a fully decomposed solution before coding, rather than coding straight away?",
+        "back": "Decomposing the problem into its smaller parts first, and working out the algorithm for each part, makes it far easier to code correctly and spot logic mistakes early, before time is invested in writing actual code."
+      },
+      {
+        "front": "What does 'specifying the data requirements' for a solution mean?",
+        "back": "Deciding exactly what data the program needs to work with - what variables, what data types, and what format each piece of data should be in."
+      },
+      {
+        "front": "Why should a solution's design include suitable input, output and navigation design?",
+        "back": "So a user can actually operate the finished system successfully, understanding how to enter data, see results, and move between different parts of the program."
+      },
+      {
+        "front": "Why build validation and error trapping into the design stage, rather than adding it after the program is built?",
+        "back": "Planning for validation and error handling from the start makes the finished system more robust, since the programmer has already thought through what could go wrong before writing the code, rather than patching problems in afterwards."
+      },
+      {
+        "front": "What is a dry run, and why is it used at the design stage?",
+        "back": "Manually working through an algorithm's logic step by step, often using a trace table, without running it on a computer - used to check the design meets its criteria before any code is written."
+      },
+      {
+        "front": "Why might a design solution need to be refined during the design process?",
+        "back": "Issues found while checking the design - such as a dry run revealing incorrect logic, or data requirements that don't cover every case - need to be fixed before moving on to building the solution."
+      },
+      {
+        "front": "Name three features of an integrated development environment (IDE) that support building a solution.",
+        "back": "Any three of: a code editor, simple debugging tools, a compiler, error diagnostics, a run-time environment, and a graphical user interface (GUI) builder."
+      },
+      {
+        "front": "What is the difference between a compiler and a run-time environment in an IDE?",
+        "back": "A compiler translates the whole program from source code into an executable form before it runs; the run-time environment is what actually executes the program and supports it while it is running."
+      },
+      {
+        "front": "What do an IDE's debugging tools and error diagnostics help a programmer do?",
+        "back": "Find and understand the cause of errors in their code - debugging tools let them step through code and inspect variable values, while error diagnostics report what went wrong and often where.",
+        "explanation": "This is what separates a logic error from a mystery: without these tools a program might run and give the wrong answer with no clue why."
+      },
+      {
+        "front": "A ___ build to a program's design is checking it manually, step by step, before any code is written, often using a trace table.",
+        "back": "dry run",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 5: Digital Development Practice",
+    "topic": "Building a Solution: Data Types, Control Structures and Operators",
+    "cards": [
+      {
+        "front": "Name the five data types used when building a solution in this unit.",
+        "back": "Numeric, character, string, Boolean, and date/time."
+      },
+      {
+        "front": "What is the difference between 'if' and 'if...else' as control structures?",
+        "back": "A plain 'if' runs a block of code only when its condition is true, and otherwise does nothing; 'if...else' runs one block when the condition is true and a different block when it is false."
+      },
+      {
+        "front": "Compare 'for' and 'while' loops.",
+        "back": "A 'for' loop repeats a fixed, known number of times (for example, counting from 1 to 10); a 'while' loop repeats for as long as a condition remains true, which may not be known in advance.",
+        "type": "exam"
+      },
+      {
+        "front": "What is the difference between a user-defined function and an in-built function?",
+        "back": "A user-defined function is written by the programmer for their own specific purpose; an in-built function is already provided by the programming language (such as a function to find a string's length).",
+        "explanation": "Using an in-built function where one already exists avoids reinventing something the language already does reliably."
+      },
+      {
+        "front": "What is a mathematical function, in the context of building a solution?",
+        "back": "An in-built function that performs a standard mathematical operation, such as finding a square root or rounding a number, so the programmer doesn't have to write that logic from scratch."
+      },
+      {
+        "front": "What is the difference between an array and writing to a text file, as data structures/storage?",
+        "back": "An array stores multiple values temporarily in memory while the program runs; writing to a text file saves data permanently to storage, so it is still available after the program ends."
+      },
+      {
+        "front": "Name the four basic arithmetic operations plus two others listed in this unit.",
+        "back": "Addition, subtraction, multiplication and division, plus powers and modulo arithmetic (the remainder after division)."
+      },
+      {
+        "front": "What does the modulo operator calculate?",
+        "back": "The remainder left over after dividing one number by another, for example 7 modulo 3 equals 1."
+      },
+      {
+        "front": "List the relational operators covered in this unit and what each checks.",
+        "back": "Equal to / not equal to (checks if two values are the same or different), < and > (less than / greater than), and <= and >= (less than or equal to / greater than or equal to)."
+      },
+      {
+        "front": "Evaluate the condition: (5 > 3) AND (2 > 4).",
+        "back": "False - (5 > 3) is true, but (2 > 4) is false, and AND requires both sides to be true.",
+        "type": "worked",
+        "steps": [
+          "Evaluate the first condition: 5 > 3 is true",
+          "Evaluate the second condition: 2 > 4 is false",
+          "AND needs both sides true; one is false, so the whole expression is false"
+        ]
+      },
+      {
+        "front": "A loop that repeats exactly 10 times, counting from 1 to 10, is best written as a ___ loop rather than a while loop.",
+        "back": "for",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Digital Technology",
+    "level": "GCSE",
+    "unit": "Unit 5: Digital Development Practice",
+    "topic": "Test Plans and Evaluating a Built System",
+    "cards": [
+      {
+        "front": "What format should a test plan be presented in, per this unit?",
+        "back": "Tabular format - a table setting out each test, its purpose, the test data used, the expected outcome and the actual (observed) outcome."
+      },
+      {
+        "front": "What should a thorough test plan incorporate, besides a table format?",
+        "back": "Both black box and white box testing, appropriate test data (valid, invalid and extreme), and expected output for each test."
+      },
+      {
+        "front": "Why does a test plan need to record the expected output for each test before running it?",
+        "back": "So the actual observed outcome can be compared directly against what was expected, making it clear whether each test passed or failed rather than relying on judgement after the fact."
+      },
+      {
+        "front": "What should a test plan help identify once tests are run?",
+        "back": "Run-time errors and logic errors, and how robust the system is overall."
+      },
+      {
+        "front": "Why is 'measuring the extent to which the solution meets user requirements' part of a test plan rather than just checking for errors?",
+        "back": "A program can run without crashing and still fail to do what the user actually needed, so testing has to check against the original requirements, not only check that the code executes without errors.",
+        "explanation": "This is the link between Unit 5's testing content and Unit 4's definition of evaluation criteria (meeting design criteria, being complete, efficient and robust) - testing is how you gather the evidence for that evaluation."
+      },
+      {
+        "front": "After testing, what should you document for each test?",
+        "back": "The observed outcome from running that specific test, so it can be compared with the expected outcome recorded in the test plan."
+      },
+      {
+        "front": "When evaluating a finished solution, what three things should the evaluation refer to?",
+        "back": "User requirements, performance and robustness during testing, and any refinements required following testing."
+      },
+      {
+        "front": "Why does an evaluation of a solution need to make recommendations for improving the system, not just describe what was tested?",
+        "back": "An evaluation is meant to judge the solution critically and suggest how it could be developed further, not just report that testing happened - this is what distinguishes genuine evaluation from a plain test log."
+      },
+      {
+        "front": "A test plan presented in ___ format sets out each test's data, expected outcome and observed outcome side by side, making results easy to compare.",
+        "back": "tabular",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]

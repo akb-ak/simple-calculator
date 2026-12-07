@@ -2,7 +2,7 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 745/21181 (3.5%) are cloze/mcq/exam/worked rather than basic. Explanations: 1166/21181 (5.5%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 760/21260 (3.6%) are cloze/mcq/exam/worked rather than basic. Explanations: 1175/21260 (5.5%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Card types: 745/21181 (3.5%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | GCSE | Chemistry | 38/38 | 462 | 84% |
 | 🟢 | GCSE | Construction And The Built Environment | 39/39 | 477 | 96% <sub>(1 task lines excl.)</sub> |
 | 🟢 | GCSE | Contemporary Crafts | 16/16 | 195 | 94% |
-| 🟡 | GCSE | Digital Technology | 30/30 | 304 | 48% <sub>(1 task lines excl.)</sub> |
+| 🟢 | GCSE | Digital Technology | 38/38 | 383 | 74% <sub>(1 task lines excl.)</sub> |
 | 🟢 | GCSE | Drama | 19/19 | 222 | 77% <sub>(1 task lines excl.)</sub> |
 | 🟢 | GCSE | Economics | 32/32 | 403 | 94% |
 | 🟢 | GCSE | Engineering And Manufacturing | 30/30 | 411 | 88% |

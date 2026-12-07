@@ -814,7 +814,7 @@
         ]
       }
     ],
-    "specCoverage": 0.93
+    "specCoverage": 0.92
   },
   {
     "subject": "Digital Technology",
@@ -854,9 +854,27 @@
           "Spreadsheet formulas and data analysis",
           "Database validation and data quality"
         ]
+      },
+      {
+        "name": "Unit 4: Digital Development Concepts",
+        "topics": [
+          "Programming Paradigms and Development Environments",
+          "Binary, Units of Data and Character Representation",
+          "Boolean Logic and Computational Thinking",
+          "Sorting, Searching and Programming Constructs",
+          "Error Handling and Testing Approaches"
+        ]
+      },
+      {
+        "name": "Unit 5: Digital Development Practice",
+        "topics": [
+          "Designing a Solution and Using an IDE",
+          "Building a Solution: Data Types, Control Structures and Operators",
+          "Test Plans and Evaluating a Built System"
+        ]
       }
     ],
-    "specCoverage": 0.48
+    "specCoverage": 0.74
   },
   {
     "subject": "Drama",
