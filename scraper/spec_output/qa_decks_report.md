@@ -2,7 +2,7 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 741/21141 (3.5%) are cloze/mcq/exam/worked rather than basic. Explanations: 1162/21141 (5.5%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 745/21181 (3.5%) are cloze/mcq/exam/worked rather than basic. Explanations: 1166/21181 (5.5%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Card types: 741/21141 (3.5%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | A-level | Mathematics | 34/34 | 410 | 70% |
 | 🟡 | A-level | Moving Image Arts | 12/12 | 124 | 52% <sub>(28 task lines excl.)</sub> |
 | 🟡 | A-level | Music | 13/13 | 155 | 42% <sub>(33 task lines excl.)</sub> |
-| 🟡 | A-level | Nutrition And Food Science | 9/9 | 125 | 68% |
+| 🟢 | A-level | Nutrition And Food Science | 13/13 | 165 | 76% |
 | 🟡 | A-level | Performing Arts | 10/11 | 96 | 88% <sub>(31 task lines excl.)</sub> |
 | 🟢 | A-level | Physics | 36/36 | 410 | 70% |
 | 🟢 | A-level | Professional Business Services | 21/21 | 252 | 75% |

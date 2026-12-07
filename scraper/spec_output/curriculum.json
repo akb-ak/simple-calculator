@@ -2785,9 +2785,18 @@
         "topics": [
           "Food Safety"
         ]
+      },
+      {
+        "name": "Unit AS 2",
+        "topics": [
+          "Energy and Energy Balance",
+          "Overweight, Obesity and Cardiovascular Disease",
+          "Cancer and Type 2 Diabetes",
+          "Alcohol and Physical Activity"
+        ]
       }
     ],
-    "specCoverage": 0.68
+    "specCoverage": 0.76
   },
   {
     "subject": "Performing Arts",

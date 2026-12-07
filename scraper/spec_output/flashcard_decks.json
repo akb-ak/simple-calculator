@@ -107237,5 +107237,213 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "Nutrition And Food Science",
+    "level": "A-level",
+    "unit": "Unit AS 2",
+    "topic": "Energy and Energy Balance",
+    "cards": [
+      {
+        "front": "Why does the body need energy?",
+        "back": "To fuel basal metabolic processes (keeping organs working and maintaining body temperature), physical activity, growth, and the digestion and processing of food itself."
+      },
+      {
+        "front": "Name three factors that affect a person's energy expenditure.",
+        "back": "Any three of: basal metabolic rate, body size and composition (muscle mass), physical activity level, age, and growth (in children) or pregnancy/lactation (in women)."
+      },
+      {
+        "front": "What does EAR stand for, and what does it mean for energy?",
+        "back": "Estimated Average Requirement - the average amount of energy needed by a group of people of a particular age and sex, used as a reference point rather than an exact target for any one individual."
+      },
+      {
+        "front": "How do EARs for energy change across the life stages?",
+        "back": "They rise through childhood and adolescence as growth and activity increase, peak in active adulthood, and fall in older age as basal metabolic rate and activity levels decline; EARs also rise in pregnancy and lactation to meet extra demands."
+      },
+      {
+        "front": "Define energy balance.",
+        "back": "The relationship between energy intake (from food and drink) and energy expenditure (from metabolism and activity); the two together determine whether body weight stays stable, increases or decreases."
+      },
+      {
+        "front": "What happens when a person is in positive energy balance over time?",
+        "back": "Energy intake exceeds expenditure, and the surplus energy is stored, mainly as body fat, leading to weight gain."
+      },
+      {
+        "front": "What happens when a person is in negative energy balance over time?",
+        "back": "Energy expenditure exceeds intake, so the body draws on its energy stores (fat and, if prolonged, muscle), leading to weight loss."
+      },
+      {
+        "front": "Why might an older adult need fewer calories than a teenager of the same body weight?",
+        "back": "Basal metabolic rate tends to fall with age (partly due to a gradual loss of muscle mass), and older adults are often less physically active, both lowering total energy expenditure.",
+        "explanation": "This is why EARs for energy are given separately for different age bands rather than as one figure for all adults."
+      },
+      {
+        "front": "A person whose energy intake consistently exceeds their energy expenditure is in ___ energy balance.",
+        "back": "positive",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Nutrition And Food Science",
+    "level": "A-level",
+    "unit": "Unit AS 2",
+    "topic": "Overweight, Obesity and Cardiovascular Disease",
+    "cards": [
+      {
+        "front": "How are overweight and obesity typically defined and measured?",
+        "back": "Using Body Mass Index (BMI), calculated from weight and height; overweight and obesity are defined as BMI ranges above the healthy range, though waist circumference is also used to assess risk from central (abdominal) fat."
+      },
+      {
+        "front": "Give two possible reasons for trends in rising childhood and adult obesity.",
+        "back": "Any two of: increased availability of cheap energy-dense food, larger portion sizes, more sedentary lifestyles (screen time, less active transport), and increased consumption of sugary drinks and snacks."
+      },
+      {
+        "front": "Name two barriers that can prevent someone from achieving a healthy weight.",
+        "back": "Any two of: cost of healthier food, lack of time to prepare meals, limited access to shops selling fresh food, lack of safe spaces for physical activity, and low nutrition knowledge."
+      },
+      {
+        "front": "Name two health problems linked to overweight and obesity in children or adults.",
+        "back": "Any two of: Type 2 diabetes, cardiovascular disease, certain cancers, joint problems, and (in children) psychological/social effects such as low self-esteem."
+      },
+      {
+        "front": "What is cardiovascular disease (CVD)?",
+        "back": "A group of conditions affecting the heart and blood vessels, including coronary heart disease and stroke, often developing from the build-up of fatty deposits narrowing the arteries (atherosclerosis)."
+      },
+      {
+        "front": "Name three non-modifiable risk factors for CVD.",
+        "back": "Any three of: genetics, gender, age, socio-economic status, ethnicity, low birth weight."
+      },
+      {
+        "front": "Explain how smoking is a modifiable risk factor for CVD.",
+        "back": "Smoking damages blood vessel linings and raises the risk of blood clots and atherosclerosis; unlike genetics or age, it is a behaviour a person can change to lower their CVD risk."
+      },
+      {
+        "front": "Name four modifiable risk factors for CVD besides smoking.",
+        "back": "Any four of: reduced physical activity, low fruit and vegetable intake, excessive alcohol intake, high blood cholesterol, low antioxidant status, high sodium intake, low soluble fibre intake."
+      },
+      {
+        "front": "How does high blood cholesterol contribute to the development of CVD?",
+        "back": "Excess LDL ('bad') cholesterol can build up as fatty plaques in artery walls, narrowing the arteries (atherosclerosis) and raising the risk of a clot blocking blood flow to the heart or brain.",
+        "type": "exam",
+        "explanation": "A strong answer explains the mechanism (plaque build-up narrowing arteries) rather than just naming cholesterol as 'bad for the heart'."
+      },
+      {
+        "front": "Give two dietary or lifestyle recommendations to help prevent CVD.",
+        "back": "Any two of: reduce saturated fat and salt intake, increase soluble fibre and antioxidant-rich foods (fruit and vegetables), stop smoking, increase physical activity, moderate alcohol intake."
+      },
+      {
+        "front": "What is hypertension, and how is it linked to CVD?",
+        "back": "Hypertension is persistently high blood pressure; it damages and stiffens artery walls over time, which is itself a major risk factor for developing cardiovascular disease."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Nutrition And Food Science",
+    "level": "A-level",
+    "unit": "Unit AS 2",
+    "topic": "Cancer and Type 2 Diabetes",
+    "cards": [
+      {
+        "front": "Define cancer and outline how it develops.",
+        "back": "Cancer is a disease in which abnormal cells divide and grow uncontrollably, able to invade surrounding tissue and sometimes spread (metastasise) to other parts of the body, developing from accumulated damage to the genes controlling cell division."
+      },
+      {
+        "front": "Name three dietary factors that may influence an individual's cancer risk.",
+        "back": "Any three of: fat intake, salt intake, meat (especially processed/red meat) intake, wholegrain plant foods, fruit and vegetables, antioxidant nutrients."
+      },
+      {
+        "front": "How might wholegrain plant foods and fruit and vegetables help lower cancer risk?",
+        "back": "They provide fibre and antioxidant nutrients that can help protect cells from damage and support healthy digestion, both associated with lower risk of certain cancers.",
+        "explanation": "Fibre is specifically linked to lower bowel cancer risk, partly by speeding up how quickly waste (and any harmful substances in it) passes through the gut."
+      },
+      {
+        "front": "Name three lifestyle factors (besides diet) that may influence cancer development.",
+        "back": "Any three of: body fat levels, physical activity, alcohol consumption, breastfeeding, smoking, sun exposure."
+      },
+      {
+        "front": "Give two dietary or lifestyle recommendations to help reduce cancer risk.",
+        "back": "Any two of: eating more fruit, vegetables and wholegrains, reducing processed/red meat and salt intake, limiting alcohol, not smoking, maintaining a healthy body weight, protecting skin from excessive sun exposure."
+      },
+      {
+        "front": "Define Type 2 diabetes and outline its symptoms.",
+        "back": "A condition in which the body does not produce enough insulin or cannot use it effectively, causing blood glucose levels to become too high; symptoms include excessive thirst, frequent urination, tiredness and blurred vision."
+      },
+      {
+        "front": "Name the risk factors for Type 2 diabetes listed in the spec.",
+        "back": "Obesity, diet, genetics, and physical inactivity."
+      },
+      {
+        "front": "Give one dietary and one lifestyle recommendation for preventing or managing Type 2 diabetes.",
+        "back": "Dietary: reduce intake of refined sugars and control portion sizes to manage blood glucose and weight. Lifestyle: increase regular physical activity, which improves the body's sensitivity to insulin."
+      },
+      {
+        "front": "Unlike Type 1 diabetes, Type 2 diabetes is strongly linked to ___ and physical inactivity, both of which are modifiable.",
+        "back": "obesity",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "Nutrition And Food Science",
+    "level": "A-level",
+    "unit": "Unit AS 2",
+    "topic": "Alcohol and Physical Activity",
+    "cards": [
+      {
+        "front": "Describe the relationship between alcohol consumption and obesity.",
+        "back": "Alcohol is energy-dense (7 kcal per gram) and provides 'empty calories' with little nutritional value, so regular drinking can contribute significantly to a positive energy balance and weight gain."
+      },
+      {
+        "front": "How does alcohol consumption relate to cardiovascular disease risk?",
+        "back": "Excessive alcohol intake raises blood pressure and blood triglyceride levels and contributes to weight gain, all of which increase cardiovascular disease risk, even though very light drinking has sometimes been suggested to have a small protective effect."
+      },
+      {
+        "front": "How does alcohol consumption relate to cancer risk?",
+        "back": "Alcohol is classified as a carcinogen; its breakdown product acetaldehyde can damage DNA, and excessive intake is linked to increased risk of cancers such as mouth, throat, liver and breast cancer."
+      },
+      {
+        "front": "How can alcohol consumption during pregnancy affect the baby?",
+        "back": "Alcohol crosses the placenta and can interfere with the baby's development, potentially causing Fetal Alcohol Spectrum Disorder, which can include growth problems, facial abnormalities and learning difficulties."
+      },
+      {
+        "front": "Explain the effect of excessive alcohol consumption on fat metabolism.",
+        "back": "The liver prioritises breaking down alcohol over metabolising fat, so fat builds up in liver cells instead, which over time can lead to fatty liver disease."
+      },
+      {
+        "front": "How can excessive alcohol consumption affect blood glucose control?",
+        "back": "It can interfere with the liver's ability to release glucose, increasing the risk of hypoglycaemia (low blood glucose), particularly dangerous for people with diabetes."
+      },
+      {
+        "front": "Name two vitamins whose status can be impacted by excessive alcohol consumption.",
+        "back": "Any two of: vitamin K, vitamin D, and the B vitamins (such as thiamine/B1)."
+      },
+      {
+        "front": "Which two minerals does excessive alcohol consumption impact, according to the spec?",
+        "back": "Zinc and iron."
+      },
+      {
+        "front": "What are the current UK physical activity guidelines for adults?",
+        "back": "At least 150 minutes of moderate-intensity activity (or 75 minutes of vigorous activity) a week, plus muscle-strengthening activity on two or more days a week."
+      },
+      {
+        "front": "Name three health benefits of regular physical activity.",
+        "back": "Any three of: improved cardiovascular function, better bone and joint health, improved skeletal muscular health, better energy balance, improved mental health."
+      },
+      {
+        "front": "Alcohol provides 'empty calories' because it supplies energy (7 kcal per gram) but almost no ___.",
+        "back": "nutrients",
+        "type": "cloze",
+        "explanation": "This is why regular drinking can drive weight gain without providing any of the vitamins, minerals or fibre that an equivalent number of calories from food would give."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]
