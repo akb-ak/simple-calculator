@@ -24,6 +24,7 @@ import { aiConfigured, generateFlashcards, chunkText, loadAiStatus, AI_UNAVAILAB
 import { getAllPublicProfiles } from '../lib/social.js';
 import ClientErrorLog from '../components/ClientErrorLog.jsx';
 import CardReportsQueue from '../components/CardReportsQueue.jsx';
+import SharedDeckReportsQueue from '../components/SharedDeckReportsQueue.jsx';
 import UserReportsQueue from '../components/UserReportsQueue.jsx';
 import UsageAnalytics from '../components/UsageAnalytics.jsx';
 import { FONT_MONO } from '../theme.js';
@@ -585,6 +586,7 @@ export default function Admin() {
 
       <ClientErrorLog />
       <CardReportsQueue />
+      <SharedDeckReportsQueue />
       <UserReportsQueue />
       <UsageAnalytics />
 

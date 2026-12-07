@@ -285,9 +285,28 @@
           "The Cell Cycle, Mitosis and Meiosis",
           "Tissues and Organs: Ileum and Leaf"
         ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "Surface Area to Volume Ratio and Exchange Surfaces",
+          "Gas Exchange in Plants and Mammals",
+          "Plant Transport and Transpiration",
+          "The Circulatory System and Blood",
+          "Haemoglobin and Oxygen Transport",
+          "Adaptation and Ecological Factors",
+          "Biodiversity and Taxonomy",
+          "Human Impact on Biodiversity"
+        ]
+      },
+      {
+        "name": "AS 3",
+        "topics": [
+          "AS Biology Practical Skills"
+        ]
       }
     ],
-    "specCoverage": 0.71
+    "specCoverage": 0.85
   },
   {
     "subject": "Biology",
@@ -795,7 +814,7 @@
         ]
       }
     ],
-    "specCoverage": 0.93
+    "specCoverage": 0.92
   },
   {
     "subject": "Digital Technology",
@@ -835,9 +854,27 @@
           "Spreadsheet formulas and data analysis",
           "Database validation and data quality"
         ]
+      },
+      {
+        "name": "Unit 4: Digital Development Concepts",
+        "topics": [
+          "Programming Paradigms and Development Environments",
+          "Binary, Units of Data and Character Representation",
+          "Boolean Logic and Computational Thinking",
+          "Sorting, Searching and Programming Constructs",
+          "Error Handling and Testing Approaches"
+        ]
+      },
+      {
+        "name": "Unit 5: Digital Development Practice",
+        "topics": [
+          "Designing a Solution and Using an IDE",
+          "Building a Solution: Data Types, Control Structures and Operators",
+          "Test Plans and Evaluating a Built System"
+        ]
       }
     ],
-    "specCoverage": 0.48
+    "specCoverage": 0.74
   },
   {
     "subject": "Drama",
@@ -1997,6 +2034,28 @@
           "Religious developments 1547-1558",
           "Economic and social problems of the period"
         ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "O'Connell: Catholic Emancipation and the Failure of Repeal 1823-47",
+          "The Irish Famine and the Fenian Rising of 1867"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Russia and Revolutionary Foreign Policy 1900-33",
+          "Soviet Foreign Policy: Survival to Coexistence 1933-79",
+          "Soviet Decline and Collapse 1979-91"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "The Third Home Rule Crisis and the First World War, 1912-18",
+          "The Irish Revolution and Partition, 1919-25"
+        ]
       }
     ],
     "specCoverage": 0.67
@@ -2744,9 +2803,18 @@
         "topics": [
           "Food Safety"
         ]
+      },
+      {
+        "name": "Unit AS 2",
+        "topics": [
+          "Energy and Energy Balance",
+          "Overweight, Obesity and Cardiovascular Disease",
+          "Cancer and Type 2 Diabetes",
+          "Alcohol and Physical Activity"
+        ]
       }
     ],
-    "specCoverage": 0.68
+    "specCoverage": 0.76
   },
   {
     "subject": "Performing Arts",
@@ -3565,10 +3633,15 @@
           "Markets, Life Cycle and Product Safety",
           "Ergonomics, Anthropometrics and Design Influences",
           "Manufacturing Costs and Standard Components",
-          "Shape Memory Alloys, Composites and Forming Processes"
+          "Shape Memory Alloys, Composites and Forming Processes",
+          "Ohm's Law and Circuit Symbols",
+          "Preferred Resistor Values and Capacitors",
+          "Gear Types, Bell Crank Levers and Linkages",
+          "Double-Acting Cylinders, 5/2 Valves and Time Delays",
+          "PIC Flowchart Symbols and Amplification"
         ]
       }
     ],
-    "specCoverage": 0.66
+    "specCoverage": 0.74
   }
 ]

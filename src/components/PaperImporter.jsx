@@ -24,6 +24,7 @@ const TYPE_COLOURS = {
 };
 
 const CCEA_FALLBACK = 'https://ccea.org.uk/about/past-papers-mark-schemes';
+const MAX_MB = 20;
 
 function QuestionEditor({ open, q, onClose, onSave }) {
   const [draft, setDraft] = useState(q);
@@ -134,10 +135,17 @@ export default function PaperImporter({ subjectId }) {
 
   // ── file intake: sniff each PDF's cover page and route it ────────────────
   const addFiles = async (fileList) => {
-    const pdfs = [...fileList].filter((f) => /\.pdf$/i.test(f.name));
-    if (!pdfs.length) return;
+    const all = [...fileList].filter((f) => /\.pdf$/i.test(f.name));
+    if (!all.length) return;
     setSniffing(true); setMsg(null);
     const notes = [];
+    const pdfs = all.filter((f) => {
+      if (f.size > MAX_MB * 1024 * 1024) {
+        notes.push(`Skipped “${f.name}”, it's over the ${MAX_MB}MB limit (a phone-camera scan is often too big — try a lower-resolution scan or fewer pages).`);
+        return false;
+      }
+      return true;
+    });
     const next = { ...files };
     for (const f of pdfs) {
       try {
