@@ -2016,6 +2016,28 @@
           "Religious developments 1547-1558",
           "Economic and social problems of the period"
         ]
+      },
+      {
+        "name": "AS 2",
+        "topics": [
+          "O'Connell: Catholic Emancipation and the Failure of Repeal 1823-47",
+          "The Irish Famine and the Fenian Rising of 1867"
+        ]
+      },
+      {
+        "name": "A2 1",
+        "topics": [
+          "Russia and Revolutionary Foreign Policy 1900-33",
+          "Soviet Foreign Policy: Survival to Coexistence 1933-79",
+          "Soviet Decline and Collapse 1979-91"
+        ]
+      },
+      {
+        "name": "A2 2",
+        "topics": [
+          "The Third Home Rule Crisis and the First World War, 1912-18",
+          "The Irish Revolution and Partition, 1919-25"
+        ]
       }
     ],
     "specCoverage": 0.67

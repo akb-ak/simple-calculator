@@ -2,7 +2,7 @@
 
 Decks pass with at least 8 good cards after cleaning. Coverage is the share of the spec's content statements some card touches (a heuristic; green at 70%).
 
-Card types: 731/21077 (3.5%) are cloze/mcq/exam/worked rather than basic. Explanations: 1154/21077 (5.5%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
+Card types: 741/21141 (3.5%) are cloze/mcq/exam/worked rather than basic. Explanations: 1162/21141 (5.5%) cards carry one (plan L2). Both library-wide, not per-subject — tracked here so a routine not following ROUTINE.md's step 3 is visible without a separate audit.
 
 | | Level | Subject | Decks passed | Cards | Spec coverage |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Card types: 731/21077 (3.5%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | A-level | German | 24/24 | 240 | n/a <sub>(language subject)</sub> |
 | 🟢 | A-level | Government And Politics | 25/25 | 299 | 93% |
 | 🟢 | A-level | Health And Social Care | 38/38 | 457 | 75% <sub>(13 task lines excl.)</sub> |
-| 🟡 | A-level | History | 6/6 | 82 | 67% |
+| 🟡 | A-level | History | 13/13 | 146 | 67% |
 | 🟢 | A-level | Irish | 28/28 | 280 | n/a <sub>(language subject)</sub> |
 | 🟢 | A-level | Life And Health Sciences | 51/51 | 640 | 72% <sub>(8 task lines excl.)</sub> |
 | 🟢 | A-level | Mathematics | 34/34 | 410 | 70% |

@@ -106893,5 +106893,349 @@
     ],
     "qa": "pass",
     "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "O'Connell: Catholic Emancipation and the Failure of Repeal 1823-47",
+    "cards": [
+      {
+        "front": "What organisation did Daniel O'Connell found in 1823 to campaign for Catholic Emancipation?",
+        "back": "The Catholic Association, which raised funds through the 'Catholic rent' - a penny a month subscription that ordinary Catholics across Ireland could afford."
+      },
+      {
+        "front": "Why was O'Connell's 1828 election victory in County Clare so significant?",
+        "back": "As a Catholic, O'Connell could not legally take his seat in Parliament even though he won, which created a political crisis the government could not ignore and forced the issue of Catholic Emancipation to a head."
+      },
+      {
+        "front": "What did the Catholic Emancipation Act of 1829 achieve?",
+        "back": "It allowed Catholics to sit in the Westminster Parliament and hold most public offices, removing the religious restrictions that had barred them since the Penal Laws.",
+        "explanation": "It was passed by the Duke of Wellington's government, which judged the risk of unrest in Ireland too great to refuse, even though many Tories opposed it."
+      },
+      {
+        "front": "What was O'Connell's campaign goal in the 1840s, and did it succeed?",
+        "back": "He campaigned to repeal the Act of Union and restore an Irish parliament. Unlike Catholic Emancipation, the Repeal campaign failed - the government banned his planned mass meeting at Clontarf in 1843, and O'Connell backed down rather than risk violence."
+      },
+      {
+        "front": "Give two reasons O'Connell succeeded with Catholic Emancipation but failed with Repeal.",
+        "back": "Catholic Emancipation threatened the government with the real prospect of unrest if refused, and was a specific, achievable reform; Repeal asked the government to give up control of Ireland entirely, which no British government would concede, and O'Connell was unwilling to back mass civil disobedience with actual force.",
+        "type": "exam",
+        "explanation": "A strong exam answer always compares the two campaigns directly, since this contrast is exactly what the spec tells you to analyse."
+      },
+      {
+        "front": "What method did O'Connell rely on throughout his career, and what did this rule out?",
+        "back": "Peaceful, constitutional mass agitation - huge public 'monster meetings' and legal pressure - which ruled out the use of physical force even when a campaign like Repeal was failing."
+      },
+      {
+        "front": "O'Connell's Catholic Emancipation campaign succeeded in ___, while his Repeal of the Union campaign collapsed after the banned Clontarf meeting in 1843.",
+        "back": "1829",
+        "type": "cloze"
+      },
+      {
+        "front": "Who were the Young Irelanders, and what did they attempt in 1848?",
+        "back": "A nationalist movement that grew impatient with O'Connell's purely constitutional methods; in 1848, inspired by revolutions across Europe that year, they attempted an armed rebellion."
+      },
+      {
+        "front": "Why did the Young Irelanders' rebellion of 1848 fail?",
+        "back": "It was poorly organised and had little popular support, partly because the Famine had devastated and demoralised the Irish countryside; the rising fizzled out quickly, most famously at the 'battle' of Ballingarry, a brief skirmish at a widow's cabbage patch."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "AS 2",
+    "topic": "The Irish Famine and the Fenian Rising of 1867",
+    "cards": [
+      {
+        "front": "What was the immediate cause of the Irish Famine from 1845?",
+        "back": "Potato blight (Phytophthora infestans), a fungal disease that destroyed the potato crop, which a large part of the rural poor depended on as their main food source."
+      },
+      {
+        "front": "Why was Ireland's rural population so dependent on the potato before the Famine?",
+        "back": "Rapid population growth and the sub-division of land into smaller holdings meant many families had too little land to grow anything but potatoes, which gave a high enough yield per acre to feed a family."
+      },
+      {
+        "front": "Name two British government policies during the Famine that were later criticised as inadequate.",
+        "back": "Reliance on laissez-faire economic policy (reluctance to interfere with free trade and private markets), and public works schemes that were often badly targeted or too slow to prevent starvation."
+      },
+      {
+        "front": "What were the main social and demographic consequences of the Famine by 1867?",
+        "back": "Mass death from starvation and disease, mass emigration (especially to North America), a sharp fall in Ireland's population, and the disappearance of the poorest cottier and labourer class as land became consolidated into larger farms."
+      },
+      {
+        "front": "How did the Famine change landholding patterns in Ireland?",
+        "back": "Many smallholdings were abandoned or consolidated into larger farms as the poorest tenants died or emigrated, shifting Irish agriculture away from subdivided potato plots towards larger-scale farming."
+      },
+      {
+        "front": "What political long-term consequence did the Famine have for nationalist feeling in Ireland?",
+        "back": "It deepened resentment towards British rule, since many blamed government inaction for the scale of the death toll, fuelling later nationalist and revolutionary movements such as the Fenians.",
+        "explanation": "This is the direct link the spec draws between the Famine's 'economic, social and political consequences' and the radicalisation that produced the Fenian Rising two decades later."
+      },
+      {
+        "front": "Who were the Fenians, and what did the Irish Republican Brotherhood aim for?",
+        "back": "A secret, oath-bound revolutionary organisation (also active as the Fenian Brotherhood in America) that aimed to win full Irish independence from Britain by armed force, rejecting O'Connell's constitutional methods entirely."
+      },
+      {
+        "front": "Why did the Fenian Rising of 1867 fail?",
+        "back": "The organisation was infiltrated by informers, poorly armed and poorly coordinated, so the government was able to arrest leaders in advance and the scattered rising was quickly suppressed."
+      },
+      {
+        "front": "What longer-term significance did the Fenian Rising have, despite its military failure?",
+        "back": "It kept the idea of physical-force republicanism alive in Irish politics and won sympathy for the 'Manchester Martyrs' (Fenians executed after a rescue attempt), influencing later generations of nationalists.",
+        "type": "exam"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "A2 1",
+    "topic": "Russia and Revolutionary Foreign Policy 1900-33",
+    "cards": [
+      {
+        "front": "What was Tsarist Russia's general approach to foreign policy before 1917?",
+        "back": "Traditional great-power diplomacy pursued through alliances (notably with France and later Britain in the Triple Entente) and imperial rivalry, culminating in Russia's entry into the First World War in 1914."
+      },
+      {
+        "front": "What foreign policy change followed the Bolsheviks' seizure of power in October 1917?",
+        "back": "Lenin's government sought to withdraw Russia from the First World War, signing the Treaty of Brest-Litovsk with Germany in 1918, ceding large amounts of territory in exchange for peace."
+      },
+      {
+        "front": "Why were Western governments hostile to the new Bolshevik regime after 1917?",
+        "back": "They feared the spread of communist revolution to their own countries, objected to Russia's withdrawal from the war against Germany, and were angered by the Bolsheviks' repudiation of Tsarist Russia's foreign debts."
+      },
+      {
+        "front": "How did Western powers intervene against the Bolsheviks during the Russian Civil War?",
+        "back": "Britain, France, the USA and Japan sent troops and supplies to support the anti-Bolshevik 'White' forces between 1918 and 1920, though this intervention ultimately failed to prevent a Bolshevik victory."
+      },
+      {
+        "front": "What was the Comintern (Communist International), founded in 1919?",
+        "back": "An organisation set up by Lenin's government to promote and coordinate international communist revolution, which deepened Western governments' distrust of Soviet intentions."
+      },
+      {
+        "front": "How did Western governments' response to the USSR change over the 1920s?",
+        "back": "Despite initial hostility, practical and trade considerations led most Western states to extend diplomatic recognition to the USSR during the 1920s, even while ideological suspicion continued underneath.",
+        "explanation": "This is the tension the spec asks you to track throughout the whole period: ideology pulling governments towards hostility, while pragmatism and economic interest pulled them towards cooperation."
+      },
+      {
+        "front": "Name one ideological reason and one pragmatic reason that shaped relations between the USSR and the West in this period.",
+        "back": "Ideological: fear of communist revolution spreading. Pragmatic: the economic benefits of trade with a large potential market like the USSR.",
+        "type": "exam"
+      },
+      {
+        "front": "The USSR formally left the Comintern's enemies list of the First World War by signing the Treaty of ___ with Germany in 1918.",
+        "back": "Brest-Litovsk",
+        "type": "cloze"
+      },
+      {
+        "front": "By the early 1930s, how had Soviet foreign policy priorities begun to shift?",
+        "back": "Rising concern over Japanese expansion in Asia and the growing threat from Nazi Germany pushed Soviet policy towards seeking collective security arrangements with Western powers rather than pure ideological confrontation."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "A2 1",
+    "topic": "Soviet Foreign Policy: Survival to Coexistence 1933-79",
+    "cards": [
+      {
+        "front": "Why did the USSR join the League of Nations in 1934?",
+        "back": "As part of a policy of 'collective security', seeking alliances with Western democracies against the rising threat of Nazi Germany and Japan."
+      },
+      {
+        "front": "What was the Nazi-Soviet Pact of August 1939, and why did Stalin agree to it?",
+        "back": "A non-aggression agreement between the USSR and Nazi Germany that secretly divided Eastern Europe into spheres of influence. Stalin signed it to buy time to rearm after being refused serious anti-German commitments by Britain and France, while gaining territory in Poland and the Baltic states."
+      },
+      {
+        "front": "What changed in Soviet foreign policy when Germany invaded the USSR in 1941?",
+        "back": "The USSR joined Britain and the USA in the wartime Grand Alliance against Nazi Germany, temporarily setting ideological hostility aside for the shared goal of defeating Hitler."
+      },
+      {
+        "front": "What was agreed about Eastern Europe's future at the Yalta and Potsdam conferences (1945)?",
+        "back": "The wartime Allies discussed the post-war settlement of Europe, including occupation zones in Germany, but disagreements over the political future of Eastern Europe sowed the seeds of the Cold War that followed."
+      },
+      {
+        "front": "What is meant by the term 'Iron Curtain', and when was it popularised?",
+        "back": "The ideological and physical division between Soviet-controlled Eastern Europe and the democratic West, a term popularised by Winston Churchill in his 1946 Fulton speech."
+      },
+      {
+        "front": "Name two actions by the USSR in the late 1940s that increased Cold War tension.",
+        "back": "The Berlin Blockade (1948-49), attempting to force the Western Allies out of West Berlin, and the installation of communist governments across Eastern Europe."
+      },
+      {
+        "front": "What was 'peaceful coexistence', associated with Khrushchev from the mid-1950s?",
+        "back": "A Soviet policy accepting that direct war between the USSR and the West should be avoided given the danger of nuclear weapons, while ideological and political competition between the two systems continued by other means."
+      },
+      {
+        "front": "How did the Hungarian Uprising (1956) and the Prague Spring (1968) show the limits of Soviet 'coexistence' with the West?",
+        "back": "In both cases the USSR crushed attempts by satellite states to liberalise or leave Soviet control with military force, showing that coexistence with the West did not extend to tolerating change within its own Eastern European sphere.",
+        "type": "exam",
+        "explanation": "A strong answer notices that 'coexistence' described relations with the West, not with the USSR's own satellite states - the two often get confused."
+      },
+      {
+        "front": "What was detente in the 1970s, and name one agreement associated with it.",
+        "back": "A period of improved East-West relations and reduced tension, including arms control agreements such as SALT I (1972) limiting strategic nuclear weapons between the USSR and the USA."
+      },
+      {
+        "front": "What role did economic and security considerations play in detente?",
+        "back": "Both superpowers had an interest in avoiding the huge costs and risks of continued nuclear arms racing, and West Germany's Ostpolitik sought practical cooperation with the East, showing pragmatism alongside ongoing ideological rivalry."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "A2 1",
+    "topic": "Soviet Decline and Collapse 1979-91",
+    "cards": [
+      {
+        "front": "How did the Soviet invasion of Afghanistan in 1979 affect East-West relations?",
+        "back": "It ended the detente of the 1970s, leading Western states (led by the USA) to respond with a trade embargo, a boycott of the 1980 Moscow Olympics, and renewed military and ideological hostility - sometimes called the 'Second Cold War'."
+      },
+      {
+        "front": "What did US President Reagan mean by calling the USSR an 'evil empire'?",
+        "back": "He framed the Cold War explicitly as an ideological and moral struggle between Western freedom and Soviet communism, marking a harder rhetorical and military stance in the early 1980s."
+      },
+      {
+        "front": "What was the Strategic Defense Initiative ('Star Wars'), and why did it worry the USSR?",
+        "back": "A US programme announced in 1983 aiming to develop a space-based missile defence system; it worried Soviet leaders because it threatened to undermine the deterrent balance of mutually assured destruction and would be hugely expensive for the USSR to match."
+      },
+      {
+        "front": "How did Mikhail Gorbachev's foreign policy from 1985 differ from his predecessors'?",
+        "back": "Gorbachev pursued 'new thinking' in foreign policy, seeking arms reductions, improved relations with the West, and an end to costly Soviet commitments abroad (including withdrawing from Afghanistan by 1989), rather than continued confrontation."
+      },
+      {
+        "front": "What was the significance of the INF Treaty (1987) between Gorbachev and Reagan?",
+        "back": "It eliminated an entire class of intermediate-range nuclear missiles, the first time the superpowers agreed to actually reduce (not just limit) their nuclear arsenals - a clear sign that Cold War hostility was easing."
+      },
+      {
+        "front": "Why did Gorbachev not use force to stop the Eastern European revolutions of 1989?",
+        "back": "Unlike his predecessors in 1956 and 1968, Gorbachev refused to prop up unpopular communist governments militarily, effectively ending the 'Brezhnev Doctrine' and allowing the Berlin Wall to fall and communist regimes across Eastern Europe to collapse."
+      },
+      {
+        "front": "What internal Soviet reforms contributed to the USSR's collapse by 1991?",
+        "back": "Glasnost (openness) and perestroika (economic restructuring) exposed the Soviet system's deep economic problems and loosened political control, which encouraged nationalist movements within Soviet republics and ultimately accelerated the USSR's break-up."
+      },
+      {
+        "front": "What happened to the USSR in December 1991?",
+        "back": "It formally dissolved into fifteen independent states, ending both the Soviet Union and the Cold War confrontation between it and the West."
+      },
+      {
+        "front": "The fall of the Berlin Wall in ___ symbolised the end of Soviet control over Eastern Europe.",
+        "back": "1989",
+        "type": "cloze",
+        "explanation": "It happened only because Gorbachev chose not to send in Soviet tanks, in sharp contrast to how previous Soviet leaders had handled Hungary in 1956 and Czechoslovakia in 1968."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "A2 2",
+    "topic": "The Third Home Rule Crisis and the First World War, 1912-18",
+    "cards": [
+      {
+        "front": "What was the Third Home Rule Bill, introduced in 1912?",
+        "back": "A bill proposing limited self-government (a devolved parliament) for Ireland within the United Kingdom, strongly opposed by Ulster unionists who feared being ruled by a Catholic-majority, nationalist-dominated parliament in Dublin."
+      },
+      {
+        "front": "What was the Ulster Covenant (1912), and what did it commit signatories to?",
+        "back": "A pledge signed by hundreds of thousands of unionists in Ulster, committing them to use 'all means which may be found necessary' to defeat Home Rule, including the threat of armed resistance."
+      },
+      {
+        "front": "What were the Ulster Volunteer Force (UVF) and Irish Volunteers, and when were they formed?",
+        "back": "The UVF (1912-13) was a unionist paramilitary force formed to resist Home Rule by force if necessary; the Irish Volunteers (1913) were formed by nationalists partly in response, to defend Home Rule's implementation.",
+        "explanation": "Both organisations armed themselves (notably through gun-running at Larne and Howth in 1914), showing how close Ireland came to civil war before the First World War intervened."
+      },
+      {
+        "front": "How did the outbreak of the First World War in August 1914 affect the Home Rule crisis?",
+        "back": "The Government of Ireland Act was passed but its implementation was suspended for the duration of the war, postponing the Home Rule crisis rather than resolving it."
+      },
+      {
+        "front": "How did unionists and nationalists each respond to the outbreak of war in 1914?",
+        "back": "Large numbers from both the UVF and the Irish Volunteers joined the British Army, with leaders on each side (such as Edward Carson and John Redmond) encouraging enlistment, each hoping loyalty in wartime would strengthen their post-war political case."
+      },
+      {
+        "front": "What was the Easter Rising of 1916?",
+        "back": "An armed rebellion by a minority of radical nationalists (including the Irish Republican Brotherhood and the Irish Citizen Army) who seized key buildings in Dublin, including the GPO, and proclaimed an independent Irish Republic."
+      },
+      {
+        "front": "Why did the British government's response to the Easter Rising backfire politically?",
+        "back": "The execution of the Rising's leaders after courts-martial turned public opinion in Ireland from hostility towards the rebels into sympathy, boosting support for radical separatist nationalism."
+      },
+      {
+        "front": "What political shift did the 1918 general election in Ireland reveal?",
+        "back": "Sinn Féin, campaigning for full independence rather than Home Rule, won a landslide of Irish seats, displacing the moderate Irish Parliamentary Party and showing a decisive shift in nationalist opinion towards full separation from Britain.",
+        "type": "exam"
+      },
+      {
+        "front": "The 1916 Rising's leaders were executed after being tried by ___, which helped turn Irish public opinion towards their cause.",
+        "back": "court-martial",
+        "type": "cloze"
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
+  },
+  {
+    "subject": "History",
+    "level": "A-level",
+    "unit": "A2 2",
+    "topic": "The Irish Revolution and Partition, 1919-25",
+    "cards": [
+      {
+        "front": "What did the newly-elected Sinn Féin MPs do instead of taking their seats at Westminster in 1919?",
+        "back": "They formed their own breakaway parliament in Dublin, Dáil Éireann, and declared Irish independence, setting up a rival system of government to British rule."
+      },
+      {
+        "front": "What was the Irish War of Independence (1919-21)?",
+        "back": "A guerrilla conflict between the IRA (the renamed Irish Volunteers) and British forces, including the regular Army and the auxiliary 'Black and Tans', fought largely through ambushes, raids and reprisals rather than conventional battles."
+      },
+      {
+        "front": "What did the Government of Ireland Act (1920) establish?",
+        "back": "It partitioned Ireland into two separate Home Rule territories: Northern Ireland (six counties) and Southern Ireland, each with its own devolved parliament, with Northern Ireland's parliament opening in 1921."
+      },
+      {
+        "front": "What did the Anglo-Irish Treaty of December 1921 agree?",
+        "back": "It ended the War of Independence and created the Irish Free State, a self-governing dominion covering 26 counties, while the six counties of Northern Ireland retained the right to opt out and remain part of the United Kingdom, which it immediately exercised."
+      },
+      {
+        "front": "Why did the Anglo-Irish Treaty split the nationalist movement?",
+        "back": "Many nationalists objected to continued partition, to the Free State's dominion status (rather than a full republic), and to the oath of allegiance to the British Crown required of its parliament, while others (including Michael Collins) saw it as the best achievable settlement at the time."
+      },
+      {
+        "front": "What was the Irish Civil War (1922-23)?",
+        "back": "A conflict between pro-Treaty forces (supporting the Irish Free State) and anti-Treaty republicans (rejecting the settlement), fought within the new Free State and ending in a pro-Treaty victory."
+      },
+      {
+        "front": "How did the new Northern Ireland government under James Craig establish its authority between 1921 and 1925?",
+        "back": "It built up security forces (including the Ulster Special Constabulary) to deal with continuing violence and IRA activity along the new border, while establishing the institutions of devolved unionist government at Stormont."
+      },
+      {
+        "front": "What was the Boundary Commission, and what was its outcome by 1925?",
+        "back": "A commission set up under the Anglo-Irish Treaty to review the border between Northern Ireland and the Free State; in the end its findings were suppressed and the existing border was confirmed largely unchanged in 1925, to the disappointment of nationalists who had hoped for substantial boundary changes in their favour."
+      },
+      {
+        "front": "By 1925, what was the overall outcome of the partition settlement?",
+        "back": "Ireland remained divided into two states - the Irish Free State and Northern Ireland - with the 1925 boundary agreement confirming partition as a lasting, rather than temporary, arrangement.",
+        "type": "exam",
+        "explanation": "This is the key judgement the option asks you to reach: 1925 marked partition settling into permanence, not a stepping stone to eventual reunification as some nationalists had hoped."
+      }
+    ],
+    "qa": "pass",
+    "qaIssues": []
   }
 ]
