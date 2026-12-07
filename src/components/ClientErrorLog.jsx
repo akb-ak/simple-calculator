@@ -8,6 +8,7 @@ import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import RefreshIcon from '@mui/icons-material/Refresh';
 import dayjs from 'dayjs';
 import { piGet, piDelete } from '../lib/piClient.js';
+import { ConfirmDialog } from './common.jsx';
 import { FONT_MONO } from '../theme.js';
 
 /**
@@ -23,6 +24,7 @@ export default function ClientErrorLog() {
   const [open, setOpen] = useState(null);
   const [err, setErr] = useState(null);
   const [busy, setBusy] = useState(false);
+  const [confirmClear, setConfirmClear] = useState(false);
 
   const load = useCallback(async () => {
     setBusy(true); setErr(null);
@@ -38,7 +40,6 @@ export default function ClientErrorLog() {
   useEffect(() => { load(); }, [load]);
 
   const clear = async () => {
-    if (!window.confirm('Clear every stored crash report? Do this once a fault is fixed.')) return;
     try { await piDelete('/client-errors'); await load(); }
     catch (e) { setErr(e?.message || 'Could not clear.'); }
   };
@@ -50,8 +51,13 @@ export default function ClientErrorLog() {
           <BugReportIcon fontSize="small" color="error" />
           <Typography variant="subtitle1" sx={{ flex: 1 }}>Crash reports</Typography>
           <Button size="small" startIcon={<RefreshIcon />} onClick={load} disabled={busy}>Refresh</Button>
-          {!!rows?.length && <Button size="small" color="error" onClick={clear}>Clear</Button>}
+          {!!rows?.length && (
+            <Button size="small" color="error" onClick={() => setConfirmClear(true)}>Clear</Button>
+          )}
         </Stack>
+        <ConfirmDialog open={confirmClear} title="Clear every stored crash report?"
+          body="Do this once a fault is fixed." confirmLabel="Clear"
+          onConfirm={clear} onClose={() => setConfirmClear(false)} />
 
         <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mb: 1.5 }}>
           Grouped by fault and sorted by how many students each one hit, that is the number
