@@ -8,7 +8,6 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import GridViewIcon from '@mui/icons-material/GridView';
 import LibraryBooksIcon from '@mui/icons-material/LibraryBooks';
 import QueryStatsIcon from '@mui/icons-material/QueryStats';
-import EventNoteIcon from '@mui/icons-material/EventNote';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import SchoolIcon from '@mui/icons-material/School';
 import QuizIcon from '@mui/icons-material/Quiz';
@@ -47,7 +46,6 @@ const HQ_ITEM       = { to: '/',          label: 'HQ',       icon: <GridViewIcon
 const SUBJECTS_ITEM = { to: '/subjects',  label: 'Subjects', icon: <LibraryBooksIcon /> };
 const PRACTICE_ITEM = { to: '/practice',  label: 'Practice', icon: <QuizIcon /> };
 const STATS_ITEM    = { to: '/progress',  label: 'Stats',    icon: <QueryStatsIcon /> };
-const PLANNER_ITEM  = { to: '/calendar',  label: 'Planner',  icon: <EventNoteIcon /> };
 const SCHOOL_ITEM   = { to: '/timetable', label: 'School',   icon: <SchoolIcon /> };
 const CREW_ITEM     = { to: '/friends',   label: 'Crew',     icon: <Diversity3Icon /> };
 const MORE_ITEM     = { to: '/more',      label: 'More',     icon: <AppsIcon /> };
@@ -59,7 +57,7 @@ const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon
 // desktop student simply couldn't reach them. More's own page already renders
 // fine at any width; it just needed a tab like everything else.
 const DESKTOP_NAV = [
-  HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, STATS_ITEM, PLANNER_ITEM, SCHOOL_ITEM,
+  HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, STATS_ITEM, SCHOOL_ITEM,
   CREW_ITEM, MORE_ITEM,
 ];
 // The mobile dock is a fixed, centred bar — past five items it overflows a 360px
@@ -193,8 +191,8 @@ export default function Layout({ children }) {
   // actually on screen — installed as a standalone PWA (e.g. on an iPad) there's
   // no browser chrome back button, so a page reached only by drilling in needs
   // its own exit. This has to follow the visible nav, not always the dock:
-  // Practice/Stats/Planner/Mock/Crystal have desktop tabs but reach mobile only
-  // through More, so they need the back arrow on mobile and don't on desktop.
+  // Practice/Stats have desktop tabs but reach mobile only through More, so
+  // they need the back arrow on mobile and don't on desktop.
   // Subject Hub, Topic Hub and the note editor are exceptions: each already
   // renders its own back link inside the page (Subject Hub's is a permanent
   // "to Subjects" breadcrumb, not history back), so adding this one on top of

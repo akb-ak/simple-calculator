@@ -413,9 +413,9 @@ export default function Today() {
       <ConsoleHeader>CREW</ConsoleHeader>
       <MiniLeaderboard />
 
-      {/* ── no-subjects nudge (Practice/Planner/Mock/Crystal ball now live as
-          quick links on the You page, reachable from the avatar on every
-          layout, instead of a separate grid down here) ─────────────────── */}
+      {/* ── no-subjects nudge (Practice now lives as a quick link on the You
+          page, reachable from the avatar on every layout, instead of a
+          separate grid down here) ──────────────────────────────────────── */}
       {subjects.length === 0 && (
         <EmptyState icon="▦" title="No subjects loaded"
           subtitle="Add your CCEA subjects, revision, cards, papers and notes all live in one place per subject."
