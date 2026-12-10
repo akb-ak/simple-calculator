@@ -5,8 +5,6 @@ import { Box, Card, CardContent, Typography, Stack, alpha, Link as MuiLink } fro
 import { useTheme } from '@mui/material/styles';
 import InsightsIcon from '@mui/icons-material/Insights';
 import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
-import ScienceIcon from '@mui/icons-material/Science';
-import AutoGraphIcon from '@mui/icons-material/AutoGraph';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import GroupsIcon from '@mui/icons-material/Groups';
 import IosShareIcon from '@mui/icons-material/IosShare';
@@ -117,8 +115,6 @@ export default function More() {
         <LinkTile icon={<IosShareIcon />} label="Shared decks" colour="#4DF2A6" onClick={() => nav('/shared-decks')} />
         <LinkTile icon={<InsightsIcon />} label="Stats" colour="#48E5F2" onClick={() => nav('/progress')} />
         <LinkTile icon={<CalendarMonthIcon />} label="Planner" colour="#4DF2A6" onClick={() => nav('/calendar')} />
-        <LinkTile icon={<ScienceIcon />} label="Mock exam" colour="#B98CFF" onClick={() => nav('/mock')} />
-        <LinkTile icon={<AutoGraphIcon />} label="Crystal ball" colour="#FF8A5C" onClick={() => nav('/crystal')} />
         <LinkTile icon={<MilitaryTechIcon />} label="Boss round" colour="#FFD23F" onClick={() => nav('/boss-round')} />
         {/* Relocated off the mobile top bar (Trello #142). Rendered as a tile
             that clicks through to the same dialog the icon opened. */}

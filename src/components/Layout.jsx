@@ -12,8 +12,6 @@ import EventNoteIcon from '@mui/icons-material/EventNote';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import SchoolIcon from '@mui/icons-material/School';
 import QuizIcon from '@mui/icons-material/Quiz';
-import ScienceIcon from '@mui/icons-material/Science';
-import AutoGraphIcon from '@mui/icons-material/AutoGraph';
 import AppsIcon from '@mui/icons-material/Apps';
 import TerminalIcon from '@mui/icons-material/Terminal';
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
@@ -52,17 +50,13 @@ const STATS_ITEM    = { to: '/progress',  label: 'Stats',    icon: <QueryStatsIc
 const PLANNER_ITEM  = { to: '/calendar',  label: 'Planner',  icon: <EventNoteIcon /> };
 const SCHOOL_ITEM   = { to: '/timetable', label: 'School',   icon: <SchoolIcon /> };
 const CREW_ITEM     = { to: '/friends',   label: 'Crew',     icon: <Diversity3Icon /> };
-const MOCK_ITEM     = { to: '/mock',      label: 'Mock',     icon: <ScienceIcon /> };
-const CRYSTAL_ITEM  = { to: '/crystal',   label: 'Crystal',  icon: <AutoGraphIcon /> };
 const MORE_ITEM     = { to: '/more',      label: 'More',     icon: <AppsIcon /> };
 const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon /> };
 
-// Desktop has the width for everything worth a top-level slot — including Mock
-// and Crystal ball, which used to be reachable only via tiles on the profile
-// page, a place nobody looks for a feature.
+// Desktop has the width for everything worth a top-level slot.
 const DESKTOP_NAV = [
   HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, STATS_ITEM, PLANNER_ITEM, SCHOOL_ITEM,
-  CREW_ITEM, MOCK_ITEM, CRYSTAL_ITEM,
+  CREW_ITEM,
 ];
 // The mobile dock is a fixed, centred bar — past five items it overflows a 360px
 // phone, so the tail of the desktop bar can't simply be repeated here. The fifth
@@ -93,8 +87,6 @@ const STATIC_TITLES = {
   '/more': 'More',
   '/calendar': 'Planner',
   '/timetable': 'School',
-  '/mock': 'Mock Studio',
-  '/crystal': 'Crystal Ball',
   '/friends': 'Crew',
   '/groups': 'Groups',
   '/practice': 'Practice',

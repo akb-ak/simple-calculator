@@ -12,7 +12,7 @@ import You from './pages/You.jsx';
 import More from './pages/More.jsx';
 
 // Split out of the main bundle (roadmap polish): each of these is either
-// heavy in its own right - MockStudio and Practice drag in the PDF and
+// heavy in its own right - Practice drags in the PDF and
 // question machinery, NoteEditor the rich-text editor and KaTeX - or rarely
 // the first thing anyone opens. They load on navigation instead of being
 // paid for by every student on every first visit.
@@ -36,8 +36,6 @@ const Groups = lazyPage(() => import('./pages/Groups.jsx'));
 const SharedDecks = lazyPage(() => import('./pages/SharedDecks.jsx'));
 const NoteEditor = lazyPage(() => import('./pages/NoteEditor.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
-const MockStudio = lazyPage(() => import('./pages/MockStudio.jsx'));
-const CrystalBall = lazyPage(() => import('./pages/CrystalBall.jsx'));
 const BossRound = lazyPage(() => import('./pages/BossRound.jsx'));
 const Onboarding = lazyPage(() => import('./pages/Onboarding.jsx'));
 import AppSkeleton from './components/AppSkeleton.jsx';
@@ -171,8 +169,6 @@ export default function App() {
         <Route path="/topic/:id" element={<TopicHub />} />
         <Route path="/calendar" element={<CalendarView />} />
         <Route path="/timetable" element={<Timetable />} />
-        <Route path="/mock" element={<MockStudio />} />
-        <Route path="/crystal" element={<CrystalBall />} />
         <Route path="/boss-round" element={<BossRound />} />
         <Route path="/friends" element={<Friends />} />
         <Route path="/groups" element={<Groups />} />

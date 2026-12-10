@@ -187,7 +187,7 @@ export default function PaperImporter({ subjectId }) {
     } catch (e) {
       // e.message is whatever the PDF-scrape/AI question-bank pipeline actually
       // threw (a worker timeout, a malformed PDF, a provider error string) —
-      // not something a student can act on (same pattern as MockStudio.jsx).
+      // not something a student can act on.
       console.warn('[paper-import] buildAndImport failed:', e?.message);
       setMsg({ type: 'error', text: 'Could not import that paper. Check the files and try again.' });
     } finally { setBusy(false); setStatus(null); }
