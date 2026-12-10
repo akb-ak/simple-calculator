@@ -46,7 +46,7 @@ function SmartMarkingSettings() {
     try { await testAI(); setStatus({ type: 'success', text: 'Connected, smart marking is working.' }); }
     catch (e) {
       // e.message is a raw provider/network error, not something a student
-      // can act on (same pattern as MockStudio.jsx).
+      // can act on.
       console.warn('[settings] AI connection test failed:', e?.message);
       setStatus({ type: 'error', text: 'Could not connect, check your connection and try again.' });
     }

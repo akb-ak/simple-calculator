@@ -109,7 +109,7 @@ export default function ShareDeckDialog({ open, onClose, subject, unit }) {
         {state?.done ? (
           <Alert severity="success">
             Shared with {state.count} student{state.count === 1 ? '' : 's'}. They&apos;ll see it
-            next time they open Shared decks.
+            next time they open that subject&apos;s Cards tab.
           </Alert>
         ) : (
           <>

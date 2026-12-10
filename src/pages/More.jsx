@@ -4,12 +4,7 @@ import * as motion from 'motion/react-client';
 import { Box, Card, CardContent, Typography, Stack, alpha, Link as MuiLink } from '@mui/material';
 import { useTheme } from '@mui/material/styles';
 import InsightsIcon from '@mui/icons-material/Insights';
-import CalendarMonthIcon from '@mui/icons-material/CalendarMonth';
-import ScienceIcon from '@mui/icons-material/Science';
-import AutoGraphIcon from '@mui/icons-material/AutoGraph';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
-import GroupsIcon from '@mui/icons-material/Groups';
-import IosShareIcon from '@mui/icons-material/IosShare';
 import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
 import FeedbackIcon from '@mui/icons-material/Feedback';
 import MilitaryTechIcon from '@mui/icons-material/MilitaryTech';
@@ -88,13 +83,13 @@ function FeedbackTile() {
 }
 
 /**
- * MORE — the mobile overflow tab.
- *
- * On desktop every one of these lives in the top nav bar. The mobile dock is a
- * fixed, centred bar that overflows a 360px phone past five items, so the tail
- * of that list has to go somewhere; it used to hide behind the avatar on the
- * profile page, which is not a place anybody looks for "mock exam". This is the
- * fifth dock slot, and it exists so nothing is desktop-only.
+ * MORE — the overflow page for everything that doesn't get its own top-level
+ * nav slot. The mobile dock is a fixed, centred bar that overflows a 360px
+ * phone past five items, so the tail of the nav list has to go somewhere; this
+ * is that fifth dock slot. Desktop has its own tab for this same page (Trello
+ * #475) rather than nothing at all — Groups, Shared decks and Boss round used
+ * to be reachable only through here, and this page was mobile-only, so a
+ * desktop student had no way to reach them whatsoever.
  */
 export default function More() {
   const nav = useNavigate();
@@ -113,12 +108,7 @@ export default function More() {
         {/* Practice moved to the mobile dock itself (Trello #279) — it's the
             app's most differentiated feature and doesn't belong two taps deep. */}
         <LinkTile icon={<Diversity3Icon />} label="Crew" colour="#FF6B9D" onClick={() => nav('/friends')} />
-        <LinkTile icon={<GroupsIcon />} label="Groups" colour="#5CC8FF" onClick={() => nav('/groups')} />
-        <LinkTile icon={<IosShareIcon />} label="Shared decks" colour="#4DF2A6" onClick={() => nav('/shared-decks')} />
         <LinkTile icon={<InsightsIcon />} label="Stats" colour="#48E5F2" onClick={() => nav('/progress')} />
-        <LinkTile icon={<CalendarMonthIcon />} label="Planner" colour="#4DF2A6" onClick={() => nav('/calendar')} />
-        <LinkTile icon={<ScienceIcon />} label="Mock exam" colour="#B98CFF" onClick={() => nav('/mock')} />
-        <LinkTile icon={<AutoGraphIcon />} label="Crystal ball" colour="#FF8A5C" onClick={() => nav('/crystal')} />
         <LinkTile icon={<MilitaryTechIcon />} label="Boss round" colour="#FFD23F" onClick={() => nav('/boss-round')} />
         {/* Relocated off the mobile top bar (Trello #142). Rendered as a tile
             that clicks through to the same dialog the icon opened. */}

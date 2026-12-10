@@ -12,10 +12,10 @@ import You from './pages/You.jsx';
 import More from './pages/More.jsx';
 
 // Split out of the main bundle (roadmap polish): each of these is either
-// heavy in its own right - MockStudio and Practice drag in the PDF and
-// question machinery, NoteEditor the rich-text editor and KaTeX - or rarely
-// the first thing anyone opens. They load on navigation instead of being
-// paid for by every student on every first visit.
+// heavy in its own right - SubjectHub drags in Practice's PDF and question
+// machinery, now that Practice is only ever embedded there (Trello #483) -
+// or rarely the first thing anyone opens. They load on navigation instead of
+// being paid for by every student on every first visit.
 // Session pulls in the card runner and, through it, KaTeX (258 kB). Keeping it
 // eager meant a signed-out visitor downloaded a maths typesetter to look at a
 // login page. It loads when a student actually starts studying, which is a
@@ -30,14 +30,8 @@ const TopicHub = lazyPage(() => import('./pages/TopicHub.jsx'));
 const Stats = lazyPage(() => import('./pages/Stats.jsx'));
 const CalendarView = lazyPage(() => import('./pages/CalendarView.jsx'));
 const Timetable = lazyPage(() => import('./pages/Timetable.jsx'));
-const Practice = lazyPage(() => import('./pages/Practice.jsx'));
 const Friends = lazyPage(() => import('./pages/Friends.jsx'));
-const Groups = lazyPage(() => import('./pages/Groups.jsx'));
-const SharedDecks = lazyPage(() => import('./pages/SharedDecks.jsx'));
-const NoteEditor = lazyPage(() => import('./pages/NoteEditor.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
-const MockStudio = lazyPage(() => import('./pages/MockStudio.jsx'));
-const CrystalBall = lazyPage(() => import('./pages/CrystalBall.jsx'));
 const BossRound = lazyPage(() => import('./pages/BossRound.jsx'));
 const Onboarding = lazyPage(() => import('./pages/Onboarding.jsx'));
 import AppSkeleton from './components/AppSkeleton.jsx';
@@ -167,21 +161,18 @@ export default function App() {
         <Route path="/progress" element={<Stats />} />
         <Route path="/you" element={<You />} />
         <Route path="/more" element={<More />} />
-        <Route path="/note/:id" element={<NoteEditor />} />
         <Route path="/topic/:id" element={<TopicHub />} />
         <Route path="/calendar" element={<CalendarView />} />
         <Route path="/timetable" element={<Timetable />} />
-        <Route path="/mock" element={<MockStudio />} />
-        <Route path="/crystal" element={<CrystalBall />} />
         <Route path="/boss-round" element={<BossRound />} />
         <Route path="/friends" element={<Friends />} />
-        <Route path="/groups" element={<Groups />} />
-        <Route path="/shared-decks" element={<SharedDecks />} />
+        <Route path="/groups" element={<Navigate to="/friends" replace />} />
+        <Route path="/shared-decks" element={<Navigate to="/subjects" replace />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/privacy" element={<LegalPrivacy />} />
         <Route path="/terms" element={<LegalTerms />} />
         {/* Back-compat aliases for old bookmarks/links */}
-        <Route path="/practice" element={<Practice />} />
+        <Route path="/practice" element={<Navigate to="/subjects" replace />} />
         <Route path="/library" element={<Navigate to="/subjects" replace />} />
         <Route path="/stats" element={<Navigate to="/progress" replace />} />
         <Route path="/settings" element={<Navigate to="/you" replace />} />

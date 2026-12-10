@@ -7,7 +7,6 @@ import { useTheme, alpha } from '@mui/material/styles';
 import SearchIcon from '@mui/icons-material/Search';
 import MenuBookIcon from '@mui/icons-material/MenuBook';
 import PsychologyIcon from '@mui/icons-material/Psychology';
-import NoteAltIcon from '@mui/icons-material/NoteAlt';
 import StyleIcon from '@mui/icons-material/Style';
 import DescriptionIcon from '@mui/icons-material/Description';
 import AssignmentIcon from '@mui/icons-material/Assignment';
@@ -16,11 +15,11 @@ import { searchAll } from '../lib/search.js';
 import { FONT_MONO } from '../theme.js';
 
 const ICON = {
-  subject: MenuBookIcon, topic: PsychologyIcon, note: NoteAltIcon,
+  subject: MenuBookIcon, topic: PsychologyIcon,
   card: StyleIcon, paper: DescriptionIcon, task: AssignmentIcon,
 };
 const LABEL = {
-  subject: 'Subject', topic: 'Topic', note: 'Note',
+  subject: 'Subject', topic: 'Topic',
   card: 'Card', paper: 'Paper', task: 'Homework',
 };
 
@@ -34,14 +33,14 @@ const LABEL = {
 export default function GlobalSearch({ open, onClose }) {
   const theme = useTheme();
   const nav = useNavigate();
-  const { subjects, topics, notes, flashcards, questions, tasks } = useData();
+  const { subjects, topics, flashcards, questions, tasks } = useData();
   const [q, setQ] = useState('');
   const [cursor, setCursor] = useState(0);
   const listRef = useRef(null);
 
   const results = useMemo(
-    () => searchAll({ subjects, topics, notes, flashcards, questions, tasks }, q),
-    [q, subjects, topics, notes, flashcards, questions, tasks]);
+    () => searchAll({ subjects, topics, flashcards, questions, tasks }, q),
+    [q, subjects, topics, flashcards, questions, tasks]);
 
   // A fresh query starts at the top; keeping the old cursor would fire the
   // wrong result on Enter.
@@ -71,7 +70,7 @@ export default function GlobalSearch({ open, onClose }) {
       PaperProps={{ sx: { position: 'fixed', top: { xs: 8, sm: 64 }, m: 0, width: '100%', maxHeight: '70vh' } }}>
       <Box sx={{ p: 1.5, borderBottom: '1px solid', borderColor: 'divider' }}>
         <TextField
-          autoFocus fullWidth size="small" value={q} placeholder="Search subjects, topics, notes, cards…"
+          autoFocus fullWidth size="small" value={q} placeholder="Search subjects, topics, cards…"
           onChange={(e) => setQ(e.target.value)} onKeyDown={onKeyDown}
           inputProps={{ 'aria-label': 'Search everything', spellCheck: false }}
           InputProps={{ startAdornment: <InputAdornment position="start"><SearchIcon fontSize="small" /></InputAdornment> }}
@@ -81,7 +80,7 @@ export default function GlobalSearch({ open, onClose }) {
       <Box ref={listRef} sx={{ overflowY: 'auto', p: 1 }}>
         {q.trim().length < 2 && (
           <Typography variant="body2" color="text.secondary" sx={{ p: 2, textAlign: 'center' }}>
-            Type at least two letters. Searches your subjects, topics, notes, flashcards,
+            Type at least two letters. Searches your subjects, topics, flashcards,
             past papers and homework.
           </Typography>
         )}

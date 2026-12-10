@@ -8,12 +8,8 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import GridViewIcon from '@mui/icons-material/GridView';
 import LibraryBooksIcon from '@mui/icons-material/LibraryBooks';
 import QueryStatsIcon from '@mui/icons-material/QueryStats';
-import EventNoteIcon from '@mui/icons-material/EventNote';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import SchoolIcon from '@mui/icons-material/School';
-import QuizIcon from '@mui/icons-material/Quiz';
-import ScienceIcon from '@mui/icons-material/Science';
-import AutoGraphIcon from '@mui/icons-material/AutoGraph';
 import AppsIcon from '@mui/icons-material/Apps';
 import TerminalIcon from '@mui/icons-material/Terminal';
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
@@ -47,33 +43,30 @@ import DonateButton from './DonateButton.jsx';
 // single way into /you on every layout, so it doesn't need a nav slot too.
 const HQ_ITEM       = { to: '/',          label: 'HQ',       icon: <GridViewIcon /> };
 const SUBJECTS_ITEM = { to: '/subjects',  label: 'Subjects', icon: <LibraryBooksIcon /> };
-const PRACTICE_ITEM = { to: '/practice',  label: 'Practice', icon: <QuizIcon /> };
 const STATS_ITEM    = { to: '/progress',  label: 'Stats',    icon: <QueryStatsIcon /> };
-const PLANNER_ITEM  = { to: '/calendar',  label: 'Planner',  icon: <EventNoteIcon /> };
 const SCHOOL_ITEM   = { to: '/timetable', label: 'School',   icon: <SchoolIcon /> };
 const CREW_ITEM     = { to: '/friends',   label: 'Crew',     icon: <Diversity3Icon /> };
-const MOCK_ITEM     = { to: '/mock',      label: 'Mock',     icon: <ScienceIcon /> };
-const CRYSTAL_ITEM  = { to: '/crystal',   label: 'Crystal',  icon: <AutoGraphIcon /> };
 const MORE_ITEM     = { to: '/more',      label: 'More',     icon: <AppsIcon /> };
 const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon /> };
 
-// Desktop has the width for everything worth a top-level slot — including Mock
-// and Crystal ball, which used to be reachable only via tiles on the profile
-// page, a place nobody looks for a feature.
+// Desktop has the width for everything worth a top-level slot — including
+// More itself (Trello #475): Groups and Boss round used to live only behind
+// the mobile dock's More tile, with no desktop way in at all, so a desktop
+// student simply couldn't reach them. More's own page already renders fine
+// at any width; it just needed a tab like everything else.
 const DESKTOP_NAV = [
-  HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, STATS_ITEM, PLANNER_ITEM, SCHOOL_ITEM,
-  CREW_ITEM, MOCK_ITEM, CRYSTAL_ITEM,
+  HQ_ITEM, SUBJECTS_ITEM, STATS_ITEM, SCHOOL_ITEM,
+  CREW_ITEM, MORE_ITEM,
 ];
 // The mobile dock is a fixed, centred bar — past five items it overflows a 360px
 // phone, so the tail of the desktop bar can't simply be repeated here. The fifth
 // slot is More, which opens the rest. Admins reach Sys through it too rather
 // than getting a sixth item that breaks the dock.
-// Practice (past-paper import and AI marking) took Crew's slot: it's the
-// feature the app is most differentiated on versus flashcard-only competitors,
-// and was two taps deep (Home → More → Practice) with no dock presence, while
-// Crew — a nice-to-have, not the core study loop — had a permanent one. Crew
-// moved to a More tile instead (Trello #279).
-const MOBILE_NAV = [HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, SCHOOL_ITEM, MORE_ITEM];
+// Practice had this slot until Trello #483 folded it into each subject's own
+// Papers tab (it was already embeddable there — SubjectHub has rendered
+// <Practice embedded /> since before this change, just alongside a standalone
+// page too) rather than it staying a destination of its own.
+const MOBILE_NAV = [HQ_ITEM, SUBJECTS_ITEM, SCHOOL_ITEM, MORE_ITEM];
 
 const pageIn = keyframes`
   from { opacity: 0; transform: translateY(10px); }
@@ -93,11 +86,7 @@ const STATIC_TITLES = {
   '/more': 'More',
   '/calendar': 'Planner',
   '/timetable': 'School',
-  '/mock': 'Mock Studio',
-  '/crystal': 'Crystal Ball',
   '/friends': 'Crew',
-  '/groups': 'Groups',
-  '/practice': 'Practice',
   '/admin': 'Admin',
 };
 
@@ -185,7 +174,6 @@ export default function Layout({ children }) {
       const [, kind, id] = pathname.split('/');
       if (kind === 'subject') name = subjects.find((s) => s.id === id)?.name;
       else if (kind === 'topic') name = topics.find((t) => t.id === id)?.name;
-      else if (kind === 'note') name = 'Note';
     }
     document.title = name ? `${name} · RevizeNAI` : BASE_TITLE;
   }, [pathname, subjects, topics]);
@@ -197,13 +185,13 @@ export default function Layout({ children }) {
   // actually on screen — installed as a standalone PWA (e.g. on an iPad) there's
   // no browser chrome back button, so a page reached only by drilling in needs
   // its own exit. This has to follow the visible nav, not always the dock:
-  // Practice/Stats/Planner/Mock/Crystal have desktop tabs but reach mobile only
-  // through More, so they need the back arrow on mobile and don't on desktop.
-  // Subject Hub, Topic Hub and the note editor are exceptions: each already
-  // renders its own back link inside the page (Subject Hub's is a permanent
-  // "to Subjects" breadcrumb, not history back), so adding this one on top of
-  // theirs put two back buttons on screen at once (Trello #232).
-  const OWN_BACK_NAV = [/^\/subject\//, /^\/topic\//, /^\/note\//];
+  // Stats has a desktop tab but reaches mobile only through More, so it
+  // needs the back arrow on mobile and doesn't on desktop.
+  // Subject Hub and Topic Hub are exceptions: each already renders its own
+  // back link inside the page (Subject Hub's is a permanent "to Subjects"
+  // breadcrumb, not history back), so adding this one on top of theirs put
+  // two back buttons on screen at once (Trello #232).
+  const OWN_BACK_NAV = [/^\/subject\//, /^\/topic\//];
   const showBack = !(isDesktop ? items : MOBILE_NAV).some((n) => n.to === pathname)
     && !OWN_BACK_NAV.some((re) => re.test(pathname));
   const goBack = () => {

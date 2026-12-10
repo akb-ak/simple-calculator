@@ -729,27 +729,6 @@ export function DataProvider({ children }) {
     })();
   }, [user, ready, libraryItems, flashcards]);
 
-  // ---------- Notes ----------
-  const addNote = useCallback(async (note) => {
-    const data = {
-      title: note.title || 'Untitled note', body: note.body || '',
-      subjectId: note.subjectId || null, topic: note.topic || null,
-    };
-    const created = await piPost('/notes', data);
-    setNotes((prev) => [created, ...prev]);
-    return created; // { id, ...data }, .id used for navigation
-  }, []);
-
-  const updateNote = useCallback(async (id, patch) => {
-    setNotes((prev) => prev.map((n) => n.id === id ? { ...n, ...patch } : n));
-    await piPut(`/notes/${id}`, patch);
-  }, []);
-
-  const deleteNote = useCallback(async (id) => {
-    setNotes((prev) => prev.filter((n) => n.id !== id));
-    await piDelete(`/notes/${id}`);
-  }, []);
-
   // ---------- Timetable ----------
   // A lesson is one slot in the school week: day 0=Mon…6=Sun, and `week` is
   // 'A' | 'B' | 'Both'. Schools on a single repeating week only ever use 'Both'.
@@ -1303,7 +1282,6 @@ export function DataProvider({ children }) {
     xp, level, weeklyXp, weeklyCards,
     myStudyDays,
     saveSettings,
-    addNote, updateNote, deleteNote,
     addLesson, updateLesson, deleteLesson,
     addTask, updateTask, deleteTask,
     addAssessment, updateAssessment, deleteAssessment,
@@ -1320,7 +1298,6 @@ export function DataProvider({ children }) {
     weeklyCards, myStudyDays,
     lessons, tasks, assessments, notifications,
     markNotificationRead, markAllNotificationsRead, dismissNotification,
-    addNote, updateNote, deleteNote,
     addLesson, updateLesson, deleteLesson,
     addTask, updateTask, deleteTask,
     addAssessment, updateAssessment, deleteAssessment,

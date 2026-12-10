@@ -13,12 +13,16 @@ import PsychologyIcon from '@mui/icons-material/Psychology';
 import StyleIcon from '@mui/icons-material/Style';
 import DescriptionIcon from '@mui/icons-material/Description';
 import AssignmentIcon from '@mui/icons-material/Assignment';
+import MilitaryTechIcon from '@mui/icons-material/MilitaryTech';
 import dayjs from 'dayjs';
+import { useAuth } from '../contexts/AuthContext.jsx';
 import { useData } from '../contexts/DataContext.jsx';
 import { useGuidedSession } from '../contexts/GuidedSessionContext.jsx';
 import { useTodayPlan, SESSION_LENGTHS } from '../lib/todayPlan.js';
 import { daysBetween, fmtNice } from '../lib/dates.js';
 import { minutesOn, cardsOn, MIN_CARDS_FOR_STUDY_DAY } from '../lib/stats.js';
+import { cardApplies } from '../lib/topicCards.js';
+import { canPlayBossRound, pickBossRoundCards, scoreToBeat, thisWeekRecord } from '../lib/bossRound.js';
 import { EmptyState, BUTTON_RESET } from '../components/common.jsx';
 import ReviewDialog from '../components/ReviewDialog.jsx';
 import MiniLeaderboard from '../components/MiniLeaderboard.jsx';
@@ -56,10 +60,11 @@ export default function Today() {
   const nav = useNavigate();
   const theme = useTheme();
   const edge = theme.custom?.edge || theme.palette.divider;
+  const { user } = useAuth();
   // `topics` is only for the "already did this, just log it" tick — the plan
   // itself comes from useTodayPlan, never from re-deriving anything here.
   const {
-    topics, subjects, settings, saveSettings, recordReview, streak, studiedToday, flashcardSessions,
+    topics, subjects, flashcards, settings, saveSettings, recordReview, streak, studiedToday, flashcardSessions,
     reviews, attempts, frozenDays, freezesLeft, repairedDays,
   } = useData();
   const { start: startSession } = useGuidedSession();
@@ -93,6 +98,19 @@ export default function Today() {
   // Homework already scheduled as a step shouldn't repeat under LATER below.
   const plannedTaskIds = useMemo(
     () => new Set(steps.filter((s) => s.taskId).map((s) => s.taskId)), [steps]);
+
+  // Boss Round teaser (Trello #482) — the full game still lives on its own
+  // page (/boss-round, same as a topic or a past paper), but it earns a spot
+  // on Today too rather than only being reachable through More.
+  const bossEligible = useMemo(() => {
+    const byId = Object.fromEntries(subjects.map((s) => [s.id, s]));
+    return flashcards.filter((c) => cardApplies(c, byId[c.subjectId]));
+  }, [subjects, flashcards]);
+  const bossCanPlay = canPlayBossRound(bossEligible);
+  const bossDeckSize = useMemo(
+    () => (bossCanPlay ? pickBossRoundCards(bossEligible).length : 0), [bossCanPlay, bossEligible]);
+  const bossToBeat = scoreToBeat(user?.uid);
+  const bossThisWeek = thisWeekRecord(user?.uid);
 
   const examItems = useMemo(() => {
     const items = [];
@@ -413,12 +431,53 @@ export default function Today() {
       <ConsoleHeader>CREW</ConsoleHeader>
       <MiniLeaderboard />
 
-      {/* ── no-subjects nudge (Practice/Planner/Mock/Crystal ball now live as
-          quick links on the You page, reachable from the avatar on every
-          layout, instead of a separate grid down here) ─────────────────── */}
+      {/* ── boss round ────────────────────────────────────────────────────
+          A teaser, not a rebuild: the full game (its own timed quiz run,
+          scoring, "play again") still lives on /boss-round (Trello #482). */}
+      {bossCanPlay && (
+        <>
+          <ConsoleHeader action={
+            <Button size="small" variant="outlined" onClick={() => nav('/boss-round')} sx={{ py: 0.2 }}>
+              {bossThisWeek ? 'Play again' : 'Play'}
+            </Button>
+          }>BOSS ROUND</ConsoleHeader>
+          <Box component="button" type="button" onClick={() => nav('/boss-round')} sx={{
+            ...BUTTON_RESET, display: 'flex', alignItems: 'center', gap: 1.5, width: '100%',
+            px: 1.75, py: 1.25, border: `2px solid ${edge}`, borderRadius: 1.5,
+            bgcolor: 'background.paper', textAlign: 'left',
+            '&:hover': { boxShadow: `4px 4px 0 0 ${edge}` },
+          }}>
+            <MilitaryTechIcon sx={{ color: '#FFD23F', flexShrink: 0 }} />
+            <Box sx={{ flex: 1, minWidth: 0 }}>
+              <Typography sx={{ fontWeight: 600 }}>
+                A mixed quiz across everything you&apos;ve reviewed this week
+              </Typography>
+              <Stack direction="row" spacing={0.75} sx={{ mt: 0.5 }} flexWrap="wrap" useFlexGap>
+                <Typography variant="caption" color="text.secondary">
+                  {bossDeckSize} card{bossDeckSize === 1 ? '' : 's'} this week
+                </Typography>
+                {bossToBeat && (
+                  <Typography variant="caption" color="warning.main" sx={{ fontWeight: 700 }}>
+                    · Beat last week: {bossToBeat.got}/{bossToBeat.total}
+                  </Typography>
+                )}
+                {bossThisWeek && (
+                  <Typography variant="caption" color="success.main" sx={{ fontWeight: 700 }}>
+                    · This week: {bossThisWeek.got}/{bossThisWeek.total}
+                  </Typography>
+                )}
+              </Stack>
+            </Box>
+          </Box>
+        </>
+      )}
+
+      {/* ── no-subjects nudge (Practice lives inside each subject's own
+          Papers tab now, Trello #483, so there's nothing to link to until a
+          subject exists) ─────────────────────────────────────────────────── */}
       {subjects.length === 0 && (
         <EmptyState icon="▦" title="No subjects loaded"
-          subtitle="Add your CCEA subjects, revision, cards, papers and notes all live in one place per subject."
+          subtitle="Add your CCEA subjects, revision, cards and papers all live in one place per subject."
           action={<Button variant="contained" onClick={() => nav('/you')}>Add subjects</Button>} />
       )}
 

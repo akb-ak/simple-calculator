@@ -23,7 +23,7 @@ import {
   watchBlockedUids, cachedBlockedUids, blockUser, reportUser, REPORT_USER_REASONS,
 } from '../lib/blocks.js';
 import { FONT_MONO } from '../theme.js';
-import { BUTTON_RESET } from '../components/common.jsx';
+import { BUTTON_RESET } from './common.jsx';
 
 // ── Create / join dialogs ────────────────────────────────────────────────────
 function CreateGroupDialog({ open, onClose, onCreate }) {
@@ -266,8 +266,12 @@ function GroupCard({ group, me, blockedUids, onLeave, onBlock, onReport }) {
  * cards-reviewed goal and seeing who's studied today. Joined only by code —
  * there is no "browse groups" anywhere, by design (safeguarding: private by
  * default, nothing that exposes a student to a stranger).
+ *
+ * Lives inside Crew (Friends.jsx) rather than its own page/tab (Trello #477)
+ * — groups are a nice-to-have alongside friends, not a separate destination,
+ * and the two shared the block/report primitive already.
  */
-export default function Groups() {
+export default function GroupsPanel() {
   const { user } = useAuth();
   const me = user?.uid;
 
@@ -294,43 +298,39 @@ export default function Groups() {
     .catch(() => setErr('Could not send that report right now, check your connection.'));
 
   return (
-    <Box>
-      <Stack direction="row" alignItems="center" spacing={1} sx={{ mb: 1.5 }}>
-        <Typography sx={{
-          fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.72rem',
-          letterSpacing: '0.16em', color: 'primary.main', flex: 1,
-        }}>
-          {'//'} STUDY GROUPS
+    <Card sx={{ mt: 2 }}>
+      <CardContent>
+        <Stack direction="row" alignItems="center" spacing={1} sx={{ mb: 1.5 }}>
+          <GroupsIcon color="primary" />
+          <Typography variant="subtitle1" sx={{ flex: 1 }}>Study groups</Typography>
+          <Button size="small" variant="outlined" onClick={() => setJoinOpen(true)}>Join</Button>
+          <Button size="small" variant="contained" startIcon={<AddIcon />} onClick={() => setCreateOpen(true)}>
+            New
+          </Button>
+        </Stack>
+
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+          A group everyone studies toward together — weekly goal, who's studied today, no
+          chat. Only reachable by the code you share.
         </Typography>
-        <Button size="small" variant="outlined" onClick={() => setJoinOpen(true)}>Join</Button>
-        <Button size="small" variant="contained" startIcon={<AddIcon />} onClick={() => setCreateOpen(true)}>
-          New
-        </Button>
-      </Stack>
 
-      <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
-        A group everyone studies toward together — weekly goal, who's studied today, no
-        chat. Only reachable by the code you share.
-      </Typography>
+        {err && <Alert severity="warning" sx={{ mb: 2 }} onClose={() => setErr(null)}>{err}</Alert>}
 
-      {err && <Alert severity="warning" sx={{ mb: 2 }} onClose={() => setErr(null)}>{err}</Alert>}
-
-      {visibleGroups.length === 0 ? (
-        <Card><CardContent>
+        {visibleGroups.length === 0 ? (
           <Typography variant="body2" color="text.secondary">
             No groups yet. Create one for your class or your friends, or join one with a code.
           </Typography>
-        </CardContent></Card>
-      ) : (
-        <Stack spacing={2}>
-          {visibleGroups.map((g) => (
-            <GroupCard key={g.id} group={g} me={me} blockedUids={blockedUids}
-              onLeave={handleLeave}
-              onBlock={(uid, name) => setBlockTarget({ uid, name })}
-              onReport={(uid, name) => setReportTarget({ uid, name })} />
-          ))}
-        </Stack>
-      )}
+        ) : (
+          <Stack spacing={2}>
+            {visibleGroups.map((g) => (
+              <GroupCard key={g.id} group={g} me={me} blockedUids={blockedUids}
+                onLeave={handleLeave}
+                onBlock={(uid, name) => setBlockTarget({ uid, name })}
+                onReport={(uid, name) => setReportTarget({ uid, name })} />
+            ))}
+          </Stack>
+        )}
+      </CardContent>
 
       <CreateGroupDialog open={createOpen} onClose={() => setCreateOpen(false)} onCreate={handleCreate} />
       <JoinGroupDialog open={joinOpen} onClose={() => setJoinOpen(false)} onJoin={handleJoin} />
@@ -338,6 +338,6 @@ export default function Groups() {
         onClose={() => setReportTarget(null)} onSend={handleReport} />
       <BlockMemberDialog open={!!blockTarget} name={blockTarget?.name || ''}
         onClose={() => setBlockTarget(null)} onConfirm={() => handleBlock(blockTarget.uid)} />
-    </Box>
+    </Card>
   );
 }
