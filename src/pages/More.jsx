@@ -86,13 +86,13 @@ function FeedbackTile() {
 }
 
 /**
- * MORE — the mobile overflow tab.
- *
- * On desktop every one of these lives in the top nav bar. The mobile dock is a
- * fixed, centred bar that overflows a 360px phone past five items, so the tail
- * of that list has to go somewhere; it used to hide behind the avatar on the
- * profile page, which is not a place anybody looks for "mock exam". This is the
- * fifth dock slot, and it exists so nothing is desktop-only.
+ * MORE — the overflow page for everything that doesn't get its own top-level
+ * nav slot. The mobile dock is a fixed, centred bar that overflows a 360px
+ * phone past five items, so the tail of the nav list has to go somewhere; this
+ * is that fifth dock slot. Desktop has its own tab for this same page (Trello
+ * #475) rather than nothing at all — Groups, Shared decks and Boss round used
+ * to be reachable only through here, and this page was mobile-only, so a
+ * desktop student had no way to reach them whatsoever.
  */
 export default function More() {
   const nav = useNavigate();
