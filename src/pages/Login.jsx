@@ -6,6 +6,8 @@ import { Link as RouterLink } from 'react-router-dom';
 import { useTheme, keyframes } from '@mui/material/styles';
 import GoogleIcon from '@mui/icons-material/Google';
 import MailOutlineIcon from '@mui/icons-material/MailOutline';
+import InstagramIcon from '@mui/icons-material/Instagram';
+import YouTubeIcon from '@mui/icons-material/YouTube';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import EmailAuthForm from '../components/EmailAuthForm.jsx';
 import { authMessage } from '../lib/authErrors.js';
@@ -22,6 +24,16 @@ const FEATURES = [
 const TICKER = [
   'BIOLOGY', 'CHEMISTRY', 'PHYSICS', 'MATHEMATICS', 'HISTORY', 'GEOGRAPHY',
   'FRENCH', 'SPANISH', 'ENGLISH', 'DIGITAL TECH', 'BUSINESS', 'RELIGIOUS STUDIES',
+];
+
+// Trello #465 ("where tf is ur socials") — there was nowhere on the site to
+// find or follow the project. IconButton covers Instagram/YouTube; MUI ships
+// no TikTok icon, so it gets the same tappable treatment as plain text
+// instead of a mismatched stand-in icon.
+const SOCIAL_LINKS = [
+  { label: 'Instagram', href: 'https://instagram.com/RevizeNAI', Icon: InstagramIcon },
+  { label: 'YouTube', href: 'https://youtube.com/@RevizeNAI', Icon: YouTubeIcon },
+  { label: 'TikTok', href: 'https://tiktok.com/@revizenai_official', Icon: null },
 ];
 
 const scroll = keyframes`
@@ -177,6 +189,24 @@ export default function Login() {
             </Typography>
           ))}
         </Box>
+      </Box>
+
+      {/* footer: social links */}
+      <Box sx={{
+        display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 2,
+        borderTop: `2px solid ${edge}`, py: 1.5, bgcolor: alpha(theme.palette.background.default, 0.9),
+      }}>
+        <Typography sx={{ fontFamily: FONT_MONO, fontSize: '0.65rem', color: 'text.secondary', letterSpacing: '0.1em' }}>
+          FOLLOW
+        </Typography>
+        {SOCIAL_LINKS.map(({ label, href, Icon }) => (
+          <MuiLink key={label} href={href} target="_blank" rel="noopener noreferrer"
+            aria-label={`RevizeNAI on ${label}`} color="inherit" underline="hover"
+            sx={{ display: 'flex', alignItems: 'center', gap: 0.5, color: 'text.secondary', '&:hover': { color: 'primary.main' } }}>
+            {Icon ? <Icon fontSize="small" /> : null}
+            <Typography sx={{ fontFamily: FONT_MONO, fontSize: '0.72rem', fontWeight: 700 }}>{label}</Typography>
+          </MuiLink>
+        ))}
       </Box>
     </Box>
   );
