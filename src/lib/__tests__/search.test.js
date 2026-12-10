@@ -11,10 +11,6 @@ const DATA = {
     { id: 't2', subjectId: 's1', name: 'Plant cells', unit: 'AS 1' },
     { id: 't3', subjectId: 's2', name: 'Old topic', archived: true },
   ],
-  notes: [
-    { id: 'n1', subjectId: 's1', title: 'Osmosis', body: '<p>Water moves down a gradient</p>' },
-    { id: 'n2', subjectId: 's1', title: 'Revision plan', body: '<p>Do osmosis on Tuesday</p>' },
-  ],
   flashcards: [
     { id: 'c1', subjectId: 's1', topic: 'Cells', front: 'Powerhouse of the cell', back: 'Mitochondria' },
   ],
@@ -63,19 +59,7 @@ describe('searchAll', () => {
   it('finds across every kind of thing', () => {
     const kinds = new Set(searchAll(DATA, 'osmosis').map((r) => r.type));
     expect(kinds.has('topic')).toBe(true);
-    expect(kinds.has('note')).toBe(true);
     expect(kinds.has('task')).toBe(true);
-  });
-
-  it('puts the topic above a note that merely mentions the word', () => {
-    const found = titles(searchAll(DATA, 'osmosis'));
-    expect(found.indexOf('Osmosis')).toBeLessThan(found.indexOf('Revision plan'));
-  });
-
-  it('searches inside note bodies without matching the HTML', () => {
-    expect(titles(searchAll(DATA, 'gradient'))).toContain('Osmosis');
-    // "p" as a tag name must not make every note a hit.
-    expect(searchAll(DATA, 'span')).toEqual([]);
   });
 
   it('searches the back of a flashcard, not just the front', () => {

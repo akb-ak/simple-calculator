@@ -4,7 +4,6 @@ import {
 } from '@mui/material';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
 import StyleIcon from '@mui/icons-material/Style';
-import DescriptionIcon from '@mui/icons-material/Description';
 import { useNavigate } from 'react-router-dom';
 import { useData } from '../contexts/DataContext.jsx';
 import { aiConfigured, generatePaperReview } from '../lib/ai.js';
@@ -25,7 +24,7 @@ function areaMatches(a, b) {
 
 /**
  * Post-session examiner review: an AI overview of what to improve, with links
- * to the flashcards and notes covering the weakest areas.
+ * to the flashcards covering the weakest areas.
  *
  * @param {Array} results    [{n, title, unit, topic, awarded, total}]
  * @param {string} subjectName
@@ -33,7 +32,7 @@ function areaMatches(a, b) {
  * @param {string} paperLabel
  */
 export default function SessionReview({ results, subjectName, subjectIds = [], paperLabel }) {
-  const { topics, flashcards, notes } = useData();
+  const { topics, flashcards } = useData();
   const nav = useNavigate();
   const [review, setReview] = useState(null);
   const [state, setState] = useState('loading'); // loading | ready | off | error
@@ -82,8 +81,7 @@ export default function SessionReview({ results, subjectName, subjectIds = [], p
     const topicDoc = topics.find((t) => subjectSet.has(t.subjectId) && areaMatches(t.name, area));
     const cardCount = flashcards.filter((f) => subjectSet.has(f.subjectId)
       && (areaMatches(f.topic, area) || areaMatches(f.unit, area))).length;
-    const note = notes.find((n) => subjectSet.has(n.subjectId) && areaMatches(n.title, area));
-    return { topicDoc, cardCount, note };
+    return { topicDoc, cardCount };
   };
 
   return (
@@ -126,14 +124,14 @@ export default function SessionReview({ results, subjectName, subjectIds = [], p
                 </Typography>
                 <Stack spacing={1} sx={{ mt: 0.75 }}>
                   {review.weakTopics.map((area) => {
-                    const { topicDoc, cardCount, note } = linksFor(area);
+                    const { topicDoc, cardCount } = linksFor(area);
                     return (
                       <Box key={area} sx={{
                         p: 1.25, borderRadius: 2,
                         bgcolor: (t) => alpha(t.palette.warning.main, t.palette.mode === 'dark' ? 0.1 : 0.06),
                         border: '1px solid', borderColor: (t) => alpha(t.palette.warning.main, 0.25),
                       }}>
-                        <Typography variant="body2" sx={{ fontWeight: 600, mb: cardCount || note || topicDoc ? 0.75 : 0 }}>
+                        <Typography variant="body2" sx={{ fontWeight: 600, mb: cardCount || topicDoc ? 0.75 : 0 }}>
                           {area}
                         </Typography>
                         <Stack direction="row" spacing={0.75} flexWrap="wrap" useFlexGap>
@@ -145,12 +143,6 @@ export default function SessionReview({ results, subjectName, subjectIds = [], p
                           )}
                           {!topicDoc && cardCount > 0 && (
                             <Chip size="small" icon={<StyleIcon />} label={`${cardCount} matching cards`} variant="outlined" />
-                          )}
-                          {note && (
-                            <Button size="small" variant="outlined" startIcon={<DescriptionIcon />}
-                              onClick={() => nav(`/note/${note.id}`)}>
-                              Your note: {String(note.title || 'Untitled').slice(0, 28)}
-                            </Button>
                           )}
                         </Stack>
                       </Box>

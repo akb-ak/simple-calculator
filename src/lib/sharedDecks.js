@@ -42,9 +42,9 @@ export const reportSharedDeck = (id, reason) => piPost(`/shared-decks/${id}/repo
 /**
  * A shared deck's cards, ready to pass to DataContext's addFlashcards —
  * importing is just filing a personal copy under the student's own subject,
- * the same path NotesToCardsDialog already uses, rather than a separate
- * Pi-side import endpoint. Tagged with a unit name that shows whose deck it
- * came from, alongside (not replacing) the deck's own topic.
+ * same as any other upload, rather than a separate Pi-side import endpoint.
+ * Tagged with a unit name that shows whose deck it came from, alongside (not
+ * replacing) the deck's own topic.
  */
 export function cardsToImport(deck) {
   return (deck?.cards || []).map((c) => ({

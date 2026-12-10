@@ -139,7 +139,7 @@ export default function Subjects() {
 
       {subjects.length === 0 ? (
         <EmptyState icon="📚" title="No subjects yet"
-          subtitle="Add your CCEA subjects and everything, revision, cards, papers and notes, lives in one place per subject."
+          subtitle="Add your CCEA subjects and everything, revision, cards and papers, lives in one place per subject."
           action={<Button variant="contained" onClick={() => nav('/you')}>Add subjects</Button>} />
       ) : (
         <Stack spacing={1.25}>

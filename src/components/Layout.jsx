@@ -178,7 +178,6 @@ export default function Layout({ children }) {
       const [, kind, id] = pathname.split('/');
       if (kind === 'subject') name = subjects.find((s) => s.id === id)?.name;
       else if (kind === 'topic') name = topics.find((t) => t.id === id)?.name;
-      else if (kind === 'note') name = 'Note';
     }
     document.title = name ? `${name} · RevizeNAI` : BASE_TITLE;
   }, [pathname, subjects, topics]);
@@ -192,11 +191,11 @@ export default function Layout({ children }) {
   // its own exit. This has to follow the visible nav, not always the dock:
   // Practice/Stats have desktop tabs but reach mobile only through More, so
   // they need the back arrow on mobile and don't on desktop.
-  // Subject Hub, Topic Hub and the note editor are exceptions: each already
-  // renders its own back link inside the page (Subject Hub's is a permanent
-  // "to Subjects" breadcrumb, not history back), so adding this one on top of
-  // theirs put two back buttons on screen at once (Trello #232).
-  const OWN_BACK_NAV = [/^\/subject\//, /^\/topic\//, /^\/note\//];
+  // Subject Hub and Topic Hub are exceptions: each already renders its own
+  // back link inside the page (Subject Hub's is a permanent "to Subjects"
+  // breadcrumb, not history back), so adding this one on top of theirs put
+  // two back buttons on screen at once (Trello #232).
+  const OWN_BACK_NAV = [/^\/subject\//, /^\/topic\//];
   const showBack = !(isDesktop ? items : MOBILE_NAV).some((n) => n.to === pathname)
     && !OWN_BACK_NAV.some((re) => re.test(pathname));
   const goBack = () => {

@@ -60,7 +60,7 @@ const FAQS = [
   {
     q: 'How do I find something?',
     a: `Press the search button in the top bar, or Ctrl+K (⌘K on a Mac), Ctrl+Space, or just
-        the "/" key. It searches your subjects, topics, notes, flashcards, past papers and
+        the "/" key. It searches your subjects, topics, flashcards, past papers and
         homework all at once.`,
   },
   {
@@ -76,9 +76,9 @@ const FAQS = [
         page. See the privacy notice for who else sees what.`,
   },
   {
-    q: 'Can other people see my notes?',
+    q: 'Can other people see my work?',
     a: `No. Friends see only your name, photo, username, streak, XP and level, enough for
-        the leaderboard. Your notes, answers and marks are yours alone.`,
+        the leaderboard. Your answers and marks are yours alone.`,
   },
   {
     q: 'It is not working / something broke',

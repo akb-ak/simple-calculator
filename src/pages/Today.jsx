@@ -418,7 +418,7 @@ export default function Today() {
           separate grid down here) ──────────────────────────────────────── */}
       {subjects.length === 0 && (
         <EmptyState icon="▦" title="No subjects loaded"
-          subtitle="Add your CCEA subjects, revision, cards, papers and notes all live in one place per subject."
+          subtitle="Add your CCEA subjects, revision, cards and papers all live in one place per subject."
           action={<Button variant="contained" onClick={() => nav('/you')}>Add subjects</Button>} />
       )}
 

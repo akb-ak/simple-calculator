@@ -10,8 +10,6 @@ import ArrowBackIcon from '@mui/icons-material/ArrowBack';
 import StyleIcon from '@mui/icons-material/Style';
 import QuizIcon from '@mui/icons-material/Quiz';
 import MenuBookIcon from '@mui/icons-material/MenuBook';
-import NoteAltIcon from '@mui/icons-material/NoteAlt';
-import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
 import AddIcon from '@mui/icons-material/Add';
 import ChevronRightIcon from '@mui/icons-material/ChevronRight';
 import CheckCircleIcon from '@mui/icons-material/CheckCircle';
@@ -37,7 +35,6 @@ import { DifficultyChip, TierChip, OverdueChip, EmptyState, BUTTON_RESET } from 
 import FlashcardStudy from '../components/FlashcardStudy.jsx';
 import { cardApplies } from '../lib/topicCards.js';
 import { studyQueue, NEW_CARDS_PER_SESSION } from '../lib/cardSchedule.js';
-import NotesToCardsDialog from '../components/NotesToCardsDialog.jsx';
 import UploadToCardsDialog from '../components/UploadToCardsDialog.jsx';
 import Practice from './Practice.jsx';
 import { CountUp } from '../components/motion.jsx';
@@ -47,7 +44,7 @@ const CCEA_FALLBACK = 'https://ccea.org.uk/about/past-papers-mark-schemes';
 // ?tab=… deep links, so a link elsewhere in the app can open the right section.
 // Previously only "papers" was understood and every other value silently landed
 // on Revise, which is why "study these cards" links opened the topic list.
-const TAB_PARAM = { revise: 0, cards: 1, papers: 2, notes: 3 };
+const TAB_PARAM = { revise: 0, cards: 1, papers: 2 };
 
 function naturalCmp(a, b) {
   const split = (s) => String(s).split(/(\d+)/).map((p) => (/^\d+$/.test(p) ? Number(p) : p.toLowerCase()));
@@ -93,15 +90,14 @@ export default function SubjectHub() {
   const theme = useTheme();
   const { user } = useAuth();
   const {
-    subjects, topics, flashcards, questions, notes, reviews,
-    addNote, addTopic, deleteFlashcard, updateFlashcard, addFlashcards,
+    subjects, topics, flashcards, questions, reviews,
+    addTopic, deleteFlashcard, updateFlashcard, addFlashcards,
   } = useData();
 
   const subject = subjects.find((s) => s.id === id);
   const [tab, setTab] = useState(TAB_PARAM[searchParams.get('tab')] ?? 0);
   // false | 'all' | 'due' — which deck the fullscreen study run is using.
   const [studying, setStudying] = useState(false);
-  const [genOpen, setGenOpen] = useState(false);
   const [uploadOpen, setUploadOpen] = useState(false);
 
   // Decks friends have shared (plan So5) — used to live on their own page
@@ -145,9 +141,6 @@ export default function SubjectHub() {
     topics: allSubjectTopics.length - subjectTopics.length,
     cards: countHeldBack(flashcards.filter((c) => c.subjectId === id), subject),
   }), [allSubjectTopics, subjectTopics, flashcards, id, subject]);
-
-  const subjectNotes = useMemo(
-    () => notes.filter((n) => n.subjectId === id), [notes, id]);
 
   const paperCount = useMemo(() => {
     const s = new Set();
@@ -228,13 +221,7 @@ export default function SubjectHub() {
     { label: 'Revise', icon: <MenuBookIcon fontSize="small" /> },
     { label: 'Cards', icon: <StyleIcon fontSize="small" /> },
     { label: 'Papers', icon: <QuizIcon fontSize="small" /> },
-    { label: 'Notes', icon: <NoteAltIcon fontSize="small" /> },
   ];
-
-  const createNote = async () => {
-    const ref = await addNote({ title: 'Untitled note', body: '', subjectId: id });
-    nav(`/note/${ref.id}`);
-  };
 
   const openTopic = async (t) => nav(`/topic/${t.id}`);
 
@@ -266,7 +253,6 @@ export default function SubjectHub() {
           colour={dueCards.length ? theme.palette.error.main : colour}
           onClick={() => setTab(1)} />
         <Stat value={paperCount} label="papers" colour={colour} onClick={() => setTab(2)} />
-        <Stat value={subjectNotes.length} label="notes" colour={colour} onClick={() => setTab(3)} />
       </Stack>
 
       {specCoverage != null && (
@@ -378,10 +364,6 @@ export default function SubjectHub() {
               disabled={cards.length === 0} onClick={() => setStudying('all')}>
               Study all {cards.length} cards
             </Button>
-            <Button variant="outlined" startIcon={<AutoAwesomeIcon />}
-              onClick={() => setGenOpen(true)}>
-              Make from own notes
-            </Button>
             <Button variant="outlined" startIcon={<UploadFileIcon />}
               onClick={() => setUploadOpen(true)}>
               Upload PDF / image
@@ -432,11 +414,10 @@ export default function SubjectHub() {
 
           {cards.length === 0 ? (
             <EmptyState icon="🃏" title="No flashcards yet"
-              subtitle="Turn your own notes into cards, upload a PDF or image, or they'll appear automatically when published for this subject." />
+              subtitle="Upload a PDF or image to turn it into cards, or they'll appear automatically when published for this subject." />
           ) : (
             <CardsByUnit cards={cards} colour={colour} onDelete={deleteFlashcard} onUpdate={updateFlashcard} subject={subject} />
           )}
-          <NotesToCardsDialog open={genOpen} onClose={() => setGenOpen(false)} subject={subject} />
           <UploadToCardsDialog open={uploadOpen} onClose={() => setUploadOpen(false)} subject={subject} />
           {reportingShared && (
             <SharedDeckReportDialog deck={reportingShared} onClose={() => setReportingShared(null)} onReport={reportShared} />
@@ -456,38 +437,6 @@ export default function SubjectHub() {
         </Box>
       )}
 
-      {/* ── Notes ── */}
-      {tab === 3 && (
-        <Box>
-          <Button variant="contained" startIcon={<AddIcon />} sx={{ mb: 1.5 }} onClick={createNote}>
-            New note
-          </Button>
-          {subjectNotes.length === 0 ? (
-            <EmptyState icon="📝" title="No notes yet"
-              subtitle="Write rich study notes for this subject, then turn them into flashcards in one tap." />
-          ) : (
-            <Stack spacing={0.75}>
-              {subjectNotes.map((n) => (
-                <Card key={n.id} variant="outlined" component="button" type="button"
-                  sx={{ ...BUTTON_RESET, display: 'block', width: '100%' }}
-                  onClick={() => nav(`/note/${n.id}`)}>
-                  <CardContent sx={{ py: 1.25, '&:last-child': { pb: 1.25 }, display: 'flex', alignItems: 'center', gap: 1 }}>
-                    <NoteAltIcon fontSize="small" sx={{ color: colour }} />
-                    <Typography variant="body2" sx={{ flex: 1, minWidth: 0, fontWeight: 500 }} noWrap>
-                      {n.title || 'Untitled note'}
-                    </Typography>
-                    {n.updatedAt?.toDate && (
-                      <Typography variant="caption" color="text.secondary">
-                        {dayjs(n.updatedAt.toDate()).format('D MMM')}
-                      </Typography>
-                    )}
-                  </CardContent>
-                </Card>
-              ))}
-            </Stack>
-          )}
-        </Box>
-      )}
     </Box>
   );
 }
@@ -561,7 +510,7 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
       .map(([u, unitCards]) => ({
         unit: u,
         cards: unitCards.sort((a, b) => naturalCmp(a.topic || 'General', b.topic || 'General')),
-        // A unit is "user-created" if ALL its cards lack libraryItemId (came from notes/upload)
+        // A unit is "user-created" if ALL its cards lack libraryItemId (came from an upload or an imported shared deck)
         userCreated: unitCards.every((c) => !c.libraryItemId),
       }));
   }, [cards]);
@@ -588,8 +537,8 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
     setEditCard(null);
   };
 
-  // Premade (from the library) and the student's own (notes/upload/shared-
-  // then-imported) are visually separated rather than interleaved by name
+  // Premade (from the library) and the student's own (upload/shared-then-
+  // imported) are visually separated rather than interleaved by name
   // (Trello #480) — same per-unit card either way, just grouped.
   const premadeUnits = units.filter((u) => !u.userCreated);
   const customUnits = units.filter((u) => u.userCreated);

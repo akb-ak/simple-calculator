@@ -47,14 +47,13 @@ export function scoreField(field, q) {
 const TYPE_WEIGHT = {
   subject: 1.4,
   topic: 1.2,
-  note: 1.1,
   paper: 1.0,
   task: 1.0,
   card: 0.8,
 };
 
 /** Everything searchable, flattened to one shape. */
-function collect({ subjects = [], topics = [], notes = [], flashcards = [], questions = [], tasks = [] }) {
+function collect({ subjects = [], topics = [], flashcards = [], questions = [], tasks = [] }) {
   const subjectName = Object.fromEntries(subjects.map((s) => [s.id, s.name]));
   const out = [];
 
@@ -66,15 +65,6 @@ function collect({ subjects = [], topics = [], notes = [], flashcards = [], ques
     out.push({
       type: 'topic', id: t.id, title: t.name, sub: subjectName[t.subjectId] || '',
       route: `/topic/${t.id}`, fields: [t.name, t.unit],
-    });
-  }
-  for (const n of notes) {
-    out.push({
-      type: 'note', id: n.id, title: n.title || 'Untitled note',
-      sub: subjectName[n.subjectId] || '', route: `/note/${n.id}`,
-      // Note bodies are HTML; strip it so a search for "osmosis" isn't beaten
-      // by a <span> somewhere.
-      fields: [n.title, String(n.body || '').replace(/<[^>]*>/g, ' ').slice(0, 4000)],
     });
   }
   for (const c of flashcards) {

@@ -12,10 +12,9 @@ import You from './pages/You.jsx';
 import More from './pages/More.jsx';
 
 // Split out of the main bundle (roadmap polish): each of these is either
-// heavy in its own right - Practice drags in the PDF and
-// question machinery, NoteEditor the rich-text editor and KaTeX - or rarely
-// the first thing anyone opens. They load on navigation instead of being
-// paid for by every student on every first visit.
+// heavy in its own right - Practice drags in the PDF and question machinery -
+// or rarely the first thing anyone opens. They load on navigation instead of
+// being paid for by every student on every first visit.
 // Session pulls in the card runner and, through it, KaTeX (258 kB). Keeping it
 // eager meant a signed-out visitor downloaded a maths typesetter to look at a
 // login page. It loads when a student actually starts studying, which is a
@@ -32,7 +31,6 @@ const CalendarView = lazyPage(() => import('./pages/CalendarView.jsx'));
 const Timetable = lazyPage(() => import('./pages/Timetable.jsx'));
 const Practice = lazyPage(() => import('./pages/Practice.jsx'));
 const Friends = lazyPage(() => import('./pages/Friends.jsx'));
-const NoteEditor = lazyPage(() => import('./pages/NoteEditor.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
 const BossRound = lazyPage(() => import('./pages/BossRound.jsx'));
 const Onboarding = lazyPage(() => import('./pages/Onboarding.jsx'));
@@ -163,7 +161,6 @@ export default function App() {
         <Route path="/progress" element={<Stats />} />
         <Route path="/you" element={<You />} />
         <Route path="/more" element={<More />} />
-        <Route path="/note/:id" element={<NoteEditor />} />
         <Route path="/topic/:id" element={<TopicHub />} />
         <Route path="/calendar" element={<CalendarView />} />
         <Route path="/timetable" element={<Timetable />} />
