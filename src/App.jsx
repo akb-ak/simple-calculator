@@ -32,7 +32,6 @@ const CalendarView = lazyPage(() => import('./pages/CalendarView.jsx'));
 const Timetable = lazyPage(() => import('./pages/Timetable.jsx'));
 const Practice = lazyPage(() => import('./pages/Practice.jsx'));
 const Friends = lazyPage(() => import('./pages/Friends.jsx'));
-const SharedDecks = lazyPage(() => import('./pages/SharedDecks.jsx'));
 const NoteEditor = lazyPage(() => import('./pages/NoteEditor.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
 const BossRound = lazyPage(() => import('./pages/BossRound.jsx'));
@@ -171,7 +170,7 @@ export default function App() {
         <Route path="/boss-round" element={<BossRound />} />
         <Route path="/friends" element={<Friends />} />
         <Route path="/groups" element={<Navigate to="/friends" replace />} />
-        <Route path="/shared-decks" element={<SharedDecks />} />
+        <Route path="/shared-decks" element={<Navigate to="/subjects" replace />} />
         <Route path="/admin" element={<Admin />} />
         <Route path="/privacy" element={<LegalPrivacy />} />
         <Route path="/terms" element={<LegalTerms />} />

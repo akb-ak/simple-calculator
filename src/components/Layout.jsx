@@ -52,10 +52,10 @@ const MORE_ITEM     = { to: '/more',      label: 'More',     icon: <AppsIcon /> 
 const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon /> };
 
 // Desktop has the width for everything worth a top-level slot — including
-// More itself (Trello #475): Groups, Shared decks and Boss round used to live
-// only behind the mobile dock's More tile, with no desktop way in at all, so a
-// desktop student simply couldn't reach them. More's own page already renders
-// fine at any width; it just needed a tab like everything else.
+// More itself (Trello #475): Groups and Boss round used to live only behind
+// the mobile dock's More tile, with no desktop way in at all, so a desktop
+// student simply couldn't reach them. More's own page already renders fine
+// at any width; it just needed a tab like everything else.
 const DESKTOP_NAV = [
   HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, STATS_ITEM, SCHOOL_ITEM,
   CREW_ITEM, MORE_ITEM,

@@ -3,6 +3,7 @@ import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   Box, Card, CardContent, Typography, Stack, Button, Chip, Tabs, Tab, IconButton,
   alpha, Divider, Collapse, TextField, Dialog, DialogTitle, DialogContent, DialogActions,
+  Alert, Select, MenuItem,
 } from '@mui/material';
 import { useTheme } from '@mui/material/styles';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
@@ -23,8 +24,10 @@ import UploadFileIcon from '@mui/icons-material/UploadFile';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import IosShareIcon from '@mui/icons-material/IosShare';
+import OutlinedFlagIcon from '@mui/icons-material/OutlinedFlag';
 import dayjs from 'dayjs';
 import ShareDeckDialog from '../components/ShareDeckDialog.jsx';
+import { sharedWithMe, reportSharedDeck, cardsToImport, SHARE_REPORT_REASONS } from '../lib/sharedDecks.js';
 import { useData } from '../contexts/DataContext.jsx';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import { daysBetween, fmtNice } from '../lib/dates.js';
@@ -91,7 +94,7 @@ export default function SubjectHub() {
   const { user } = useAuth();
   const {
     subjects, topics, flashcards, questions, notes, reviews,
-    addNote, addTopic, deleteFlashcard, updateFlashcard,
+    addNote, addTopic, deleteFlashcard, updateFlashcard, addFlashcards,
   } = useData();
 
   const subject = subjects.find((s) => s.id === id);
@@ -100,6 +103,22 @@ export default function SubjectHub() {
   const [studying, setStudying] = useState(false);
   const [genOpen, setGenOpen] = useState(false);
   const [uploadOpen, setUploadOpen] = useState(false);
+
+  // Decks friends have shared (plan So5) — used to live on their own page
+  // (/shared-decks), reachable only from a mobile tile; folded into each
+  // subject's own Cards tab instead (Trello #479), filtered to the ones that
+  // actually match this subject, since that's the only place importing one
+  // makes sense.
+  const [sharedDecks, setSharedDecks] = useState(null); // null = loading
+  const [sharedError, setSharedError] = useState(null);
+  const [sharedDone, setSharedDone] = useState({}); // deckId -> 'imported' | 'reported'
+  const [reportingShared, setReportingShared] = useState(null); // deck awaiting a report reason
+  useEffect(() => {
+    let alive = true;
+    sharedWithMe().then((d) => { if (alive) setSharedDecks(d); })
+      .catch((e) => { if (alive) setSharedError(e?.message || 'Could not load shared decks.'); });
+    return () => { alive = false; };
+  }, []);
 
   // ── derived data (hooks must run before any early return) ───────────────────
   const cards = useMemo(
@@ -168,6 +187,32 @@ export default function SubjectHub() {
 
   const colour = subject.colour || theme.palette.primary.main;
   const examDays = subject.examDate ? daysBetween(dayjs(), subject.examDate) : null;
+
+  // Only decks that actually match this subject (name + level) — the same
+  // loose match the library's own auto-import uses — and not already reported
+  // away this session.
+  const sharedForSubject = (sharedDecks || []).filter((d) =>
+    d.level === subject.level && (subject.course || subject.name) === d.subject
+    && sharedDone[d.id] !== 'reported');
+
+  const importShared = async (deck) => {
+    try {
+      await addFlashcards(id, cardsToImport(deck));
+      setSharedDone((prev) => ({ ...prev, [deck.id]: 'imported' }));
+    } catch (e) {
+      setSharedError(e?.message || 'Could not import this deck.');
+    }
+  };
+
+  const reportShared = async (deck, reason) => {
+    try {
+      await reportSharedDeck(deck.id, reason);
+      setSharedDone((prev) => ({ ...prev, [deck.id]: 'reported' }));
+      setReportingShared(null);
+    } catch (e) {
+      setSharedError(e?.message || 'Could not send that report.');
+    }
+  };
 
   // Fullscreen card study takes over the hub.
   if (studying) {
@@ -342,6 +387,49 @@ export default function SubjectHub() {
               Upload PDF / image
             </Button>
           </Stack>
+
+          {sharedError && <Alert severity="error" sx={{ mb: 1.5 }} onClose={() => setSharedError(null)}>{sharedError}</Alert>}
+
+          {/* Decks friends have shared (plan So5) that match this subject —
+              its own section so it's clearly not part of the library or the
+              student's own decks below (Trello #479/#480). */}
+          {sharedForSubject.length > 0 && (
+            <Box sx={{ mb: 2 }}>
+              <Typography variant="subtitle2" sx={{ mb: 1 }}>Shared with you</Typography>
+              <Stack spacing={1.5}>
+                {sharedForSubject.map((deck) => {
+                  const already = sharedDone[deck.id] === 'imported';
+                  return (
+                    <Card key={deck.id} variant="outlined">
+                      <CardContent>
+                        <Stack direction="row" alignItems="flex-start" spacing={1}>
+                          <Box sx={{ flex: 1, minWidth: 0 }}>
+                            <Typography sx={{ fontWeight: 700 }}>{deck.topic}</Typography>
+                            <Typography variant="body2" color="text.secondary">
+                              {deck.cards.length} card{deck.cards.length === 1 ? '' : 's'}
+                              {' · shared by '}{deck.ownerName || 'a friend'}
+                            </Typography>
+                          </Box>
+                          <Chip size="small" icon={<IosShareIcon fontSize="small" />} label="Shared" />
+                        </Stack>
+                        <Stack direction="row" spacing={1} sx={{ mt: 1.5 }}>
+                          <Button size="small" variant={already ? 'outlined' : 'contained'} disabled={already}
+                            onClick={() => importShared(deck)}>
+                            {already ? 'Imported' : 'Import'}
+                          </Button>
+                          <Button size="small" color="inherit" startIcon={<OutlinedFlagIcon fontSize="small" />}
+                            onClick={() => setReportingShared(deck)}>
+                            Report
+                          </Button>
+                        </Stack>
+                      </CardContent>
+                    </Card>
+                  );
+                })}
+              </Stack>
+            </Box>
+          )}
+
           {cards.length === 0 ? (
             <EmptyState icon="🃏" title="No flashcards yet"
               subtitle="Turn your own notes into cards, upload a PDF or image, or they'll appear automatically when published for this subject." />
@@ -350,6 +438,9 @@ export default function SubjectHub() {
           )}
           <NotesToCardsDialog open={genOpen} onClose={() => setGenOpen(false)} subject={subject} />
           <UploadToCardsDialog open={uploadOpen} onClose={() => setUploadOpen(false)} subject={subject} />
+          {reportingShared && (
+            <SharedDeckReportDialog deck={reportingShared} onClose={() => setReportingShared(null)} onReport={reportShared} />
+          )}
         </Box>
       )}
 
@@ -427,6 +518,29 @@ function EditCardDialog({ card, onSave, onClose }) {
   );
 }
 
+// Report reason picker for a deck a friend shared (plan So5) — moved in from
+// the old standalone Shared decks page (Trello #479).
+function SharedDeckReportDialog({ deck, onClose, onReport }) {
+  const [reason, setReason] = useState(SHARE_REPORT_REASONS[0].id);
+  return (
+    <Dialog open onClose={onClose} fullWidth maxWidth="xs">
+      <DialogTitle>Report &ldquo;{deck.topic}&rdquo;</DialogTitle>
+      <DialogContent>
+        <Typography variant="body2" color="text.secondary" sx={{ mb: 2 }}>
+          An admin will review it. Three reports hide a deck from everyone until that happens.
+        </Typography>
+        <Select fullWidth size="small" value={reason} onChange={(e) => setReason(e.target.value)}>
+          {SHARE_REPORT_REASONS.map((r) => <MenuItem key={r.id} value={r.id}>{r.label}</MenuItem>)}
+        </Select>
+      </DialogContent>
+      <DialogActions>
+        <Button onClick={onClose}>Cancel</Button>
+        <Button variant="contained" color="error" onClick={() => onReport(deck, reason)}>Report</Button>
+      </DialogActions>
+    </Dialog>
+  );
+}
+
 // Flashcards grouped by unit → topic, expandable to list individual cards with delete/edit.
 function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
   const [expanded, setExpanded] = useState(new Set());
@@ -474,10 +588,13 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
     setEditCard(null);
   };
 
-  return (
-    <>
-      <Stack spacing={1}>
-        {units.map((u) => (
+  // Premade (from the library) and the student's own (notes/upload/shared-
+  // then-imported) are visually separated rather than interleaved by name
+  // (Trello #480) — same per-unit card either way, just grouped.
+  const premadeUnits = units.filter((u) => !u.userCreated);
+  const customUnits = units.filter((u) => u.userCreated);
+
+  const renderUnit = (u) => (
           <Box key={u.unit} sx={{ borderRadius: 2, border: '1px solid', borderColor: 'divider', overflow: 'hidden' }}>
             <Stack direction="row" alignItems="center" spacing={1} sx={{ p: 1.5, cursor: 'pointer' }}
               onClick={() => toggle(u.unit)}>
@@ -574,8 +691,22 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
               </Stack>
             </Collapse>
           </Box>
-        ))}
-      </Stack>
+  );
+
+  return (
+    <>
+      {premadeUnits.length > 0 && (
+        <Box sx={{ mb: customUnits.length > 0 ? 2 : 0 }}>
+          <Typography variant="subtitle2" color="text.secondary" sx={{ mb: 1 }}>Premade</Typography>
+          <Stack spacing={1}>{premadeUnits.map(renderUnit)}</Stack>
+        </Box>
+      )}
+      {customUnits.length > 0 && (
+        <Box>
+          <Typography variant="subtitle2" color="text.secondary" sx={{ mb: 1 }}>My decks</Typography>
+          <Stack spacing={1}>{customUnits.map(renderUnit)}</Stack>
+        </Box>
+      )}
 
       {editCard && (
         <EditCardDialog card={editCard} onClose={() => setEditCard(null)} onSave={saveEdit} />
