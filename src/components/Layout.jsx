@@ -10,7 +10,6 @@ import LibraryBooksIcon from '@mui/icons-material/LibraryBooks';
 import QueryStatsIcon from '@mui/icons-material/QueryStats';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import SchoolIcon from '@mui/icons-material/School';
-import QuizIcon from '@mui/icons-material/Quiz';
 import AppsIcon from '@mui/icons-material/Apps';
 import TerminalIcon from '@mui/icons-material/Terminal';
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
@@ -44,7 +43,6 @@ import DonateButton from './DonateButton.jsx';
 // single way into /you on every layout, so it doesn't need a nav slot too.
 const HQ_ITEM       = { to: '/',          label: 'HQ',       icon: <GridViewIcon /> };
 const SUBJECTS_ITEM = { to: '/subjects',  label: 'Subjects', icon: <LibraryBooksIcon /> };
-const PRACTICE_ITEM = { to: '/practice',  label: 'Practice', icon: <QuizIcon /> };
 const STATS_ITEM    = { to: '/progress',  label: 'Stats',    icon: <QueryStatsIcon /> };
 const SCHOOL_ITEM   = { to: '/timetable', label: 'School',   icon: <SchoolIcon /> };
 const CREW_ITEM     = { to: '/friends',   label: 'Crew',     icon: <Diversity3Icon /> };
@@ -57,19 +55,18 @@ const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon
 // student simply couldn't reach them. More's own page already renders fine
 // at any width; it just needed a tab like everything else.
 const DESKTOP_NAV = [
-  HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, STATS_ITEM, SCHOOL_ITEM,
+  HQ_ITEM, SUBJECTS_ITEM, STATS_ITEM, SCHOOL_ITEM,
   CREW_ITEM, MORE_ITEM,
 ];
 // The mobile dock is a fixed, centred bar — past five items it overflows a 360px
 // phone, so the tail of the desktop bar can't simply be repeated here. The fifth
 // slot is More, which opens the rest. Admins reach Sys through it too rather
 // than getting a sixth item that breaks the dock.
-// Practice (past-paper import and AI marking) took Crew's slot: it's the
-// feature the app is most differentiated on versus flashcard-only competitors,
-// and was two taps deep (Home → More → Practice) with no dock presence, while
-// Crew — a nice-to-have, not the core study loop — had a permanent one. Crew
-// moved to a More tile instead (Trello #279).
-const MOBILE_NAV = [HQ_ITEM, SUBJECTS_ITEM, PRACTICE_ITEM, SCHOOL_ITEM, MORE_ITEM];
+// Practice had this slot until Trello #483 folded it into each subject's own
+// Papers tab (it was already embeddable there — SubjectHub has rendered
+// <Practice embedded /> since before this change, just alongside a standalone
+// page too) rather than it staying a destination of its own.
+const MOBILE_NAV = [HQ_ITEM, SUBJECTS_ITEM, SCHOOL_ITEM, MORE_ITEM];
 
 const pageIn = keyframes`
   from { opacity: 0; transform: translateY(10px); }
@@ -90,7 +87,6 @@ const STATIC_TITLES = {
   '/calendar': 'Planner',
   '/timetable': 'School',
   '/friends': 'Crew',
-  '/practice': 'Practice',
   '/admin': 'Admin',
 };
 
@@ -189,8 +185,8 @@ export default function Layout({ children }) {
   // actually on screen — installed as a standalone PWA (e.g. on an iPad) there's
   // no browser chrome back button, so a page reached only by drilling in needs
   // its own exit. This has to follow the visible nav, not always the dock:
-  // Practice/Stats have desktop tabs but reach mobile only through More, so
-  // they need the back arrow on mobile and don't on desktop.
+  // Stats has a desktop tab but reaches mobile only through More, so it
+  // needs the back arrow on mobile and doesn't on desktop.
   // Subject Hub and Topic Hub are exceptions: each already renders its own
   // back link inside the page (Subject Hub's is a permanent "to Subjects"
   // breadcrumb, not history back), so adding this one on top of theirs put

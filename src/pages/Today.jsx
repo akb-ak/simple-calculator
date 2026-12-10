@@ -472,9 +472,9 @@ export default function Today() {
         </>
       )}
 
-      {/* ── no-subjects nudge (Practice now lives as a quick link on the You
-          page, reachable from the avatar on every layout, instead of a
-          separate grid down here) ──────────────────────────────────────── */}
+      {/* ── no-subjects nudge (Practice lives inside each subject's own
+          Papers tab now, Trello #483, so there's nothing to link to until a
+          subject exists) ─────────────────────────────────────────────────── */}
       {subjects.length === 0 && (
         <EmptyState icon="▦" title="No subjects loaded"
           subtitle="Add your CCEA subjects, revision, cards and papers all live in one place per subject."

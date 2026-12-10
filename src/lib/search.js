@@ -82,7 +82,7 @@ function collect({ subjects = [], topics = [], flashcards = [], questions = [], 
     seenPapers.add(key);
     out.push({
       type: 'paper', id: key, title: q.paperLabel || q.paperId || 'Past paper',
-      sub: subjectName[q.subjectId] || '', route: q.subjectId ? `/subject/${q.subjectId}?tab=papers` : '/practice',
+      sub: subjectName[q.subjectId] || '', route: q.subjectId ? `/subject/${q.subjectId}?tab=papers` : '/subjects',
       fields: [q.paperLabel, q.paperId],
     });
   }

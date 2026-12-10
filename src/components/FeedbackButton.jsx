@@ -145,7 +145,7 @@ const PROMPT_DELAY_MS = 2500;
 // Routes where someone is mid-task. Interrupting a study session or a run of
 // questions to ask for product suggestions is worse than not asking at all, and
 // the ask isn't marked seen in that case — it just waits for a calmer arrival.
-const BUSY_ROUTES = ['/session', '/practice'];
+const BUSY_ROUTES = ['/session'];
 
 /**
  * The weekly suggestions prompt. Mounted once by the layout on every device —

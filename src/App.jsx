@@ -12,7 +12,8 @@ import You from './pages/You.jsx';
 import More from './pages/More.jsx';
 
 // Split out of the main bundle (roadmap polish): each of these is either
-// heavy in its own right - Practice drags in the PDF and question machinery -
+// heavy in its own right - SubjectHub drags in Practice's PDF and question
+// machinery, now that Practice is only ever embedded there (Trello #483) -
 // or rarely the first thing anyone opens. They load on navigation instead of
 // being paid for by every student on every first visit.
 // Session pulls in the card runner and, through it, KaTeX (258 kB). Keeping it
@@ -29,7 +30,6 @@ const TopicHub = lazyPage(() => import('./pages/TopicHub.jsx'));
 const Stats = lazyPage(() => import('./pages/Stats.jsx'));
 const CalendarView = lazyPage(() => import('./pages/CalendarView.jsx'));
 const Timetable = lazyPage(() => import('./pages/Timetable.jsx'));
-const Practice = lazyPage(() => import('./pages/Practice.jsx'));
 const Friends = lazyPage(() => import('./pages/Friends.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
 const BossRound = lazyPage(() => import('./pages/BossRound.jsx'));
@@ -172,7 +172,7 @@ export default function App() {
         <Route path="/privacy" element={<LegalPrivacy />} />
         <Route path="/terms" element={<LegalTerms />} />
         {/* Back-compat aliases for old bookmarks/links */}
-        <Route path="/practice" element={<Practice />} />
+        <Route path="/practice" element={<Navigate to="/subjects" replace />} />
         <Route path="/library" element={<Navigate to="/subjects" replace />} />
         <Route path="/stats" element={<Navigate to="/progress" replace />} />
         <Route path="/settings" element={<Navigate to="/you" replace />} />
