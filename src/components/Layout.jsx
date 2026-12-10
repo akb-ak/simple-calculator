@@ -90,7 +90,6 @@ const STATIC_TITLES = {
   '/calendar': 'Planner',
   '/timetable': 'School',
   '/friends': 'Crew',
-  '/groups': 'Groups',
   '/practice': 'Practice',
   '/admin': 'Admin',
 };

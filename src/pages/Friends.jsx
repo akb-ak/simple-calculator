@@ -34,6 +34,7 @@ import {
   CHALLENGE_MIN_CARDS,
 } from '../lib/challenges.js';
 import ChallengesPanel from '../components/ChallengesPanel.jsx';
+import GroupsPanel from '../components/GroupsPanel.jsx';
 import { weekStartDate } from '../lib/xp.js';
 import { BUTTON_RESET } from '../components/common.jsx';
 
@@ -644,6 +645,10 @@ export default function Friends() {
       {/* Challenges: incoming to accept, outstanding to play, completed results
           (Trello So4) — self-contained, including its own play dialog. */}
       <ChallengesPanel me={me} myName={myName} profOf={profOf} subjects={subjects} flashcards={flashcards} />
+
+      {/* Study groups (plan So1) — merged in from their own page (Trello
+          #477): a nice-to-have alongside friends, not a separate destination. */}
+      <GroupsPanel />
 
       <Divider sx={{ my: 2 }} />
       <Typography variant="caption" color="text.secondary">

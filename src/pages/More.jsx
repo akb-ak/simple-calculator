@@ -5,7 +5,6 @@ import { Box, Card, CardContent, Typography, Stack, alpha, Link as MuiLink } fro
 import { useTheme } from '@mui/material/styles';
 import InsightsIcon from '@mui/icons-material/Insights';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
-import GroupsIcon from '@mui/icons-material/Groups';
 import IosShareIcon from '@mui/icons-material/IosShare';
 import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
 import FeedbackIcon from '@mui/icons-material/Feedback';
@@ -110,7 +109,6 @@ export default function More() {
         {/* Practice moved to the mobile dock itself (Trello #279) — it's the
             app's most differentiated feature and doesn't belong two taps deep. */}
         <LinkTile icon={<Diversity3Icon />} label="Crew" colour="#FF6B9D" onClick={() => nav('/friends')} />
-        <LinkTile icon={<GroupsIcon />} label="Groups" colour="#5CC8FF" onClick={() => nav('/groups')} />
         <LinkTile icon={<IosShareIcon />} label="Shared decks" colour="#4DF2A6" onClick={() => nav('/shared-decks')} />
         <LinkTile icon={<InsightsIcon />} label="Stats" colour="#48E5F2" onClick={() => nav('/progress')} />
         <LinkTile icon={<MilitaryTechIcon />} label="Boss round" colour="#FFD23F" onClick={() => nav('/boss-round')} />
