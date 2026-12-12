@@ -14,8 +14,10 @@
 set -euo pipefail
 
 DIR="$(cd "$(dirname "$0")" && pwd)"
-DB="${DIR}/revizenai.db"
-DEST="${DIR}/backups"
+# Must agree with db.py's DB_PATH, or this backs up a file nobody is serving
+# — which is worse than no backup, because you think you have one.
+DB="${REVIZENAI_DB:-${DIR}/revizenai.db}"
+DEST="$(dirname "$DB")/backups"
 KEEP_DAYS="${KEEP_DAYS:-14}"
 STAMP="$(date +%Y%m%d-%H%M%S)"
 OUT="${DEST}/revizenai-${STAMP}.db"
