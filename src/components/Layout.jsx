@@ -10,7 +10,6 @@ import LibraryBooksIcon from '@mui/icons-material/LibraryBooks';
 import QueryStatsIcon from '@mui/icons-material/QueryStats';
 import Diversity3Icon from '@mui/icons-material/Diversity3';
 import SchoolIcon from '@mui/icons-material/School';
-import AppsIcon from '@mui/icons-material/Apps';
 import TerminalIcon from '@mui/icons-material/Terminal';
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
 import DarkModeIcon from '@mui/icons-material/DarkMode';
@@ -46,7 +45,6 @@ const SUBJECTS_ITEM = { to: '/subjects',  label: 'Subjects', icon: <LibraryBooks
 const STATS_ITEM    = { to: '/progress',  label: 'Stats',    icon: <QueryStatsIcon /> };
 const SCHOOL_ITEM   = { to: '/timetable', label: 'School',   icon: <SchoolIcon /> };
 const CREW_ITEM     = { to: '/friends',   label: 'Crew',     icon: <Diversity3Icon /> };
-const MORE_ITEM     = { to: '/more',      label: 'More',     icon: <AppsIcon /> };
 const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon /> };
 
 // Desktop has the width for everything worth a top-level slot — including
@@ -54,19 +52,22 @@ const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon
 // the mobile dock's More tile, with no desktop way in at all, so a desktop
 // student simply couldn't reach them. More's own page already renders fine
 // at any width; it just needed a tab like everything else.
-const DESKTOP_NAV = [
-  HQ_ITEM, SUBJECTS_ITEM, STATS_ITEM, SCHOOL_ITEM,
-  CREW_ITEM, MORE_ITEM,
+export const DESKTOP_NAV = [
+  HQ_ITEM, SUBJECTS_ITEM, STATS_ITEM, SCHOOL_ITEM, CREW_ITEM,
 ];
-// The mobile dock is a fixed, centred bar — past five items it overflows a 360px
-// phone, so the tail of the desktop bar can't simply be repeated here. The fifth
-// slot is More, which opens the rest. Admins reach Sys through it too rather
-// than getting a sixth item that breaks the dock.
-// Practice had this slot until Trello #483 folded it into each subject's own
-// Papers tab (it was already embeddable there — SubjectHub has rendered
-// <Practice embedded /> since before this change, just alongside a standalone
-// page too) rather than it staying a destination of its own.
-const MOBILE_NAV = [HQ_ITEM, SUBJECTS_ITEM, SCHOOL_ITEM, MORE_ITEM];
+// The mobile dock is a fixed, centred bar. Crew and Stats join it here so the
+// toolbar matches desktop, which already had both (Trello #486), and More is
+// gone (#488) — everything it still held is on the profile page behind the
+// avatar, reachable at every size.
+//
+// That leaves five, the ceiling this comment has always named. Measured
+// against the real styles and font rather than assumed: five needs 283px and
+// a 360px viewport gives the dock 344px (maxWidth: calc(100vw - 16px)). Six
+// would still fit at 329px, but there is no sixth to add.
+//
+// Practice had a slot until Trello #483 folded it into each subject's own
+// Papers tab rather than it staying a destination of its own.
+export const MOBILE_NAV = [HQ_ITEM, SUBJECTS_ITEM, SCHOOL_ITEM, CREW_ITEM, STATS_ITEM];
 
 const pageIn = keyframes`
   from { opacity: 0; transform: translateY(10px); }
@@ -83,7 +84,6 @@ const STATIC_TITLES = {
   '/subjects': 'Subjects',
   '/progress': 'Progress',
   '/you': 'Profile',
-  '/more': 'More',
   '/calendar': 'Planner',
   '/timetable': 'School',
   '/friends': 'Crew',

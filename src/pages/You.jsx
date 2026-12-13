@@ -1,13 +1,60 @@
+import { useState } from 'react';
 import {
   Box, Card, CardContent, Typography, Stack, Avatar, Chip, LinearProgress,
+  Link as MuiLink, alpha,
 } from '@mui/material';
+import { Link as RouterLink, useNavigate } from 'react-router-dom';
 import { useTheme } from '@mui/material/styles';
 import LocalFireDepartmentIcon from '@mui/icons-material/LocalFireDepartment';
+import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
+import FeedbackIcon from '@mui/icons-material/Feedback';
+import HelpOutlineIcon from '@mui/icons-material/HelpOutline';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import { useData } from '../contexts/DataContext.jsx';
+import { isAdmin } from '../lib/library.js';
 import { FONT_MONO } from '../theme.js';
 import Settings from './Settings.jsx';
 import UsernameCard from '../components/UsernameCard.jsx';
+import FeedbackButton from '../components/FeedbackButton.jsx';
+import HelpDialog from '../components/HelpDialog.jsx';
+import { BUTTON_RESET } from '../components/common.jsx';
+
+const TILE_SX = { ...BUTTON_RESET, display: 'block', flex: '1 1 120px', minWidth: 120, '&:hover': { boxShadow: 4 } };
+
+function TileBody({ icon, label, colour }) {
+  const theme = useTheme();
+  return (
+    <CardContent sx={{ p: '14px !important', textAlign: 'center' }}>
+      <Box sx={{ width: 40, height: 40, borderRadius: 2.5, mx: 'auto', mb: 0.75, display: 'grid', placeItems: 'center',
+        bgcolor: alpha(colour, theme.palette.mode === 'dark' ? 0.22 : 0.12), color: colour }}>{icon}</Box>
+      <Typography variant="body2" sx={{ fontWeight: 700 }}>{label}</Typography>
+    </CardContent>
+  );
+}
+
+/** Help as a tile — the top bar's Help button is desktop-only (Trello #142). */
+function HelpTile() {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <Card component="button" type="button" sx={TILE_SX} onClick={() => setOpen(true)}>
+        <TileBody icon={<HelpOutlineIcon />} label="Help" colour="#48E5F2" />
+      </Card>
+      <HelpDialog open={open} onClose={() => setOpen(false)} />
+    </>
+  );
+}
+
+/** Feedback as a tile: the button renders its own dialog, so this wraps it. */
+function FeedbackTile() {
+  return (
+    <Card sx={{ flex: '1 1 120px', minWidth: 120, position: 'relative' }}>
+      <TileBody icon={<FeedbackIcon />} label="Feedback" colour="#FF5CE1" />
+      {/* Cover the tile so the whole card opens the dialog. */}
+      <FeedbackButton sx={{ position: 'absolute', inset: 0, width: '100%', height: '100%', borderRadius: 0, opacity: 0 }} />
+    </Card>
+  );
+}
 
 // XP / level progress — the mastery score that drives the leaderboard.
 function LevelCard({ level }) {
@@ -52,6 +99,7 @@ function LevelCard({ level }) {
 export default function You() {
   const { user } = useAuth();
   const { streak, level } = useData();
+  const nav = useNavigate();
 
   return (
     <Box>
@@ -79,13 +127,39 @@ export default function You() {
       {/* XP / level — mastery score */}
       {level && <Box sx={{ mt: 2 }}><LevelCard level={level} /></Box>}
 
-      {/* The launchpad grid that used to sit here is gone. Every page it linked
-          to is now a tab: on desktop in the top bar, on mobile in the dock or
-          behind More. Duplicating navigation on the profile page only made it
-          ambiguous where a feature actually lives. */}
+      {/* A launchpad grid lived here once and was removed as duplicate
+          navigation, because everything on it was also a tab. That held while
+          More existed and does not now: More is gone (Trello #488) and these
+          three are what it still carried. Crew and Stats are deliberately NOT
+          here — they went to the dock (#486), and listing them again would
+          recreate exactly the ambiguity that grid was deleted for. */}
+      <Typography sx={{
+        fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.72rem',
+        letterSpacing: '0.16em', color: 'primary.main', mt: 3, mb: 1.5,
+      }}>
+        {'//'} HELP &amp; MORE
+      </Typography>
+
+      <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
+        <HelpTile />
+        <FeedbackTile />
+        {/* Sys on the profile page for admins (Trello #487). It keeps its
+            desktop tab; this is the phone route, which More used to be. */}
+        {isAdmin(user) && (
+          <Card component="button" type="button" sx={TILE_SX} onClick={() => nav('/admin')}>
+            <TileBody icon={<AdminPanelSettingsIcon />} label="Sys" colour="#FFA62E" />
+          </Card>
+        )}
+      </Stack>
 
       {/* Subjects, app preferences, account — reuses the existing settings surface */}
-      <Settings />
+      <Box sx={{ mt: 3 }}><Settings /></Box>
+
+      <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 3 }}>
+        <MuiLink component={RouterLink} to="/privacy" color="inherit" underline="hover">Privacy</MuiLink>
+        {' · '}
+        <MuiLink component={RouterLink} to="/terms" color="inherit" underline="hover">Terms</MuiLink>
+      </Typography>
     </Box>
   );
 }

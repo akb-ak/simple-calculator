@@ -9,7 +9,6 @@ import Login from './pages/Login.jsx';
 import Today from './pages/Today.jsx';
 import Subjects from './pages/Subjects.jsx';
 import You from './pages/You.jsx';
-import More from './pages/More.jsx';
 
 // Split out of the main bundle (roadmap polish): each of these is either
 // heavy in its own right - SubjectHub drags in Practice's PDF and question
@@ -32,7 +31,6 @@ const CalendarView = lazyPage(() => import('./pages/CalendarView.jsx'));
 const Timetable = lazyPage(() => import('./pages/Timetable.jsx'));
 const Friends = lazyPage(() => import('./pages/Friends.jsx'));
 const Admin = lazyPage(() => import('./pages/Admin.jsx'));
-const BossRound = lazyPage(() => import('./pages/BossRound.jsx'));
 const Onboarding = lazyPage(() => import('./pages/Onboarding.jsx'));
 import AppSkeleton from './components/AppSkeleton.jsx';
 
@@ -160,11 +158,9 @@ export default function App() {
         <Route path="/subject/:id" element={<SubjectHub />} />
         <Route path="/progress" element={<Stats />} />
         <Route path="/you" element={<You />} />
-        <Route path="/more" element={<More />} />
         <Route path="/topic/:id" element={<TopicHub />} />
         <Route path="/calendar" element={<CalendarView />} />
         <Route path="/timetable" element={<Timetable />} />
-        <Route path="/boss-round" element={<BossRound />} />
         <Route path="/friends" element={<Friends />} />
         <Route path="/groups" element={<Navigate to="/friends" replace />} />
         <Route path="/shared-decks" element={<Navigate to="/subjects" replace />} />
@@ -172,6 +168,11 @@ export default function App() {
         <Route path="/privacy" element={<LegalPrivacy />} />
         <Route path="/terms" element={<LegalTerms />} />
         {/* Back-compat aliases for old bookmarks/links */}
+        {/* More was dismantled (Trello #488); the Boss Round stopped being its
+            own page and now runs on Today (#485). Both keep a redirect rather
+            than 404ing — students have these in history and on home screens. */}
+        <Route path="/more" element={<Navigate to="/you" replace />} />
+        <Route path="/boss-round" element={<Navigate to="/" replace />} />
         <Route path="/practice" element={<Navigate to="/subjects" replace />} />
         <Route path="/library" element={<Navigate to="/subjects" replace />} />
         <Route path="/stats" element={<Navigate to="/progress" replace />} />

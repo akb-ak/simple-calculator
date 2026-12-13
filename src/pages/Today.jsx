@@ -22,11 +22,12 @@ import { useTodayPlan, SESSION_LENGTHS } from '../lib/todayPlan.js';
 import { daysBetween, fmtNice } from '../lib/dates.js';
 import { minutesOn, cardsOn, MIN_CARDS_FOR_STUDY_DAY } from '../lib/stats.js';
 import { cardApplies } from '../lib/topicCards.js';
-import { canPlayBossRound, pickBossRoundCards, scoreToBeat, thisWeekRecord } from '../lib/bossRound.js';
+import { canPlayBossRound, pickBossRoundCards, recordBossRound, scoreToBeat, thisWeekRecord } from '../lib/bossRound.js';
 import { EmptyState, BUTTON_RESET } from '../components/common.jsx';
 import ReviewDialog from '../components/ReviewDialog.jsx';
 import MiniLeaderboard from '../components/MiniLeaderboard.jsx';
 import TaskList from '../components/TaskList.jsx';
+import FlashcardStudy from '../components/FlashcardStudy.jsx';
 import PlayArrowIcon from '@mui/icons-material/PlayArrow';
 import { FONT_MONO } from '../theme.js';
 
@@ -70,6 +71,12 @@ export default function Today() {
   const { start: startSession } = useGuidedSession();
   const [active, setActive] = useState(null);
   const [bannerDismissed, setBannerDismissed] = useState(false);
+  // The Boss Round runs here now rather than on a page of its own
+  // (Trello #485). #482 put the teaser on Today but kept /boss-round for the
+  // actual game, which left a whole route whose only job was to host a quiz
+  // Today had already decided to show.
+  const [bossPlaying, setBossPlaying] = useState(false);
+  const [bossJustPlayed, setBossJustPlayed] = useState(null);
   // Snapped to an offered length so the toggle always shows a selection, even
   // when the saved daily goal is some other number.
   const [target, setTarget] = useState(() => {
@@ -107,8 +114,9 @@ export default function Today() {
     return flashcards.filter((c) => cardApplies(c, byId[c.subjectId]));
   }, [subjects, flashcards]);
   const bossCanPlay = canPlayBossRound(bossEligible);
-  const bossDeckSize = useMemo(
-    () => (bossCanPlay ? pickBossRoundCards(bossEligible).length : 0), [bossCanPlay, bossEligible]);
+  const bossDeck = useMemo(
+    () => (bossCanPlay ? pickBossRoundCards(bossEligible) : []), [bossCanPlay, bossEligible]);
+  const bossDeckSize = bossDeck.length;
   const bossToBeat = scoreToBeat(user?.uid);
   const bossThisWeek = thisWeekRecord(user?.uid);
 
@@ -146,6 +154,21 @@ export default function Today() {
   const goalMet = minutesToday >= goalMinutes;
   const frozeYesterday = (frozenDays || []).includes(dayjs().subtract(1, 'day').format('YYYY-MM-DD'));
   const repairedYesterday = (repairedDays || []).includes(dayjs().subtract(1, 'day').format('YYYY-MM-DD'));
+
+  // A synthetic subject for the runner: this round mixes every subject, so
+  // there is no single real one to head it or tighten scheduling against.
+  if (bossPlaying) {
+    return (
+      <FlashcardStudy mode="quiz" cards={bossDeck} userId={user?.uid}
+        subject={{ id: 'boss-round', name: 'Boss Round' }}
+        onExit={() => setBossPlaying(false)}
+        onComplete={({ got, total }) => {
+          recordBossRound(user?.uid, got, total);
+          setBossJustPlayed({ got, total });
+          setBossPlaying(false);
+        }} />
+    );
+  }
 
   return (
     <Box>
@@ -432,16 +455,16 @@ export default function Today() {
       <MiniLeaderboard />
 
       {/* ── boss round ────────────────────────────────────────────────────
-          A teaser, not a rebuild: the full game (its own timed quiz run,
-          scoring, "play again") still lives on /boss-round (Trello #482). */}
+          Surfaced here by #482 and now played here too (#485): the quiz runs
+          in place, so there is no separate page left to navigate to. */}
       {bossCanPlay && (
         <>
           <ConsoleHeader action={
-            <Button size="small" variant="outlined" onClick={() => nav('/boss-round')} sx={{ py: 0.2 }}>
+            <Button size="small" variant="outlined" onClick={() => { setBossJustPlayed(null); setBossPlaying(true); }} sx={{ py: 0.2 }}>
               {bossThisWeek ? 'Play again' : 'Play'}
             </Button>
           }>BOSS ROUND</ConsoleHeader>
-          <Box component="button" type="button" onClick={() => nav('/boss-round')} sx={{
+          <Box component="button" type="button" onClick={() => { setBossJustPlayed(null); setBossPlaying(true); }} sx={{
             ...BUTTON_RESET, display: 'flex', alignItems: 'center', gap: 1.5, width: '100%',
             px: 1.75, py: 1.25, border: `2px solid ${edge}`, borderRadius: 1.5,
             bgcolor: 'background.paper', textAlign: 'left',
@@ -461,9 +484,9 @@ export default function Today() {
                     · Beat last week: {bossToBeat.got}/{bossToBeat.total}
                   </Typography>
                 )}
-                {bossThisWeek && (
+                {(bossJustPlayed || bossThisWeek) && (
                   <Typography variant="caption" color="success.main" sx={{ fontWeight: 700 }}>
-                    · This week: {bossThisWeek.got}/{bossThisWeek.total}
+                    · This week: {(bossJustPlayed || bossThisWeek).got}/{(bossJustPlayed || bossThisWeek).total}
                   </Typography>
                 )}
               </Stack>
