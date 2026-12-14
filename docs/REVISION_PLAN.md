@@ -14,9 +14,13 @@ cloze/mcq/exam/worked card types and their QA checks (built — the generator
 barely writes any of them yet, a separate, tracked problem), C7 the subject
 page shows spec coverage, M1 two starting streak freezes, M2 a real study-day
 minimum, So2 the leaderboard resets weekly, So3 friend streaks, So4 "beat my
-score" challenges, M3 streak repair and M7 (rest days plus the automatic
-exam-week pause). Content (§3) beyond the quality/fact-check gates —
-actually regenerating every subject (C1) — is the open half.
+score" challenges, M3 streak repair, M7 (rest days plus the automatic
+exam-week pause), L3 confidence rating plus the weekly calibration note, L4
+the exam-technique trainer's per-point credited/missed breakdown, and M6 the
+weekly recap. Content (§3) beyond the quality/fact-check gates — actually
+regenerating every subject (C1) — is the open half. Notes → cards and Mock
+Studio/Crystal Ball, both mentioned as live further down in this document,
+were since removed (`b5b463b`, `515cbcb`) — see their sections below.
 
 The brief asked for research, an audit of every feature, and a plan covering content,
 scheduling, effective and fun learning, social features and streaks, with content as
@@ -103,9 +107,13 @@ are listed at the end.
 - **AI marking** of past-paper answers, part by part, runs on free models through the
   Pi. It works, but depends on free-tier availability (50 requests a day on our key
   unless we buy $10 of credit, which raises it to 1,000).
-- **Marks engine and Crystal Ball** rank topics by likely marks and predict questions,
-  but both **depend on imported past papers**. Without papers they have little to say.
-- **Notes → cards** and **photo answers** exist.
+- **Marks engine** (`lib/marksEngine.js`, used by Boss Round, Today's plan and
+  `PredictedGrades.jsx`) ranks topics by likely marks, but **depends on imported
+  past papers** — without papers it has little to say. Crystal Ball, which used
+  to predict questions from it, was removed (`515cbcb`, 10 Dec), along with
+  Mock Studio and its AI-written practice-question generator.
+- **Photo answers** exist. **Notes → cards** was removed (`b5b463b`, 10 Dec) —
+  it's no longer part of the app.
 
 ### Motivation
 - **XP** is well designed: it rewards correct answers and mastery with diminishing
@@ -159,8 +167,8 @@ reviews (should fall over time).
 |---|---|---|---|---|
 | **L1** ✅ | **Recall by default.** Sessions start in typed or multiple-choice mode; flip becomes a quick-review option. Typed answers are checked locally first (`answerCheck.js`), with AI as a fallback for longer answers. | Producing an answer beats recognising one, and removes self-marking bias. | `Session.jsx`, `FlashcardStudy.jsx` | M |
 | **L2** ✅ | **Feedback on every miss:** the right answer, one line on why, and the card comes back later in the same session (the re-queue already exists). | Feedback is what makes testing safe (§1). | Card schema `explanation` field (from C5) | S |
-| **L3** | **Confidence before reveal:** "sure / think so / guessing". Show a weekly calibration note: "You were sure and wrong on 9 cards." | Confident errors, once corrected, tend to stick (the hypercorrection effect), and seeing your own calibration counters the illusion of knowing. | `FlashcardStudy.jsx`, Stats | S |
-| **L4** | **Exam technique trainer:** command words (state, describe, explain, evaluate), with the marker showing which mark-scheme points were credited and which were missed. | GCSE and A-level marks are lost on technique as much as knowledge. AI marking already works part by part; the gap is showing the points. | `marking.js`, `QuestionRunner.jsx` | M |
+| **L3** ✅ | **Confidence before reveal:** "sure / think so / guessing". Show a weekly calibration note: "You were sure and wrong on 9 cards." | Confident errors, once corrected, tend to stick (the hypercorrection effect), and seeing your own calibration counters the illusion of knowing. | `FlashcardStudy.jsx`, Stats | S |
+| **L4** ✅ | **Exam technique trainer:** command words (state, describe, explain, evaluate), with the marker showing which mark-scheme points were credited and which were missed. | GCSE and A-level marks are lost on technique as much as knowledge. AI marking already works part by part; the gap is showing the points. | `marking.js`, `QuestionRunner.jsx` | M |
 | **L5** | **Short, finishable sessions.** The default is 10–15 minutes with a clear end screen showing what was secured. The 15/25/45/60-minute options stay. | Finishing feels good; open-ended decks don't. | `todayPlan.js`, `SessionReview.jsx` | S |
 | **L6** ✅ | **Weekly "boss round":** a mixed quiz across everything reviewed that week, with a score to beat next week. | Interleaved, cumulative retrieval dressed as a game. | `src/lib/bossRound.js`, `src/pages/BossRound.jsx`, routed at `/boss-round`, tile in `More.jsx` | M |
 
@@ -192,7 +200,7 @@ code, private by default, and nothing that reveals school or location.
 | **M3** ✅ | **Streak repair:** miss a day with no freeze and you can do a double session within 24 hours to restore it. | Losing a long streak is the biggest reason people quit; a way back keeps them. | S |
 | **M4** ✅ | **Web push reminders** from the Pi (service worker + VAPID keys), at a time the student picks, only when work is due. | Reminders currently only work with the tab open, which is when they're least needed. Built 21 Sept (`public/sw.js`, `src/lib/push.js`, `pi-daemon/push_reminders.py`) — needs a human to generate real VAPID keys (`generate_vapid_keys.py`) and deploy before it actually sends anything. Exam countdowns aren't wired in yet. | M |
 | **M5** | **Rewards tied to learning:** milestones for cards secured, topics mastered and predicted-grade gains, not time spent. | Matches the XP design, which already rewards mastery over grind. | S |
-| **M6** | **Weekly recap:** "34 cards secured, 88% recall, Biology up to a predicted B." | Shows progress in the terms students care about, and the recall figure keeps us honest (§9). | S |
+| **M6** ✅ | **Weekly recap:** "34 cards secured, 88% recall, Biology up to a predicted B." | Shows progress in the terms students care about, and the recall figure keeps us honest (§9). | S |
 | **M7** ✅ | **Rest days and exam-week mode:** students choose rest days that don't break the streak; during exams, the streak pauses automatically. | Streak anxiety is real, and a revision app shouldn't punish a student for sitting an exam. | S |
 
 ---
@@ -204,9 +212,9 @@ code, private by default, and nothing that reveals school or location.
    API and the Pi's paper pipeline were all removed, and the daemon refuses any
    paper job left in the queue. What's left to do is make importing one tap, from the
    official CCEA link per subject (`papersUrl` in `cceaSubjects.js`) plus
-   drag-and-drop, and to lean on Mock Studio's AI-written practice questions, clearly
-   labelled as not real papers. The marks engine and Crystal Ball only have as much
-   to work with as a student imports.
+   drag-and-drop. Mock Studio, which used to generate AI-written practice
+   questions clearly labelled as not real papers, was removed (`515cbcb`, 10
+   Dec); the marks engine only has as much to work with as a student imports.
 2. **AI budget.** A one-off $10 of OpenRouter credit raises our free-model allowance from
    50 to 1,000 requests a day. That makes marking reliable and the regeneration run
    (C1) days shorter. The per-minute cap of 20 stays either way.
@@ -235,9 +243,9 @@ No third-party analytics; everything below comes from our own review logs on the
 ## 10. Order of work
 
 This section originally phased the work over ten weeks; most of that phasing
-is now done (✅ in §3/§4/§7 says which), some of it out of order from how it
-was planned here, because content turned out to need C1's pace fixed before
-anything else mattered. What's left:
+is now done (✅ in §3/§4/§5/§7 says which), some of it out of order from how
+it was planned here, because content turned out to need C1's pace fixed
+before anything else mattered. What's left:
 
 **Now: content is the real bottleneck**
 - C1: the deck-writer routine has now written decks for all 65 of 65
@@ -253,10 +261,7 @@ anything else mattered. What's left:
   it sends anything.
 - §8.2 (AI budget) is still an open decision.
 
-**Next: the learning engine's remaining pieces**
-- L3 confidence, L4 exam technique, M6
-
-**Then: engagement**
+**Next: engagement**
 - So1 groups, So5 shared decks
 
 **Later**
