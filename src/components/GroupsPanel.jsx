@@ -19,9 +19,7 @@ import {
   validateGroupName, GROUP_GOAL_DEFAULT, GROUP_NAME_MAX,
 } from '../lib/groups.js';
 import { watchProfiles } from '../lib/social.js';
-import {
-  watchBlockedUids, cachedBlockedUids, blockUser, reportUser, REPORT_USER_REASONS,
-} from '../lib/blocks.js';
+import { blockUser, reportUser, REPORT_USER_REASONS } from '../lib/blocks.js';
 import { FONT_MONO } from '../theme.js';
 import { BUTTON_RESET } from './common.jsx';
 
@@ -179,16 +177,13 @@ function BlockMemberDialog({ open, name, onClose, onConfirm }) {
 }
 
 // ── One group card ────────────────────────────────────────────────────────────
-function GroupCard({ group, me, blockedUids, onLeave, onBlock, onReport }) {
-  const [profiles, setProfiles] = useState({});
+function GroupCard({ group, me, blockedUids, profiles, onLeave, onBlock, onReport }) {
   const [menu, setMenu] = useState(null); // { anchorEl, uid, name }
   const [copyOk, setCopyOk] = useState(false);
 
   const members = useMemo(
     () => (group.memberUids || []).filter((u) => !blockedUids.has(u)),
     [group.memberUids, blockedUids]);
-
-  useEffect(() => watchProfiles(members, setProfiles), [members.join(',')]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const profOf = (uid) => profiles[uid] || {};
   const today = dayjs().format('YYYY-MM-DD');
@@ -270,13 +265,18 @@ function GroupCard({ group, me, blockedUids, onLeave, onBlock, onReport }) {
  * Lives inside Crew (Friends.jsx) rather than its own page/tab (Trello #477)
  * — groups are a nice-to-have alongside friends, not a separate destination,
  * and the two shared the block/report primitive already.
+ *
+ * `blockedUids` comes from Friends.jsx rather than a listener of its own
+ * (Trello #492) — Friends.jsx already subscribes to it, and opening the same
+ * `users/{me}/blocks` listener a second time here was one of the stacked
+ * cold listens behind the "leaderboard takes 10 seconds to load" complaint.
  */
-export default function GroupsPanel() {
+export default function GroupsPanel({ blockedUids }) {
   const { user } = useAuth();
   const me = user?.uid;
 
   const [groups, setGroups] = useState(() => cachedGroups(me) ?? []);
-  const [blockedUids, setBlockedUids] = useState(() => cachedBlockedUids(me) ?? new Set());
+  const [profiles, setProfiles] = useState({});
   const [createOpen, setCreateOpen] = useState(false);
   const [joinOpen, setJoinOpen] = useState(false);
   const [err, setErr] = useState(null);
@@ -284,11 +284,22 @@ export default function GroupsPanel() {
   const [blockTarget, setBlockTarget] = useState(null);
 
   useEffect(() => watchMyGroups(me, setGroups), [me]);
-  useEffect(() => watchBlockedUids(me, setBlockedUids), [me]);
 
   const visibleGroups = useMemo(
     () => groups.filter((g) => !blockedUids.has(g.createdBy) || g.createdBy === me),
     [groups, blockedUids, me]);
+
+  // One shared profiles listener for every member of every visible group,
+  // instead of each GroupCard opening its own (Trello #492) — a student in
+  // several groups used to cold-start one listener per group on top of
+  // Friends.jsx's own, and watchProfiles already dedupes overlapping uids.
+  const allMembers = useMemo(() => {
+    const s = new Set();
+    for (const g of visibleGroups) for (const u of (g.memberUids || [])) if (!blockedUids.has(u)) s.add(u);
+    return [...s].sort();
+  }, [visibleGroups, blockedUids]);
+
+  useEffect(() => watchProfiles(allMembers, setProfiles), [allMembers.join(',')]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const handleCreate = (name, goal) => createGroup(me, name, goal);
   const handleJoin = (code) => joinGroupByCode(me, code);
@@ -323,7 +334,7 @@ export default function GroupsPanel() {
         ) : (
           <Stack spacing={2}>
             {visibleGroups.map((g) => (
-              <GroupCard key={g.id} group={g} me={me} blockedUids={blockedUids}
+              <GroupCard key={g.id} group={g} me={me} blockedUids={blockedUids} profiles={profiles}
                 onLeave={handleLeave}
                 onBlock={(uid, name) => setBlockTarget({ uid, name })}
                 onReport={(uid, name) => setReportTarget({ uid, name })} />

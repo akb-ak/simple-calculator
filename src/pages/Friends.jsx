@@ -647,8 +647,10 @@ export default function Friends() {
       <ChallengesPanel me={me} myName={myName} profOf={profOf} subjects={subjects} flashcards={flashcards} />
 
       {/* Study groups (plan So1) — merged in from their own page (Trello
-          #477): a nice-to-have alongside friends, not a separate destination. */}
-      <GroupsPanel />
+          #477): a nice-to-have alongside friends, not a separate destination.
+          blockedUids is this page's own listener, passed down rather than
+          GroupsPanel opening an identical one of its own (Trello #492). */}
+      <GroupsPanel blockedUids={blockedUids} />
 
       <Divider sx={{ my: 2 }} />
       <Typography variant="caption" color="text.secondary">
