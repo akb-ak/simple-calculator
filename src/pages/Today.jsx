@@ -28,6 +28,7 @@ import ReviewDialog from '../components/ReviewDialog.jsx';
 import MiniLeaderboard from '../components/MiniLeaderboard.jsx';
 import TaskList from '../components/TaskList.jsx';
 import FlashcardStudy from '../components/FlashcardStudy.jsx';
+import ReminderOffer from '../components/ReminderOffer.jsx';
 import PlayArrowIcon from '@mui/icons-material/PlayArrow';
 import { FONT_MONO } from '../theme.js';
 
@@ -176,6 +177,10 @@ export default function Today() {
       <Typography sx={{ fontFamily: FONT_MONO, fontSize: '0.7rem', letterSpacing: '0.16em', color: 'text.secondary', mb: 0.5 }}>
         {dayjs().format('ddd DD MMM YYYY').toUpperCase()} · SESSION ACTIVE
       </Typography>
+      {/* Offers real reminders once they have actually studied (Trello #500).
+          Renders nothing until then, and nothing ever again once answered. */}
+      <ReminderOffer studiedDays={streak} saveSettings={saveSettings} />
+
       {/* "What's the move?" asked a question the page immediately answers for
           you — the plan below IS the move. This states it instead, and lands on
           the half of the name that means Northern Ireland (Trello #191). */}

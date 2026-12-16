@@ -20,6 +20,7 @@
  *    session and the whole reporter has a hard ceiling.
  */
 import { piPost } from './piClient.js';
+import { isStaleBuildError } from './staleBuild.js';
 
 // Vite substitutes this at build time; it maps a crash to a release.
 const BUILD = import.meta.env?.VITE_BUILD_ID || 'dev';
@@ -52,9 +53,33 @@ function fingerprint(message, stack) {
  * Report one error. Safe to call from anywhere, including an error boundary
  * that is itself mid-crash.
  */
+/**
+ * Is this a condition the app already handles, rather than a bug?
+ *
+ * Two kinds fill the crash list without ever being actionable (Trello #505):
+ *
+ *  - A Pi write that could not be sent. piClient tags these `retryable` and
+ *    writeOutbox keeps them on disk and sends them when the Pi answers, so by
+ *    the time one is reported it has already been dealt with. The Pi being
+ *    briefly unreachable is an operational fact, not a crash, and the student
+ *    loses nothing.
+ *  - A chunk that failed to load because a deploy landed mid-session.
+ *    lazyPage retries and then reloads onto the current build.
+ *
+ * The Pi drops both from Trello already (CRASH_NOISE in server.py), but they
+ * were still stored and still shown in the admin list, which is where they
+ * were noticed. Dropping them here stops them at source. The Pi-side filter
+ * stays as the second line, because older bundles still report them.
+ */
+function isHandled(error) {
+  if (error?.retryable === true) return true;          // piClient, see above
+  return isStaleBuildError(error);
+}
+
 export function reportError(error, kind = 'error', extra = {}) {
   try {
     if (!enabled || sent >= MAX_PER_SESSION) return;
+    if (isHandled(error)) return;
     const message = String(error?.message || error || 'Unknown error').slice(0, 500);
     const stack = String(error?.stack || '').slice(0, 4000);
     const fp = fingerprint(message, stack);

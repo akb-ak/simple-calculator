@@ -65,4 +65,26 @@ describe('errorReporter', () => {
     mod.reportError(e);
     expect(posts[0].body.stack.length).toBeLessThanOrEqual(4000);
   });
+  // Trello #505 — the crash list was filling with conditions the app already
+  // recovers from, which is why they were noticed in Admin and queried.
+  it('ignores a Pi write that the outbox will retry', () => {
+    const e = new Error('Pi API PUT /flashcards/abc -> timed out after 15s');
+    e.status = 0;
+    e.retryable = true;
+    mod.reportError(e, 'unhandled-rejection');
+    expect(posts).toHaveLength(0);
+  });
+
+  it('ignores a chunk that failed because a deploy landed mid-session', () => {
+    mod.reportError(new Error('Failed to fetch dynamically imported module: /assets/TopicHub-x.js'));
+    expect(posts).toHaveLength(0);
+  });
+
+  it('still reports a real bug the app does not handle', () => {
+    const e = new Error('Pi API PUT /flashcards/abc -> 403: forbidden');
+    e.status = 403;
+    e.retryable = false;          // a 4xx is the request being wrong
+    mod.reportError(e, 'unhandled-rejection');
+    expect(posts).toHaveLength(1);
+  });
 });
