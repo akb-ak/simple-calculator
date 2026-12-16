@@ -249,25 +249,43 @@ the cards.
    wasn't actually followed for this subject — go back and add some before
    committing, rather than letting it ride on the next run's library-wide
    average, which is exactly how this went unnoticed for weeks.
-6. `python3 build_curriculum_from_decks.py --subject "<subject>"` — the
+6. `python3 fact_check_decks.py --subject "<subject>"` — the accuracy gate
+   (C3). qa_decks.py only checks structure; this asks a model whether each
+   card's answer is actually supported by that topic's spec excerpt, and
+   writes `factCheck` onto the deck plus `spec_output/fact_check_report.md`.
+   Flagged cards are reported, never dropped: a model's flag can itself be
+   wrong. Read the report and fix what it caught before committing.
+
+   Per subject, deliberately. The gate was built on 21 September and had
+   still never run once by mid-December (Trello #361), and "run it over the
+   library" is why: a full pass is one call per deck, 1,792 of them as of
+   today, against a shared free-tier quota of 50-1,000 requests a DAY that
+   AI marking also draws on. Running it in one go would take days and starve
+   marking for students while it did. One subject a day costs ~10-50 calls
+   and the library is covered in a couple of months, which is the only
+   version of this that was ever going to happen.
+
+   Skip it if `ai_config.json` has no key — say so in the card comment
+   rather than committing as though the gate ran.
+7. `python3 build_curriculum_from_decks.py --subject "<subject>"` — the
    unit/topic structure `/curricula` needs (and C7's coverage view will read)
    is just this subject's decks grouped back up, so it's a free side effect of
    step 4 rather than its own thing to keep in sync (Trello #251).
-7. `python3 deck_queue.py verify` right before committing — it fails if any
+8. `python3 deck_queue.py verify` right before committing — it fails if any
    subject has fewer decks than the last commit, which only happens if
    `flashcard_decks.json` got overwritten instead of merged through
    `deck_queue.py add` (step 4). This caught nothing until 28 Sept, when a run
    did exactly that and silently dropped five already-shipped subjects from
    the file; they had to be recovered by hand from an earlier commit. Don't
    commit past a `verify` failure — fix the merge, don't force past the check.
-8. Commit `spec_output/flashcard_decks.json`, `curriculum.json` and the QA
+9. Commit `spec_output/flashcard_decks.json`, `curriculum.json` and the QA
    report **to `main`** and push — see "Always" above for why this routine
    doesn't use a branch. If the push is rejected, `git pull --rebase`, re-run
    `qa_decks.py` and `verify`, push again. Say in your summary which subject,
    how many decks and cards, and the coverage figure. Publishing to students
    is a separate step a person runs on the Pi (`upload_spec_curriculum.py`), so
    nothing you write reaches anyone until it's been looked at.
-9. Last, once the push has landed: `node scripts/trello.mjs content`, which
+10. Last, once the push has landed: `node scripts/trello.mjs content`, which
    refreshes the **Content: library progress** list from the decks now on
    `main` so the board shows what exists. It reads the repo and writes only
    that list. If it fails (no Trello credentials, say), the run still counts as
