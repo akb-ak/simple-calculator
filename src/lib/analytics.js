@@ -1,3 +1,5 @@
+import { analyticsConsented } from './consent.js';
+
 /**
  * Anonymous usage analytics: which pages people open, what they press, and
  * the routes they take between pages, so the site can be shaped around what's
@@ -69,6 +71,17 @@ export const viewEvent = (visit, path, from, now = Date.now()) =>
 export const clickEvent = (visit, path, label, now = Date.now()) =>
   ({ visit, kind: 'click', path, label, at: new Date(now).toISOString() });
 
-/** Browsers sending Global Privacy Control are treated as opted out. */
+/**
+ * May analytics run?
+ *
+ * This used to be opt-OUT: on unless the student found the switch. It is now
+ * opt-IN (Trello #507). Storing the per-visit code is storage on the user's
+ * device under UK PECR reg 6, which is not strictly necessary for the service
+ * and so needs consent first — and most of these users are children, where the
+ * ICO's Children's Code asks for high privacy by default.
+ *
+ * Browsers sending Global Privacy Control are still treated as a no, and the
+ * Settings switch still works as a later withdrawal. See lib/consent.js.
+ */
 export const analyticsAllowed = (settings, nav = typeof navigator !== 'undefined' ? navigator : {}) =>
-  !settings?.analyticsOptOut && nav?.globalPrivacyControl !== true;
+  analyticsConsented(settings, nav);

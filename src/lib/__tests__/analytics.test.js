@@ -50,9 +50,19 @@ describe('events and consent', () => {
       { visit: 'v1', kind: 'view', path: '/practice', from: '/', at: new Date(0).toISOString() });
   });
 
-  it('is off when the student opts out or the browser sends Global Privacy Control', () => {
+  it('is off until it has been agreed to (Trello #507 made this opt-in)', () => {
+    // This asserted `true` for an unanswered student while analytics was
+    // opt-out. The per-visit code is storage on the device under UK PECR, and
+    // most of these users are children, so the default had to become no.
+    localStorage.removeItem('revizenai.consent.v1');
+    expect(analyticsAllowed({}, {})).toBe(false);
+  });
+
+  it('is on once agreed, and off again on opt-out or Global Privacy Control', () => {
+    localStorage.setItem('revizenai.consent.v1', 'granted');
     expect(analyticsAllowed({}, {})).toBe(true);
     expect(analyticsAllowed({ analyticsOptOut: true }, {})).toBe(false);
     expect(analyticsAllowed({}, { globalPrivacyControl: true })).toBe(false);
+    localStorage.removeItem('revizenai.consent.v1');
   });
 });

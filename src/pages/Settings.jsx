@@ -23,6 +23,8 @@ import { subscribeToPush, unsubscribeFromPush } from '../lib/push.js';
 import { ACCENT_PRESETS } from '../theme.js';
 import { getAiConfig, testAI, AI_UNAVAILABLE_MESSAGE } from '../lib/ai.js';
 import { isAdmin } from '../lib/library.js';
+import { GRANTED, DENIED, setConsent } from '../lib/consent.js';
+import { analyticsAllowed } from '../lib/analytics.js';
 import { playSfx, setSfxEnabled } from '../lib/sfx.js';
 import { buildExport, downloadExport } from '../lib/exportData.js';
 import DownloadIcon from '@mui/icons-material/Download';
@@ -355,11 +357,17 @@ export default function Settings() {
               }} />}
             label="Sound effects while studying" />
 
-          {/* Anonymous usage analytics (src/lib/analytics.js). On by default,
-              because it's never tied to an account; one switch to turn off. */}
+          {/* Anonymous usage analytics (src/lib/analytics.js). OFF until it is
+              agreed to (Trello #507) — the per-visit code is storage on the
+              device under UK PECR, and most of these users are children. The
+              switch has to drive consent as well as the setting, or someone
+              who declined the banner could never turn it back on here. */}
           <FormControlLabel
-            control={<Switch checked={!settings.analyticsOptOut}
-              onChange={(e) => saveSettings({ analyticsOptOut: !e.target.checked })} />}
+            control={<Switch checked={analyticsAllowed(settings)}
+              onChange={(e) => {
+                setConsent(e.target.checked ? GRANTED : DENIED);
+                saveSettings({ analyticsOptOut: !e.target.checked });
+              }} />}
             label="Share anonymous usage data to help improve the app" />
           <Typography variant="caption" color="text.secondary" sx={{ display: 'block', ml: 6, mt: -0.5, mb: 1 }}>
             Which pages are opened and which buttons are pressed, linked to a random code for each

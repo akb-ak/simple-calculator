@@ -32,6 +32,7 @@ import FeedbackButton, { WeeklyFeedbackPrompt } from './FeedbackButton.jsx';
 import { BUTTON_RESET } from './common.jsx';
 import NotificationBell from './NotificationBell.jsx';
 import GlobalSearch from './GlobalSearch.jsx';
+import CookieNotice from './CookieNotice.jsx';
 import VerifyEmailBanner from './VerifyEmailBanner.jsx';
 import HelpDialog from './HelpDialog.jsx';
 import HelpOutlineIcon from '@mui/icons-material/HelpOutline';
@@ -231,6 +232,23 @@ export default function Layout({ children }) {
   // ── streak counter ───────────────────────────────────────────────────────
   // Carries the level too. Both used to be stat tiles on HQ as well; the tiles
   // were the duplicate, since this bar is on every page and HQ is one of them.
+  // Every control on the right of the top bar shares this, so they cannot
+  // drift apart again (Trello #494, #496). Before: three icon sizes (20px on
+  // Help and Search, 18px on notifications, 16px on the rest) and two padding
+  // systems (MUI's size="small" versus the streak counter's own px/py), so the
+  // row was visibly ragged in both height and weight.
+  //
+  // The fixed 32px box is what makes them equal: MUI sizes an IconButton from
+  // its icon plus padding, so matching icons alone would still leave the
+  // avatar (p: 0) and the streak counter (text, so it sets its own width) out
+  // of line. The streak's own flame stays 16px — it sits beside text rather
+  // than alone, so it is sized against the label, not the other buttons.
+  const topBarControl = {
+    height: 32, minWidth: 32, p: 0,
+    border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary',
+    '& svg': { fontSize: 18 },
+  };
+
   const StreakCounter = () => (
     <Tooltip title={[
       streak > 0 ? `${streak}-day streak, keep the chain alive` : 'Study today to start a streak',
@@ -239,9 +257,9 @@ export default function Layout({ children }) {
       <Box component="button" type="button" onClick={() => nav('/progress')}
         aria-label={`${streak}-day streak, level ${level?.level ?? 1}, go to Stats`} sx={{
           ...BUTTON_RESET,
-          display: 'flex', alignItems: 'center', gap: 0.5, px: 1, py: 0.4,
+          ...topBarControl,
+          display: 'flex', alignItems: 'center', gap: 0.5, px: 1,
           border: `2px solid ${streak > 0 ? theme.palette.warning.main : edge}`,
-          borderRadius: 1,
           color: streak > 0 ? 'warning.main' : 'text.secondary',
           fontFamily: FONT_MONO, fontWeight: 800, fontSize: '0.8rem',
           transition: 'transform .1s',
@@ -307,8 +325,8 @@ export default function Layout({ children }) {
           <Tooltip title="How this works">
             <IconButton size="small" aria-label="Help, how this works"
               onClick={() => setHelpOpen(true)}
-              sx={{ border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary' }}>
-              <HelpOutlineIcon fontSize="small" />
+              sx={topBarControl}>
+              <HelpOutlineIcon />
             </IconButton>
           </Tooltip>
         )}
@@ -316,35 +334,36 @@ export default function Layout({ children }) {
         <Tooltip title="Search everything (Ctrl+K)">
           <IconButton size="small" aria-label="Search everything"
             onClick={() => setSearchOpen(true)}
-            sx={{ border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary' }}>
-            <SearchIcon fontSize="small" />
+            sx={topBarControl}>
+            <SearchIcon />
           </IconButton>
         </Tooltip>
 
         <StreakCounter />
 
-        <DonateButton sx={{ border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary' }} />
+        <DonateButton sx={topBarControl} />
 
-        <NotificationBell sx={{ border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary' }} />
+        <NotificationBell sx={topBarControl} />
         {/* Six controls crowd a phone's top bar (Trello #142). Feedback is the
             one you reach for least in the moment — everything else here is
             either live state (streak, notifications) or navigation — so on
             mobile it moves to the More tab instead. */}
         {isDesktop && (
-          <FeedbackButton sx={{ border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary' }} />
+          <FeedbackButton sx={topBarControl} />
         )}
 
         <Tooltip title={isDark ? 'Light mode' : 'Dark mode'}>
           <IconButton size="small" onClick={toggle}
             aria-label={isDark ? 'Light mode' : 'Dark mode'}
-            sx={{ border: `2px solid ${edge}`, borderRadius: 1, color: 'text.secondary' }}>
-            {isDark ? <LightModeIcon sx={{ fontSize: 16 }} /> : <DarkModeIcon sx={{ fontSize: 16 }} />}
+            sx={topBarControl}>
+            {isDark ? <LightModeIcon /> : <DarkModeIcon />}
           </IconButton>
         </Tooltip>
 
         <Tooltip title="Profile">
-          <IconButton size="small" onClick={() => nav('/you')} sx={{ p: 0 }} aria-label="Profile">
-            <Avatar src={user?.photoURL} sx={{ width: 30, height: 30, fontSize: '0.8rem', borderRadius: 1 }}>
+          <IconButton size="small" onClick={() => nav('/you')} aria-label="Profile"
+            sx={{ ...topBarControl, border: 0 }}>
+            <Avatar src={user?.photoURL} sx={{ width: 32, height: 32, fontSize: '0.8rem', borderRadius: 1 }}>
               {user?.displayName?.[0] || 'U'}
             </Avatar>
           </IconButton>
@@ -481,6 +500,7 @@ export default function Layout({ children }) {
         </Box>
       )}
 
+      <CookieNotice />
       <GlobalSearch open={searchOpen} onClose={() => setSearchOpen(false)} />
       <HelpDialog open={helpOpen} onClose={() => setHelpOpen(false)} />
       <StreakCelebration streak={streak} userId={user?.uid} />
