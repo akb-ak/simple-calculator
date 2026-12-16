@@ -5,6 +5,7 @@ import {
   sendPasswordResetEmail, sendEmailVerification, updateProfile,
 } from 'firebase/auth';
 import { auth, googleProvider } from '../firebase.js';
+import { primeCrewCache, clearCrewCache } from '../lib/social.js';
 
 const AuthContext = createContext(null);
 export const useAuth = () => useContext(AuthContext);
@@ -29,6 +30,12 @@ export function AuthProvider({ children }) {
   const refresh = () => setRevision((r) => r + 1);
 
   useEffect(() => onAuthStateChanged(auth, (u) => {
+    // The crew cache is persisted (Trello #493) and holds other students'
+    // names, photos and scores. Seed it for whoever is signing in, and wipe it
+    // on sign-out so a shared school machine keeps nothing for the last
+    // person. primeCrewCache also clears first when the uid changes, so
+    // switching accounts in the same tab never shows the previous one's crew.
+    if (u?.uid) primeCrewCache(u.uid); else clearCrewCache();
     setUser(u);
     setLoading(false);
   }), []);

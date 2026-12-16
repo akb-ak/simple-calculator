@@ -228,9 +228,18 @@ export function computeStats(reviews = [], topics = [], subjects = [], attempts 
     b.minutes += r.minutes || 0;
   }
   const subjectStats = Object.entries(bySubject)
+    // A review outlives the subject it was for. Delete a subject and its old
+    // reviews still carry the id, which resolved to a row labelled "Unknown"
+    // sitting in the weakest-first ranking (Trello #499) — as did any review
+    // whose subject and topic were both gone, via the 'unknown' key above.
+    // Neither is something the student can study or improve, so it is noise in
+    // a list whose whole job is to say what to work on next. Dropped rather
+    // than relabelled. The totals above still count those reviews: the study
+    // happened, it just has no subject left to rank.
+    .filter(([sid]) => subjectName[sid])
     .map(([sid, b]) => ({
       subjectId: sid,
-      name: subjectName[sid] || 'Unknown',
+      name: subjectName[sid],
       avg: b.n ? b.sum / b.n : 0,
       reviews: b.n,
       minutes: b.minutes,

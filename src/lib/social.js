@@ -74,6 +74,77 @@ export function computeFriendStreak(myStudyDays, friendRecentStudyDays) {
 const friendshipsCache = new Map(); // uid -> [{ id, ...data }]
 const profileCache = new Map();     // uid -> data | null
 
+// ── Surviving a reload (Trello #493) ─────────────────────────────────────────
+// The maps above only help a second mount in the same session. Every page load
+// starts cold, and on a phone the tab is evicted constantly, so in practice
+// almost every visit paid the full cost: forced long-polling (firebase.js)
+// makes each listen a POST round trip, and the crew's listeners are serial —
+// watchProfiles cannot start until watchFriendships has returned the uids it
+// needs. Two round trips before the board can paint anything.
+//
+// Persisting lets a reload paint the last known board immediately AND open the
+// profiles listener in parallel with the friendships one, because the friend
+// uids are already known. Both listeners still run; this only changes what is
+// on screen while they do.
+//
+// This writes other students' names, photos and scores to disk, which on a
+// shared school machine is a real consideration — so it is namespaced by the
+// signed-in uid, and clearCrewCache() runs on sign-out (AuthContext). Nothing
+// is kept for an account that is not currently signed in.
+const CACHE_KEY = 'revizenai.crew.v1';
+const CACHE_MAX_PROFILES = 300;   // a cap, so a big crew cannot fill storage
+const CACHE_MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
+let cacheOwner = null;            // uid the persisted cache belongs to
+
+function persist() {
+  if (!cacheOwner) return;
+  try {
+    const profiles = [...profileCache.entries()].slice(-CACHE_MAX_PROFILES);
+    localStorage.setItem(CACHE_KEY, JSON.stringify({
+      uid: cacheOwner,
+      at: Date.now(),
+      friendships: [...friendshipsCache.entries()],
+      profiles,
+    }));
+  } catch { /* quota, or a private window: the in-memory caches still work */ }
+}
+
+/**
+ * Seed the caches from disk for `uid`. Called once the user is known.
+ * A payload belonging to anyone else, or older than CACHE_MAX_AGE_MS, is
+ * discarded rather than shown.
+ */
+export function primeCrewCache(uid) {
+  if (!uid || cacheOwner === uid) return;
+  // Clear memory only. clearCrewCache() also removes the stored payload, which
+  // would wipe the very thing this is about to read; a payload belonging to
+  // someone else is deleted below, after the uid has been checked.
+  friendshipsCache.clear();
+  profileCache.clear();
+  cacheOwner = uid;
+  try {
+    const raw = localStorage.getItem(CACHE_KEY);
+    if (!raw) return;
+    const data = JSON.parse(raw);
+    if (!data || data.uid !== uid || Date.now() - (data.at || 0) > CACHE_MAX_AGE_MS) {
+      localStorage.removeItem(CACHE_KEY);
+      return;
+    }
+    for (const [k, v] of data.friendships || []) friendshipsCache.set(k, v);
+    for (const [k, v] of data.profiles || []) profileCache.set(k, v);
+  } catch {
+    try { localStorage.removeItem(CACHE_KEY); } catch { /* nothing to remove */ }
+  }
+}
+
+/** Forget everything, in memory and on disk. Runs on sign-out. */
+export function clearCrewCache() {
+  friendshipsCache.clear();
+  profileCache.clear();
+  cacheOwner = null;
+  try { localStorage.removeItem(CACHE_KEY); } catch { /* nothing to remove */ }
+}
+
 /** Last known friendships for `uid`, or undefined if never fetched this session. */
 export const cachedFriendships = (uid) =>
   (uid && friendshipsCache.has(uid) ? friendshipsCache.get(uid) : undefined);
@@ -235,6 +306,7 @@ export function watchFriendships(uid, cb) {
   return onSnapshot(q, (snap) => {
     const rows = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
     friendshipsCache.set(uid, rows);
+    persist();
     cb(rows);
   }, () => cb(friendshipsCache.get(uid) || []));
 }
@@ -370,6 +442,7 @@ export function watchProfiles(uids, cb) {
         profileCache.set(d.id, d.data());
       }
       for (const uid of chunk) if (!found.has(uid)) { merged[uid] = null; profileCache.set(uid, null); }
+      persist();
       cb({ ...merged });
     }, () => {});
   });
@@ -386,6 +459,7 @@ export function watchProfile(uid, cb) {
   return onSnapshot(doc(db, `publicProfiles/${uid}`), (d) => {
     const data = d.exists() ? d.data() : null;
     profileCache.set(uid, data);
+    persist();
     cb(data);
   }, () => cb(profileCache.has(uid) ? profileCache.get(uid) : null));
 }

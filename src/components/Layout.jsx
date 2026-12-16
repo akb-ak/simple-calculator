@@ -52,8 +52,11 @@ const ADMIN_ITEM    = { to: '/admin',     label: 'Sys',      icon: <TerminalIcon
 // the mobile dock's More tile, with no desktop way in at all, so a desktop
 // student simply couldn't reach them. More's own page already renders fine
 // at any width; it just needed a tab like everything else.
+// Stats sits last (Trello #501), matching the dock below. ADMIN_ITEM is
+// appended after it for admins, so Sys stays the final item for the handful
+// of people who see it at all.
 export const DESKTOP_NAV = [
-  HQ_ITEM, SUBJECTS_ITEM, STATS_ITEM, SCHOOL_ITEM, CREW_ITEM,
+  HQ_ITEM, SUBJECTS_ITEM, SCHOOL_ITEM, CREW_ITEM, STATS_ITEM,
 ];
 // The mobile dock is a fixed, centred bar. Crew and Stats join it here so the
 // toolbar matches desktop, which already had both (Trello #486), and More is

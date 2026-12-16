@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import dayjs from 'dayjs';
 import {
-  computeStreak, minutesOn, flashcardStudyDays, cardsOn, examPauseDates,
+  computeStats, computeStreak, minutesOn, flashcardStudyDays, cardsOn, examPauseDates,
   FREEZE_MAX, FREEZE_START, MIN_CARDS_FOR_STUDY_DAY,
 } from '../stats.js';
 
@@ -249,5 +249,42 @@ describe('computeXp with an admin grant', () => {
     expect(computeXp({ bonus: undefined })).toBe(0);
     expect(computeXp({ bonus: -50 })).toBe(0);
     expect(computeXp({ bonus: 'abc' })).toBe(0);
+  });
+});
+
+describe('subjects, weakest first — deleted subjects (Trello #499)', () => {
+  const SUBJECTS = [{ id: 's1', name: 'Biology' }];
+
+  it('drops a subject the student has since deleted, instead of showing "Unknown"', () => {
+    const reviews = [
+      { subjectId: 's1', rating: 4, minutes: 10, date: '2026-12-01' },
+      // s2 was deleted; its reviews still carry the id
+      { subjectId: 's2', rating: 2, minutes: 10, date: '2026-12-01' },
+    ];
+    const { subjectStats } = computeStats(reviews, [], SUBJECTS, []);
+    expect(subjectStats.map((s) => s.name)).toEqual(['Biology']);
+    expect(subjectStats.some((s) => s.name === 'Unknown')).toBe(false);
+  });
+
+  it('drops a review whose subject and topic are both gone', () => {
+    // falls through to the 'unknown' bucket key in computeStats
+    const reviews = [{ rating: 1, minutes: 5, date: '2026-12-01' }];
+    const { subjectStats } = computeStats(reviews, [], SUBJECTS, []);
+    expect(subjectStats).toEqual([]);
+  });
+
+  it('still counts those reviews in the totals — the study did happen', () => {
+    const reviews = [
+      { subjectId: 's1', rating: 4, minutes: 10, date: '2026-12-01' },
+      { subjectId: 'gone', rating: 2, minutes: 30, date: '2026-12-01' },
+    ];
+    const st = computeStats(reviews, [], SUBJECTS, []);
+    expect(st.totalReviews).toBe(2);
+    expect(st.totalMinutes).toBe(40);
+  });
+
+  it('leaves weakestSubject null rather than Unknown when every subject is gone', () => {
+    const reviews = [{ subjectId: 'gone', rating: 2, minutes: 5, date: '2026-12-01' }];
+    expect(computeStats(reviews, [], [], []).weakestSubject).toBeNull();
   });
 });
