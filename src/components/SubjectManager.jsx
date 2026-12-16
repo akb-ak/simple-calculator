@@ -11,6 +11,19 @@ import AddIcon from '@mui/icons-material/Add';
 import DeleteOutlineIcon from '@mui/icons-material/DeleteOutline';
 import EditIcon from '@mui/icons-material/Edit';
 import { DatePicker } from '@mui/x-date-pickers/DatePicker';
+
+// Exam dates are months away, and the picker opened on a day grid for the
+// CURRENT month — so reaching May or June from autumn meant tapping the
+// chevron once per month, for every subject and every unit. The 90-day
+// analytics caught it as "Next month", 99 clicks across 10 visits, and 34 in a
+// single visit to the profile page: somebody setting their exams up and
+// walking there a month at a time (Trello #506).
+//
+// Opening on the month grid makes it one tap for the month and one for the
+// day, with the year a tap away in the same header — rather than six chevrons
+// each way. Applied to exam dates only; TaskList's due dates are near-term and
+// a day grid is right for those.
+const EXAM_DATE_VIEWS = { views: ['year', 'month', 'day'], openTo: 'month' };
 import dayjs from 'dayjs';
 import { useData } from '../contexts/DataContext.jsx';
 import { CCEA_SUBJECTS, LEVELS, TIERS, findCatalogSubject, DA_SUBJECT, DA_SCIENCES, isDoubleAward } from '../data/cceaSubjects.js';
@@ -81,7 +94,7 @@ export function SubjectDialog({ open, onClose, onSave }) {
             </Box>
           )}
 
-          <DatePicker label="Exam date (or add units below)" value={examDate ? dayjs(examDate) : null}
+          <DatePicker {...EXAM_DATE_VIEWS} label="Exam date (or add units below)" value={examDate ? dayjs(examDate) : null}
             minDate={dayjs()} onChange={(v) => setExamDate(v)} />
         </Stack>
       </DialogContent>
@@ -148,7 +161,7 @@ function SubjectEditDialog({ open, onClose, subject, onSave }) {
           </Stack>
 
           {units.length === 0 && (
-            <DatePicker label="Exam date"
+            <DatePicker {...EXAM_DATE_VIEWS} label="Exam date"
               value={examDate ? dayjs(examDate) : null}
               onChange={(v) => setExamDate(v ? fmt(v) : null)} />
           )}
@@ -190,7 +203,7 @@ function SubjectEditDialog({ open, onClose, subject, onSave }) {
                         <DeleteOutlineIcon fontSize="small" />
                       </IconButton>
                     </Stack>
-                    <DatePicker label="Exam date" slotProps={{ textField: { size: 'small', fullWidth: true,
+                    <DatePicker {...EXAM_DATE_VIEWS} label="Exam date" slotProps={{ textField: { size: 'small', fullWidth: true,
                         helperText: u.examSource === 'ccea-timetable' ? 'From CCEA timetable, change to override' : undefined } }}
                       value={u.examDate ? dayjs(u.examDate) : null}
                       onChange={(v) => setUnit(idx, { examDate: v ? fmt(v) : null, examSource: null })} />
@@ -288,7 +301,7 @@ function TopicDialog({ open, onClose, onSave, subject, initial }) {
               onChange={(_, v) => setDifficulty(v)} />
           </Box>
 
-          <DatePicker label={unit ? 'Exam date (auto-filled from unit)' : 'Exam date (overrides subject)'}
+          <DatePicker {...EXAM_DATE_VIEWS} label={unit ? 'Exam date (auto-filled from unit)' : 'Exam date (overrides subject)'}
             value={examDate ? dayjs(examDate) : null} minDate={dayjs()}
             onChange={(v) => setExamDate(v ? fmt(v) : null)} />
         </Stack>
