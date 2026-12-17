@@ -735,6 +735,7 @@ export function DataProvider({ children }) {
   const addLesson = useCallback(async (lesson) => {
     const data = {
       subjectId: lesson.subjectId || null,
+      customSubject: lesson.customSubject || null,
       day: Number(lesson.day) || 0,
       week: lesson.week || 'Both',
       startTime: lesson.startTime || '09:00',
