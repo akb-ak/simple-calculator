@@ -22,8 +22,11 @@ export function TaskDialog({ open, onClose, onSave, subjects }) {
   const [subjectId, setSubjectId] = useState('');
   const [dueDate, setDueDate] = useState(null);
   const [taskType, setTaskType] = useState('homework');
+  const [estimatedMinutes, setEstimatedMinutes] = useState('');
 
-  const reset = () => { setTitle(''); setSubjectId(''); setDueDate(null); setTaskType('homework'); };
+  const reset = () => {
+    setTitle(''); setSubjectId(''); setDueDate(null); setTaskType('homework'); setEstimatedMinutes('');
+  };
 
   return (
     <Dialog open={open} onClose={onClose} fullWidth maxWidth="xs">
@@ -47,12 +50,22 @@ export function TaskDialog({ open, onClose, onSave, subjects }) {
 
           <DatePicker label="Due" value={dueDate ? dayjs(dueDate) : null}
             onChange={(v) => setDueDate(v ? fmt(v) : null)} />
+
+          <TextField label="How long will it take? (optional)" fullWidth
+            type="number" inputProps={{ min: 1, step: 5 }}
+            placeholder="e.g. 90"
+            helperText="Left blank, the plan just pencils in a few minutes a day. Set it and the plan spreads that total over the days before it's due, instead of guessing."
+            value={estimatedMinutes}
+            onChange={(e) => setEstimatedMinutes(e.target.value.replace(/[^0-9]/g, ''))} />
         </Stack>
       </DialogContent>
       <DialogActions>
         <Button onClick={() => { reset(); onClose(); }}>Cancel</Button>
         <Button variant="contained" disabled={!title.trim() || !dueDate} onClick={() => {
-          onSave({ title: title.trim(), subjectId: subjectId || null, dueDate, taskType });
+          onSave({
+            title: title.trim(), subjectId: subjectId || null, dueDate, taskType,
+            estimatedMinutes: estimatedMinutes ? Number(estimatedMinutes) : null,
+          });
           reset();
           onClose();
         }}>Add</Button>
@@ -113,6 +126,7 @@ export default function TaskList({ limit, exclude }) {
                   <Typography variant="caption" color={overdue ? 'error.main' : 'text.secondary'}>
                     {subjectById[t.subjectId]?.name ? `${subjectById[t.subjectId].name} · ` : ''}
                     {overdue ? 'Overdue · ' : dueToday ? 'Due today · ' : ''}{fmtNice(t.dueDate)}
+                    {t.estimatedMinutes ? ` · ~${t.estimatedMinutes}m` : ''}
                   </Typography>
                 </Box>
                 <IconButton size="small" aria-label="Delete task" onClick={() => deleteTask(t.id)}>

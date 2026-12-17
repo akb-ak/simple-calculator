@@ -44,6 +44,9 @@ const CRITICAL_DAYS = 3;
 const TAG_DAYS = 14;
 // Homework/coursework due within this many days (or overdue) joins the session.
 const TASK_WINDOW_DAYS = 3;
+// A task with a big estimate opens earlier than TASK_WINDOW_DAYS so no single
+// day's slice has to exceed this many minutes (plan: Trello #511).
+const TASK_DAILY_CAP_MINUTES = 40;
 // Cards in one flashcard burst — long enough to be worth starting, short enough
 // to stay a burst rather than becoming the whole session.
 const BURST_CARDS = 10;
@@ -103,13 +106,20 @@ export function buildSmartMix({
   };
 
   // ── Hard deadlines: open homework/coursework due soon (or overdue) ─────────
-  // These open the session ahead of the revision weave, most urgent first. The
-  // 10 minutes is a nominal pointer, not a promise — an essay takes what it
-  // takes — but it keeps the session estimate from pretending tasks are free.
+  // These open the session ahead of the revision weave, most urgent first.
+  // Without an estimate, 10 minutes is a nominal pointer, not a promise — an
+  // essay takes what it takes — but it keeps the session estimate from
+  // pretending tasks are free. With one (Trello #511), split it across the
+  // days left before it's due rather than showing the same guess every day:
+  // `days + 1` shrinks as the due date nears, so a task left untouched shows
+  // a bigger slice each day and the whole estimate lands on the day it's due,
+  // rather than 1/3 of it showing up three times and the rest never arriving.
   const taskPool = tasks
     .filter((k) => !k.complete && k.dueDate)
     .map((k) => ({ k, days: daysBetween(t, k.dueDate) }))
-    .filter(({ days }) => days <= TASK_WINDOW_DAYS)
+    .filter(({ k, days }) => days <= (k.estimatedMinutes
+      ? Math.max(TASK_WINDOW_DAYS, Math.ceil(k.estimatedMinutes / TASK_DAILY_CAP_MINUTES) - 1)
+      : TASK_WINDOW_DAYS))
     .sort((a, b) => a.days - b.days)
     .map(({ k, days }) => ({
       id: `task-${k.id}`, type: 'task', title: k.title,
@@ -117,7 +127,8 @@ export function buildSmartMix({
         subjById[k.subjectId]?.name,
         days < 0 ? `Overdue ${-days}d` : days === 0 ? 'Due today' : `Due ${days}d`,
       ].filter(Boolean).join(' · '),
-      minutes: 10, to: '/timetable', subjectId: k.subjectId,
+      minutes: k.estimatedMinutes ? Math.ceil(k.estimatedMinutes / Math.max(1, days + 1)) : 10,
+      to: '/timetable', subjectId: k.subjectId,
       taskId: k.id,
     }));
 

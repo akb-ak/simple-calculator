@@ -54,6 +54,10 @@ export default function UsernameCard({ onClaimed }) {
       const claimed = await claimUsername(user.uid, draft.trim(), profile?.handle);
       setDraft('');
       setMsg({ type: 'success', text: `You are now @${claimed}.` });
+      // Success just confirms the save went through; it doesn't need the
+      // student to act on it, so clear it itself rather than sitting there
+      // until they notice the close icon (Trello #509).
+      setTimeout(() => setMsg((m) => (m?.type === 'success' ? null : m)), 2500);
       onClaimed?.(claimed);
     } catch (e) {
       // claimUsername only ever throws a bad-format message (validateUsername)

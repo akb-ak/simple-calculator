@@ -17,7 +17,7 @@ import Settings from './Settings.jsx';
 import UsernameCard from '../components/UsernameCard.jsx';
 import FeedbackButton from '../components/FeedbackButton.jsx';
 import HelpDialog from '../components/HelpDialog.jsx';
-import { BUTTON_RESET } from '../components/common.jsx';
+import { BUTTON_RESET, SectionHeader } from '../components/common.jsx';
 
 const TILE_SX = { ...BUTTON_RESET, display: 'block', flex: '1 1 120px', minWidth: 120, '&:hover': { boxShadow: 4 } };
 
@@ -133,12 +133,7 @@ export default function You() {
           three are what it still carried. Crew and Stats are deliberately NOT
           here — they went to the dock (#486), and listing them again would
           recreate exactly the ambiguity that grid was deleted for. */}
-      <Typography sx={{
-        fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.72rem',
-        letterSpacing: '0.16em', color: 'primary.main', mt: 3, mb: 1.5,
-      }}>
-        {'//'} HELP &amp; MORE
-      </Typography>
+      <SectionHeader sx={{ mt: 3, mb: 1.5 }}>HELP &amp; MORE</SectionHeader>
 
       <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
         <HelpTile />

@@ -376,6 +376,46 @@ export async function ocrImageToText(dataUrl) {
 }
 
 /**
+ * Read a photographed school timetable into structured lesson rows (Trello
+ * #497). Same model-fallback shape as ocrImageToText, but asks for JSON
+ * instead of plain text, so parseLoose does the salvage work.
+ * @param {string} dataUrl  base64 data URL (image/png, image/jpeg, image/webp)
+ * @returns {Promise<Array<{day:string, startTime:string, endTime:string, subject:string, room:string|null, week:string}>>}
+ */
+export async function extractTimetableFromImage(dataUrl) {
+  const cfg = getAiConfig();
+  if (!cfg.configured) throw new Error('AI not configured');
+  if (!cfg.visionModels.length) throw new Error('No vision model available for this provider');
+  const content = [
+    { type: 'text', text: `This photo shows a school timetable — either a weekly grid (periods as rows, days as columns) or a list of lessons. Read every lesson you can make out and return ONLY a JSON array, no commentary, no markdown fences, one object per lesson:
+[{"day": "Monday", "startTime": "09:00", "endTime": "10:00", "subject": "Mathematics", "room": "G4", "week": "Both"}]
+Rules:
+- "day" is the full weekday name (Monday–Friday only; ignore weekend rows).
+- "startTime"/"endTime" are 24-hour "HH:MM". If only one time or a period number is shown, make a reasonable estimate.
+- "subject" is the class name exactly as written (it does not have to be a school subject — "Form", "Games" and similar are fine).
+- "room" is the room/teacher code if shown, else null.
+- "week" is "A" or "B" if the timetable has two alternating weeks and this row is only on one of them, else "Both".
+Return every lesson you can read, even if a field is a guess.` },
+    { type: 'image_url', image_url: { url: dataUrl } },
+  ];
+  let lastErr;
+  for (const m of cfg.visionModels) {
+    try {
+      const { text, finishReason } = await rawChatVision(m, content, cfg, { maxTokens: 4000, temperature: 0 });
+      const parsed = parseLoose(text);
+      if (Array.isArray(parsed) && parsed.length) return parsed;
+      if (parsed && typeof parsed === 'object') return [parsed];
+      if (finishReason === 'length') throw Object.assign(new Error('The response was cut off (try again)'), { status: 503 });
+    } catch (e) {
+      lastErr = e;
+      if (!shouldFailover(e)) throw e;
+      await sleep(e.status === 429 ? 3000 : 800);
+    }
+  }
+  throw lastErr || new Error('No lessons could be read from that photo');
+}
+
+/**
  * Mark a question PART-BY-PART against its mark scheme.
  * @returns {Promise<{awarded:number, parts:Array<{part,awarded}>, feedback:string}>}
  */

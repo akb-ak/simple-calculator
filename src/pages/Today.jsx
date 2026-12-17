@@ -23,7 +23,7 @@ import { daysBetween, fmtNice } from '../lib/dates.js';
 import { minutesOn, cardsOn, MIN_CARDS_FOR_STUDY_DAY } from '../lib/stats.js';
 import { cardApplies } from '../lib/topicCards.js';
 import { canPlayBossRound, pickBossRoundCards, recordBossRound, scoreToBeat, thisWeekRecord } from '../lib/bossRound.js';
-import { EmptyState, BUTTON_RESET } from '../components/common.jsx';
+import { EmptyState, BUTTON_RESET, SectionHeader } from '../components/common.jsx';
 import ReviewDialog from '../components/ReviewDialog.jsx';
 import MiniLeaderboard from '../components/MiniLeaderboard.jsx';
 import TaskList from '../components/TaskList.jsx';
@@ -41,22 +41,6 @@ const STEP_ICONS = {
 const STEP_TONE = {
   review: 'primary', flashcards: 'secondary', question: 'info', task: 'warning',
 };
-
-// Mono section label: // LIKE THIS ────────
-function ConsoleHeader({ children, action }) {
-  return (
-    <Stack direction="row" alignItems="center" spacing={1.5} sx={{ mb: 1.25, mt: 2.5 }}>
-      <Typography sx={{
-        fontFamily: FONT_MONO, fontWeight: 700, fontSize: '0.72rem',
-        letterSpacing: '0.16em', color: 'primary.main', whiteSpace: 'nowrap',
-      }}>
-        {'//'} {children}
-      </Typography>
-      <Box sx={{ flex: 1, height: 2, bgcolor: 'divider' }} />
-      {action}
-    </Stack>
-  );
-}
 
 export default function Today() {
   const nav = useNavigate();
@@ -286,13 +270,13 @@ export default function Today() {
       {/* ── the plan ──────────────────────────────────────────────────────
           Not a menu of things you could do — the exact running order of the
           session the button above starts. Tap any row to start from there. */}
-      <ConsoleHeader action={
+      <SectionHeader sx={{ mt: 2.5 }} action={
         <ToggleButtonGroup exclusive size="small" value={target}
           aria-label="Session length" onChange={(_, v) => v && pickTarget(v)}
           sx={{ '& .MuiToggleButton-root': { py: 0.15, px: 1, fontSize: '0.68rem', fontFamily: FONT_MONO, fontWeight: 700 } }}>
           {SESSION_LENGTHS.map((m) => <ToggleButton key={m} value={m}>{m}m</ToggleButton>)}
         </ToggleButtonGroup>
-      }>TODAY</ConsoleHeader>
+      }>TODAY</SectionHeader>
 
       {steps.length > 0 ? (
         <Stack spacing={1} sx={{ position: 'relative' }}>
@@ -388,21 +372,21 @@ export default function Today() {
       {/* ── homework / coursework ──────────────────────────────────────────
           Anything due within three days is already a step in the plan above;
           this is the rest of the backlog, not a second copy of it. */}
-      <ConsoleHeader action={
+      <SectionHeader sx={{ mt: 2.5 }} action={
         <Button size="small" variant="outlined" onClick={() => nav('/timetable')} sx={{ py: 0.2 }}>
           School
         </Button>
-      }>LATER</ConsoleHeader>
+      }>LATER</SectionHeader>
       <TaskList limit={4} exclude={plannedTaskIds} />
 
       {/* ── T-minus exam rail ──────────────────────────────────────────── */}
       {examItems.length > 0 && (
         <>
-          <ConsoleHeader action={
+          <SectionHeader sx={{ mt: 2.5 }} action={
             <Button size="small" variant="outlined" onClick={() => nav('/calendar')} sx={{ py: 0.2 }}>
               Planner
             </Button>
-          }>COUNTDOWN</ConsoleHeader>
+          }>COUNTDOWN</SectionHeader>
           <Box sx={{ display: 'flex', gap: 1.25, overflowX: 'auto', pb: 0.5 }}>
             {examItems.map((item) => {
               const d = daysBetween(dayjs(), item.examDate);
@@ -456,7 +440,7 @@ export default function Today() {
       )}
 
       {/* ── crew standings ─────────────────────────────────────────────── */}
-      <ConsoleHeader>CREW</ConsoleHeader>
+      <SectionHeader sx={{ mt: 2.5 }}>CREW</SectionHeader>
       <MiniLeaderboard />
 
       {/* ── boss round ────────────────────────────────────────────────────
@@ -464,11 +448,11 @@ export default function Today() {
           in place, so there is no separate page left to navigate to. */}
       {bossCanPlay && (
         <>
-          <ConsoleHeader action={
+          <SectionHeader sx={{ mt: 2.5 }} action={
             <Button size="small" variant="outlined" onClick={() => { setBossJustPlayed(null); setBossPlaying(true); }} sx={{ py: 0.2 }}>
               {bossThisWeek ? 'Play again' : 'Play'}
             </Button>
-          }>BOSS ROUND</ConsoleHeader>
+          }>BOSS ROUND</SectionHeader>
           <Box component="button" type="button" onClick={() => { setBossJustPlayed(null); setBossPlaying(true); }} sx={{
             ...BUTTON_RESET, display: 'flex', alignItems: 'center', gap: 1.5, width: '100%',
             px: 1.75, py: 1.25, border: `2px solid ${edge}`, borderRadius: 1.5,
