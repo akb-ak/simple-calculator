@@ -544,7 +544,7 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
   const customUnits = units.filter((u) => u.userCreated);
 
   const renderUnit = (u) => (
-          <Box key={u.unit} sx={{ borderRadius: 2, border: '1px solid', borderColor: 'divider', overflow: 'hidden' }}>
+          <Box key={u.unit} sx={{ borderRadius: 1.5, border: '1px solid', borderColor: 'divider', overflow: 'hidden' }}>
             <Stack direction="row" alignItems="center" spacing={1} sx={{ p: 1.5, cursor: 'pointer' }}
               onClick={() => toggle(u.unit)}>
               <CheckCircleIcon sx={{ fontSize: 16, color: colour }} />

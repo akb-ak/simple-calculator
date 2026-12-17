@@ -530,7 +530,7 @@ export default function Friends() {
           <Stack spacing={1}>
             {board.map((row, i) => (
               <Box key={row.uid} sx={{
-                display: 'flex', alignItems: 'center', gap: 1.5, px: 1.25, py: 1, borderRadius: 2,
+                display: 'flex', alignItems: 'center', gap: 1.5, px: 1.25, py: 1, borderRadius: 1.5,
                 bgcolor: row.isMe ? 'action.selected' : 'transparent',
                 border: '1px solid', borderColor: row.isMe ? 'primary.main' : 'divider',
               }}>

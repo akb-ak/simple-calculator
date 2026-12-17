@@ -417,7 +417,7 @@ export default function Timetable() {
                       <Stack key={l.id} direction="row" alignItems="center" spacing={1}
                         flexWrap="wrap" useFlexGap
                         sx={{ borderLeft: `3px solid ${colour}`, pl: 1.25, py: 0.5,
-                          bgcolor: alpha(colour, 0.06), borderRadius: 1 }}>
+                          bgcolor: alpha(colour, 0.06), borderRadius: 1.5 }}>
                         <Typography variant="caption" sx={{ fontVariantNumeric: 'tabular-nums', minWidth: 88, flexShrink: 0 }}>
                           {l.startTime}–{l.endTime}
                         </Typography>
