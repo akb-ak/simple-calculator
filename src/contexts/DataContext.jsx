@@ -764,6 +764,7 @@ export function DataProvider({ children }) {
       dueDate: task.dueDate || null,
       taskType: task.taskType || 'homework',
       priority: task.priority || 'normal',
+      estimatedMinutes: task.estimatedMinutes || null,
       complete: false,
     };
     const created = await piPost('/tasks', data);
