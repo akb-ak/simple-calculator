@@ -1,8 +1,10 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Box, Card, CardContent, Typography, Stack, Chip, Button, Avatar, alpha,
+  Dialog, DialogTitle, DialogContent, IconButton,
 } from '@mui/material';
+import CloseIcon from '@mui/icons-material/Close';
 import { useTheme } from '@mui/material/styles';
 import StyleIcon from '@mui/icons-material/Style';
 import QuizIcon from '@mui/icons-material/Quiz';
@@ -97,6 +99,7 @@ import dayjs from 'dayjs';
 import { useData } from '../contexts/DataContext.jsx';
 import { daysBetween } from '../lib/dates.js';
 import { TierChip, EmptyState, SectionHeader, BUTTON_RESET } from '../components/common.jsx';
+import SubjectManager from '../components/SubjectManager.jsx';
 
 // Soonest-exam-first ordering; subjects without an exam date sink to the bottom.
 const examRank = (s) => (s.examDate ? daysBetween(dayjs(), s.examDate) : 99999);
@@ -108,6 +111,7 @@ export default function Subjects() {
   const nav = useNavigate();
   const theme = useTheme();
   const { subjects, topics, flashcards, questions, notes } = useData();
+  const [manageOpen, setManageOpen] = useState(false);
 
   const countBy = (rows, key = 'subjectId') => {
     const m = {};
@@ -132,15 +136,25 @@ export default function Subjects() {
   return (
     <Box>
       <SectionHeader sx={{ mb: 2 }} action={
-        <Button size="small" startIcon={<AddIcon />} onClick={() => nav('/you')}>Manage</Button>
+        <Button size="small" startIcon={<AddIcon />} onClick={() => setManageOpen(true)}>Manage</Button>
       }>
         My subjects
       </SectionHeader>
 
+      <Dialog open={manageOpen} onClose={() => setManageOpen(false)} fullWidth maxWidth="sm" scroll="paper">
+        <DialogTitle sx={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          Manage subjects
+          <IconButton size="small" aria-label="Close" onClick={() => setManageOpen(false)}><CloseIcon fontSize="small" /></IconButton>
+        </DialogTitle>
+        <DialogContent dividers>
+          <SubjectManager />
+        </DialogContent>
+      </Dialog>
+
       {subjects.length === 0 ? (
         <EmptyState icon="📚" title="No subjects yet"
           subtitle="Add your CCEA subjects and everything, revision, cards and papers, lives in one place per subject."
-          action={<Button variant="contained" onClick={() => nav('/you')}>Add subjects</Button>} />
+          action={<Button variant="contained" onClick={() => setManageOpen(true)}>Add subjects</Button>} />
       ) : (
         <Stack spacing={1.25}>
           {orderedSubjects.map((s) => {
