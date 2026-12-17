@@ -1,8 +1,9 @@
 import { useMemo, useState } from 'react';
 import {
   Box, Stack, Typography, IconButton, Checkbox, Chip, Button,
-  Dialog, DialogTitle, DialogContent, DialogActions, TextField, MenuItem,
+  Dialog, DialogTitle, DialogContent, DialogActions, TextField, MenuItem, alpha,
 } from '@mui/material';
+import { useTheme } from '@mui/material/styles';
 import AddIcon from '@mui/icons-material/Add';
 import DeleteOutlineIcon from '@mui/icons-material/DeleteOutline';
 import { DatePicker } from '@mui/x-date-pickers/DatePicker';
@@ -82,6 +83,8 @@ export function TaskDialog({ open, onClose, onSave, subjects }) {
  * listing the same essay twice under two different headings.
  */
 export default function TaskList({ limit, exclude }) {
+  const theme = useTheme();
+  const edge = theme.custom?.edge || theme.palette.divider;
   const { tasks, subjects, addTask, updateTask, deleteTask } = useData();
   const [open, setOpen] = useState(false);
 
@@ -103,8 +106,18 @@ export default function TaskList({ limit, exclude }) {
   return (
     <>
       {openTasks.length === 0 ? (
+        // Matches EmptyState's treatment — same 2px dashed edge and faint
+        // tint — without its size (Trello #514). The shared component is a
+        // full-page block, py: 6 with a 64px icon; this renders inline on
+        // Today and the School page, where a tall empty box for "no homework"
+        // would dominate pages that are mostly not empty. Same language,
+        // different scale, rather than a different language.
         <Stack direction="row" alignItems="center" justifyContent="space-between"
-          sx={{ py: 1.5, px: 2, border: '1px dashed', borderColor: 'divider', borderRadius: 1.5 }}>
+          sx={{
+            py: 1.5, px: 2, borderRadius: 1.5,
+            border: `2px dashed ${edge}`,
+            bgcolor: (t) => alpha(t.palette.text.primary, 0.02),
+          }}>
           <Typography variant="body2" color="text.secondary">
             Nothing due, homework and coursework will appear here.
           </Typography>

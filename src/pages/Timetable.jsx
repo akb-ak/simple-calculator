@@ -12,7 +12,7 @@ import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import { useTheme } from '@mui/material/styles';
 import dayjs from 'dayjs';
 import { useData } from '../contexts/DataContext.jsx';
-import { EmptyState } from '../components/common.jsx';
+import { EmptyState, SectionHeader } from '../components/common.jsx';
 import { fmt, fmtNice } from '../lib/dates.js';
 import { ASSESSMENT_LABELS } from '../lib/scheduler.js';
 import { OTHER, subjectFields, entrySubjectName } from '../lib/timetableSubject.js';
@@ -374,18 +374,19 @@ export default function Timetable() {
       </Typography>
 
       {/* ── Timetable ── */}
-      <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mb: 1.5 }} flexWrap="wrap" useFlexGap>
-        <Typography variant="subtitle2">Timetable</Typography>
-        {aiVisionConfigured() && (
-          <Button size="small" startIcon={<PhotoCameraIcon fontSize="small" />} onClick={() => setImportOpen(true)}>
-            Import from photo
-          </Button>
-        )}
-        <FormControlLabel
-          control={<Switch size="small" checked={twoWeek}
-            onChange={(e) => saveSettings({ twoWeekTimetable: e.target.checked })} />}
-          label={<Typography variant="caption" color="text.secondary">Two-week (A/B)</Typography>} />
-      </Stack>
+      <SectionHeader action={(
+        <Stack direction="row" alignItems="center" spacing={1} flexWrap="wrap" useFlexGap>
+          {aiVisionConfigured() && (
+            <Button size="small" startIcon={<PhotoCameraIcon fontSize="small" />} onClick={() => setImportOpen(true)}>
+              Import from photo
+            </Button>
+          )}
+          <FormControlLabel
+            control={<Switch size="small" checked={twoWeek}
+              onChange={(e) => saveSettings({ twoWeekTimetable: e.target.checked })} />}
+            label={<Typography variant="caption" color="text.secondary">Two-week (A/B)</Typography>} />
+        </Stack>
+      )}>Timetable</SectionHeader>
 
       {twoWeek && (
         <ToggleButtonGroup exclusive fullWidth size="small" value={activeWeek} sx={{ mb: 2 }}
@@ -444,16 +445,15 @@ export default function Timetable() {
           Home's LATER list hides anything already a step in today's plan
           (Trello #510) — so this is the one place every open task is always
           listed, whether or not today's plan happened to pick it up. */}
-      <Typography variant="subtitle2" sx={{ mb: 1.5 }}>Homework &amp; coursework</Typography>
+      <SectionHeader>Homework &amp; coursework</SectionHeader>
       <Box sx={{ mb: 4 }}>
         <TaskList />
       </Box>
 
       {/* ── Assessments ── */}
-      <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mb: 1.5 }}>
-        <Typography variant="subtitle2">Coming up</Typography>
+      <SectionHeader action={
         <Button size="small" startIcon={<AddIcon />} onClick={() => setAssessOpen(true)}>Add</Button>
-      </Stack>
+      }>Coming up</SectionHeader>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
         Class tests and mocks pull their topics forward in your daily queue.
       </Typography>

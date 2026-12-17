@@ -12,6 +12,7 @@ import { FONT_MONO } from '../theme.js';
 import { fmt } from '../lib/dates.js';
 import { CCEA_SUBJECTS, LEVELS, findCatalogSubject, DA_SUBJECT, DA_SCIENCES, isDoubleAward } from '../data/cceaSubjects.js';
 import { getExamDates, subjectExamDate } from '../lib/examDates.js';
+import { SectionHeader } from '../components/common.jsx';
 
 // Expand a chosen catalogue subject into the subject docs to create. Normal
 // subjects → one doc. Science: Double Award → one doc per chosen science, each a
@@ -183,15 +184,15 @@ export default function Onboarding({ onDone }) {
         )}
 
         {step === 1 && (<>
-        <Typography variant="subtitle2" sx={{ mb: 1 }}>1 · Your level</Typography>
+        <SectionHeader>1 · Your level</SectionHeader>
         <ToggleButtonGroup exclusive fullWidth value={level}
           onChange={(_, v) => { if (v) { setLevel(v); setChosen(new Set()); } }} sx={{ mb: 3 }}>
           {LEVELS.map((l) => <ToggleButton key={l} value={l}>{l}</ToggleButton>)}
         </ToggleButtonGroup>
 
-        <Typography variant="subtitle2" sx={{ mb: 1 }}>
+        <SectionHeader>
           2 · Your subjects {chosen.size > 0 && <Chip size="small" label={`${chosen.size} selected`} sx={{ ml: 0.5 }} />}
-        </Typography>
+        </SectionHeader>
         <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mb: daChosen ? 2 : 4 }}>
           {CCEA_SUBJECTS[level].map((s) => {
             const sel = chosen.has(s.name);
@@ -232,7 +233,7 @@ export default function Onboarding({ onDone }) {
 
         {/* Step 2 — exam dates + daily goal */}
         {step === 2 && (<>
-          <Typography variant="subtitle2" sx={{ mb: 1 }}>3 · Exam dates (optional)</Typography>
+          <SectionHeader>3 · Exam dates (optional)</SectionHeader>
           <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
             {autofilled
               ? 'Pre-filled from the official CCEA timetable where available, adjust any that differ. You can refine per-unit dates later.'
@@ -253,7 +254,7 @@ export default function Onboarding({ onDone }) {
             ))}
           </Stack>
 
-          <Typography variant="subtitle2" sx={{ mb: 1 }}>4 · Daily goal</Typography>
+          <SectionHeader>4 · Daily goal</SectionHeader>
           <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
             How long do you want to study each day? Your “Start today” smart-mix is built to this.
           </Typography>

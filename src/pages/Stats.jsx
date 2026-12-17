@@ -92,6 +92,10 @@ export default function Stats() {
 
   return (
     <Box>
+      <Typography variant="h4" sx={{ fontWeight: 800, mb: 0.5, fontSize: { xs: '1.75rem', sm: '2.125rem' } }}>Stats</Typography>
+      <Typography color="text.secondary" sx={{ mb: 3 }}>
+        Where your time actually went, and which topics are still weak.
+      </Typography>
       <WeeklyRecap />
       <Grid container spacing={1.5}>
         <Grid item xs={6} sm={3}>

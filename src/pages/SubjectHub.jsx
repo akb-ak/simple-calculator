@@ -31,7 +31,7 @@ import { useAuth } from '../contexts/AuthContext.jsx';
 import { daysBetween, fmtNice } from '../lib/dates.js';
 import { cleanTopicLabel } from '../lib/units.js';
 import { stageAllows, subjectStage, countHeldBack } from '../lib/stage.js';
-import { DifficultyChip, TierChip, OverdueChip, EmptyState, BUTTON_RESET } from '../components/common.jsx';
+import { BUTTON_RESET, DifficultyChip, EmptyState, OverdueChip, SectionHeader, TierChip } from '../components/common.jsx';
 import FlashcardStudy from '../components/FlashcardStudy.jsx';
 import { cardApplies } from '../lib/topicCards.js';
 import { studyQueue, NEW_CARDS_PER_SESSION } from '../lib/cardSchedule.js';
@@ -227,9 +227,17 @@ export default function SubjectHub() {
 
   return (
     <Box>
+      {/* One back convention across detail pages (Trello #514): a labelled
+          button above the header, as TopicHub already does in both its
+          states. An icon-only arrow reads as ambiguous next to a title — and
+          these pages opt out of Layout's own back arrow (OWN_BACK_NAV), so
+          this is the only way back that is actually on screen. */}
+      <Button size="small" startIcon={<ArrowBackIcon />} onClick={() => nav('/subjects')} sx={{ mb: 1 }}>
+        Subjects
+      </Button>
+
       {/* Header */}
       <Stack direction="row" alignItems="center" spacing={1} sx={{ mb: 1.5 }}>
-        <IconButton size="small" aria-label="Back to subjects" onClick={() => nav('/subjects')}><ArrowBackIcon /></IconButton>
         <Box sx={{ flex: 1, minWidth: 0 }}>
           <Stack direction="row" spacing={1} alignItems="center" flexWrap="wrap" useFlexGap>
             <Typography variant="h6" sx={{ fontWeight: 800 }} noWrap>{subject.name}</Typography>
@@ -377,7 +385,7 @@ export default function SubjectHub() {
               student's own decks below (Trello #479/#480). */}
           {sharedForSubject.length > 0 && (
             <Box sx={{ mb: 2 }}>
-              <Typography variant="subtitle2" sx={{ mb: 1 }}>Shared with you</Typography>
+              <SectionHeader>Shared with you</SectionHeader>
               <Stack spacing={1.5}>
                 {sharedForSubject.map((deck) => {
                   const already = sharedDone[deck.id] === 'imported';
@@ -544,7 +552,11 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
   const customUnits = units.filter((u) => u.userCreated);
 
   const renderUnit = (u) => (
-          <Box key={u.unit} sx={{ borderRadius: 1.5, border: '1px solid', borderColor: 'divider', overflow: 'hidden' }}>
+          // One container for a list row across the app (Trello #514): an
+          // outlined Card, like the topic and deck rows above. This was a Box
+          // with a hand-written border, which is how it ended up on a
+          // different radius from the rows directly above it.
+          <Card key={u.unit} variant="outlined" sx={{ overflow: 'hidden' }}>
             <Stack direction="row" alignItems="center" spacing={1} sx={{ p: 1.5, cursor: 'pointer' }}
               onClick={() => toggle(u.unit)}>
               <CheckCircleIcon sx={{ fontSize: 16, color: colour }} />
@@ -639,7 +651,7 @@ function CardsByUnit({ cards, colour, onDelete, onUpdate, subject }) {
                 })}
               </Stack>
             </Collapse>
-          </Box>
+          </Card>
   );
 
   return (

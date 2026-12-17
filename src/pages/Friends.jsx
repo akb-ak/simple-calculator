@@ -36,7 +36,7 @@ import {
 import ChallengesPanel from '../components/ChallengesPanel.jsx';
 import GroupsPanel from '../components/GroupsPanel.jsx';
 import { weekStartDate } from '../lib/xp.js';
-import { BUTTON_RESET } from '../components/common.jsx';
+import { BUTTON_RESET, SectionHeader } from '../components/common.jsx';
 
 const MEDAL = ['🥇', '🥈', '🥉'];
 
@@ -437,9 +437,9 @@ export default function Friends() {
 
   return (
     <Box>
-      <Typography variant="h6">Friends</Typography>
-      <Typography variant="caption" color="text.secondary">
-        Add friends by username and compete on the XP leaderboard, XP rewards marks earned and cards mastered, not just time spent.
+      <Typography variant="h4" sx={{ fontWeight: 800, mb: 0.5, fontSize: { xs: '1.75rem', sm: '2.125rem' } }}>Crew</Typography>
+      <Typography color="text.secondary" sx={{ mb: 3 }}>
+        Add friends by username and compete on the XP leaderboard. XP rewards marks earned and cards mastered, not just time spent.
       </Typography>
 
       {/* Received encouragements now surface in the top-bar notification centre
@@ -489,7 +489,7 @@ export default function Friends() {
       {incoming.length > 0 && (
         <Card sx={{ mt: 2 }}>
           <CardContent>
-            <Typography variant="subtitle2" sx={{ mb: 1 }}>Friend requests</Typography>
+            <SectionHeader>Friend requests</SectionHeader>
             <Stack spacing={1}>
               {incoming.map((f) => {
                 const o = otherOf(f);
@@ -568,7 +568,7 @@ export default function Friends() {
       {(accepted.length > 0 || outgoing.length > 0) && (
         <Card sx={{ mt: 2 }}>
           <CardContent>
-            <Typography variant="subtitle2" sx={{ mb: 1 }}>Your friends</Typography>
+            <SectionHeader>Your friends</SectionHeader>
             <Stack spacing={1}>
               {accepted.map((f) => {
                 const o = otherOf(f);

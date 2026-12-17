@@ -119,6 +119,10 @@ export default function CalendarView() {
 
   return (
     <Box>
+      <Typography variant="h4" sx={{ fontWeight: 800, mb: 0.5, fontSize: { xs: '1.75rem', sm: '2.125rem' } }}>Planner</Typography>
+      <Typography color="text.secondary" sx={{ mb: 3 }}>
+        Every day you studied, and what is due next.
+      </Typography>
       <Card>
         <CardContent>
           <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mb: 1 }}>
