@@ -14,6 +14,7 @@ import { EmptyState } from '../components/common.jsx';
 import { fmt, fmtNice } from '../lib/dates.js';
 import { ASSESSMENT_LABELS } from '../lib/scheduler.js';
 import { OTHER, subjectFields, entrySubjectName } from '../lib/timetableSubject.js';
+import TaskList from '../components/TaskList.jsx';
 
 const DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
 const SCHOOL_DAYS = [0, 1, 2, 3, 4];
@@ -276,6 +277,16 @@ export default function Timetable() {
           </Card>
         ))}
       </Stack>
+
+      {/* ── Homework & coursework ──────────────────────────────────────────
+          The Today plan links its homework step here ("Open School"), and
+          Home's LATER list hides anything already a step in today's plan
+          (Trello #510) — so this is the one place every open task is always
+          listed, whether or not today's plan happened to pick it up. */}
+      <Typography variant="subtitle2" sx={{ mb: 1.5 }}>Homework &amp; coursework</Typography>
+      <Box sx={{ mb: 4 }}>
+        <TaskList />
+      </Box>
 
       {/* ── Assessments ── */}
       <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mb: 1.5 }}>
