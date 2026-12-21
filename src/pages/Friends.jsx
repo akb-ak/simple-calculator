@@ -1,10 +1,8 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useState } from 'react';
 import dayjs from 'dayjs';
 import { useNavigate } from 'react-router-dom';
 import {
-  Box, Card, CardContent, Typography, Stack, Button, TextField, Avatar,
-  IconButton, Chip, Divider, Alert, Tooltip, Dialog, DialogTitle,
-  DialogContent, DialogActions, Menu, MenuItem,
+  Box, Card, CardContent, Typography, Stack, Button, TextField, Avatar, IconButton, Chip, Divider, Alert, Tooltip, Dialog, DialogTitle, DialogContent, DialogActions, Menu, MenuItem, Snackbar,
 } from '@mui/material';
 import PersonAddAlt1Icon from '@mui/icons-material/PersonAddAlt1';
 import UsernameCard from '../components/UsernameCard.jsx';
@@ -275,6 +273,24 @@ export default function Friends() {
   const [blockOk, setBlockOk] = useState(null);
   const [reportOk, setReportOk] = useState(null);
 
+  // The six confirmations above feed one snackbar (Trello #525). Derived
+  // rather than a seventh piece of state, so every existing setter keeps
+  // working and there is no way for the banner and the flag to disagree.
+  const toast = useMemo(() => {
+    if (sendOk) return { severity: 'success', message: `Encouragement sent to ${sendOk}` };
+    if (sendErr) return { severity: 'info', message: sendErr };
+    if (challengeOk) return { severity: 'success', message: `Challenge sent to ${challengeOk}` };
+    if (addOk) return { severity: 'success', message: `Friend request sent to ${addOk}` };
+    if (blockOk) return { severity: 'success', message: `${blockOk} is blocked` };
+    if (reportOk) return { severity: 'success', message: `${reportOk} has been reported` };
+    return null;
+  }, [sendOk, sendErr, challengeOk, addOk, blockOk, reportOk]);
+
+  const clearToast = useCallback(() => {
+    setSendOk(null); setSendErr(null); setChallengeOk(null);
+    setAddOk(null); setBlockOk(null); setReportOk(null);
+  }, []);
+
   useEffect(() => watchFriendships(me, setFriendships), [me]);
   useEffect(() => (me ? watchProfile(me, setMyProfile) : undefined), [me]);
   useEffect(() => watchBlockedUids(me, setBlockedUids), [me]);
@@ -445,32 +461,6 @@ export default function Friends() {
       {/* Received encouragements now surface in the top-bar notification centre
           (Trello #140) rather than a second inbox down here. */}
 
-      {/* Send confirmation snackbar */}
-      {sendOk && (
-        <Alert severity="success" sx={{ mt: 2 }} onClose={() => setSendOk(null)}>
-          Encouragement sent to {sendOk}! 🎉
-        </Alert>
-      )}
-      {sendErr && (
-        <Alert severity="info" sx={{ mt: 2 }} onClose={() => setSendErr(null)}>
-          {sendErr}
-        </Alert>
-      )}
-      {challengeOk && (
-        <Alert severity="success" sx={{ mt: 2 }} onClose={() => setChallengeOk(null)}>
-          Challenge sent to {challengeOk}!
-        </Alert>
-      )}
-      {blockOk && (
-        <Alert severity="success" sx={{ mt: 2 }} onClose={() => setBlockOk(null)}>
-          {blockOk} is blocked.
-        </Alert>
-      )}
-      {reportOk && (
-        <Alert severity="success" sx={{ mt: 2 }} onClose={() => setReportOk(null)}>
-          {reportOk} has been reported.
-        </Alert>
-      )}
 
       {/* Pick a username — the gate for everything below. Once claimed this tile
           is done; changing it afterwards lives on the profile page (Trello
@@ -479,11 +469,6 @@ export default function Friends() {
 
       {/* Adding a friend is a dialog off the leaderboard now (Trello #158) —
           it's a once-in-a-while action and didn't earn permanent panel space. */}
-      {addOk && (
-        <Alert severity="success" sx={{ mt: 2 }} onClose={() => setAddOk(null)}>
-          Friend request sent to {addOk}.
-        </Alert>
-      )}
 
       {/* Incoming requests */}
       {incoming.length > 0 && (
@@ -613,11 +598,12 @@ export default function Friends() {
                         <SendIcon fontSize="small" />
                       </IconButton>
                     </Tooltip>
-                    <Tooltip title="Remove friend">
-                      <IconButton size="small" aria-label={`Remove ${name} as a friend`} onClick={() => removeFriendship(f.id)}>
-                        <CloseIcon fontSize="small" />
-                      </IconButton>
-                    </Tooltip>
+                    {/* The inline remove button used to sit here, one icon
+                        away from "Send encouragement" (Trello #525): a rare,
+                        destructive action next to the most frequent one, on a
+                        row of five buttons that squeezed the name to nothing
+                        on a phone. It lives in the menu now, with Block and
+                        Report — the other things you do once and mean. */}
                     <Tooltip title="More">
                       <IconButton size="small" aria-label={`More options for ${name}`} onClick={(e) => openMoreMenu(e, o, name, f.id)}>
                         <MoreVertIcon fontSize="small" />
@@ -718,6 +704,12 @@ export default function Friends() {
           menu off each friend/request row rather than two more icon buttons
           crowding an already-busy row. */}
       <Menu anchorEl={moreMenu?.anchorEl} open={!!moreMenu} onClose={closeMoreMenu}>
+        {moreMenu?.friendshipId && (
+          <MenuItem onClick={() => { removeFriendship(moreMenu.friendshipId); closeMoreMenu(); }}>
+            <CloseIcon fontSize="small" sx={{ mr: 1 }} /> Remove {moreMenu?.name}
+          </MenuItem>
+        )}
+        {moreMenu?.friendshipId && <Divider />}
         <MenuItem onClick={() => { setReportTarget({ uid: moreMenu.uid, name: moreMenu.name }); closeMoreMenu(); }}>
           <OutlinedFlagIcon fontSize="small" sx={{ mr: 1 }} /> Report {moreMenu?.name}
         </MenuItem>
@@ -739,6 +731,19 @@ export default function Friends() {
         onClose={() => setBlockTarget(null)}
         onConfirm={doBlock}
       />
+
+      {/* Six separate confirmations used to render inline at the top of the
+          page (Trello #525). Each one appeared *in* the layout, so sending an
+          encouragement pushed the leaderboard down the screen — the page
+          moved under you at the moment you were reading it, and the message
+          was nowhere near the button you pressed. One snackbar, which is what
+          the old code's own comment already called it. */}
+      <Snackbar open={!!toast} autoHideDuration={4000} onClose={clearToast}
+        anchorOrigin={{ vertical: 'bottom', horizontal: 'center' }}>
+        <Alert severity={toast?.severity || 'success'} variant="filled" onClose={clearToast}>
+          {toast?.message || ''}
+        </Alert>
+      </Snackbar>
     </Box>
   );
 }
