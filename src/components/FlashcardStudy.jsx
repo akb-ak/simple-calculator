@@ -23,6 +23,7 @@ import MathText from './MathText.jsx';
 import MiniLeaderboard from './MiniLeaderboard.jsx';
 import { TierChip, BUTTON_RESET } from './common.jsx';
 import { sparkBurst, confettiScore } from '../lib/confetti.js';
+import { pickDistractors } from '../lib/distractors.js';
 import { saveProgress, clearProgress } from '../lib/flashcardProgress.js';
 import { xpForCards } from '../lib/xp.js';
 import { gradeAnswer, writePromptFor } from '../lib/answerCheck.js';
@@ -53,7 +54,19 @@ export function optionsFor(card, pool) {
       && card.options.includes(card.back)) {
     return shuffle(card.options);
   }
-  const distractors = shuffle(pool.filter((c) => c.id !== card.id)).slice(0, 3).map((c) => c.back);
+  // Was shuffle(pool).slice(0, 3) — three random backs, which is why the
+  // right answer was obvious: a card picked at random is usually about a
+  // different topic, so the only option *about* the question is the answer
+  // (Trello #523). pickDistractors matches topic, length and vocabulary, and
+  // refuses near-duplicates so a correct student is never marked wrong.
+  const distractors = pickDistractors(card, pool);
+  // A deck too small or too repetitive to yield plausible wrong answers falls
+  // back to the old behaviour rather than showing a two-option "quiz".
+  if (distractors.length < 3) {
+    const filler = shuffle(pool.filter((c) => c.id !== card.id)).map((c) => c.back)
+      .filter((b) => b && b !== card.back && !distractors.includes(b));
+    distractors.push(...filler.slice(0, 3 - distractors.length));
+  }
   return shuffle([card.back, ...distractors]);
 }
 
