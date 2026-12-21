@@ -16,7 +16,10 @@ const TITLED = ['Timetable.jsx', 'Friends.jsx', 'Stats.jsx', 'CalendarView.jsx',
 describe('page titles (Trello #512)', () => {
   it.each(TITLED)('%s uses the shared h4 title block', (file) => {
     const s = read(file);
-    expect(s).toMatch(/variant="h4" sx=\{\{ fontWeight: 800, mb: 0\.5, fontSize: \{ xs: '1\.75rem', sm: '2\.125rem' \} \}\}/);
+    // mb: 0.5 when a subtitle follows, mb: 3 when the title stands alone.
+    // The subtitle is optional (Trello #526 removed the ones that only
+    // restated the title); the title block itself is the convention.
+    expect(s).toMatch(/variant="h4" sx=\{\{ fontWeight: 800, mb: (0\.5|3), fontSize: \{ xs: '1\.75rem', sm: '2\.125rem' \} \}\}/);
   });
 
   it.each(TITLED)('%s does not also carry an h6 page heading', (file) => {
@@ -37,7 +40,7 @@ describe('page titles (Trello #512)', () => {
     //   title block is unreachable.
     const noTitle = ['Today.jsx', 'Subjects.jsx', 'You.jsx', 'Settings.jsx', 'Admin.jsx'];
     for (const f of noTitle) {
-      expect(read(f)).not.toMatch(/variant="h4" sx=\{\{ fontWeight: 800, mb: 0\.5/);
+      expect(read(f)).not.toMatch(/variant="h4" sx=\{\{ fontWeight: 800, mb: (0\.5|3), fontSize/);
     }
   });
 });

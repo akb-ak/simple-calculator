@@ -158,7 +158,7 @@ export default function TopicHub() {
               <Box sx={{ flex: 1, minWidth: 0 }}>
                 <Typography sx={{ fontWeight: 700 }}>Own revision</Typography>
                 <Typography variant="caption" color="text.secondary">
-                  Study your own way, Pomodoro timer handles breaks &amp; marks this done when finished
+                  Pomodoro timer, ticks this off when you finish
                 </Typography>
               </Box>
               <Button variant="outlined" color="secondary" startIcon={<TimerIcon />}

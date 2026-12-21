@@ -372,10 +372,8 @@ export default function Timetable() {
 
   return (
     <Box sx={{ pb: 10 }}>
-      <Typography variant="h4" sx={{ fontWeight: 800, mb: 0.5, fontSize: { xs: '1.75rem', sm: '2.125rem' } }}>School</Typography>
-      <Typography color="text.secondary" sx={{ mb: 3 }}>
-        Your timetable and the tests that are actually coming up.
-      </Typography>
+      <Typography variant="h4" sx={{ fontWeight: 800, mb: 3, fontSize: { xs: '1.75rem', sm: '2.125rem' } }}>School</Typography>
+
 
       {/* ── Timetable ── */}
       <SectionHeader action={(

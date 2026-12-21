@@ -455,7 +455,7 @@ export default function Friends() {
     <Box>
       <Typography variant="h4" sx={{ fontWeight: 800, mb: 0.5, fontSize: { xs: '1.75rem', sm: '2.125rem' } }}>Crew</Typography>
       <Typography color="text.secondary" sx={{ mb: 3 }}>
-        Add friends by username and compete on the XP leaderboard. XP rewards marks earned and cards mastered, not just time spent.
+        XP rewards marks earned and cards mastered, not time spent.
       </Typography>
 
       {/* Received encouragements now surface in the top-bar notification centre

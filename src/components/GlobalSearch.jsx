@@ -80,8 +80,7 @@ export default function GlobalSearch({ open, onClose }) {
       <Box ref={listRef} sx={{ overflowY: 'auto', p: 1 }}>
         {q.trim().length < 2 && (
           <Typography variant="body2" color="text.secondary" sx={{ p: 2, textAlign: 'center' }}>
-            Type at least two letters. Searches your subjects, topics, flashcards,
-            past papers and homework.
+            Type at least two letters.
           </Typography>
         )}
 

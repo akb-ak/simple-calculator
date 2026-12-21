@@ -255,9 +255,6 @@ export default function Onboarding({ onDone }) {
           </Stack>
 
           <SectionHeader>4 · Daily goal</SectionHeader>
-          <Typography variant="body2" color="text.secondary" sx={{ mb: 1.5 }}>
-            How long do you want to study each day? Your “Start today” smart-mix is built to this.
-          </Typography>
           <ToggleButtonGroup exclusive fullWidth value={goal}
             onChange={(_, v) => v && setGoal(v)} sx={{ mb: 4 }}>
             {[15, 25, 45, 60].map((m) => <ToggleButton key={m} value={m}>{m} min</ToggleButton>)}
