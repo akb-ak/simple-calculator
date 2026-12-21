@@ -34,7 +34,7 @@ Card types: 760/21260 (3.6%) are cloze/mcq/exam/worked rather than basic. Explan
 | 🟢 | A-level | Software Systems Development | 30/30 | 383 | 95% <sub>(1 task lines excl.)</sub> |
 | 🟢 | A-level | Spanish | 11/11 | 132 | n/a <sub>(language subject)</sub> |
 | 🟢 | A-level | Sports Science And The Active Leisure Industry | 39/39 | 448 | 74% <sub>(4 task lines excl.)</sub> |
-| 🟡 | A-level | Technology And Design | 26/26 | 307 | 65% |
+| 🟡 | A-level | Technology And Design | 26/26 | 307 | 67% <sub>(16 task lines excl.)</sub> |
 | 🟢 | GCSE | Agriculture And Land Use | 15/15 | 176 | 78% <sub>(1 task lines excl.)</sub> |
 | 🟡 | GCSE | Art And Design | 7/11 | 68 | 91% <sub>(4 task lines excl.)</sub> |
 | 🟢 | GCSE | Biology | 51/51 | 611 | 85% |

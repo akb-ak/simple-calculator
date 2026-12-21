@@ -322,7 +322,17 @@ TASK_STATEMENT = re.compile(
     # content noun those subjects teach and must stay in the denominator.
     r'|film|sequence|script|storyboard|animation|notebook|portfolio|outcome)\b'
     r'|\bthey\s+(?:\w+\s+){0,2}'
-    r'(?:perform|performed|performing|listened|use|used|chose|chosen)\b',
+    r'(?:perform|performed|performing|listened|use|used|chose|chosen)\b'
+    # A-level Technology and Design's coursework units (AS2, A2 2) describe
+    # the candidate's own practical project bullet by bullet — "make a three
+    # dimensional model or prototype of the proposed redesign", "evaluate the
+    # viability of the proposed redesign" — with no "their" to key on at all,
+    # unlike Music/MIA above. "model or prototype", "product prototype" and
+    # "proposed redesign" are coursework-brief vocabulary specific to those
+    # two units, not subject nouns taught anywhere else in the spec (checked
+    # against every other subject's raw spec text), so safe without the
+    # "their" guard (Trello #521).
+    r'|\b(?:model\s+or\s+prototype|product\s+prototype|proposed\s+redesign)\b',
     re.I)
 
 
