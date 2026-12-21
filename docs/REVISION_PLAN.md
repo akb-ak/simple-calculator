@@ -78,15 +78,19 @@ are listed at the end.
 - **Flashcard library:** the C1 regeneration described below is done, not open —
   the deck-writer routine has written decks for all 65 of 65 subject/levels, reading
   each spec's actual text rather than topic names (`scraper/spec_output/qa_decks_report.md`:
-  1,742 decks, ~20,800 cards, 6–96 decks per subject). What's still thin or missing is
-  tracked per subject on the board (`todo`), not library-wide as this line used to say.
+  1,742 decks, ~20,800 cards, 6–96 decks per subject). What's still thin or missing per
+  subject is tracked on the board as it's found, not library-wide as this line used to
+  say — nothing is currently open there; routine 4 opens its own `todo` card when it
+  can't finish a subject (`docs/ROUTINE.md` §4).
 - **Past papers:** the Pi scrapes them into the library (the Admin list is now past
   16,000 items), but since a8bfba3 the app delivers **decks only**
   (`DataContext.jsx`, `item.kind !== 'deck'`). Students see only papers they import
   themselves, so Practice is empty for most people. This was deliberate (copyright).
-- **Quality control:** there is a structure QA script (`scraper/qa_curriculum.py`) but
-  nothing checks the *cards*: coverage, duplicates, wrong answers or broken maths.
-  Students have no way to report a bad card.
+- **Quality control:** shipped (C2/C4 below). `scraper/qa_decks.py` scores every deck
+  on spec coverage, duplicates, answer length and broken maths, and holds back anything
+  that fails; `fact_check_decks.py` (C3) is built but has only just started running for
+  real, one subject a day (§10). Students can report a bad card; three reports hide it
+  until an admin reviews it.
 
 ### Scheduling
 - **Topics** are scheduled by an SM-2 variant with exam compression, difficulty bias and

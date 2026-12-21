@@ -28,6 +28,8 @@ import re
 import sys
 from pathlib import Path
 
+from qa_decks import coverage as deck_coverage, is_language_subject, split_spec_statements
+
 HERE = Path(__file__).parent
 DECKS = HERE / 'spec_output' / 'flashcard_decks.json'
 RAW = HERE / 'spec_output' / 'raw'
@@ -94,10 +96,35 @@ def matches(spec_subject: str, deck_subject: str) -> bool:
     return a == b
 
 
+def coverage_pct(s: dict, all_decks: list) -> float | None:
+    """This subject's spec coverage right now (0-1) — the exact figure
+    qa_decks_report.md shows: coverage() over the spec's content statements
+    and this subject's passing decks' cards. Computed live rather than read
+    from spec_output/curriculum.json, which is a separately-maintained cache
+    (build_curriculum_from_decks.py, ROUTINE.md §4 step 7) that has been seen
+    out of sync with the live report — e.g. 0%/30% there against the report's
+    47%/52% for GCSE/A-level Moving Image Arts on 21 December, the same run
+    that raised this card. None only for a language subject (qa_decks.py's
+    LANGUAGE_SUBJECTS: the score there measures translation, not content) or
+    a subject whose spec has no content statements to score at all."""
+    if is_language_subject(s['subject']):
+        return None
+    passed = [d for d in all_decks if d.get('qa') == 'pass'
+              and d.get('level') == s['level'] and matches(s['subject'], d.get('subject'))]
+    spec_text = (HERE / s['path']).read_text(encoding='utf-8')
+    content, _tasks = split_spec_statements(spec_text)
+    return deck_coverage(content, [d['cards'] for d in passed])
+
+
 def pick_next(level: str = '', subject: str = '') -> dict | None:
-    """The next subject to write decks for: the thinnest one first, so the
-    worst-served students get attention before anything is polished."""
-    done = coverage(load_decks())
+    """The next subject to write decks for: the one with the lowest spec
+    coverage first, so the worst-covered subject gets attention next even
+    when it already has more raw cards than a thinner-looking one (Trello
+    #519 — sorting by raw card count instead sent subjects that merely cover
+    a smaller spec, or are already comfortably covered, ahead of subjects
+    with a real, measured gap)."""
+    all_decks = load_decks()
+    done = coverage(all_decks)
     todo = []
     for s in spec_subjects():
         if level and s['level'] != level:
@@ -108,10 +135,19 @@ def pick_next(level: str = '', subject: str = '') -> dict | None:
                     if lvl == s['level'] and matches(s['subject'], subj))
         decks = sum(v['decks'] for (lvl, subj), v in done.items()
                     if lvl == s['level'] and matches(s['subject'], subj))
-        todo.append({**s, 'decks': decks, 'cards': cards})
+        cov = coverage_pct(s, all_decks)
+        if cov is None:
+            # A language subject, or a spec with no content statements: there
+            # is no honest number to rank it by, so don't fake one. Treat it
+            # as fully covered so it falls back behind every subject we can
+            # actually measure, rather than starving them on a score that was
+            # never meant to mean "done". --subject/--force still reaches it
+            # directly.
+            cov = 1.0
+        todo.append({**s, 'decks': decks, 'cards': cards, 'coverage': cov})
     if not todo:
         return None
-    todo.sort(key=lambda s: (s['cards'], s['decks'], s['subject']))
+    todo.sort(key=lambda s: (s['coverage'], s['cards'], s['decks'], s['subject']))
     return todo[0]
 
 

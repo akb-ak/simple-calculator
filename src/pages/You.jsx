@@ -19,7 +19,16 @@ import FeedbackButton from '../components/FeedbackButton.jsx';
 import HelpDialog from '../components/HelpDialog.jsx';
 import { BUTTON_RESET, SectionHeader } from '../components/common.jsx';
 
-const TILE_SX = { ...BUTTON_RESET, display: 'block', flex: '1 1 120px', minWidth: 120, '&:hover': { boxShadow: 4 } };
+// BUTTON_RESET strips the native <button>'s own border and background so these
+// tiles can look like the Card they are rather than a button; put back the
+// same hard border and paper background every other card on this page gets
+// from the theme's MuiCard override (theme.js), which a plain sx can't see.
+const TILE_SX = {
+  ...BUTTON_RESET, display: 'block', flex: '1 1 120px', minWidth: 120,
+  border: (theme) => `2px solid ${theme.custom?.edge || theme.palette.divider}`,
+  backgroundColor: 'background.paper',
+  '&:hover': { boxShadow: 4 },
+};
 
 function TileBody({ icon, label, colour }) {
   const theme = useTheme();

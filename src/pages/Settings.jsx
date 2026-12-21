@@ -3,7 +3,6 @@ import { useNavigate, Link as RouterLink } from 'react-router-dom';
 import {
   Box, Card, CardContent, Typography, Stack, Slider, Switch, FormControlLabel,
   Divider, Button, ToggleButtonGroup, ToggleButton, Chip, Alert,
-  Accordion, AccordionSummary, AccordionDetails,
   Dialog, DialogTitle, DialogContent, DialogActions, TextField, CircularProgress,
   Tooltip, Link as MuiLink,
 } from '@mui/material';
@@ -12,8 +11,6 @@ import LightModeIcon from '@mui/icons-material/LightMode';
 import DarkModeIcon from '@mui/icons-material/DarkMode';
 import SettingsBrightnessIcon from '@mui/icons-material/SettingsBrightness';
 import AutoAwesomeIcon from '@mui/icons-material/AutoAwesome';
-import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
-import MenuBookIcon from '@mui/icons-material/MenuBook';
 import AdminPanelSettingsIcon from '@mui/icons-material/AdminPanelSettings';
 import { useData } from '../contexts/DataContext.jsx';
 import { useAuth } from '../contexts/AuthContext.jsx';
@@ -262,23 +259,6 @@ export default function Settings() {
 
   return (
     <Box>
-      {/* Subjects — the only place to manage subjects after onboarding */}
-      <Accordion disableGutters sx={{ mb: 2, borderRadius: 3, '&:before': { display: 'none' },
-        border: '1px solid', borderColor: 'divider' }}>
-        <AccordionSummary expandIcon={<ExpandMoreIcon />} sx={{ py: 1 }}>
-          <Stack direction="row" alignItems="center" spacing={1}>
-            <MenuBookIcon color="primary" />
-            <Box>
-              <Typography variant="subtitle1">Edit subjects</Typography>
-              <Typography variant="caption" color="text.secondary">Add, remove and set exam dates &amp; topics</Typography>
-            </Box>
-          </Stack>
-        </AccordionSummary>
-        <AccordionDetails>
-          <SubjectManager />
-        </AccordionDetails>
-      </Accordion>
-
       <Card sx={{ mb: 2 }}>
         <CardContent>
           <Typography variant="subtitle1" sx={{ mb: 1.5 }}>Appearance</Typography>

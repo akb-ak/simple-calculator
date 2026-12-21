@@ -113,13 +113,15 @@ export function Privacy() {
           crash on a topic page is reported as <code>/topic/:id</code>, never the topic itself.
         </Li>
         <Li>
-          <strong>How the app is used, anonymously.</strong> Which pages are opened, which buttons
-          and tabs are pressed, and the order you move between pages. This is linked to a random
-          code for each visit, never to your account, so we can see how people use the app but
+          <strong>How the app is used, anonymously — only if you say yes.</strong> Which pages are
+          opened, which buttons and tabs are pressed, and the order you move between pages. This is
+          off by default and only switched on if you agree, either when the app asks you once or
+          anytime in <strong>Settings</strong>. If your browser sends a Global Privacy Control
+          signal, we treat that as a no and never ask. When it is on, it is linked to a random code
+          for each visit, never to your account, so we can see how people use the app but
           not who did what. Nothing you type is recorded, and neither is the content of your cards,
-          answers or notes. On the friends pages, we don&apos;t record which person you tapped. You
-          can turn this off in <strong>Settings</strong>, and we treat a browser&apos;s Global
-          Privacy Control signal as turning it off. We use it only to work out what to improve.
+          answers or notes. On the friends pages, we don&apos;t record which person you tapped. We
+          use it only to work out what to improve.
         </Li>
         <Li>
           <strong>Reminder notifications, if you turn them on.</strong> Your browser gives us a
@@ -213,9 +215,9 @@ export function Privacy() {
         We do not use tracking or advertising cookies. Google&apos;s sign-in sets what it needs to
         keep you logged in. The app also stores a few things in your browser: your theme, a copy
         of your data so it opens instantly and works offline, your best Match time, which
-        celebrations you have already seen, and, unless you&apos;ve turned usage data off, the
-        random code for your current visit, which is forgotten when you close the tab. Clearing
-        your browser data removes all of it.
+        celebrations you have already seen, and, only if you&apos;ve agreed to share anonymous
+        usage data, the random code for your current visit, which is forgotten when you close the
+        tab. Clearing your browser data removes all of it.
       </P>
 
       <H>Changes</H>
