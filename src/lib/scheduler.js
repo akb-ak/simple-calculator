@@ -158,9 +158,22 @@ export function seedSchedule(topic, opts = {}) {
  * PRIORITY SCORE — used to order the daily queue and to decide which topics
  * make the cut when the day's max-topic limit is exceeded. Higher = revise first.
  */
+/**
+ * Days of lateness past which being *more* overdue stops adding urgency.
+ * Two weeks: long enough that ordinary slippage still orders the queue,
+ * short enough that a holiday's worth of backlog doesn't flatten every
+ * other signal. See the note in priorityScore (Trello #522).
+ */
+export const OVERDUE_CAP_DAYS = 14;
+
 export function priorityScore(topic, today = dayjs()) {
   const t = dayjs(today).startOf('day');
-  const overdue = topic.nextReview ? -daysBetween(topic.nextReview, t) : 0; // days late (>=0 if due)
+  // daysBetween(a, b) is b - a, so this is already days late and positive
+  // once the review date has passed. It used to be negated (Trello #522),
+  // which made every overdue topic score <= 0 and Math.max(0, ...) then
+  // flattened it to nothing — so 'overdue dominates' below has never been
+  // true, and a topic 30 days late ranked exactly level with one due today.
+  const overdue = topic.nextReview ? daysBetween(topic.nextReview, t) : 0; // days late (>0 when late)
   const difficulty = clamp(topic.difficulty || 3, 1, 5);
   // 0..4, higher = weaker. From the topic's cards when enough have been
   // studied (plan S2), otherwise from the student's own rating — see
@@ -170,15 +183,28 @@ export function priorityScore(topic, today = dayjs()) {
   // backlog should pull a topic forward, not bury a genuinely overdue one.
   const cardBacklog = clamp((topic._cards?.due || 0) / 5, 0, 4);
   const daysToExam = topic.examDate ? daysBetween(t, topic.examDate) : 999;
-  const examUrgency = daysToExam <= 0 ? 0 : clamp(40 / daysToExam, 0, 12);
-  // A class test or mock next week matters more day-to-day than a final exam in
-  // June, but it shouldn't outrank a genuinely overdue topic — hence the lower
-  // ceiling than examUrgency. Set by buildTodayQueue via nextAssessmentDate().
+  // Trello #522. This was clamp(40 / daysToExam, 0, 12), which could never
+  // compete with the overdue term: a topic ten days overdue for a June exam
+  // scored 50 against 12 for a topic whose exam was TOMORROW, so the night
+  // before a paper the app sent you to revise June material. The curve is
+  // steeper and the ceiling far higher, so an imminent exam wins outright and
+  // a distant one still barely registers (170 days out scores under 2).
+  const examUrgency = daysToExam <= 0 ? 0 : clamp(300 / (daysToExam + 1), 0, 90);
+  // Same shape for class tests and mocks, at half the weight: a mock matters
+  // more than ordinary overdue work, and less than the real exam.
+  // Set by buildTodayQueue via nextAssessmentDate().
   const daysToAssess = topic.assessmentDate ? daysBetween(t, topic.assessmentDate) : 999;
-  const assessUrgency = daysToAssess <= 0 ? 0 : clamp(30 / daysToAssess, 0, 10);
+  const assessUrgency = daysToAssess <= 0 ? 0 : clamp(150 / (daysToAssess + 1), 0, 45);
 
   return (
-    Math.max(0, overdue) * 5 + // overdue dominates
+    // Overdue dominates, but is capped (Trello #522). Uncapped, a student
+    // coming back after three weeks off had every topic scoring 100+ purely
+    // for being stale, which swamped exam proximity and weakness — so the
+    // queue after a holiday was ordered by whatever happened to be scheduled
+    // earliest, which is close to arbitrary. Capped, a backlog of equally
+    // stale topics ties on this term and is then ordered by what actually
+    // distinguishes them: how close the exam is, and how weak the topic is.
+    clamp(Math.max(0, overdue), 0, OVERDUE_CAP_DAYS) * 5 +
     weakness * 3 + // weak topics float up
     (difficulty - 3) * 2 + // harder first
     examUrgency + // closer exams first
@@ -196,7 +222,7 @@ export function priorityReasons(topic, today = dayjs()) {
   const t = dayjs(today).startOf('day');
   const reasons = [];
 
-  const overdue = topic.nextReview ? -daysBetween(topic.nextReview, t) : 0;
+  const overdue = topic.nextReview ? daysBetween(topic.nextReview, t) : 0;
   if (overdue > 0) reasons.push({ label: `Overdue ${overdue}d`, tone: 'error' });
   else if (overdue === 0) reasons.push({ label: 'Due today', tone: 'primary' });
 
@@ -367,7 +393,7 @@ export function buildTodayQueue(topics, settings = {}, subjects = [], today = da
       };
       return {
         ...enriched,
-        _overdueDays: tp.nextReview ? Math.max(0, -daysBetween(tp.nextReview, t)) : 0,
+        _overdueDays: tp.nextReview ? Math.max(0, daysBetween(tp.nextReview, t)) : 0,
         _priority: priorityScore(enriched, t),
       };
     })

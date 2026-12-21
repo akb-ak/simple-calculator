@@ -122,7 +122,7 @@ export function rankByMarks({ topics = [], subjects = [], attempts = [], today, 
 
     const mastery = masteryOf(tp, accPct(tp.subjectId));
     const headroom = 1 - mastery;
-    const overdue = tp.nextReview ? Math.max(0, -daysBetween(tp.nextReview, t)) : 0;
+    const overdue = tp.nextReview ? Math.max(0, daysBetween(tp.nextReview, t)) : 0;
     const decay = 1 + Math.min(0.5, overdue / 14);
 
     const emg = marksAtStake * headroom * SESSION_CAPTURE * prox * decay;

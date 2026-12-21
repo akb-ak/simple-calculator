@@ -1,5 +1,8 @@
 import { describe, it, expect } from 'vitest';
-import { interleaveBySubject, unitExamComplete, nextAssessmentFor, review } from '../scheduler.js';
+import dayjs from 'dayjs';
+import {
+  interleaveBySubject, unitExamComplete, nextAssessmentFor, review, priorityScore, OVERDUE_CAP_DAYS,
+} from '../scheduler.js';
 
 const mk = (s, p) => ({ subjectId: s, name: `${s}${p}`, _priority: p });
 
@@ -85,5 +88,53 @@ describe('review() takes card evidence into the interval, not just ordering (pla
     const noCards = review(base, 4, { today: '2026-09-20' });
     const tooFewCards = review({ ...base, _cards: { recall: null, due: 0 } }, 4, { today: '2026-09-20' });
     expect(tooFewCards.interval).toBe(noCards.interval);
+  });
+});
+
+// ── Trello #522: what the queue does when an exam is close ─────────────────
+// These pin the three orderings that were wrong, not the numbers that produce
+// them — the weights can be retuned, but a paper tomorrow must not lose to
+// revision for June.
+describe('priority under exam pressure (Trello #522)', () => {
+  const today = dayjs('2026-03-01');
+  const at = (days) => dayjs(today).add(days, 'day').format('YYYY-MM-DD');
+  const ago = (days) => dayjs(today).subtract(days, 'day').format('YYYY-MM-DD');
+
+  it('puts the exam that is tomorrow above a topic overdue for one in June', () => {
+    const examTomorrow = { nextReview: at(0), examDate: at(1) };
+    const staleForJune = { nextReview: ago(10), examDate: at(170) };
+    expect(priorityScore(examTomorrow, today))
+      .toBeGreaterThan(priorityScore(staleForJune, today));
+  });
+
+  it('puts a mock in four days above unrelated overdue work', () => {
+    const mockSoon = { nextReview: at(0), examDate: at(170), assessmentDate: at(4) };
+    const overdue = { nextReview: ago(5), examDate: at(170) };
+    expect(priorityScore(mockSoon, today)).toBeGreaterThan(priorityScore(overdue, today));
+  });
+
+  it('orders a holiday backlog by exam proximity, not by which went stale first', () => {
+    // The bug: overdue was uncapped, so after three weeks off every topic
+    // scored 100+ for staleness alone and the *more* stale topic won however
+    // far away its exam was. Here the staler one is for June.
+    const stale40ForJune = { nextReview: ago(40), examDate: at(170) };
+    const stale30ForSoon = { nextReview: ago(30), examDate: at(14) };
+    expect(priorityScore(stale30ForSoon, today))
+      .toBeGreaterThan(priorityScore(stale40ForJune, today));
+  });
+
+  it('still ranks an ordinary week by how overdue things are', () => {
+    // The fix must not disturb the common case, where no exam is near.
+    const six = { nextReview: ago(6), examDate: at(170) };
+    const two = { nextReview: ago(2), examDate: at(170) };
+    const dueToday = { nextReview: at(0), examDate: at(170) };
+    expect(priorityScore(six, today)).toBeGreaterThan(priorityScore(two, today));
+    expect(priorityScore(two, today)).toBeGreaterThan(priorityScore(dueToday, today));
+  });
+
+  it('stops rewarding staleness past the cap, so a backlog ties and other signals decide', () => {
+    const a = { nextReview: ago(OVERDUE_CAP_DAYS + 5), examDate: at(170) };
+    const b = { nextReview: ago(OVERDUE_CAP_DAYS + 40), examDate: at(170) };
+    expect(priorityScore(a, today)).toBe(priorityScore(b, today));
   });
 });

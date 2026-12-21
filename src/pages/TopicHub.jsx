@@ -95,7 +95,7 @@ export default function TopicHub() {
     );
   }
 
-  const overdue = topic.nextReview ? Math.max(0, -daysBetween(topic.nextReview, dayjs().startOf('day'))) : 0;
+  const overdue = topic.nextReview ? Math.max(0, daysBetween(topic.nextReview, dayjs().startOf('day'))) : 0;
 
   return (
     <Box>
