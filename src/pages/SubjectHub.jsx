@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useParams, useNavigate, useSearchParams } from 'react-router-dom';
 import {
-  Box, Card, CardContent, Typography, Stack, Button, Chip, Tabs, Tab, IconButton,
+  Box, Card, CardContent, Typography, Stack, Button, Chip, Tabs, Tab, IconButton, Checkbox,
   alpha, Divider, Collapse, TextField, Dialog, DialogTitle, DialogContent, DialogActions,
   Alert, Select, MenuItem,
 } from '@mui/material';
 import { useTheme } from '@mui/material/styles';
 import ArrowBackIcon from '@mui/icons-material/ArrowBack';
+import ChecklistIcon from '@mui/icons-material/Checklist';
+import CheckIcon from '@mui/icons-material/Check';
 import StyleIcon from '@mui/icons-material/Style';
 import QuizIcon from '@mui/icons-material/Quiz';
 import MenuBookIcon from '@mui/icons-material/MenuBook';
@@ -26,6 +28,7 @@ import OutlinedFlagIcon from '@mui/icons-material/OutlinedFlag';
 import dayjs from 'dayjs';
 import ShareDeckDialog from '../components/ShareDeckDialog.jsx';
 import { sharedWithMe, reportSharedDeck, cardsToImport, SHARE_REPORT_REASONS } from '../lib/sharedDecks.js';
+import { activeTopics, isSkipped, filterCardsByTopic, skippedTopicNames } from '../lib/topicSelection.js';
 import { useData } from '../contexts/DataContext.jsx';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import { daysBetween, fmtNice } from '../lib/dates.js';
@@ -91,13 +94,17 @@ export default function SubjectHub() {
   const { user } = useAuth();
   const {
     subjects, topics, flashcards, questions, reviews,
-    addTopic, deleteFlashcard, updateFlashcard, addFlashcards,
+    addTopic, updateTopic, deleteFlashcard, updateFlashcard, addFlashcards,
   } = useData();
 
   const subject = subjects.find((s) => s.id === id);
   const [tab, setTab] = useState(TAB_PARAM[searchParams.get('tab')] ?? 0);
   // false | 'all' | 'due' — which deck the fullscreen study run is using.
   const [studying, setStudying] = useState(false);
+  // "Choose topics" mode (Trello #524). A separate mode rather than a checkbox
+  // on every row: the row is already a button that opens the topic, and a
+  // checkbox inside a button is invalid and unusable with a keyboard.
+  const [choosing, setChoosing] = useState(false);
   const [uploadOpen, setUploadOpen] = useState(false);
 
   // Decks friends have shared (plan So5) — used to live on their own page
@@ -121,12 +128,6 @@ export default function SubjectHub() {
     () => flashcards.filter((c) => c.subjectId === id && cardApplies(c, subject)),
     [flashcards, id, subject]);
 
-  // The cards the schedule says are ready: everything whose due date has come
-  // round, then new cards up to the daily cap (plan S1, S4). This is the
-  // number that should drive a student's day, so it gets its own stat and its
-  // own button rather than being buried inside the deck.
-  const dueCards = useMemo(() => studyQueue(cards), [cards]);
-
   // Topics follow the same AS/A2 rule as the cards do. They didn't, so a
   // first-year A-level student saw "14 topics · 6 cards": thirteen A2 topics
   // listed, with every one of their cards hidden underneath.
@@ -136,6 +137,24 @@ export default function SubjectHub() {
   const subjectTopics = useMemo(
     () => allSubjectTopics.filter((t) => stageAllows(t.unit || t.name, subject)),
     [allSubjectTopics, subject]);
+  // Trello #524: how much of the subject is actually in the plan.
+  const activeCount = useMemo(() => activeTopics(subjectTopics).length, [subjectTopics]);
+  const skippedCount = subjectTopics.length - activeCount;
+
+  // What the student revises, as opposed to what they own. Cards from a
+  // skipped topic drop out of study and out of "due" (Trello #524), but NOT
+  // out of the Cards tab — a student who unticks a topic has not deleted
+  // anything, and cards silently disappearing from their own library is the
+  // kind of thing that reads as data loss.
+  const studyCards = useMemo(
+    () => filterCardsByTopic(cards, skippedTopicNames(subjectTopics, id)),
+    [cards, subjectTopics, id]);
+
+  // The cards the schedule says are ready: everything whose due date has come
+  // round, then new cards up to the daily cap (plan S1, S4). This is the
+  // number that should drive a student's day, so it gets its own stat and its
+  // own button rather than being buried inside the deck.
+  const dueCards = useMemo(() => studyQueue(studyCards), [studyCards]);
   // What the AS/A2 filter is holding back, so the numbers can explain themselves.
   const heldBack = useMemo(() => ({
     topics: allSubjectTopics.length - subjectTopics.length,
@@ -209,7 +228,7 @@ export default function SubjectHub() {
 
   // Fullscreen card study takes over the hub.
   if (studying) {
-    const deck = studying === 'due' ? dueCards : cards;
+    const deck = studying === 'due' ? dueCards : studyCards;
     return (
       <FlashcardStudy subject={subject}
         label={studying === 'due' ? `${subject.name} · due now` : subject.name}
@@ -307,6 +326,23 @@ export default function SubjectHub() {
               </CardContent>
             </Card>
           )}
+          {subjectTopics.length > 0 && (
+            <Stack direction="row" alignItems="center" justifyContent="space-between"
+              sx={{ mb: 1 }} flexWrap="wrap" useFlexGap>
+              <Typography variant="caption" color="text.secondary">
+                {choosing
+                  ? 'Untick anything you have not been taught yet, or an option your class does not sit.'
+                  : skippedCount > 0
+                    ? `${activeCount} of ${subjectTopics.length} topics in your plan`
+                    : ''}
+              </Typography>
+              <Button size="small" variant={choosing ? 'contained' : 'text'}
+                startIcon={choosing ? <CheckIcon /> : <ChecklistIcon />}
+                onClick={() => setChoosing((c) => !c)}>
+                {choosing ? 'Done' : 'Choose topics'}
+              </Button>
+            </Stack>
+          )}
           {subjectTopics.length === 0 ? (
             <EmptyState icon="📓" title="No topics yet"
               subtitle="Add a topic to start a spaced-repetition revision plan for this subject."
@@ -318,12 +354,24 @@ export default function SubjectHub() {
             <Stack spacing={0.75}>
               {subjectTopics.map((t) => {
                 const due = dueTodayIds.has(t.id);
+                const skipped = isSkipped(t);
                 return (
                   <Card key={t.id} variant="outlined" component="button" type="button" sx={{
                     ...BUTTON_RESET, display: 'block', width: '100%',
-                    borderColor: due ? alpha(colour, 0.4) : 'divider',
-                  }} onClick={() => openTopic(t)}>
+                    borderColor: due && !skipped ? alpha(colour, 0.4) : 'divider',
+                    // Skipped topics stay visible and legible, just clearly out
+                    // of the plan — hiding them would leave no way back.
+                    opacity: skipped && !choosing ? 0.55 : 1,
+                  }}
+                    aria-pressed={choosing ? !skipped : undefined}
+                    onClick={() => (choosing
+                      ? updateTopic(t.id, { skipped: !skipped })
+                      : openTopic(t))}>
                     <CardContent sx={{ py: 1.25, '&:last-child': { pb: 1.25 }, display: 'flex', alignItems: 'center', gap: 1 }}>
+                      {choosing && (
+                        <Checkbox checked={!skipped} tabIndex={-1} disableRipple size="small"
+                          sx={{ p: 0.5, pointerEvents: 'none' }} />
+                      )}
                       <Box sx={{ flex: 1, minWidth: 0 }}>
                         {/* Library topics carry the full "Unit A2 2: Applied
                             Mathematics - Mechanics" string; the topic page and the
@@ -333,13 +381,15 @@ export default function SubjectHub() {
                         </Typography>
                         <Stack direction="row" spacing={0.75} sx={{ mt: 0.5 }} flexWrap="wrap" useFlexGap>
                           <DifficultyChip value={t.difficulty} />
-                          {due
-                            ? <Chip size="small" color="warning" label="Due today" />
-                            : <Chip size="small" variant="outlined" label={`Next ${fmtNice(t.nextReview)}`} />}
-                          <OverdueChip days={t._overdueDays} />
+                          {skipped
+                            ? <Chip size="small" variant="outlined" label="Not studying" />
+                            : due
+                              ? <Chip size="small" color="warning" label="Due today" />
+                              : <Chip size="small" variant="outlined" label={`Next ${fmtNice(t.nextReview)}`} />}
+                          {!skipped && <OverdueChip days={t._overdueDays} />}
                         </Stack>
                       </Box>
-                      <ChevronRightIcon fontSize="small" sx={{ color: 'text.secondary' }} />
+                      {!choosing && <ChevronRightIcon fontSize="small" sx={{ color: 'text.secondary' }} />}
                     </CardContent>
                   </Card>
                 );

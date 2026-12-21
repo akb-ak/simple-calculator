@@ -23,6 +23,7 @@ import { useMemo } from 'react';
 import dayjs from 'dayjs';
 import { useData } from '../contexts/DataContext.jsx';
 import { buildTodayQueue, priorityReasons } from './scheduler.js';
+import { activeTopics } from './topicSelection.js';
 import { attachCardEvidence } from './cardEvidence.js';
 import { rankByMarks } from './marksEngine.js';
 import { buildSmartMix } from './smartMix.js';
@@ -36,9 +37,17 @@ const FOCUS_EXTRAS = 4;
 
 export function useTodayPlan(targetMinutes) {
   const {
-    topics, subjects, flashcards, questions, settings,
+    topics: allTopics, subjects, flashcards, questions, settings,
     assessments, tasks, attempts, reviews,
   } = useData();
+
+  // Only what the student says they're actually studying (Trello #524).
+  // Filtered once, here, so everything downstream — the queue, the marks
+  // engine, the reasons chips — works from the same list. Filtering in the
+  // individual consumers instead is how a topic ends up skipped in the plan
+  // but still counted in "topics left", which is worse than not having the
+  // feature.
+  const topics = useMemo(() => activeTopics(allTopics), [allTopics]);
 
   const minutes = targetMinutes || settings.dailyGoalMinutes || 25;
 
