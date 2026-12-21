@@ -348,6 +348,10 @@ export default function Timetable() {
     () => Object.fromEntries(subjects.map((s) => [s.id, s])), [subjects]);
 
   // Lessons for the week being viewed. 'Both' always shows; A/B only in their week.
+  // DAYS is Monday-first; dayjs().day() is Sunday-first. Weekends land
+  // outside SCHOOL_DAYS and simply highlight nothing, which is correct.
+  const todayIdx = dayjs().day() - 1;
+
   const byDay = useMemo(() => {
     const out = {};
     for (const d of SCHOOL_DAYS) out[d] = [];
@@ -396,41 +400,68 @@ export default function Timetable() {
         </ToggleButtonGroup>
       )}
 
-      <Stack spacing={1.5} sx={{ mb: 4 }}>
+      {/* A timetable is a grid, so on a screen wide enough it is drawn as one
+          (Trello #527). Five stacked cards meant scrolling to answer "what do
+          I have on Thursday?", which is the one question this page exists to
+          answer. Below md it stacks, because five columns on a phone is four
+          too many. */}
+      <Box sx={{ display: 'grid', gap: 1.5, mb: 4,
+        gridTemplateColumns: { xs: '1fr', md: 'repeat(5, minmax(0, 1fr))' } }}>
         {SCHOOL_DAYS.map((d) => (
-          <Card key={d} variant="outlined">
+          <Card key={d} variant="outlined" sx={{
+            // Today is the column the student actually needs; on a Tuesday
+            // every other day is reference material.
+            ...(d === todayIdx && {
+              borderColor: 'primary.main',
+              bgcolor: (t) => alpha(t.palette.primary.main, 0.04),
+            }),
+          }}>
             <CardContent sx={{ py: 1.5, '&:last-child': { pb: 1.5 } }}>
               <Stack direction="row" alignItems="center" justifyContent="space-between" sx={{ mb: byDay[d].length ? 1 : 0 }}>
-                <Typography variant="subtitle2">{DAYS[d]}</Typography>
-                <IconButton size="small" aria-label="Add a lesson" onClick={() => setLessonFor(d)}><AddIcon fontSize="small" /></IconButton>
+                <Typography variant="subtitle2"
+                  sx={{ color: d === todayIdx ? 'primary.main' : 'inherit' }}>
+                  {DAYS[d]}
+                </Typography>
+                <IconButton size="small" aria-label={`Add a lesson on ${DAYS[d]}`}
+                  onClick={() => setLessonFor(d)}><AddIcon fontSize="small" /></IconButton>
               </Stack>
 
               {byDay[d].length === 0 ? (
-                <Typography variant="caption" color="text.secondary">
-                  No lessons, add whenever you are ready.
-                </Typography>
+                <Typography variant="caption" color="text.disabled">—</Typography>
               ) : (
                 <Stack spacing={0.75}>
                   {byDay[d].map((l) => {
                     const subj = subjectById[l.subjectId];
                     const colour = subj?.colour || theme.palette.primary.main;
                     return (
-                      <Stack key={l.id} direction="row" alignItems="center" spacing={1}
-                        flexWrap="wrap" useFlexGap
-                        sx={{ borderLeft: `3px solid ${colour}`, pl: 1.25, py: 0.5,
-                          bgcolor: alpha(colour, 0.06), borderRadius: 1.5 }}>
-                        <Typography variant="caption" sx={{ fontVariantNumeric: 'tabular-nums', minWidth: 88, flexShrink: 0 }}>
-                          {l.startTime}–{l.endTime}
+                      // One delete icon per lesson meant ~30 of them on screen
+                      // at once, all competing with the thing you came to read
+                      // (Trello #527/#526). It now appears on hover, and stays
+                      // permanently visible on touch, where there is no hover.
+                      <Box key={l.id}
+                        sx={{ borderLeft: `3px solid ${colour}`, pl: 1.25, pr: 0.5, py: 0.5,
+                          bgcolor: alpha(colour, 0.06), borderRadius: 1.5,
+                          display: 'flex', alignItems: 'center', gap: 0.75,
+                          '& .lesson-del': {
+                            opacity: { xs: 1, md: 0 },
+                            transition: 'opacity .12s',
+                          },
+                          '&:hover .lesson-del, &:focus-within .lesson-del': { opacity: 1 },
+                        }}>
+                        <Typography variant="caption" sx={{ fontVariantNumeric: 'tabular-nums', flexShrink: 0 }}>
+                          {l.startTime}
                         </Typography>
-                        <Typography variant="body2" sx={{ flex: 1, minWidth: 88 }} noWrap>
+                        <Typography variant="body2" sx={{ flex: 1, minWidth: 0 }} noWrap
+                          title={entrySubjectName(l, subjectById)}>
                           {entrySubjectName(l, subjectById)}
                         </Typography>
-                        {l.room && <Chip size="small" variant="outlined" label={l.room} />}
+                        {l.room && <Typography variant="caption" color="text.secondary" noWrap>{l.room}</Typography>}
                         {twoWeek && l.week !== 'Both' && <Chip size="small" label={l.week} />}
-                        <IconButton size="small" aria-label="Delete lesson" onClick={() => deleteLesson(l.id)}>
+                        <IconButton className="lesson-del" size="small" aria-label={`Delete ${entrySubjectName(l, subjectById)} lesson`}
+                          onClick={() => deleteLesson(l.id)} sx={{ flexShrink: 0 }}>
                           <DeleteOutlineIcon fontSize="small" />
                         </IconButton>
-                      </Stack>
+                      </Box>
                     );
                   })}
                 </Stack>
@@ -438,7 +469,7 @@ export default function Timetable() {
             </CardContent>
           </Card>
         ))}
-      </Stack>
+      </Box>
 
       {/* ── Homework & coursework ──────────────────────────────────────────
           The Today plan links its homework step here ("Open School"), and
