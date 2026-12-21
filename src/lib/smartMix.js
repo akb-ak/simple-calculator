@@ -109,25 +109,31 @@ export function buildSmartMix({
   // These open the session ahead of the revision weave, most urgent first.
   // Without an estimate, 10 minutes is a nominal pointer, not a promise — an
   // essay takes what it takes — but it keeps the session estimate from
-  // pretending tasks are free. With one (Trello #511), split it across the
-  // days left before it's due rather than showing the same guess every day:
-  // `days + 1` shrinks as the due date nears, so a task left untouched shows
-  // a bigger slice each day and the whole estimate lands on the day it's due,
-  // rather than 1/3 of it showing up three times and the rest never arriving.
+  // pretending tasks are free. With one (Trello #511), split it evenly across
+  // the window it's open for, rather than showing the same guess every day.
+  // The window (`windowDays + 1` days, today included) is picked wide enough
+  // that the even split stays at or under TASK_DAILY_CAP_MINUTES; it has to be
+  // the SAME window on every day the task is shown; a run that recomputes it
+  // from that day's own `days-to-due` (as this once did, Trello #518) makes
+  // the slice grow every day and land as the whole, uncapped estimate on the
+  // day it's due — exactly what the cap exists to prevent.
   const taskPool = tasks
     .filter((k) => !k.complete && k.dueDate)
-    .map((k) => ({ k, days: daysBetween(t, k.dueDate) }))
-    .filter(({ k, days }) => days <= (k.estimatedMinutes
-      ? Math.max(TASK_WINDOW_DAYS, Math.ceil(k.estimatedMinutes / TASK_DAILY_CAP_MINUTES) - 1)
-      : TASK_WINDOW_DAYS))
+    .map((k) => {
+      const windowDays = k.estimatedMinutes
+        ? Math.max(TASK_WINDOW_DAYS, Math.ceil(k.estimatedMinutes / TASK_DAILY_CAP_MINUTES) - 1)
+        : TASK_WINDOW_DAYS;
+      return { k, days: daysBetween(t, k.dueDate), windowDays };
+    })
+    .filter(({ days, windowDays }) => days <= windowDays)
     .sort((a, b) => a.days - b.days)
-    .map(({ k, days }) => ({
+    .map(({ k, days, windowDays }) => ({
       id: `task-${k.id}`, type: 'task', title: k.title,
       sub: [
         subjById[k.subjectId]?.name,
         days < 0 ? `Overdue ${-days}d` : days === 0 ? 'Due today' : `Due ${days}d`,
       ].filter(Boolean).join(' · '),
-      minutes: k.estimatedMinutes ? Math.ceil(k.estimatedMinutes / Math.max(1, days + 1)) : 10,
+      minutes: k.estimatedMinutes ? Math.ceil(k.estimatedMinutes / (windowDays + 1)) : 10,
       to: '/timetable', subjectId: k.subjectId,
       taskId: k.id,
     }));
