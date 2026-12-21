@@ -32,7 +32,7 @@ const COLOURS = ['#C6F432', '#48E5F2', '#FF5CE1', '#FFA62E', '#FF4D5E', '#4DF2A6
 
 /**
  * First-run subject picker. The ONLY place a student chooses subjects (after
- * this it's Settings → Edit subjects). Picks a level, multi-selects subjects,
+ * this it's the Subjects page's Manage dialog). Picks a level, multi-selects subjects,
  * then we create them and seed each one's topics automatically in the
  * background — the student never sees the "auto-added" machinery.
  */
