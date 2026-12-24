@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import dayjs from 'dayjs';
 import { useNavigate } from 'react-router-dom';
 import {
-  Box, Card, CardContent, Typography, Stack, Button, TextField, Avatar, IconButton, Chip, Divider, Alert, Tooltip, Dialog, DialogTitle, DialogContent, DialogActions, Menu, MenuItem, Snackbar,
+  Box, Card, CardContent, Typography, Stack, Button, TextField, Avatar, IconButton, Chip, Divider, Alert, Tooltip, Dialog, DialogTitle, DialogContent, DialogActions, Menu, MenuItem, Snackbar, Badge,
 } from '@mui/material';
 import PersonAddAlt1Icon from '@mui/icons-material/PersonAddAlt1';
 import UsernameCard from '../components/UsernameCard.jsx';
@@ -403,7 +403,7 @@ export default function Friends() {
       const o = otherOf(f);
       const p = profOf(o);
       const xp = p.weekKey === thisWeek ? (p.weeklyXp || 0) : 0;
-      rows.push({ uid: o, name: p.name || 'Student', handle: p.displayHandle || null, photo: p.photo, streak: p.streak || 0, xp, level: p.level || 1 });
+      rows.push({ uid: o, name: p.name || 'Student', handle: p.displayHandle || null, photo: p.photo, streak: p.streak || 0, xp, level: p.level || 1, friendshipId: f.id });
     }
     return rows.sort((a, b) => (b.xp - a.xp) || (b.streak - a.streak));
   }, [accepted, profiles, me, myName, myHandle, user?.photoURL, streak, weeklyXp, level, thisWeek]);
@@ -504,42 +504,100 @@ export default function Friends() {
             <EmojiEventsIcon sx={{ color: '#FFB300' }} />
             <Typography variant="subtitle1" sx={{ flex: 1 }}>Leaderboard, this week</Typography>
             {myHandle && (
-              <Tooltip title="Add a friend">
+              <Tooltip title={outgoing.length > 0 ? `Add a friend (${outgoing.length} pending)` : 'Add a friend'}>
                 <IconButton size="small" color="primary" aria-label="Add a friend"
                   onClick={() => { setMsg(null); setAddOpen(true); }}>
-                  <PersonAddAlt1Icon fontSize="small" />
+                  {/* Dot shows there's a sent request still waiting, even
+                      before the dialog that lists them is open (Trello #528). */}
+                  <Badge color="warning" variant="dot" invisible={outgoing.length === 0}>
+                    <PersonAddAlt1Icon fontSize="small" />
+                  </Badge>
                 </IconButton>
               </Tooltip>
             )}
           </Stack>
           <Stack spacing={1}>
-            {board.map((row, i) => (
-              <Box key={row.uid} sx={{
-                display: 'flex', alignItems: 'center', gap: 1.5, px: 1.25, py: 1, borderRadius: 1.5,
-                bgcolor: row.isMe ? 'action.selected' : 'transparent',
-                border: '1px solid', borderColor: row.isMe ? 'primary.main' : 'divider',
-              }}>
-                <Pop delay={Math.min(i, 5) * 0.05} sx={{ width: 28, textAlign: 'center', fontWeight: 700, fontSize: '1.1rem' }}>
-                  {MEDAL[i] || i + 1}
-                </Pop>
-                <Avatar src={row.photo} sx={{ width: 32, height: 32 }}>{row.name[0]}</Avatar>
-                <Box sx={{ flex: 1, minWidth: 0 }}>
-                  <Typography variant="body2" sx={{ fontWeight: row.isMe ? 700 : 500 }} noWrap>
-                    {row.name}{row.isMe ? ' (you)' : ''}
-                  </Typography>
-                  {/* Name over @handle (Trello #158) — the handle is what people
-                      swap to add each other, so it belongs beside the name
-                      rather than in a panel of its own. */}
-                  <Typography variant="caption" color="text.secondary" noWrap
-                    sx={{ display: 'block' }}>
-                    {row.handle ? `@${row.handle} · ` : ''}Level {row.level}
-                  </Typography>
+            {board.map((row, i) => {
+              // Mutual streak (plan So3) and the friend-action row below —
+              // these used to live on a separate "Your friends" card
+              // (Trello #528: same people, same info, pointless as two
+              // lists) — computed on demand from each side's own
+              // `recentStudyDays`, not a shared doc, so undefined on a
+              // friend's profile just means they haven't synced since this
+              // shipped, or the rules deploy hasn't landed yet, and reads as
+              // "no streak" rather than erroring.
+              const friendRecent = !row.isMe ? profOf(row.uid).recentStudyDays : null;
+              const mutualStreak = friendRecent ? computeFriendStreak(myStudyDays, friendRecent) : 0;
+              const friendStudiedToday = (friendRecent || []).includes(todayStr);
+              const showNudge = mutualStreak === 1 && myStudyDays.includes(todayStr) && !friendStudiedToday;
+              return (
+                <Box key={row.uid} sx={{
+                  borderRadius: 1.5, px: 1.25, py: 1,
+                  bgcolor: row.isMe ? 'action.selected' : 'transparent',
+                  border: '1px solid', borderColor: row.isMe ? 'primary.main' : 'divider',
+                }}>
+                  <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.5 }}>
+                    <Pop delay={Math.min(i, 5) * 0.05} sx={{ width: 28, textAlign: 'center', fontWeight: 700, fontSize: '1.1rem' }}>
+                      {MEDAL[i] || i + 1}
+                    </Pop>
+                    <Avatar src={row.photo} sx={{ width: 32, height: 32 }}>{row.name[0]}</Avatar>
+                    <Box sx={{ flex: 1, minWidth: 0 }}>
+                      <Typography variant="body2" sx={{ fontWeight: row.isMe ? 700 : 500 }} noWrap>
+                        {row.name}{row.isMe ? ' (you)' : ''}
+                      </Typography>
+                      {/* Name over @handle (Trello #158) — the handle is what people
+                          swap to add each other, so it belongs beside the name
+                          rather than in a panel of its own. */}
+                      <Typography variant="caption" color="text.secondary" noWrap
+                        sx={{ display: 'block' }}>
+                        {row.handle ? `@${row.handle} · ` : ''}Level {row.level}
+                      </Typography>
+                    </Box>
+                    <Typography variant="body2" sx={{ fontWeight: 700, color: 'primary.main' }}><CountUp value={row.xp} /> XP</Typography>
+                    <Chip size="small" icon={<LocalFireDepartmentIcon sx={{ fontSize: '15px !important', color: '#FF6D00 !important' }} />}
+                      label={row.streak} sx={{ fontWeight: 700, minWidth: 56 }} />
+                  </Box>
+                  {!row.isMe && (
+                    <Stack direction="row" spacing={0.5} justifyContent="flex-end" flexWrap="wrap" useFlexGap
+                      sx={{ mt: 0.75 }}>
+                      {mutualStreak > 0 && (
+                        <Tooltip title={`${mutualStreak}-day streak with ${row.name}`}>
+                          <Chip size="small" label={`🔥 ${mutualStreak}`} sx={{ fontWeight: 700 }} />
+                        </Tooltip>
+                      )}
+                      {showNudge && (
+                        <Tooltip title={`Nudge ${row.name} — they haven't studied today yet, keep your streak alive`}>
+                          <IconButton size="small" color="warning" aria-label={`Nudge ${row.name}`} onClick={() => sendNudge(row.uid, row.name)}>
+                            <NotificationsActiveIcon fontSize="small" />
+                          </IconButton>
+                        </Tooltip>
+                      )}
+                      <Tooltip title={`Challenge ${row.name} to a quiz`}>
+                        <IconButton size="small" color="secondary" aria-label={`Challenge ${row.name} to a quiz`}
+                          onClick={() => setChallengeTarget({ uid: row.uid, name: row.name })}>
+                          <SportsScoreIcon fontSize="small" />
+                        </IconButton>
+                      </Tooltip>
+                      <Tooltip title="Send encouragement">
+                        <IconButton size="small" color="primary" aria-label={`Send encouragement to ${row.name}`}
+                          onClick={() => setEncouragePicker({ uid: row.uid, name: row.name })}>
+                          <SendIcon fontSize="small" />
+                        </IconButton>
+                      </Tooltip>
+                      {/* Remove/Report/Block live in this one menu rather than
+                          three more icons on an already busy row — the same
+                          call the old "Your friends" card made (Trello #525). */}
+                      <Tooltip title="More">
+                        <IconButton size="small" aria-label={`More options for ${row.name}`}
+                          onClick={(e) => openMoreMenu(e, row.uid, row.name, row.friendshipId)}>
+                          <MoreVertIcon fontSize="small" />
+                        </IconButton>
+                      </Tooltip>
+                    </Stack>
+                  )}
                 </Box>
-                <Typography variant="body2" sx={{ fontWeight: 700, color: 'primary.main' }}><CountUp value={row.xp} /> XP</Typography>
-                <Chip size="small" icon={<LocalFireDepartmentIcon sx={{ fontSize: '15px !important', color: '#FF6D00 !important' }} />}
-                  label={row.streak} sx={{ fontWeight: 700, minWidth: 56 }} />
-              </Box>
-            ))}
+              );
+            })}
           </Stack>
           {accepted.length === 0 && (
             <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 1 }}>
@@ -548,85 +606,6 @@ export default function Friends() {
           )}
         </CardContent>
       </Card>
-
-      {/* Friends list / pending — with encourage button */}
-      {(accepted.length > 0 || outgoing.length > 0) && (
-        <Card sx={{ mt: 2 }}>
-          <CardContent>
-            <SectionHeader>Your friends</SectionHeader>
-            <Stack spacing={1}>
-              {accepted.map((f) => {
-                const o = otherOf(f);
-                const name = profName(o);
-                // Mutual streak (plan So3): computed on demand from each
-                // side's own `recentStudyDays`, not a shared doc — undefined
-                // on a friend's profile just means they haven't synced since
-                // this shipped, or the rules deploy hasn't landed yet, so it
-                // reads as "no streak" rather than erroring.
-                const friendRecent = profOf(o).recentStudyDays;
-                const mutualStreak = friendRecent ? computeFriendStreak(myStudyDays, friendRecent) : 0;
-                const friendStudiedToday = (friendRecent || []).includes(todayStr);
-                const showNudge = mutualStreak === 1 && myStudyDays.includes(todayStr) && !friendStudiedToday;
-                return (
-                  <Stack key={f.id} direction="row" alignItems="center" spacing={1}>
-                    <Avatar src={profOf(o).photo} sx={{ width: 32, height: 32 }}>{name[0]}</Avatar>
-                    <Typography variant="body2" sx={{ flex: 1, minWidth: 0 }} noWrap>{name}</Typography>
-                    <Chip size="small" variant="outlined"
-                      icon={<LocalFireDepartmentIcon sx={{ fontSize: '15px !important' }} />}
-                      label={profOf(o).streak || 0} />
-                    {mutualStreak > 0 && (
-                      <Tooltip title={`${mutualStreak}-day streak with ${name}`}>
-                        <Chip size="small" label={`🔥 ${mutualStreak}`} sx={{ fontWeight: 700 }} />
-                      </Tooltip>
-                    )}
-                    {showNudge && (
-                      <Tooltip title={`Nudge ${name} — they haven't studied today yet, keep your streak alive`}>
-                        <IconButton size="small" color="warning" aria-label={`Nudge ${name}`} onClick={() => sendNudge(o, name)}>
-                          <NotificationsActiveIcon fontSize="small" />
-                        </IconButton>
-                      </Tooltip>
-                    )}
-                    <Tooltip title={`Challenge ${name} to a quiz`}>
-                      <IconButton size="small" color="secondary" aria-label={`Challenge ${name} to a quiz`}
-                        onClick={() => setChallengeTarget({ uid: o, name })}>
-                        <SportsScoreIcon fontSize="small" />
-                      </IconButton>
-                    </Tooltip>
-                    <Tooltip title="Send encouragement">
-                      <IconButton size="small" color="primary" aria-label={`Send encouragement to ${name}`}
-                        onClick={() => setEncouragePicker({ uid: o, name })}>
-                        <SendIcon fontSize="small" />
-                      </IconButton>
-                    </Tooltip>
-                    {/* The inline remove button used to sit here, one icon
-                        away from "Send encouragement" (Trello #525): a rare,
-                        destructive action next to the most frequent one, on a
-                        row of five buttons that squeezed the name to nothing
-                        on a phone. It lives in the menu now, with Block and
-                        Report — the other things you do once and mean. */}
-                    <Tooltip title="More">
-                      <IconButton size="small" aria-label={`More options for ${name}`} onClick={(e) => openMoreMenu(e, o, name, f.id)}>
-                        <MoreVertIcon fontSize="small" />
-                      </IconButton>
-                    </Tooltip>
-                  </Stack>
-                );
-              })}
-              {outgoing.map((f) => {
-                const o = otherOf(f);
-                return (
-                  <Stack key={f.id} direction="row" alignItems="center" spacing={1} sx={{ opacity: 0.7 }}>
-                    <Avatar src={profOf(o).photo} sx={{ width: 32, height: 32 }}>{profName(o)[0]}</Avatar>
-                    <Typography variant="body2" sx={{ flex: 1, minWidth: 0 }} noWrap>{profName(o)}</Typography>
-                    <Chip size="small" label="Pending" />
-                    <Tooltip title="Cancel request"><IconButton size="small" aria-label="Cancel request" onClick={() => removeFriendship(f.id)}><CloseIcon fontSize="small" /></IconButton></Tooltip>
-                  </Stack>
-                );
-              })}
-            </Stack>
-          </CardContent>
-        </Card>
-      )}
 
       {/* Challenges: incoming to accept, outstanding to play, completed results
           (Trello So4) — self-contained, including its own play dialog. */}
@@ -657,6 +636,36 @@ export default function Friends() {
             inputProps={{ spellCheck: false }}
             onKeyDown={(e) => e.key === 'Enter' && !busy && handleInput.trim() && addFriend()} />
           {msg && <Alert severity={msg.type} sx={{ mt: 1.5 }} onClose={() => setMsg(null)}>{msg.text}</Alert>}
+
+          {/* Requests you've sent that haven't been accepted yet (Trello
+              #528) — used to be their own card next to the leaderboard;
+              they belong here, where you'd actually come looking for them
+              and can see at a glance which ones are still pending. */}
+          {outgoing.length > 0 && (
+            <>
+              <Divider sx={{ my: 2 }} />
+              <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mb: 1 }}>
+                Sent, waiting on them
+              </Typography>
+              <Stack spacing={1}>
+                {outgoing.map((f) => {
+                  const o = otherOf(f);
+                  return (
+                    <Stack key={f.id} direction="row" alignItems="center" spacing={1}>
+                      <Avatar src={profOf(o).photo} sx={{ width: 28, height: 28 }}>{profName(o)[0]}</Avatar>
+                      <Typography variant="body2" sx={{ flex: 1, minWidth: 0 }} noWrap>{profName(o)}</Typography>
+                      <Chip size="small" label="Pending" />
+                      <Tooltip title="Cancel request">
+                        <IconButton size="small" aria-label={`Cancel request to ${profName(o)}`} onClick={() => removeFriendship(f.id)}>
+                          <CloseIcon fontSize="small" />
+                        </IconButton>
+                      </Tooltip>
+                    </Stack>
+                  );
+                })}
+              </Stack>
+            </>
+          )}
         </DialogContent>
         <DialogActions>
           <Button onClick={() => nav('/you')}>Change mine</Button>
