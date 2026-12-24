@@ -255,6 +255,17 @@ export function StudyHeader({ label, current, total, onExit }) {
   );
 }
 
+// Faint "1"/"2"/"3"/"4" badge in front of an option — the visible half of
+// useChoiceKeys above; without it the shortcut exists but nobody finds it.
+function OptionKey({ n }) {
+  return (
+    <Box component="kbd" sx={{
+      opacity: 0.5, fontSize: '0.7rem', border: '1px solid', borderColor: 'divider',
+      borderRadius: '4px', px: '5px', py: '1px', mr: 1.25, flexShrink: 0,
+    }}>{n}</Box>
+  );
+}
+
 const FLIP_MS = 500;
 
 // Card text shrinks as it gets longer — from an h6-ish size down to a readable
@@ -333,6 +344,38 @@ export function useAutoAdvance(active, fn, delay = CORRECT_DWELL_MS) {
     const t = setTimeout(() => latest.current(), delay);
     return () => clearTimeout(t);
   }, [active, delay]);
+}
+
+/**
+ * Number-key answering for a multiple-choice step (Trello #523's "many are
+ * terrible to use" beyond the quiz-is-obvious half already fixed): 1-4 picks
+ * that option, Enter moves on once the answer's showing. FlashcardView
+ * already had arrow-key grading; quiz and learn's choose step had no keyboard
+ * path at all, so anyone past the recognise stage had to reach for the mouse.
+ *
+ * Takes refs rather than the functions directly so this doesn't have to be
+ * re-registered, and doesn't go stale, every render — same trick as
+ * useAutoAdvance above, just for two callbacks instead of one.
+ */
+export function useChoiceKeys({ active, answered, optionCount, onPick, onAdvance }) {
+  const pickRef = useRef(onPick);
+  const advanceRef = useRef(onAdvance);
+  useEffect(() => { pickRef.current = onPick; advanceRef.current = onAdvance; });
+  useEffect(() => {
+    if (!active) return undefined;
+    const onKey = (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (!answered) {
+        const idx = Number(e.key) - 1;
+        if (idx >= 0 && idx < optionCount) { e.preventDefault(); pickRef.current(idx); }
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        advanceRef.current();
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [active, answered, optionCount]);
 }
 
 // A lapsed ("Again") card comes back this many cards later in the same session,
@@ -723,6 +766,12 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
   // Right answers move on by themselves after a beat; Next still works for
   // anyone faster than the timer (Trello #168).
   useAutoAdvance(chosen !== null && chosen === card?.back, next);
+  // 1-4 to pick an option, Enter to move on — quiz had no keyboard path at
+  // all before this (Trello #523).
+  useChoiceKeys({
+    active: !done && !!card, answered: chosen !== null, optionCount: options.length,
+    onPick: (idx) => pick(options[idx]), onAdvance: next,
+  });
 
   useEffect(() => {
     if (done) {
@@ -785,7 +834,7 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
         </CardContent>
       </Card>
       <Stack spacing={1} sx={{ mb: 2 }}>
-        {options.map((opt) => {
+        {options.map((opt, idx) => {
           const isCorrect = opt === card.back;
           const isPicked = chosen === opt;
           const revealed = chosen !== null && (isCorrect || isPicked);
@@ -794,12 +843,12 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
             <Button key={opt} fullWidth variant={revealed ? 'contained' : 'outlined'}
               color={color} onClick={() => pick(opt)}
               sx={{ justifyContent: 'flex-start', textTransform: 'none', textAlign: 'left', py: 1.5, px: 2 }}>
-              <MathText>{maskTerm(opt, card.front)}</MathText>
+              <OptionKey n={idx + 1} /><MathText>{maskTerm(opt, card.front)}</MathText>
             </Button>
           );
         })}
       </Stack>
-      {chosen !== null && (
+      {chosen !== null ? (
         <Box sx={{ textAlign: 'center' }}>
           <Typography variant="body2" component="div" color={chosen === card.back ? 'success.main' : 'error.main'} sx={{ mb: 1 }}>
             {chosen === card.back ? 'Correct!' : <><span>Correct answer: </span><MathText>{maskTerm(card.back, card.front)}</MathText></>}
@@ -811,6 +860,10 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
           )}
           <Button variant="contained" onClick={next}>{i + 1 < queue.length ? 'Next' : 'Finish'}</Button>
         </Box>
+      ) : (
+        <Typography variant="caption" color="text.secondary" sx={{ display: 'block', textAlign: 'center' }}>
+          Press 1-{options.length} to answer
+        </Typography>
       )}
     </Box>
   );
@@ -1109,6 +1162,16 @@ function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
   // A right answer moves itself on after a beat; Next is still there for
   // anyone quicker than the timer (Trello #168).
   useAutoAdvance(verdict === 'correct', advance);
+  // Belt and braces: `step` is state, so never dereference `q` on the strength
+  // of it alone — a card with no typeable side falls back to recognition.
+  const asWrite = step === 'write' && !!q;
+  // 1-4 to pick an option, Enter to move on — only while this card is being
+  // asked by recognition; the write step already has its own keyboard path
+  // through the text field below (Trello #523).
+  useChoiceKeys({
+    active: !done && !!card && !asWrite, answered: verdict !== null, optionCount: options.length,
+    onPick: (idx) => pick(options[idx]), onAdvance: advance,
+  });
 
   // Keep the caret in the answer box: the field stays mounted between cards, so
   // without this focus is left on whatever button was last clicked and typing
@@ -1155,10 +1218,6 @@ function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
     </Box>
   );
 
-  // Belt and braces: `step` is state, so never dereference `q` on the strength
-  // of it alone — a card with no typeable side falls back to recognition.
-  const asWrite = step === 'write' && !!q;
-
   return (
     <Box>
       <StudyHeader label={subject?.name} current={learnt} total={total} onExit={onExit} />
@@ -1184,7 +1243,7 @@ function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
 
       {!asWrite ? (
         <Stack spacing={1} sx={{ mb: 2 }}>
-          {options.map((opt) => {
+          {options.map((opt, idx) => {
             const isCorrect = opt === card.back;
             const revealed = chosen !== null && (isCorrect || chosen === opt);
             return (
@@ -1192,10 +1251,15 @@ function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
                 color={revealed ? (isCorrect ? 'success' : 'error') : 'primary'}
                 onClick={() => pick(opt)}
                 sx={{ justifyContent: 'flex-start', textTransform: 'none', textAlign: 'left', py: 1.5, px: 2 }}>
-                <MathText>{maskTerm(opt, card.front)}</MathText>
+                <OptionKey n={idx + 1} /><MathText>{maskTerm(opt, card.front)}</MathText>
               </Button>
             );
           })}
+          {verdict === null && (
+            <Typography variant="caption" color="text.secondary" sx={{ display: 'block', textAlign: 'center' }}>
+              Press 1-{options.length} to answer
+            </Typography>
+          )}
         </Stack>
       ) : (
         <TextField fullWidth autoFocus inputRef={inputRef} value={typed} disabled={verdict !== null}
