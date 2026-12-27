@@ -22,6 +22,7 @@ import useActivityTimer from '../lib/useActivityTimer.js';
 import { sessionModeFor } from '../lib/studyMode.js';
 import { fmt, fmtNice } from '../lib/dates.js';
 import FlashcardStudy from '../components/FlashcardStudy.jsx';
+import SessionTimer from '../components/SessionTimer.jsx';
 import QuestionRunner from '../components/questions/QuestionRunner.jsx';
 import ReviewDialog from '../components/ReviewDialog.jsx';
 import MiniLeaderboard from '../components/MiniLeaderboard.jsx';
@@ -45,6 +46,7 @@ const TONE = { review: 'primary', flashcards: 'secondary', question: 'info', tas
  */
 export default function Session() {
   const nav = useNavigate();
+  const { settings, saveSettings } = useData();
   const { session, advance, stop } = useGuidedSession();
   const [finished, setFinished] = useState(false);
 
@@ -65,6 +67,11 @@ export default function Session() {
   return (
     <Box>
       <SessionHeader session={session} step={step} onSkip={next} onEnd={end} />
+      {/* Optional, off by default, and the choice is remembered (Trello #529).
+          Outside StepRunner's key, so changing step doesn't restart the clock
+          — a Pomodoro that reset every time you finished a topic would be
+          worse than no Pomodoro. */}
+      <SessionTimer settings={settings} saveSettings={saveSettings} />
       {/* Keyed by step so every step starts with clean state — a half-flipped
           card or a typed answer must never bleed into the next one. */}
       <StepRunner key={step.id} step={step} onDone={next} />
