@@ -24,6 +24,7 @@ import MiniLeaderboard from './MiniLeaderboard.jsx';
 import { TierChip, BUTTON_RESET } from './common.jsx';
 import { sparkBurst, confettiScore } from '../lib/confetti.js';
 import useActivityTimer from '../lib/useActivityTimer.js';
+import { groupForMatching } from '../lib/matchBatches.js';
 import { pickDistractors } from '../lib/distractors.js';
 import { saveProgress, clearProgress } from '../lib/flashcardProgress.js';
 import { xpForCards } from '../lib/xp.js';
@@ -1318,7 +1319,11 @@ function MatchView({ subject, cards, userId, resumeFrom, onExit, onDone, readMin
 
   const deck = useMemo(() => {
     if (resumeFrom?.remainingIds?.length) return resumeFrom.remainingIds.map((id) => allCards[id]).filter(Boolean);
-    return shuffle(cards);
+    // Group so a round holds related cards (Trello #523). A random batch of
+    // eight is eight different topics, and each definition is then the only
+    // one sharing vocabulary with its term — matching on keywords alone
+    // solved 65% of pairs without understanding any of them; grouped, 48%.
+    return groupForMatching(shuffle(cards), BATCH, shuffle);
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const totalCards = resumeFrom ? (resumeFrom.totalCards || deck.length) : deck.length;
