@@ -18,6 +18,7 @@ import { useData } from '../contexts/DataContext.jsx';
 import { useAuth } from '../contexts/AuthContext.jsx';
 import { useGuidedSession } from '../contexts/GuidedSessionContext.jsx';
 import { cleanTopicLabel } from '../lib/units.js';
+import useActivityTimer from '../lib/useActivityTimer.js';
 import { sessionModeFor } from '../lib/studyMode.js';
 import { fmt, fmtNice } from '../lib/dates.js';
 import FlashcardStudy from '../components/FlashcardStudy.jsx';
@@ -272,6 +273,10 @@ function ReviewStep({ step, onDone }) {
   // the rating panel instead of an empty deck.
   const [phase, setPhase] = useState(cards.length ? 'intro' : 'rate');
   const [rating, setRating] = useState(false);
+  // Trello #530: the rating dialog used to default "time spent" to the
+  // topic's estTime — an estimate written when the topic was created, not
+  // anything the student did. It now offers what the drill actually took.
+  const readDrillMinutes = useActivityTimer(phase === 'drill');
 
   if (!topic) return <MissingStep what="topic" onDone={onDone} />;
 
@@ -317,6 +322,7 @@ function ReviewStep({ step, onDone }) {
       </StepPanel>
 
       <ReviewDialog open={rating} topic={topic} onClose={() => setRating(false)}
+        prefillMinutes={readDrillMinutes()}
         onSubmit={async (score, minutes) => {
           await recordReview(topic, score, minutes);
           setRating(false);

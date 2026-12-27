@@ -559,6 +559,10 @@ export function DataProvider({ children }) {
     const data = {
       subjectId: s.subjectId, mode: s.mode || 'flashcard',
       got: s.got || 0, total: s.total || 0, date,
+      // Attended minutes, when the runner measured any (Trello #530). Omitted
+      // rather than zeroed when it didn't: a session with no figure is
+      // "unknown", and writing 0 would drag any average that counts it.
+      ...(s.minutes != null ? { minutes: s.minutes } : {}),
     };
     const created = await piPost('/flashcard-sessions', data);
     setFlashcardSessions((prev) => [{ id: created.id, ...data }, ...prev]);

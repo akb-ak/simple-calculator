@@ -23,6 +23,7 @@ import MathText from './MathText.jsx';
 import MiniLeaderboard from './MiniLeaderboard.jsx';
 import { TierChip, BUTTON_RESET } from './common.jsx';
 import { sparkBurst, confettiScore } from '../lib/confetti.js';
+import useActivityTimer from '../lib/useActivityTimer.js';
 import { pickDistractors } from '../lib/distractors.js';
 import { saveProgress, clearProgress } from '../lib/flashcardProgress.js';
 import { xpForCards } from '../lib/xp.js';
@@ -409,7 +410,7 @@ function DoneActions({ onDone, onExit, onRestart, restartLabel = 'Study again' }
   );
 }
 
-function FlashcardView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
+function FlashcardView({ subject, cards, userId, resumeFrom, onExit, onDone, readMinutes }) {
   const { updateFlashcard, recordFlashcardSession } = useData();
   const allCards = useMemo(() => Object.fromEntries(cards.map((c) => [c.id, c])), [cards]);
 
@@ -541,7 +542,7 @@ function FlashcardView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
       clearProgress(userId, subject?.id);
       playSfx('complete', { perfect: stats.again === 0 });
       confettiScore(stats.got / Math.max(1, total));
-      recordFlashcardSession({ subjectId: subject?.id, mode: 'flashcard', got: gotIds.size, total });
+      recordFlashcardSession({ subjectId: subject?.id, mode: 'flashcard', got: gotIds.size, total, minutes: readMinutes?.() });
     }
   }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -698,7 +699,7 @@ function FlashcardView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
   );
 }
 
-function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComplete }) {
+function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComplete, readMinutes }) {
   const { updateFlashcard, recordFlashcardSession } = useData();
   const allCards = useMemo(() => Object.fromEntries(cards.map((c) => [c.id, c])), [cards]);
 
@@ -778,7 +779,7 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
       clearProgress(userId, subject?.id);
       playSfx('complete', { perfect: stats.again === 0 });
       confettiScore(stats.got / Math.max(1, total));
-      recordFlashcardSession({ subjectId: subject?.id, mode: 'quiz', got: total, total });
+      recordFlashcardSession({ subjectId: subject?.id, mode: 'quiz', got: total, total, minutes: readMinutes?.() });
       // Lets a caller (the weekly Boss Round, plan L6) know the real score —
       // the session log above always credits `total` once every card's been
       // got right eventually, which isn't the same as how many were missed
@@ -879,7 +880,7 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
  * offered back as "count it" rather than marked wrong — the student marks their
  * own paper, as they would at home.
  */
-function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
+function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone, readMinutes }) {
   const { updateFlashcard, recordFlashcardSession } = useData();
   const allCards = useMemo(() => Object.fromEntries(cards.map((c) => [c.id, c])), [cards]);
 
@@ -966,7 +967,7 @@ function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
       clearProgress(userId, subject?.id);
       playSfx('complete', { perfect: stats.again === 0 });
       confettiScore(stats.got / Math.max(1, total));
-      recordFlashcardSession({ subjectId: subject?.id, mode: 'write', got: total, total });
+      recordFlashcardSession({ subjectId: subject?.id, mode: 'write', got: total, total, minutes: readMinutes?.() });
     }
   }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -1082,7 +1083,7 @@ function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
  * Cards with no typeable side top out at the recognition step rather than being
  * excluded, so a deck of long definitions still works, just at a lower bar.
  */
-function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
+function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone, readMinutes }) {
   const { updateFlashcard, recordFlashcardSession } = useData();
 
   const deck = useMemo(() => shuffle(cards), []); // eslint-disable-line react-hooks/exhaustive-deps
@@ -1201,7 +1202,7 @@ function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
     if (done && total > 0) {
       playSfx('complete', { perfect: misses === 0 });
       confettiScore(total / Math.max(1, total + misses));
-      recordFlashcardSession({ subjectId: subject?.id, mode: 'learn', got: total, total });
+      recordFlashcardSession({ subjectId: subject?.id, mode: 'learn', got: total, total, minutes: readMinutes?.() });
     }
   }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -1308,7 +1309,7 @@ function LearnView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
   );
 }
 
-function MatchView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
+function MatchView({ subject, cards, userId, resumeFrom, onExit, onDone, readMinutes }) {
   const { updateFlashcard, recordFlashcardSession } = useData();
   const allCards = useMemo(() => Object.fromEntries(cards.map((c) => [c.id, c])), [cards]);
   const BATCH = 8;
@@ -1395,7 +1396,7 @@ function MatchView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
       clearProgress(userId, subject?.id);
       playSfx('complete', { perfect: slips === 0 });
       confettiScore(1);
-      recordFlashcardSession({ subjectId: subject?.id, mode: 'match', got: totalCards, total: totalCards });
+      recordFlashcardSession({ subjectId: subject?.id, mode: 'match', got: totalCards, total: totalCards, minutes: readMinutes?.() });
     }
   }, [isAllDone]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -1506,7 +1507,7 @@ function MatchView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
  * way WriteView's "Don't know" / FlashcardView's self-grade already do —
  * "I had it" is just "I didn't need to click Show".
  */
-function WorkedView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
+function WorkedView({ subject, cards, userId, resumeFrom, onExit, onDone, readMinutes }) {
   const { updateFlashcard, recordFlashcardSession } = useData();
   const allCards = useMemo(() => Object.fromEntries(cards.map((c) => [c.id, c])), [cards]);
 
@@ -1539,7 +1540,7 @@ function WorkedView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
       clearProgress(userId, subject?.id);
       playSfx('complete', { perfect: stats.again === 0 });
       confettiScore(stats.got / Math.max(1, total));
-      recordFlashcardSession({ subjectId: subject?.id, mode: 'worked', got: stats.got, total });
+      recordFlashcardSession({ subjectId: subject?.id, mode: 'worked', got: stats.got, total, minutes: readMinutes?.() });
     }
   }, [done]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -1665,6 +1666,10 @@ function WorkedView({ subject, cards, userId, resumeFrom, onExit, onDone }) {
 export default function FlashcardStudy({ subject, label, cards, userId, mode, onExit, onDone, onComplete }) {
   const forced = mode ? { mode, cards } : null;
   const [session, setSession] = useState(forced);
+  // Attended time for whichever mode is running (Trello #530). Declared here,
+  // above the early return, because hooks cannot be conditional — and one
+  // timer for all six modes beats six that can drift apart.
+  const readMinutes = useActivityTimer(!!session);
 
   if (!session) {
     return (
@@ -1679,6 +1684,11 @@ export default function FlashcardStudy({ subject, label, cards, userId, mode, on
 
   const props = {
     subject, cards: session.cards, userId, resumeFrom: null, onDone, onComplete,
+    // How long the student actually attended, for the session log and for the
+    // rating dialog's "time spent" (Trello #530). One timer here rather than
+    // six, so every mode measures the same way and a mode added later gets it
+    // by taking the same props.
+    readMinutes,
     // A forced mode has no picker to fall back to, so closing the runner has to
     // exit the whole thing rather than land on a screen that isn't there.
     onExit: forced ? onExit : () => setSession(null),
