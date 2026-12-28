@@ -71,4 +71,16 @@ describe('weekly history (plan L6)', () => {
     recordBossRound('u1', 10, 10, now);
     expect(thisWeekRecord('u2', now)).toBeNull();
   });
+
+  // Trello #537: saveHistory appends (oldest first) and keeps the last two,
+  // so with two stored weeks and the current week matching neither, the
+  // target should be the MORE recent of the two, not whichever was stored
+  // first.
+  it('with two stored weeks, offers the more recent one as the target', () => {
+    const twoWeeksAgo = now - 15 * DAY_MS;
+    const lastWeek = now - 8 * DAY_MS;
+    recordBossRound('u1', 10, 20, twoWeeksAgo);
+    recordBossRound('u1', 15, 20, lastWeek);
+    expect(scoreToBeat('u1', now)).toEqual({ weekKey: weekKey(lastWeek), got: 15, total: 20 });
+  });
 });
