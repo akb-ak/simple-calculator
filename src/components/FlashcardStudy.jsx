@@ -576,7 +576,13 @@ function FlashcardView({ subject, cards, userId, resumeFrom, onExit, onDone, rea
   return (
     <Box>
       <StudyHeader label={subject?.name} current={Math.min(gotIds.size + 1, total)} total={total} onExit={onExit} />
-      <Box component="button" type="button" aria-label={flipped ? 'Show question' : 'Show answer'}
+      {/* A real <button> here used to nest the report/star IconButtons inside
+          it — invalid HTML (a button can't contain a button) that leaves
+          screen readers and switch control inconsistent about reaching the
+          inner controls. role="button" gets the same semantics and click
+          behaviour without the nesting; Space/Enter still flip via the
+          window keydown handler below, which isn't scoped to this element. */}
+      <Box component="div" role="button" tabIndex={0} aria-label={flipped ? 'Show question' : 'Show answer'}
         onClick={() => setFlipped((f) => !f)}
         sx={{ ...BUTTON_RESET, display: 'block', width: '100%', perspective: '1400px', mb: 2 }}>
         <Box sx={{
