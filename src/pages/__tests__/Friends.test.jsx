@@ -96,3 +96,14 @@ describe('Friends / leaderboard merge (Trello #528)', () => {
     expect(btn.querySelector('.MuiBadge-dot')).toBeTruthy();
   });
 });
+
+describe('Friends / removeFriendship error feedback (Trello #532)', () => {
+  it('surfaces a message when cancelling a pending request fails', async () => {
+    const { removeFriendship } = await import('../../lib/social.js');
+    removeFriendship.mockRejectedValueOnce({ code: 'unavailable' });
+    render(<Friends />);
+    fireEvent.click(screen.getByLabelText('Add a friend'));
+    fireEvent.click(screen.getByLabelText('Cancel request to Cathal'));
+    expect(await screen.findByText('Could not do that right now, check your connection and try again.')).toBeTruthy();
+  });
+});
