@@ -50,3 +50,46 @@ describe('Flashcard confidence rating', () => {
     expect(screen.getByText('Mitochondria')).toBeTruthy();
   });
 });
+
+// Trello #534: confidence was only ever collected in flip mode, which the
+// real deck sizes mean almost no planned session lands in — quiz and write
+// need to collect it too, or the calibration feature has barely any data.
+describe('Quiz mode confidence rating (Trello #534)', () => {
+  it('logs the rating given before an option is picked', () => {
+    const logSpy = vi.spyOn(reviewLogger, 'log');
+    render(<FlashcardStudy mode="quiz" cards={CARDS} subject={{ id: 's1', name: 'Biology' }}
+      userId="u1" onExit={() => {}} />);
+
+    const shown = CARDS.find((c) => screen.queryByText(c.front));
+    fireEvent.click(screen.getAllByText('Sure')[0]);
+    fireEvent.click(screen.getByText(shown.back));
+    expect(logSpy).toHaveBeenCalledWith(expect.objectContaining({ confidence: 'sure', correct: true }));
+    logSpy.mockRestore();
+  });
+
+  it('still grades an unrated pick, same as before', () => {
+    const logSpy = vi.spyOn(reviewLogger, 'log');
+    render(<FlashcardStudy mode="quiz" cards={CARDS} subject={{ id: 's1', name: 'Biology' }}
+      userId="u1" onExit={() => {}} />);
+
+    const shown = CARDS.find((c) => screen.queryByText(c.front));
+    fireEvent.click(screen.getByText(shown.back));
+    expect(logSpy).toHaveBeenCalledWith(expect.objectContaining({ confidence: null, correct: true }));
+    logSpy.mockRestore();
+  });
+});
+
+describe('Write mode confidence rating (Trello #534)', () => {
+  it('logs the rating given before Check reveals the answer', () => {
+    const logSpy = vi.spyOn(reviewLogger, 'log');
+    render(<FlashcardStudy mode="write" cards={CARDS} subject={{ id: 's1', name: 'Biology' }}
+      userId="u1" onExit={() => {}} />);
+
+    const shown = CARDS.find((c) => screen.queryByText(c.front));
+    fireEvent.click(screen.getAllByText('Sure')[0]);
+    fireEvent.change(screen.getByPlaceholderText('Your answer'), { target: { value: shown.back } });
+    fireEvent.click(screen.getByText('Check'));
+    expect(logSpy).toHaveBeenCalledWith(expect.objectContaining({ confidence: 'sure', correct: true }));
+    logSpy.mockRestore();
+  });
+});
