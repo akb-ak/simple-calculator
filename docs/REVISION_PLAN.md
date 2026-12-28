@@ -253,12 +253,15 @@ before anything else mattered. What's left:
 
 **Now: content is the real bottleneck**
 - C1: the deck-writer routine has now written decks for all 65 of 65
-  subject/levels (`deck_queue.py status`) — what's outstanding is uploading
-  them: `upload_spec_curriculum.py` is a manual Pi step nobody runs
-  automatically, and per the "Ship the regenerated flashcard library" card
-  only one subject has ever been confirmed uploaded. A human needs to run it
-  per subject as each is ready, and the deck-writer still has real gaps to go
-  back and close in several subjects (their own `todo` cards track which).
+  subject/levels (`deck_queue.py status`), and as of 29 November the library
+  has actually reached students — `upload_spec_curriculum.py` was run
+  against Firestore (curriculum ok=65 skip=0 error=0, decks ok=1733
+  skip=0 error=0; Trello "Ship the regenerated flashcard library", comment
+  2026-11-29). `upload_spec_curriculum.py` is still a manual Pi step with no
+  automatic trigger, so a subject the deck-writer tops up after this point
+  needs a human to re-run it for that subject; the deck-writer still has real
+  gaps to go back and close in several subjects (their own `todo` cards
+  track which).
 - C3's fact-check gate is built but has never been run for real — its first
   batch needs a human to read the report before it's trusted the way C2 is.
 - M4's web push needs a human to generate VAPID keys and deploy the Pi before
