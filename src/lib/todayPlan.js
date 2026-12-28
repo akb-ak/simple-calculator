@@ -95,9 +95,9 @@ export function useTodayPlan(targetMinutes) {
   const { steps, estMinutes } = useMemo(
     () => buildSmartMix({
       queue: planQueue, subjects, flashcards, questions,
-      assessments, tasks, attempts, targetMinutes: minutes,
+      assessments, tasks, attempts, topics: allTopics, targetMinutes: minutes,
     }),
-    [planQueue, subjects, flashcards, questions, assessments, tasks, attempts, minutes]);
+    [planQueue, subjects, flashcards, questions, assessments, tasks, attempts, allTopics, minutes]);
 
   return {
     steps, estMinutes, minutes,

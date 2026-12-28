@@ -36,6 +36,7 @@ import dayjs from 'dayjs';
 import { daysBetween } from './dates.js';
 import { ASSESSMENT_LABELS } from './scheduler.js';
 import { cardApplies, cardsForTopic, weakestFirst } from './topicCards.js';
+import { filterCardsByTopic, skippedTopicNames } from './topicSelection.js';
 import { cleanTopicLabel } from './units.js';
 
 // A subject with a test/exam this close always leads, variety be damned.
@@ -75,7 +76,7 @@ function interleaveByTopic(cards) {
 
 export function buildSmartMix({
   queue = [], subjects = [], flashcards = [], questions = [], assessments = [],
-  tasks = [], attempts = [], targetMinutes = 25, today,
+  tasks = [], attempts = [], topics = [], targetMinutes = 25, today,
 } = {}) {
   const t = dayjs(today || undefined).startOf('day');
   const subjById = Object.fromEntries(subjects.map((s) => [s.id, s]));
@@ -169,8 +170,16 @@ export function buildSmartMix({
   // (lowest average Leitner box) so shaky material still floats up among
   // subjects with nothing imminent. The burst itself is the shakiest cards in
   // that subject — chosen here, not left to a picker.
+  // Topics the student has marked as not currently studied (Trello #524) are
+  // dropped here too — SubjectHub already does this for its own card lists,
+  // but Today's plan is the app's main daily entry point, and a student who
+  // skipped a topic specifically to stop seeing it should not get it anyway
+  // via the burst.
   const subjectCards = new Map(
-    subjects.map((s) => [s.id, flashcards.filter((c) => c.subjectId === s.id && cardApplies(c, s))]));
+    subjects.map((s) => {
+      const cards = flashcards.filter((c) => c.subjectId === s.id && cardApplies(c, s));
+      return [s.id, filterCardsByTopic(cards, skippedTopicNames(topics, s.id))];
+    }));
   const avgBox = (sid) => {
     const cs = subjectCards.get(sid) || [];
     if (!cs.length) return Infinity;
