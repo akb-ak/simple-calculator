@@ -320,6 +320,20 @@ export default function Friends() {
   const openMoreMenu = (e, uid, name, friendshipId) => setMoreMenu({ anchorEl: e.currentTarget, uid, name, friendshipId });
   const closeMoreMenu = () => setMoreMenu(null);
 
+  // Decline / cancel / remove all resolve to the same removeFriendship()
+  // write, and none of their call sites had error handling: a rejection
+  // (offline, or permission-denied if the other side blocked first) left the
+  // row on screen with nothing said, on the one page where every other
+  // action now visibly reports a failure (Trello #525, `4338ad9`).
+  const doRemoveFriendship = async (id) => {
+    try {
+      await removeFriendship(id);
+    } catch (e) {
+      console.warn('[friends] removeFriendship failed:', e?.code || e?.message);
+      setSendErr('Could not do that right now, check your connection and try again.');
+    }
+  };
+
   const doBlock = async () => {
     const { uid, name, friendshipId } = blockTarget;
     try {
@@ -483,7 +497,7 @@ export default function Friends() {
                     <Avatar src={profOf(o).photo} sx={{ width: 32, height: 32 }}>{profName(o)[0]}</Avatar>
                     <Typography variant="body2" sx={{ flex: 1, minWidth: 0 }} noWrap>{profName(o)}</Typography>
                     <Tooltip title="Accept"><IconButton size="small" color="success" aria-label="Accept" onClick={() => acceptRequest(f.id)}><CheckIcon fontSize="small" /></IconButton></Tooltip>
-                    <Tooltip title="Decline"><IconButton size="small" color="error" aria-label="Decline" onClick={() => removeFriendship(f.id)}><CloseIcon fontSize="small" /></IconButton></Tooltip>
+                    <Tooltip title="Decline"><IconButton size="small" color="error" aria-label="Decline" onClick={() => doRemoveFriendship(f.id)}><CloseIcon fontSize="small" /></IconButton></Tooltip>
                     <Tooltip title="More">
                       <IconButton size="small" aria-label={`More options for ${profName(o)}`} onClick={(e) => openMoreMenu(e, o, profName(o), f.id)}>
                         <MoreVertIcon fontSize="small" />
@@ -656,7 +670,7 @@ export default function Friends() {
                       <Typography variant="body2" sx={{ flex: 1, minWidth: 0 }} noWrap>{profName(o)}</Typography>
                       <Chip size="small" label="Pending" />
                       <Tooltip title="Cancel request">
-                        <IconButton size="small" aria-label={`Cancel request to ${profName(o)}`} onClick={() => removeFriendship(f.id)}>
+                        <IconButton size="small" aria-label={`Cancel request to ${profName(o)}`} onClick={() => doRemoveFriendship(f.id)}>
                           <CloseIcon fontSize="small" />
                         </IconButton>
                       </Tooltip>
@@ -714,7 +728,7 @@ export default function Friends() {
           crowding an already-busy row. */}
       <Menu anchorEl={moreMenu?.anchorEl} open={!!moreMenu} onClose={closeMoreMenu}>
         {moreMenu?.friendshipId && (
-          <MenuItem onClick={() => { removeFriendship(moreMenu.friendshipId); closeMoreMenu(); }}>
+          <MenuItem onClick={() => { doRemoveFriendship(moreMenu.friendshipId); closeMoreMenu(); }}>
             <CloseIcon fontSize="small" sx={{ mr: 1 }} /> Remove {moreMenu?.name}
           </MenuItem>
         )}

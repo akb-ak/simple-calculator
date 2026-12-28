@@ -12,7 +12,7 @@ import { DatePicker } from '@mui/x-date-pickers/DatePicker';
 import { useTheme } from '@mui/material/styles';
 import dayjs from 'dayjs';
 import { useData } from '../contexts/DataContext.jsx';
-import { EmptyState, SectionHeader } from '../components/common.jsx';
+import { ConfirmDialog, EmptyState, SectionHeader } from '../components/common.jsx';
 import { fmt, fmtNice } from '../lib/dates.js';
 import { ASSESSMENT_LABELS } from '../lib/scheduler.js';
 import { OTHER, subjectFields, entrySubjectName } from '../lib/timetableSubject.js';
@@ -337,6 +337,11 @@ export default function Timetable() {
   const [lessonFor, setLessonFor] = useState(null); // day index
   const [assessOpen, setAssessOpen] = useState(false);
   const [importOpen, setImportOpen] = useState(false);
+  // The delete icon sits permanently visible on touch (Trello #527/#526) with
+  // no hover to catch an accidental tap, so a one-tap delete here is a real
+  // data-loss risk on mobile — the same shape of problem the Crew page's
+  // Remove Friend already got a confirm/secondary-menu fix for (`4338ad9`).
+  const [deleteLessonTarget, setDeleteLessonTarget] = useState(null); // { id, name }
 
   // Sequential so each addLesson's setLessons update lands before the next
   // one reads the previous state, rather than racing a dozen POSTs at once.
@@ -456,7 +461,7 @@ export default function Timetable() {
                         {l.room && <Typography variant="caption" color="text.secondary" noWrap>{l.room}</Typography>}
                         {twoWeek && l.week !== 'Both' && <Chip size="small" label={l.week} />}
                         <IconButton className="lesson-del" size="small" aria-label={`Delete ${entrySubjectName(l, subjectById)} lesson`}
-                          onClick={() => deleteLesson(l.id)} sx={{ flexShrink: 0 }}>
+                          onClick={() => setDeleteLessonTarget({ id: l.id, name: entrySubjectName(l, subjectById) })} sx={{ flexShrink: 0 }}>
                           <DeleteOutlineIcon fontSize="small" />
                         </IconButton>
                       </Box>
@@ -526,6 +531,11 @@ export default function Timetable() {
         onSave={addAssessment} onClose={() => setAssessOpen(false)} />
       <PhotoImportDialog open={importOpen} subjects={subjects} twoWeek={twoWeek}
         onImport={importLessons} onClose={() => setImportOpen(false)} />
+
+      <ConfirmDialog open={!!deleteLessonTarget}
+        title={`Delete ${deleteLessonTarget?.name || 'this lesson'}?`}
+        onConfirm={() => deleteLesson(deleteLessonTarget.id)}
+        onClose={() => setDeleteLessonTarget(null)} />
     </Box>
   );
 }

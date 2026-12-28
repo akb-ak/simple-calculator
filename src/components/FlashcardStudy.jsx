@@ -576,7 +576,13 @@ function FlashcardView({ subject, cards, userId, resumeFrom, onExit, onDone, rea
   return (
     <Box>
       <StudyHeader label={subject?.name} current={Math.min(gotIds.size + 1, total)} total={total} onExit={onExit} />
-      <Box component="button" type="button" aria-label={flipped ? 'Show question' : 'Show answer'}
+      {/* A real <button> here used to nest the report/star IconButtons inside
+          it — invalid HTML (a button can't contain a button) that leaves
+          screen readers and switch control inconsistent about reaching the
+          inner controls. role="button" gets the same semantics and click
+          behaviour without the nesting; Space/Enter still flip via the
+          window keydown handler below, which isn't scoped to this element. */}
+      <Box component="div" role="button" tabIndex={0} aria-label={flipped ? 'Show question' : 'Show answer'}
         onClick={() => setFlipped((f) => !f)}
         sx={{ ...BUTTON_RESET, display: 'block', width: '100%', perspective: '1400px', mb: 2 }}>
         <Box sx={{
@@ -722,8 +728,13 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
   const [chosen, setChosen] = useState(null);
   const [stats, setStats] = useState(resumeFrom?.stats || { got: 0, again: 0 });
   const [gotIds, setGotIds] = useState(() => new Set());
+  // Confidence rating (plan L3), given before an option is picked — quiz has
+  // no separate "reveal" step of its own, so picking an option is the reveal.
+  const [confidence, setConfidence] = useState(null);
   const card = queue[i];
   const done = total > 0 && gotIds.size >= total;
+
+  useEffect(() => { setConfidence(null); }, [i]);
 
   const options = useMemo(() => (card ? optionsFor(card, cards) : []), [card, cards]);
 
@@ -738,7 +749,7 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
     if (chosen !== null) return;
     const correct = opt === card.back;
     setChosen(opt);
-    gradeCard(updateFlashcard, card, correct, 'quiz', { daysToExam: daysToSubjectExam(subject) });
+    gradeCard(updateFlashcard, card, correct, 'quiz', { daysToExam: daysToSubjectExam(subject), confidence });
 
     let nextQueue = queue;
     const nextGot = new Set(gotIds);
@@ -835,6 +846,19 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
           </Box>
         </CardContent>
       </Card>
+      {chosen === null && (
+        // Confidence (plan L3), given before an option is picked — purely
+        // optional, same as flip mode: picking an option still grades the
+        // card unrated if this is skipped.
+        <Stack direction="row" spacing={0.75} justifyContent="center" sx={{ mb: 1.5 }}>
+          {Object.entries(CONFIDENCE_LABELS).map(([level, label]) => (
+            <Chip key={level} size="small" clickable
+              color={confidence === level ? 'info' : 'default'}
+              variant={confidence === level ? 'filled' : 'outlined'}
+              label={label} onClick={() => setConfidence(level)} />
+          ))}
+        </Stack>
+      )}
       <Stack spacing={1} sx={{ mb: 2 }}>
         {options.map((opt, idx) => {
           const isCorrect = opt === card.back;
@@ -850,6 +874,11 @@ function QuizView({ subject, cards, userId, resumeFrom, onExit, onDone, onComple
           );
         })}
       </Stack>
+      {chosen !== null && confidence && (
+        <Stack direction="row" justifyContent="center" sx={{ mb: 1 }}>
+          <Chip size="small" color="info" variant="outlined" label={CONFIDENCE_LABELS[confidence]} />
+        </Stack>
+      )}
       {chosen !== null ? (
         <Box sx={{ textAlign: 'center' }}>
           <Typography variant="body2" component="div" color={chosen === card.back ? 'success.main' : 'error.main'} sx={{ mb: 1 }}>
@@ -906,9 +935,13 @@ function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone, readMin
   const [verdict, setVerdict] = useState(null); // 'correct' | 'almost' | 'wrong'
   const [stats, setStats] = useState(resumeFrom?.stats || { got: 0, again: 0 });
   const [gotIds, setGotIds] = useState(() => new Set());
+  // Confidence rating (plan L3), given before Check/Don't know reveals the answer.
+  const [confidence, setConfidence] = useState(null);
   const card = queue[i];
   const done = total > 0 && gotIds.size >= total;
   const q = card ? writePromptFor(card) : null;
+
+  useEffect(() => { setConfidence(null); }, [i]);
 
   const persist = useCallback((nextQueue, nextI, nextStats, gotCount) => {
     const remaining = nextQueue.slice(nextI);
@@ -921,7 +954,7 @@ function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone, readMin
   // takes the same path as getting it right first time. A miss re-queues the
   // card a couple of places ahead rather than moving on for good.
   const award = (right) => {
-    gradeCard(updateFlashcard, card, right, 'write', { daysToExam: daysToSubjectExam(subject) });
+    gradeCard(updateFlashcard, card, right, 'write', { daysToExam: daysToSubjectExam(subject), confidence });
 
     let nextQueue = queue;
     const nextGot = new Set(gotIds);
@@ -1036,10 +1069,22 @@ function WriteView({ subject, cards, userId, resumeFrom, onExit, onDone, readMin
         sx={{ mb: 2 }} />
 
       {verdict === null ? (
-        <Stack direction="row" spacing={1} justifyContent="center">
-          <Button onClick={() => { setVerdict('wrong'); award(false); }}>Don&apos;t know</Button>
-          <Button variant="contained" disabled={!typed.trim()} onClick={submit}>Check</Button>
-        </Stack>
+        <>
+          {/* Confidence (plan L3), given before Check/Don't know reveals the
+              answer — purely optional, same as flip mode. */}
+          <Stack direction="row" spacing={0.75} justifyContent="center" sx={{ mb: 1.5 }}>
+            {Object.entries(CONFIDENCE_LABELS).map(([level, label]) => (
+              <Chip key={level} size="small" clickable
+                color={confidence === level ? 'info' : 'default'}
+                variant={confidence === level ? 'filled' : 'outlined'}
+                label={label} onClick={() => setConfidence(level)} />
+            ))}
+          </Stack>
+          <Stack direction="row" spacing={1} justifyContent="center">
+            <Button onClick={() => { setVerdict('wrong'); award(false); }}>Don&apos;t know</Button>
+            <Button variant="contained" disabled={!typed.trim()} onClick={submit}>Check</Button>
+          </Stack>
+        </>
       ) : (
         <Box sx={{ textAlign: 'center' }}>
           <Typography variant="body2" color={feedback.color} sx={{ mb: 0.5, fontWeight: 600 }}>

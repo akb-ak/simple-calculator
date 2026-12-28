@@ -95,6 +95,7 @@ const SHORTCUTS = [
   ['Space', 'Flip the current flashcard'],
   ['→', 'Got it'],
   ['←', 'Again'],
+  ['1-4', 'Pick a multiple-choice option (quiz, learn)'],
   ['Enter', 'Check a typed answer, then move on'],
 ];
 

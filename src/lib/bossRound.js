@@ -56,10 +56,13 @@ function saveHistory(uid, history) {
 }
 
 /** The most recent record from a week other than the current one — the
- * score this week's round is actually trying to beat. */
+ * score this week's round is actually trying to beat. saveHistory appends
+ * (oldest first), so a plain .find() returned the OLDER of the two stored
+ * weeks whenever neither matched the current week — .findLast reads from
+ * the recent end instead. */
 export function scoreToBeat(uid, now = Date.now()) {
   const wk = weekKey(now);
-  return loadHistory(uid).find((h) => h.weekKey !== wk) || null;
+  return loadHistory(uid).findLast((h) => h.weekKey !== wk) || null;
 }
 
 /** This week's own record, if the round has already been played. */
